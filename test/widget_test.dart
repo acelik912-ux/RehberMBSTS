@@ -72,7 +72,7 @@ void main() {
     await tester.pumpWidget(const MaterialApp(home: HomeScreen()));
     await tester.pump();
     expect(find.text('Rehber MBSTS'), findsOneWidget);
-    expect(find.text('Hadis'), findsWidgets);
+    expect(find.text('Hadis', skipOffstage: false), findsWidgets);
 
     String? tapped;
     await tester.pumpWidget(MaterialApp(
