@@ -159,6 +159,34 @@ def parse_dil():
     return {'b': bolumler, 'g': gruplar}
 
 
+def parse_tahta(allent, errors):
+    """content/tahta.txt -> assets/content/tahta.json (beyaz tahta: tahta > konu > terim)."""
+    tahtalar = []
+    tahta = konu = None
+    for raw in (ROOT / 'content/tahta.txt').read_text(encoding='utf-8').splitlines():
+        ln = raw.strip()
+        if not ln or ln.startswith('# ') or ln == '#':
+            continue
+        if ln.startswith('=='):
+            f = [x.strip() for x in ln[2:].split('|')]
+            tahta = {'id': f[0], 't': f[1], 'c': f[2], 'k': []}
+            tahtalar.append(tahta)
+        elif ln.startswith('##'):
+            f = [x.strip() for x in ln[2:].split('|')]
+            konu = {'id': f[0], 't': f[1], 'ic': f[2], 'c': f[3], 'x': []}
+            tahta['k'].append(konu)
+        else:
+            f = [x.strip() for x in ln.split('|')]
+            if len(f) not in (4, 5) or not all(f[:4]):
+                errors.append('tahta satırı 4-5 alan olmalı: ' + ln[:50])
+                continue
+            m = f[4] if len(f) == 5 else ''
+            if m and m not in allent:
+                errors.append(f'tahta: madde yok {m} ({f[0]})')
+            konu['x'].append({'t': f[0], 'a': f[1], 'n': f[2], 'o': f[3], 'm': m})
+    return {'b': tahtalar}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     allent = {}
@@ -210,6 +238,7 @@ def main():
         if q['a'] not in AREAS:
             errors.append(f'soru alanı: {q["a"]}')
     (OUT / 'saray.json').write_text(json.dumps(parse_saray(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'tahta.json').write_text(json.dumps(parse_tahta(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps({'files': files, 'questions': 'sorular.json', 'saray': 'saray.json', 'maskeler': 'maskeler.json'}, ensure_ascii=False), encoding='utf-8')

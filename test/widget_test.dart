@@ -20,6 +20,7 @@ import 'package:rehber_mbsts/screens/saray_screen.dart';
 import 'package:rehber_mbsts/screens/notebook_screen.dart';
 import 'package:rehber_mbsts/screens/quiz_screen.dart';
 import 'package:rehber_mbsts/screens/settings_screen.dart';
+import 'package:rehber_mbsts/screens/tahta_screen.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
 import 'package:rehber_mbsts/widgets/not_katman.dart';
@@ -335,5 +336,18 @@ void main() {
     expect(store.bubbles['e:x']!.single.text, 'not');
     store.replaceAllSync({'v': 1});
     expect(store.bubbles, isEmpty);
+  });
+
+  test('beyaz tahta verisi: fıkıh ve hadis konuları, terimlerin üç açıklaması', () async {
+    final v = await TahtaVeri.load();
+    expect(v.map((b) => b.id), containsAll(['fikih', 'hadis']));
+    for (final b in v) {
+      expect(b.konular.length, greaterThan(5));
+      for (final k in b.konular) {
+        for (final t in k.terimler) {
+          expect(t.anlam.isNotEmpty && t.islev.isNotEmpty && t.ornek.isNotEmpty, isTrue, reason: t.t);
+        }
+      }
+    }
   });
 }

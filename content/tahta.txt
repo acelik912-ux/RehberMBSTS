@@ -1,0 +1,173 @@
+# Biçim:
+# == tahta-id | Başlık | #renk
+# ## konu-id | Konu başlığı | emoji | renk(#)  (konular soldan sağa, yukarıdan aşağı sırayla akar)
+# Terim | Anlamı | Ne işe yarar | Örnek | madde-id (isteğe bağlı)
+
+== fikih | FIKIH | #0F5C63
+
+## usul | 1 · Hükümler ve deliller | ⚖️ | #0F5C63
+Farz | Kesin delille kesin istenen iş | Terk eden günaha girer, inkâr eden dinden çıkar | Beş vakit namaz | farz
+Vâcip | Zannî delille kesin istenen iş (Hanefî ayrımı) | Terki günah, inkârı küfür değildir | Vitir namazı | vacip
+Sünnet | Peygamberin sürekli yaptığı, terki ayıp işler | Sevap kazandırır, terkinde kınama vardır | Sabahın sünneti | sunnet-mustehap
+Müstehap | Yapılması güzel, terkinde sorun olmayan | Fazladan sevap, ihtiyatlı davranış | Abdestte misvak
+Mübah | Yapmakla yapmamak eşit olan | Serbestlik alanını gösterir | Yemek yeme şekli | mubah
+Mekruh | Yapılmaması istenen, haramdan hafif | Kaçınanı sevaplandırır | Namazda esnemek | mekruh
+Haram | Kesin yasak | Yapan günahkâr olur | Faiz, hırsızlık | haram
+İcmâ | Müctehidlerin bir konuda görüş birliği | Kur'an ve sünnetten sonraki delil | Dört rekâtlı farzın sayısı | icma
+Kıyas | Nassı olmayan olayı, benzer bir hükümle çözmek | Yeni sorulara cevap verir | Uyuşturucunun içkiye kıyası | kiyas
+İstihsân | Genel kuralı bırakıp daha uygun çözüme gitmek | Kolaylık ve adalet sağlar | Selem akdi | istihsan
+İstislâh | Maslahat gözeterek hüküm vermek | Toplum yararı ve zarar önleme | Trafik kuralları | istislah
+İstishâb | Eski durumun devam ettiğini kabul etmek | Şüpheyi çözer | Abdestli olduğundan emin olan şüpheyle bozmaz | istishab
+Örf | Toplumun yerleşik uygulaması | Akitlerde yorum ve ölçü sağlar | Taksitli satış âdeti | orf
+
+## taharet | 2 · Temizlik | 🚰 | #1E88A8
+Mutlak su | Yaratılış hâlini koruyan su | Abdest ve guslün tek aracı | Yağmur, kaynak suyu | su-necaset
+Müstemel su | Abdestte kullanılmış su | Tekrar abdest için kullanılmaz | Leğene düşen su | su-necaset
+Hades | Abdestsizlik veya cünüplük hâli | Namazdan önce giderilmesi gereken manevi kirlilik | Cünüp olan gusleder | su-necaset
+Necâset | Maddî kirlilik | Elbise ve bedende bulunursa namaza engeldir | Kan, idrar | su-necaset
+Abdest | Dört uzvu yıkayıp başı meshetmek | Namaz, tavaf, Mushaf tutma için şart | Yüz-kol-baş-ayak | abdest
+Gusül | Bütün bedeni yıkamak | Cünüplük, hayız ve nifas sonrası | Mazmaza + istinşak + beden | abdest-gusul-farzlari
+Teyemmüm | Toprakla temizlenmek | Su yokken ya da kullanılamazken abdest yerine geçer | Çölde yolcunun toprağa vurması | teyemmum
+Mest | Ayağı örten, üstüne mesh edilen deri çorap | Abdestte ayak yıkama yerine mesh | Mukim 24, yolcu 72 saat | hayiz-nifas-ozur
+Hayız | Kadınların aylık kanı | Namaz ve oruç hükümlerini belirler | En az 3, en çok 10 gün | hayiz-nifas-ozur
+Nifas | Doğum sonrası kan | Süreyi bilmek ibadeti düzenler | En çok 40 gün (Hanefî) | hayiz-nifas-ozur
+Sâhib-i özür | Sürekli idrar kaçıran gibi özürlü kişi | Vakit için abdest alıp namaz kılmasını sağlar | Sürekli burun kanaması olan | hayiz-nifas-ozur
+
+## namaz | 3 · Namaz | 🕌 | #2B4C7E
+Fecr-i sâdık | Gerçek şafak | Sabah vaktinin ve orucun başlangıcı | İmsak vakti | namaz-vakitleri
+Fey-i zevâl | Öğle vaktinde cismin gölgesi | Öğle ve ikindi vaktini belirler | Sopanın en kısa gölgesi | namaz-vakitleri
+Şürûk-istivâ-gurûb | Namaz kılınmayan üç vakit | Nafile ve kazâ planında sınır | Güneş doğarken | namaz-vakitleri
+Altı şart | Hades, necaset, setr-i avret, kıble, vakit, niyet | Namaza girmeden hazır olacaklar | Kıbleye dönmek | namaz-sart-farz
+Altı farz | İftitah, kıyam, kıraat, rükû, secde, ka'de-i âhîre | Eksik olursa namaz geçersiz | Rükû | namaz-sart-farz
+Vâcipler | Fâtiha, zamm-ı sûre, kunut, selâm… | Unutulursa sehiv secdesi gerekir | Vitirde kunut | namaz-vacipleri
+Tumâninet | Rükünlerde bir an durmak | Acele namazı önler | Rükûda sakin durmak | namaz-kavramlari
+Sehiv secdesi | Vâcip unutulunca yapılan ek secde | Namazı kurtarır | Fâtiha sonrası sure unutulursa | sehiv-secdesi
+Kazâ namazı | Vaktinde kılınamamış namazın sonradan kılınması | Borç gibi ödenir | Uyuyup sabahı kaçıran | kaza-namazi
+Mesbûk-lâhik | Sonradan yetişen / bir bölümü kaçıran | Cemaatte eksik rekâtı tamamlama kuralı | Geç gelen kişi | mesbuk-lahik
+Cuma | Hutbe + iki rekât farz | Haftalık toplanma ibadeti | Cemaat sayısı 3-12-40 | cuma-namazi
+Kasr-cem | Yolcunun namazı kısaltması / birleştirmesi | Yolculuk kolaylığı | Dört rekât → iki | sefer-kasr
+Cenaze namazı | Dört tekbirli ayakta kılınan dua | Ölüye son vazife (farz-ı kifâye) | Rükû ve secde yok | cenaze-namazi
+Nafile | Vitir, bayram, küsûf, husûf, istiskâ | Farza ek ibadetler | Güneş tutulması namazı | nafile-vacip-namazlar
+
+## oruc-zekat | 4 · Oruç ve zekât | 🌙 | #7A4E9A
+Niyet vakti | Orucun niyet zamanı | Hanefî'de öğleden önce | Kuşluk niyeti | oruc
+Fidye | Oruç tutamayanın yoksulu doyurması | Yaşlı ve ağır hasta için | Günlük bir yoksulu doyurma | oruc-bozanlar
+Keffâret | Ramazan orucunu kasten bozunca 60 gün oruç | Ağır cezayı telafi eder | 60 gün peş peşe | oruc-bozanlar
+Fıtır sadakası | Ramazan sonunda verilen sadaka | Bayramda yoksulu sevindirir | Bayram namazından önce | oruc-bozanlar
+Nisap | Zekât için gereken asgari mal | Zenginlik ölçüsü | 80,18 g altın | zekat
+Havelân-ı havl | Mal üzerinden bir yıl geçmesi | Zekât vakti | Her yıl yenilenir | havelan-i-havl
+Öşür | Ürünün onda biri | Tarım zekâtı | Yağmurla sulanan buğday | osur
+Sekiz sınıf | Zekâtın verileceği gruplar | Zekâtı doğru yere verme | Yoksul, borçlu, yolcu | zekat-oranlari
+
+## hac | 5 · Hac ve kurban | 🕋 | #A8402F
+İhram | Hac/umre niyetiyle girilen özel hâl | Yasakları başlatır | İki parça beyaz bez | hac
+Tavaf | Kâbe'nin etrafında yedi tur | Haccın rükünlerinden | Hacerülesved'den başla | hac
+Sa'y | Safa ile Merve arası yedi gidiş-geliş | Hz. Hâcer'i anma | Yedi şavt | hac
+Vakfe | Arafat'ta bulunmak | Haccın en büyük rüknü | 9 Zilhicce öğle-gurub | hac
+İfrad-temettu-kıran | Üç hac biçimi | Hacıya seçenek sunar | Hacc ile umreyi birleştirmek | hac-turleri
+Tahallül | İhramdan çıkmak | Yasakları kaldırır | Saç kısaltmak | tahallul
+İhsâr-fevât | Engellenme / vakfeyi kaçırma | Zorunlu durumların hükmü | Yolun kapanması | ihsar-fevat
+Kurban | Bayramda kesilen vâcip ibadet | Allah'a yakınlık | Koyun, sığır, deve | kurban
+Adak-yemin | Nezir ve yemin hükümleri | Verilen sözün yükümlülüğü | Şart bağlı adak | adak
+
+## aile | 6 · Aile ve miras | 💍 | #B8860B
+Nikâh | Evlilik akdi | Meşru birliktelik; icap-kabul, iki şahit | Veli ve şahitle | nikah
+Mehir | Kadına ait evlilik bedeli | Kadının hakkını güvenceye alır | Mehr-i müsemmâ / misil | talak-evlilik-engel
+Talâk | Boşama | Evlilik sona erdirme | Ahsen, hasen, bid'î | talak-evlilik-engel
+Hul' | Bedel karşılığı boşanma | Kadın başlatır | Mehri geri verme | talak-evlilik-engel
+İddet | Boşanma/ölüm sonrası bekleme süresi | Nesebi korur, barışma fırsatı | Üç temizlik dönemi | iddet
+Hidâne | Çocuğun bakım ve gözetimi | Velayetten ayrı bir hak | Küçük çocuğun anneye verilmesi | hidane
+Ashâbü'l-ferâiz | Kur'an'da payı belirli mirasçılar | Miras paylaşımının ilk adımı | Eş, anne-baba | ashabul-feraiz-asabe
+Asabe | Artanı alan akraba | Kalan malı dağıtır | Oğul, baba | ashabul-feraiz-asabe
+Miras | Ölenin malının hak sahiplerine geçişi | Mal paylaşımında adalet | Üç engel: kölelik, katil, din farkı | miras
+
+## muamelat | 7 · Alışveriş ve ekonomi | 🏪 | #3D7A3A
+Bey' | Satış | Mülkiyet devri | Pazarda alışveriş | satis-turleri
+Selem | Peşin bedel, sonra mal teslimi | Üreticiye finans | Hasat öncesi buğday | ticaret-terimleri
+İstisnâ | Sipariş üzerine imalat | Özel üretim | Terzide elbise | ticaret-terimleri
+İcâre | Kira | Menfaati satmak | Dükkân kirası | akit-turleri
+Riba | Karşılıksız fazlalık | Haksız kazancı yasaklar | Faizli borç | ticaret-terimleri
+Garar | Belirsizlik | Sözleşmeyi güvenceye alır | Havuzdaki balık satışı | ticaret-terimleri
+Şirketler | Ortaklık türleri | Sermaye + emek birleşimi | Mudârebe, müfâvaza | sirketler
+Muhayyerlik | Satıştan dönme hakları | Alıcıyı korur | Ayıp hıyarı | muhayyerlik
+Rehin-kefâlet-havâle | Borç güvenceleri | Alacağı korur | Arabayı rehin vermek | ticaret-terimleri
+
+## ukubat | 8 · Ceza hukuku | ⚖️ | #6B3A1E
+Had | Kur'an'da belirlenen ceza | Toplum düzenini korur | Hırsızlık, zina haddi | ceza-ilkeleri
+Kısâs | Misilleme | Can ve beden dokunulmazlığı | Kasıtlı öldürme | ceza-ilkeleri
+Diyet | Kan bedeli | Hata ile öldürmede tazminat | 100 deve bedeli | ceza-ilkeleri
+Ta'zîr | Takdiri ceza | Had dışı suçlar | Hakaret | ceza-ilkeleri
+
+## mezhepler | 9 · Dört mezhep | 📚 | #4B4B4B
+Hanefî | İmam Ebû Hanîfe, re'y ve kıyas ağırlıklı | Farz-vâcip ayrımı, istihsan | Mebsût | hanefi
+Mâlikî | İmam Mâlik, Medine ameli | Amel-i ehl-i Medîne delili | Muvatta | maliki
+Şâfiî | İmam Şâfiî, usûlün kurucusu | Delil sıralaması | er-Risâle | safii
+Hanbelî | İmam Ahmed, hadis ağırlıklı | Nasa sıkı bağlılık | Müsned | hanbeli
+
+== hadis | HADİS | #A8402F
+
+## temel | 1 · Temel kavramlar | 📖 | #A8402F
+Hadis | Peygamberin söz, fiil ve onayı | İslâm'ın ikinci kaynağı | "Ameller niyetlere göre" | hadis
+Sünnet | Peygamberin yolu ve uygulaması | Örnek davranış kaynağı | Misvak kullanımı | sunnet
+Senet | Râvilerin zinciri | Hadisin kaynağını gösterir | A → B → C → Peygamber | sened
+Metin | Hadisin sözü | Senetten sonra gelen asıl söz | "Müslüman…" | metin
+Râvi | Hadisi nakleden kişi | Güvenilirliği hükmü belirler | Ebû Hüreyre | ravi
+Sahâbî | Peygamberi görüp Müslüman ölen | Hadislerin ilk nakilcisi | Hz. Ömer | sahabe
+Tâbiûn | Sahâbîyi gören sonraki nesil | Hadisleri sonraya aktaran | Said b. Müseyyeb | tabiun
+
+## kaynak | 2 · Kaynağına göre | 🔗 | #1E88A8
+Kudsî | Anlamı Allah'tan, ifadesi Peygamberden | Kur'an'dan ayrı, hadis hükmünde | "Ben kulumun zannına göreyim" | kudsi
+Merfû' | Peygambere ait | En üst tabaka | "Allah şöyle buyurdu" diye başlayan söz | merfu
+Mevkûf | Sahâbîye ait | Sahâbî uygulamasını gösterir | İbn Abbas'ın sözü | mevkuf
+Maktû' | Tâbiîne ait | Sonraki nesil görüşü | Hasan-ı Basrî | maktu
+
+## sayi | 3 · Râvi sayısına göre | 🔢 | #2B4C7E
+Mütevâtir | Yalan üzerinde birleşmesi mümkün olmayan çoklukta | Kesin bilgi verir | Meshe dair rivayetler | mutevatir
+Meşhûr | Her tabakada en az üç | Güçlü âhâd | Niyet hadisi (sonraki tabakalarda yaygınlaştı) | meshur
+Azîz | Bir tabakada iki | Nadir, değerli | İki ravili | aziz
+Garîb | Bir tabakada tek râvi | En zayıf âhâd çeşidi | Niyet hadisi başlangıçta | garib
+Âhâd | Mütevâtir sayısına ulaşmayan | Zan ifade eder | Çoğu hadis | ahad
+
+## sihhat | 4 · Sıhhat derecesi | ✅ | #3D7A3A
+Sahîh | Adil, zâbıt, kopuksuz, şâz ve illetsiz | En güvenilir | Buhârî rivayetleri | sahih
+Hasen | Zabtı biraz hafif sahih | Delil olarak kullanılır | Tirmizî'nin çoğu | hasen
+Zayıf | Sahîh/hasen şartını taşımayan | Amel konusunda dikkat | Sened kopuk | zayif
+Mevzû' | Uydurma | Kesinlikle delil olmaz | "Ben ilmin şehriyim" | mevzu
+Metrûk | Râvisi yalanla suçlanan | Çok zayıf | Yalancı ravi | metruk
+Münker | Zayıf râvinin güvenilir râviye aykırı rivayeti | Reddedilir, delil olmaz | Zayıf birinin tek başına naklettiği tuhaf rivayet | munker
+Şâz | Güvenilirin daha güvenilire aykırılığı | Sahihliği düşürür | Ters rivayet | saz
+Muallel | Gizli illeti olan | Sıhhat testi | Sağlam görünen ama inceleyince bozuk çıkan rivayet | muallel
+
+## kopukluk | 5 · Senet kopukluğu | ✂️ | #7A4E9A
+Mu'allak | Başı kopuk | İlk râvi atlanmış | Doğrudan Peygamber de | muallak
+Mürsel | Tâbiînin doğrudan Peygamber'den nakli | Sahâbî atlanmış | Said b. Müseyyeb | mursel
+Munkatı' | Ortada bir râvi eksik | Kopukluk | Arada boşluk | munkati
+Mu'dal | Ardışık iki râvi eksik | Daha kötü kopukluk | İki halka yok | mudal
+Müdellis | Gizleme yapan râvi | Zayıflık sebebi | Hocasını gizlemek | mudelles
+
+## ravi | 6 · Râvi sıfatları | 🧑‍🏫 | #B8860B
+Adâlet | Dindarlık ve güvenilirlik | Râvi şartı | Yalan söylememe | adalet
+Zabt | Ezber ve yazı gücü | Doğru aktarım | Hafıza kuvveti | zabt
+Cerh-ta'dîl | Râvi eleştirisi ve övgüsü | Râviyi derecelendirme | "Sika" | cerh-tadil
+Ricâl | Râvilerin biyografi ilmi | Senedi kontrol aracı | Tabakât | ricalul-hadis
+İlel | Gizli kusurları bulan ilim | En ince hadis ilmi | Mürsel-mevsûl farkı | ilelul-hadis
+Garîbü'l-hadis | Zor kelimelerin açıklaması | Hadis diline giriş | Nadir sözcükler | garibul-hadis
+Muhtelifü'l-hadis | Çelişkili görünen hadisler | Uzlaştırma | İki zıt rivayet | muhtelifu-l-hadis
+Esbâb-ı vürûd | Hadisin söyleniş sebebi | Bağlamı anlama | Soru üzerine söylenen | esbabu-vurud
+
+## tarih | 7 · Hadis tarihi | 🏛️ | #4B4B4B
+Sahife | Sahâbîlerin yazılı sayfaları | İlk yazılı kayıt | Abdullah b. Amr'ın | sahife
+Tedvîn | Resmî derleme | Sünneti korumak | Ömer b. Abdülazîz'in emri | tedvin
+Zührî | İlk büyük derleyici | Tedvîn öncüsü | Medine alimi | zuhri
+Rivâyet | Aktarma | Hadis nakli | Sema, kıraat, icâzet | tahammul-yollari
+
+## kitaplar | 8 · Kaynak kitaplar | 📚 | #0F5C63
+Buhârî | Sahîh'in müellifi | En sahîh kabul edilen | el-Câmiu's-sahîh | buhari
+Müslim | Sahîh'in müellifi | İkinci büyük | Sahîh-i Müslim | muslim
+Ebû Dâvûd | Sünen sahibi | Hüküm hadisleri | Sünen-i Ebû Dâvûd | ebu-davud
+Tirmizî | Cami sahibi | Hasen terimini yaygınlaştırdı | Câmi' | tirmizi
+Nesâî | Sünen sahibi | Titiz tenkit | Sünen | nesai
+İbn Mâce | Sünen sahibi | Kütüb-i sitte'nin altıncısı | Sünen | ibn-mace
+Muvatta' | İmam Mâlik'in eseri | İlk sistematik eser | Fıkıh bablarıyla | muvatta
+Müsned | Sahâbî sırasıyla eser | Ahmed b. Hanbel | Musned | musned
+Cami-sünen-mucem | Eser türleri | Kitapları sınıflandırma | Câmi' her konuyu içerir | cami

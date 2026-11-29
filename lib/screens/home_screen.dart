@@ -10,6 +10,7 @@ import 'cards_screen.dart';
 import 'dil_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'saray_screen.dart';
+import 'tahta_screen.dart';
 import 'notebook_screen.dart';
 import 'quiz_screen.dart';
 import 'search_screen.dart';
@@ -125,6 +126,14 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ),
               ]),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.dashboard_customize,
+                label: 'Beyaz tahta',
+                sub: 'Fıkıh ve hadis tek bakışta · terime dokun, örneği gör',
+                color: const Color(0xFF2E7D32),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'tahta'), builder: (_) => const TahtaScreen())),
+              ),
               const SizedBox(height: 10),
               _Action(
                 icon: Icons.translate,
