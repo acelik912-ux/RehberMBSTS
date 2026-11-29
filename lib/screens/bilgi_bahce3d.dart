@@ -1,3 +1,4 @@
+// ignore_for_file: unused_element_parameter
 // Bilgi bahçesi: birinci şahıs 3B gezinti. Hafız Dünyası'nın bahçe motorundan uyarlandı.
 // Her konu bir ağaçtır; ağacın önünde durunca terimler ağacın üstünde etiket olarak belirir, dokununca anlamı açılır.
 // Kendiliğinden kıpırdayan bir şey yok: sahne yalnızca kullanıcı hareket ettirirken değişir.
@@ -293,7 +294,7 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
       final p = agacPos(i);
       agaclar.add(_Agac('assets/bahce/otlak_agac_${i % 4}.png', p.dx, p.dy, i));
     }
-    final yollar = {for (final a in agaclar) ?a.src};
+    final yollar = {for (final a in agaclar) if (a.src != null) a.src!};
     Future.wait(yollar.map(_resim)).whenComplete(() {
       if (mounted) setState(() => hazir = true);
     });
