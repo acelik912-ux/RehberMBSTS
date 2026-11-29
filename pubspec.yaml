@@ -27,9 +27,12 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  shaders:
+    - shaders/zemin.frag
   assets:
     - assets/content/
     - assets/sema/
+    - assets/bahce/
     - assets/fonts/OFL.txt
   fonts:
     - family: AmiriQuran

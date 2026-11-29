@@ -203,7 +203,7 @@ class _KonuKarti extends StatelessWidget {
             for (final t in k.terimler)
               InkWell(
                 borderRadius: BorderRadius.circular(8),
-                onTap: () => _terimAc(context, k, t),
+                onTap: () => terimKartiAc(context, k, t),
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 6),
                   decoration: BoxDecoration(
@@ -219,7 +219,7 @@ class _KonuKarti extends StatelessWidget {
       );
 }
 
-void _terimAc(BuildContext context, TahtaKonu k, TahtaTerim t) {
+void terimKartiAc(BuildContext context, TahtaKonu k, TahtaTerim t) {
   showModalBottomSheet<void>(
     context: context,
     isScrollControlled: true,

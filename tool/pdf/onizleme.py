@@ -155,7 +155,27 @@ html += phone('1 · Basılı tut', blocks(gk), extra=dlg)
 html += phone('2 · Baloncuklar yerinde', page_a)
 html += '</div></div></body></html>'
 html = html.replace('</body></html></body></html>', '</body></html>')
-html += ''
+
+import json as _json
+_tj = _json.loads((root / 'assets/content/tahta.json').read_text(encoding='utf-8'))
+def _board(b, fs):
+    cards = ''
+    for i, k in enumerate(b['k']):
+        chips = ''.join(f'<span style="display:inline-block;background:#fff;border:1.2px solid {k["c"]}99;border-radius:6px;padding:2px 6px;margin:2px;font-size:{fs}px;font-weight:600">{x["t"]}</span>' for x in k['x'])
+        arrow = '<div style="align-self:center;font-size:22px;color:%s">➜</div>' % b['c'] if (i % 4) != 3 and i < len(b['k']) - 1 else '<div style="width:22px"></div>'
+        cards += f'<div style="flex:1;border:2.5px solid {k["c"]};background:{k["c"]}12;border-radius:10px;padding:6px"><b style="color:{k["c"]};font-size:{fs+2}px">{k["ic"]} {k["t"]}</b><div style="margin-top:5px">{chips}</div></div>' + arrow
+        if i % 4 == 3: cards += '<div style="flex-basis:100%;height:6px"></div>'
+    return f'<div style="border:3px solid #b0b6bc;border-radius:10px;padding:10px;background:#fff"><div style="font-size:26px;font-weight:900;color:{b["c"]};letter-spacing:2px">{b["t"]}</div><div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px">{cards}</div></div>'
+_ex = _tj['b'][0]['k'][2]['x'][5]
+_sheet = f'<div style="position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;padding:14px;box-shadow:0 -4px 16px #0005"><b style="font-size:20px;color:#2B4C7E">{_ex["t"]}</b><div style="font-size:11px;color:#666">🕌 3 · Namaz</div>' + ''.join(f'<div style="margin-top:8px"><div style="font-size:11px;font-weight:800;color:#0F5C63">{h}</div><div style="font-size:13px;line-height:1.35">{v}</div></div>' for h, v in [('Anlamı', _ex['a']), ('Ne işe yarar?', _ex['n']), ('Örnek', _ex['o'])]) + '<div style="margin-top:10px;background:#0F5C63;color:#fff;text-align:center;border-radius:20px;padding:8px;font-size:13px">Maddeyi aç (sahne, soru, not)</div></div>'
+html = html.replace('</body></html>', '')
+html += '<div style="page-break-before:always"><h1>Beyaz tahta: fıkıh ve hadis tek bakışta</h1><div class="cap">Ana ekranda yeni "Beyaz tahta" düğmesi. Konular sırayla ok ile akar; uzaklaşınca hepsi görünür, yakınlaştırınca büyür. Terime dokununca anlam, ne işe yaradığı ve örnek açılır.</div>'
+html += '<div style="display:flex;flex-direction:column;gap:8px">' + _board(_tj['b'][0], 9) + '</div></div>'
+html += '<div style="page-break-before:always"><h1>Hadis tahtası ve terim kartı</h1><div class="cap">Üstte hadis tahtası; sağda "Farz" gibi bir terime dokununca altta açılan kart.</div><div class="pg">'
+html += '<div style="width:330px">' + _board(_tj['b'][1], 8) + '</div>'
+html += phone('Beyaz tahta · terim kartı', '<div style="padding:8px">' + _board({'t': 'FIKIH', 'c': '#0F5C63', 'k': _tj['b'][0]['k'][2:3]}, 9) + '</div>', extra=_sheet)
+html += '</div></div></body></html>'
+
 (out / 'onizleme.html').write_text(html, encoding='utf-8')
 
 async def main():
