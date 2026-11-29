@@ -658,16 +658,17 @@ Abdesti ve guslü bozan her şey; mazeretin kalkması; namazdayken suyu görmek 
 && 🏜️🤲🚰 | Çölde yol kenarında kuru bir kuyu. Yolcu avuçlarını toprağa vurup yüzüne ve kollarına sürüyor (**iki farz**: niyet + mesh). Namaz kılarken uzaktan bir su arabası görünce seccadesini toplayıp yeniden abdestine gidiyor: **su görünce teyemmüm biter**. Kıldığı namazın önceki bölümü ise geçerli sayılıyor.
 
 @@ namaz-vakitleri | Namaz vakitleri ve vakit kavramları | İbadetler: taharet ve namaz | fecr-i sâdık; fey-i zevâl; isfâr; tağlîs; ibrâd; mekruh vakitler | 
-= Vakitlerin başlangıcını belirleyen terimler ve namaz kılınmayan üç vakit.
-- **Fecr-i sâdık**: gerçek şafak; imsak ve sabah vaktinin başlangıcı.
-- **Fey-i zevâl**: güneş tam tepedeyken bir cismin kendi gölgesi (öğle vaktinin ölçüsüdür).
-- **İsfâr**: sabahı ortalık aydınlanınca kılmak (Hanefî'de sünnet/müstehap). **Tağlîs**: sabahı karanlıkta, ilk vakitte kılmak (Şâfiî'de tercih edilir).
-- **İbrâd**: yazın öğleyi serin vakte bırakmak.
-- **Teharrî**: kıble yönünü araştırmak.
+= Vakitlerin başlangıcını belirleyen terimler ve namaz kılınmayan üç vakit; örneklerle.
+- **Fecr-i sâdık**: gerçek şafak, ufukta yayılan beyazlık. **Nerede:** imsak ve sabah vaktinin başlangıcını belirler; oruca başlama vakti de budur.
+- **Fey-i zevâl**: güneş tepedeyken cismin kendi gölgesi. **Örnek:** sopayı dikip gölgesi en kısa olunca zevâl; sonra gölge uzamaya başlayınca öğle girer.
+- **İsfâr**: sabahı ortalık aydınlanınca kılmak (Hanefî tercihi). **Tağlîs**: karanlıkta kılmak (Şâfiî). **Fark:** ikisi de câizdir, hangisinin daha faziletli olduğu mezhebe göre değişir.
+- **İbrâd**: yazın öğleyi serin vakte bırakmak. **Örnek:** Temmuz sıcağında öğleyi ikindiye yakın kılmak sünnettir.
+- **Teharrî**: kıble yönünü araştırmak. **Örnek:** bilmediğin odada kıbleyi sorup araştırırsın.
 ## Namaz kılınmayan üç vakit
-1. **Şürûk**: güneşin doğuşundan bir mızrak boyu yükselene kadar (yaklaşık 40-45 dakika).
-2. **İstivâ**: güneşin tam tepede olduğu an.
-3. **Gurûb**: güneşin sararıp kızarıp gözü kamaştırmaz hâle geldiği batış vakti; bu vakitte yalnızca **o günün ikindi farzı** kılınabilir.
+1. **Şürûk**: doğuş, bir mızrak boyu yükselene kadar (≈40-45 dk).
+2. **İstivâ**: güneşin tam tepe anı.
+3. **Gurûb**: batışa yakın güneş sararınca; **o günün ikindisi** kılınabilir.
+**Nerede işe yarar:** nafile ve kazâ namaz zamanlaması, tilâvet secdesi ve cenaze namazı kuralları.
 && 🌅☀️🌇 | Üç kırmızı trafik ışığı güneşin yolunda: doğarken (**şürûk**), tepede dururken (**istivâ**), batarken (**gurûb**). Işıklar yanarken seccade serilmez; yalnız batış ışığında o günkü **ikindi** için küçük bir geçiş yolu açık.
 
 @@ namaz-sart-farz | Namazın şartları ve farzları (6+6) | İbadetler: taharet ve namaz | altı şart; altı rükün; setr-i avret; istikbâl-i kıble | 
@@ -714,17 +715,23 @@ Bkz. [[sehiv-secdesi]].
 Elbise ile oynamak, parmak çıtlatmak, esnemek/gerinmek, özürsüz bağdaş kurmak, bir yere dayanmak, gözleri kapamak, rükû-secdede tesbihleri terk, başkasının izinsiz yerinde kılmak, ön safta boşluk varken arkada durmak.
 && 🚦🛑😅 | Namaz yolunda iki tür tabela: kırmızı çarpılı olanlar (**konuşma, yeme-içme, kahkaha, kıbleden dönme**) yolu kapatıyor, bütün trafik baştan başlıyor. Sarı uyarı levhaları (**çıtlatma, esneme, gözü kapama**) yalnızca yavaşlatıyor; yol açık kalıyor.
 
-@@ namaz-kavramlari | Namaz kavramları sözlüğü | İbadetler: taharet ve namaz | tumâninet; kavme; celse; itimâd; teverrük; istihlâf; istînâf; müfteriz; müteneffil | 
-= Soruda sık çıkan namaz terimleri tek yerde.
-- **Tahrîme**: iftitah tekbiri. **Teavvüz**: euzü besmele. **İtimâd**: namazda elleri bağlamak.
-- **Tumâninet**: rükûda bir an beklemek. **Kavme**: rükûdan kalkınca doğrulup beklemek. **Celse**: iki secde arasında oturmak.
-- **Teverrük**: kadınların tahiyyatta oturuş biçimi.
-- **Müfteriz**: farz kılan. **Müteneffil**: nafile kılan.
-- **Müdrik** imama tam uyan, **mesbûk** sonradan yetişen, **lâhik** başladıktan sonra bir bölümü kaçıran kişi ([[mesbuk-lahik]]).
-- **İstihlâf**: abdesti bozulan imamın yerine cemaatten birini geçirmesi. **İstînâf**: namazda kasten abdest bozup yeniden başlamak.
-- **Huruc bi-sun'ihî**: namazdan kendi isteğiyle (selâmla) çıkmak.
-- **Muhâzât**: kadının erkekle aynı hizada namaz kılması. **Tertîbü'l-makâm**: duruş düzeni.
-- **Faite**: vaktinde kılınamayıp kazâya kalan namaz; **sâhib-i tertîb**: kazâ sırasına uyması gereken kişi ([[kaza-namazi]]).
+@@ namaz-kavramlari | Namaz kavramları sözlüğü | İbadetler: taharet ve namaz | tumâninet; kavme; celse; itimâd; teverrük; istihlâf; istînâf; müfteriz; müteneffil; müdrik; mesbûk; lâhik | 
+= Soruda sık çıkan namaz terimleri: her birinde anlam, örnek ve nerede işe yaradığı.
+## Namazın içindeki duruşlar
+- **Tahrîme**: başlangıç tekbiri. **Örnek:** "Allâhu ekber" deyip elleri kaldırınca namaza girersin; artık konuşmak, yemek haramdır. **İşe yarar:** namazın nerede başladığını belirler (farz).
+- **İtimâd**: elleri bağlamak. **Örnek:** sağ el sol elin üstünde, göbek altında (Hanefî). Hanefî'de sünnet.
+- **Tumâninet**: her rükünde bir an hareketsiz kalmak. **Örnek:** rükûda "subhâne rabbiyel azîm" diyecek kadar durmadan hemen kalkarsan namaz eksik olur. **İşe yarar:** acele namazı ayırt eder (Hanefî'de vâcip, Şâfiî'de farz).
+- **Kavme**: rükûdan doğrulup dik durmak. **Celse**: iki secde arası oturuş. **Örnek:** iki secdeyi art arda yapmak celseyi atlamak olur. **Nerede sorulur:** vâcipler listesinde.
+- **Teverrük**: kadınların tahiyyat oturuşu (kalçada oturup ayakları sağa çıkarmak).
+## Cemaatte kimlik
+- **Müdrik**: imama baştan uyan. **Mesbûk**: bir bölümü kaçıran, sonradan yetişen. **Örnek:** imam ikinci rekâtta iken gelen kişi mesbûktur; imam selâm verince kalkıp eksiğini kılar ([[mesbuk-lahik]]). **Lâhik**: başlayıp sonra abdest tazelemek gibi nedenlerle bir bölümü kaçıran.
+- **Müfteriz**: farz kılan; **müteneffil**: nafile kılan. **Örnek:** nafile kılan kişi farz kılana uyamaz (Hanefî); farz kılan nafile kılanın arkasında kılabilir. **İşe yarar:** imama uyma şartlarını çözer.
+- **İstihlâf**: abdesti bozulan imamın yerine birini geçirmesi. **Örnek:** imam namazda burnu kanayıp çıkar, saftan biri öne geçer. **İstînâf**: namazı bozup baştan başlamak.
+## Diğer terimler
+- **Muhâzât**: kadın-erkek aynı hizada durması. **Örnek:** saf düzeninde kadın erkeğin yanında durursa erkeğin namazı bozulur (Hanefî) ([[cemaat-saf]]).
+- **Faite**: kazâya kalan namaz; **sâhib-i tertîb**: kazâ sırasını koruması gereken kişi ([[kaza-namazi]]). **Örnek:** sabahı kaçıran kişi öğleden önce onu kılar.
+## Nerede işe yarar?
+Bu terimler sınavda "tanımı soran" soruların, namazın şart-farz-vâcip ayrımının ve cemaat hükümlerinin çözümünde işe yarar.
 && 🧩🕌 | Kapıda bir sözlük panosu: her kelimenin yanında mini bir maket. Rükûda bekleyen küçük figür (**tumâninet**), kalkıp bekleyen (**kavme**), iki secde arasında oturan (**celse**). Yan sıradaki figür namazdan çıkıp yeniden başlıyor (**istînâf**).
 
 @@ cemaat-saf | Cemaat ve saf düzeni | İbadetler: taharet ve namaz | cemaat hükmü; muhâzât; mazeret | 
@@ -824,23 +831,38 @@ Tevbe 60 sekiz sınıf: yoksul, düşkün, zekât memuru, kalbi İslâm'a ısın
 && 💰🧮🍇 | Bir terazinin bir kefesinde altı sınıf para, öbüründe tahıl: para kırkta bir; yağmurla sulanan bağ onda bir. Bir kapıdan sekiz kuyruk çıkıyor (sekiz sınıf); yanında "anne baba çocuk" yazılı bir kapı kapalı.
 
 @@ talak-evlilik-engel | Talâk, mehir ve evlilik engelleri | Aile ve miras | sünnî talâk; bidatî talâk; hul'; ilâ; zıhâr; liân; mut'a | 
-= Boşanma türleri ve evlenmeyi engelleyen sebepler.
-## Talâk
-- **Ahsen** (en güzel): temizlik hâlinde bir kez boşamak ve iddeti beklemek. **Hasen**: üç ayrı temizlik döneminde üç kez. **Bid'î**: tek seferde üçlemek ya da hayızda boşamak.
-- **Ric'î** (dönülebilir) / **Bâin** (dönülemez, yeni nikâh gerekir). Üç talâkla **hülle** olmadan dönülmez.
-- **Hul'**: kadının bedel karşılığı boşanma talebi. **Îlâ**: dört ay ilişkiyi bırakma yemini. **Zıhâr**: eşi anasına benzetme. **Liân**: zina iftirasında karşılıklı yemin.
-## Mehir
-Nikâhla kadına ait olan bedel; **mehr-i müsemmâ** (adı konulan) veya **mehr-i misil** (emsali). **Mut'a nikâhı** kıyamete kadar haramdır.
-## Evlenme engelleri
-Nesep, süt kardeşliği, kayın hısımlığı, **din ayrılığı**, başka bir nikâh ya da iddet. Aynı anda iki kız kardeşle evlilik haram.
+= Boşanma ve evlilik terimleri; örnek ve işlevleriyle.
+## Talâk türleri
+- **Ahsen**: temizlik döneminde tek talâk, sonra iddeti beklemek. **Örnek:** eşler iddet içinde barışırsa yeni nikâh gerekmez. **Neden en güzel:** barışmaya fırsat bırakır.
+- **Hasen**: üç temizlik döneminde birer talâk. **Bid'î**: tek seferde üç talâk ya da hayızda talâk; günahtır ama geçerlidir.
+- **Ric'î / Bâin**: dönülebilir / dönülemez. **Örnek:** bir talâktan sonra iddet içinde dönülür; üçten sonra kadın başkasıyla gerçek bir evlilik yapıp ayrılmadıkça dönülmez (**hülle** kasıtlıysa haram).
+## Özel hâller
+- **Hul'**: kadının bedel vererek boşanması. **Örnek:** mehrini geri verip kendi isteğiyle ayrılmak.
+- **Îlâ**: dört aydan fazla ilişkiyi bırakma yemini; süre dolarsa bâin boşanma olur (Hanefî).
+- **Zıhâr**: eşine "sen bana anam gibisin" demek; keffâret gerekir (60 gün oruç).
+- **Liân**: eşine zina isnat edip delil getiremeyen kocanın ve kadının karşılıklı yeminleri; evlilik sona erer.
+## Mehir ve engeller
+- **Mehr-i müsemmâ**: nikâhta belirlenen; **mehr-i misil**: belirlenmemişse emsal.
+- Engeller: nesep, süt, kayın hısımlığı, din ayrılığı, mevcut nikâh/iddet. **Örnek:** süt kardeşle evlenmek nesep kardeşi gibi haramdır.
+**Nerede işe yarar:** aile hukuku soruları ve evlilik danışmanlığı.
 && 💍📜🔒 | Bir kapı kilidi üç anahtarla açılıyor: ilk ikisi çevrilince kapı hâlâ açılabilir (**ric'î**); üçüncüsü kırılınca kapı kalıcı kapanıyor (**bâin**). Duvarda altı levha: nesep, süt, kayın, din, nikâh, iddet.
 
-@@ ticaret-terimleri | Ticaret terimleri ve yasaklar | Muâmelât | riba; garar; bey'; selem; istisnâ; icâre; kefâlet; rehin | 
-= Alım-satım ve borç ilişkilerinin temel terimleri.
-- **Bey'**: alım satım. **Selem**: bedeli peşin, malı sonra teslim. **İstisnâ**: sipariş üzerine imalat. **İcâre**: kira. **Vedîa**: emanet. **Âriyet**: karşılıksız ödünç. **Rehin**: borç karşılığı güvence. **Kefâlet**: borcu üstlenme. **Havâle**: borcu başkasına aktarma. **Vekâlet**: temsil.
-- **Riba**: karşılıksız fazlalık (borç faizi **ribâ'n-nesî'e**, mübadele fazlası **ribâ'l-fadl**).
-- **Garar**: belirsizlik içeren satış. **Gabin**: fahiş fiyat farkı. **Tağrîr**: aldatma. **İhtikâr**: stokçuluk. **Necş**: sahte talep yaratma.
-- **Hıyâr-ı şart / ayıp / rü'yet / meclis**: seçme hakları ([[muhayyerlik]]).
+@@ ticaret-terimleri | Ticaret terimleri ve yasaklar | Muâmelât | riba; garar; bey'; selem; istisnâ; icâre; kefâlet; rehin; havâle; vekâlet | 
+= Alım-satım ve borç ilişkilerinin terimleri; her birinin günlük örneği ve işlevi.
+## Akitler
+- **Bey'** (satış): pazarda elmayı parayla almak. **İşe yarar:** mülkiyet bedelle geçer.
+- **Selem**: bedeli peşin, malı sonra teslim. **Örnek:** çiftçiye bugün para ver, hasatta buğday al. Çiftçiye finansman sağlar; mal cinsi ve vadesi belli olmalı.
+- **İstisnâ**: sipariş üzerine imalat. **Örnek:** terziye elbise diktirmek, marangoza dolap yaptırmak.
+- **İcâre**: kira. **Örnek:** dükkânı aylık kiralamak; menfaat satılır, mülk değil.
+- **Vedîa / Âriyet**: emanet (saklamak için) / karşılıksız ödünç (kullanmak için). **Örnek:** komşunun matkabını almak âriyettir; arkadaşın cüzdanını saklamak vedîadır.
+- **Rehin / Kefâlet / Havâle / Vekâlet**: borca güvence; borcu üstlenmek; borcu başkasına aktarmak; yerine iş yaptırmak. **Örnek:** araba rehin bırakmak; arkadaşına "borcumu ona öde" demek (havâle).
+## Yasaklı olanlar
+- **Riba**: karşılıksız fazlalık. **Örnek:** 100 lirayı 120'ye geri almak (ribâ'n-nesî'e), ya da 1 kg altını 1,1 kg altınla değiştirmek (ribâ'l-fadl). **Korur:** borçlunun ezilmesini önler.
+- **Garar**: belirsizlik. **Örnek:** ne çıkacağı bilinmeyen havuzdaki balığı satmak.
+- **Gabin / Tağrîr**: fahiş fark / aldatma. **İhtikâr**: stokçuluk (fiyat artsın diye mal saklamak). **Necş**: fiyatı şişirmek için sahte müşteri rolü yapmak.
+- **Hıyâr** (seçme hakkı): ayıp, şart, rü'yet, meclis hıyarı ([[muhayyerlik]]). **Örnek:** aldığın telefon bozuk çıkarsa ayıp hıyarıyla iade edersin.
+## Nerede kullanılır?
+Sınavda "akit türünü eşleştirme" ve "hangisi yasaktır" sorularında; günlük hayatta bankacılık, kira, sipariş ve borç ilişkilerinde.
 && 🏪⚖️🧾 | Bir pazar yeri: tezgâhta tartı (**bey'**), arkada kilitli depo (**ihtikâr** yasak), kasada tezgâhın üstüne asılı yırtık kâğıt: "faiz". Ortasında bir gölge adam alıcı rolü yapıyor (**necş**): polis yakalıyor.
 
 @@ helal-haram-hayvan | Helal ve haram hayvanlar, kesim, av | Muâmelât | zebh; nahr; zekât-ı şer'iyye; cârih; sâid; müteveffâ | 
