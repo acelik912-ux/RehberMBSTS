@@ -187,6 +187,40 @@ def parse_tahta(allent, errors):
     return {'b': tahtalar}
 
 
+def parse_hikaye(tahta, errors):
+    """content/hikaye.txt -> {tahta-id: [bölüm]}; {{Terim}} işaretleri tahtadaki terimlerle doğrulanır."""
+    import re
+    terimler = {b['id']: {x['t'] for k in b['k'] for x in k['x']} for b in tahta['b']}
+    out, bolum, kullanilan, tid = {}, None, {}, None
+    for raw in (ROOT / 'content/hikaye.txt').read_text(encoding='utf-8').splitlines():
+        ln = raw.strip()
+        if not ln or ln.startswith('# ') or ln == '#':
+            continue
+        if ln.startswith('=='):
+            tid = ln[2:].strip()
+            out[tid] = []
+            kullanilan[tid] = set()
+        elif ln.startswith('###'):
+            f = [x.strip() for x in ln[3:].split('|')]
+            if len(f) != 4:
+                errors.append('hikaye bölümü 4 alan olmalı: ' + ln[:40])
+                continue
+            bolum = {'id': f[0], 't': f[1], 'c': f[2], 'h': f[3], 'p': []}
+            out[tid].append(bolum)
+            if not (ROOT / f'assets/hikaye/{f[0]}.png').exists():
+                errors.append(f'hikaye görseli yok: assets/hikaye/{f[0]}.png')
+        else:
+            for m in re.findall(r'\{\{(.+?)\}\}', ln):
+                if m not in terimler.get(tid, ()):
+                    errors.append(f'hikaye: {tid} tahtasında terim yok: {m}')
+                kullanilan[tid].add(m)
+            bolum['p'].append(ln)
+    for t, ks in terimler.items():
+        eksik = sorted(ks - kullanilan.get(t, set()))
+        print(f'hikaye {t}: {len(kullanilan.get(t, ()))}/{len(ks)} terim kullanıldı' + (f'; yok: {", ".join(eksik)}' if eksik else ''))
+    return out
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     allent = {}
@@ -238,7 +272,9 @@ def main():
         if q['a'] not in AREAS:
             errors.append(f'soru alanı: {q["a"]}')
     (OUT / 'saray.json').write_text(json.dumps(parse_saray(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (OUT / 'tahta.json').write_text(json.dumps(parse_tahta(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    tahta = parse_tahta(allent, errors)
+    (OUT / 'tahta.json').write_text(json.dumps(tahta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps({'files': files, 'questions': 'sorular.json', 'saray': 'saray.json', 'maskeler': 'maskeler.json'}, ensure_ascii=False), encoding='utf-8')

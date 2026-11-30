@@ -350,4 +350,21 @@ void main() {
       }
     }
   });
+
+  test('beyaz tahta hikâyesi: her tahtada bölümler, her terim tahtada var', () async {
+    final v = await TahtaVeri.load();
+    for (final b in v) {
+      final bolumler = await hikayeYukle(b.id);
+      expect(bolumler.length, greaterThan(6), reason: b.id);
+      final terimler = {for (final k in b.konular) for (final t in k.terimler) t.t};
+      for (final h in bolumler) {
+        expect(h.paragraflar, isNotEmpty, reason: h.id);
+        for (final p in h.paragraflar) {
+          for (final m in RegExp(r'\{\{(.+?)\}\}').allMatches(p)) {
+            expect(terimler.contains(m.group(1)), isTrue, reason: '${h.id}: ${m.group(1)}');
+          }
+        }
+      }
+    }
+  });
 }

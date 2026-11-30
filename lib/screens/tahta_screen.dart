@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
@@ -41,6 +42,29 @@ class TahtaVeri {
   }
 }
 
+class HikayeBolum {
+  HikayeBolum(this.id, this.t, this.renk, this.hafiza, this.paragraflar);
+  final String id, t, hafiza;
+  final Color renk;
+  final List<String> paragraflar;
+}
+
+Map<String, List<HikayeBolum>>? _hikayeCache;
+
+Future<List<HikayeBolum>> hikayeYukle(String tahtaId) async {
+  if (_hikayeCache == null) {
+    final j = jsonDecode(await rootBundle.loadString('assets/content/hikaye.json')) as Map<String, dynamic>;
+    _hikayeCache = {
+      for (final e in j.entries)
+        e.key: [
+          for (final b in e.value as List)
+            HikayeBolum(b['id'] as String, b['t'] as String, TahtaVeri._renk(b['c'] as String), b['h'] as String, [for (final x in b['p'] as List) x as String]),
+        ],
+    };
+  }
+  return _hikayeCache![tahtaId] ?? const [];
+}
+
 /// Beyaz tahta: fıkıh ve hadis konuları sırayla, yakınlaştır/uzaklaştır, terime dokun.
 class TahtaScreen extends StatefulWidget {
   const TahtaScreen({super.key});
@@ -53,6 +77,8 @@ class _TahtaScreenState extends State<TahtaScreen> {
   final _ctl = TransformationController();
   final _key = GlobalKey();
   List<TahtaVeri>? _veri;
+  Map<String, List<HikayeBolum>> _hikaye = {};
+  final _hikayeKey = GlobalKey();
   int _sec = 0;
   Size? _viewport;
   bool _fitted = false;
@@ -65,8 +91,14 @@ class _TahtaScreenState extends State<TahtaScreen> {
   @override
   void initState() {
     super.initState();
-    TahtaVeri.load().then((v) {
-      if (mounted) setState(() => _veri = v);
+    TahtaVeri.load().then((v) async {
+      final h = <String, List<HikayeBolum>>{for (final b in v) b.id: await hikayeYukle(b.id)};
+      if (mounted) {
+        setState(() {
+          _veri = v;
+          _hikaye = h;
+        });
+      }
     });
   }
 
@@ -87,6 +119,19 @@ class _TahtaScreenState extends State<TahtaScreen> {
       ..scale(s);
   }
 
+  // tahtanın altındaki hikâyeye git (üst kenar görünür alana gelir)
+  void _hikayeyeGit() {
+    final box = _key.currentContext?.findRenderObject() as RenderBox?;
+    final hb = _hikayeKey.currentContext?.findRenderObject() as RenderBox?;
+    final vp = _viewport;
+    if (box == null || hb == null || vp == null) return;
+    final y = hb.localToGlobal(Offset.zero, ancestor: box).dy;
+    final s = (vp.width / box.size.width * 1.6).clamp(0.05, 4.0);
+    _ctl.value = Matrix4.identity()
+      ..translate(8.0, -y * s)
+      ..scale(s);
+  }
+
   @override
   Widget build(BuildContext context) {
     final v = _veri;
@@ -94,6 +139,7 @@ class _TahtaScreenState extends State<TahtaScreen> {
       appBar: AppBar(
         title: const Text('Beyaz tahta'),
         actions: [
+          IconButton(tooltip: 'Hikâyeye git', icon: const Icon(Icons.auto_stories), onPressed: _hikayeyeGit),
           IconButton(tooltip: 'Hepsini sığdır', icon: const Icon(Icons.fit_screen), onPressed: _sigdir),
         ],
       ),
@@ -178,8 +224,79 @@ class _TahtaScreenState extends State<TahtaScreen> {
               child: Align(alignment: Alignment.centerRight, child: Icon(Icons.subdirectory_arrow_left_rounded, size: 34, color: b.renk)),
             ),
         ],
+        _hikayeAlani(b),
       ]),
     );
+  }
+}
+
+extension _HikayeAlan on _TahtaScreenState {
+  Widget _hikayeAlani(TahtaVeri b) {
+    final bolumler = _hikaye[b.id] ?? const <HikayeBolum>[];
+    if (bolumler.isEmpty) return const SizedBox.shrink();
+    // terim adı -> (konu, terim)
+    final harita = <String, (TahtaKonu, TahtaTerim)>{
+      for (final k in b.konular) for (final t in k.terimler) t.t: (k, t),
+    };
+    return Column(key: _hikayeKey, crossAxisAlignment: CrossAxisAlignment.start, children: [
+      const SizedBox(height: 40),
+      Container(height: 5, color: b.renk),
+      const SizedBox(height: 16),
+      Text('📖 ${b.t} HİKÂYESİ', style: TextStyle(fontSize: 38, fontWeight: FontWeight.w900, color: b.renk, letterSpacing: 1.5)),
+      const Text('Altı çizili kelimelere dokun: anlamı, işe yaradığı yer ve örnek açılır. Görseldeki sahneyi aklında canlandır.', style: TextStyle(fontSize: 18)),
+      const SizedBox(height: 18),
+      for (var i = 0; i < bolumler.length; i++) _hikayeBolum(bolumler[i], i, harita),
+    ]);
+  }
+
+  Widget _hikayeBolum(HikayeBolum h, int i, Map<String, (TahtaKonu, TahtaTerim)> harita) {
+    final resim = ClipRRect(
+      borderRadius: BorderRadius.circular(14),
+      child: Container(
+        decoration: BoxDecoration(border: Border.all(color: h.renk, width: 3), borderRadius: BorderRadius.circular(14)),
+        child: Image.asset('assets/hikaye/${h.id}.png', width: 440, fit: BoxFit.cover),
+      ),
+    );
+    final metin = Expanded(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 22),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text('${i + 1}. ${h.t}', style: TextStyle(fontSize: 26, fontWeight: FontWeight.w900, color: h.renk)),
+          const SizedBox(height: 8),
+          for (final p in h.paragraflar)
+            Padding(padding: const EdgeInsets.only(bottom: 8), child: _zengin(p, h.renk, harita)),
+          Container(
+            margin: const EdgeInsets.only(top: 4),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+            decoration: BoxDecoration(color: h.renk.withOpacity(0.1), borderRadius: BorderRadius.circular(10)),
+            child: Text('🧠 ${h.hafiza}', style: const TextStyle(fontSize: 16, fontStyle: FontStyle.italic, height: 1.35)),
+          ),
+        ]),
+      ),
+    );
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 26),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: i.isEven ? [resim, metin] : [metin, resim]),
+    );
+  }
+
+  Widget _zengin(String p, Color renk, Map<String, (TahtaKonu, TahtaTerim)> harita) {
+    final spans = <InlineSpan>[];
+    final re = RegExp(r'\{\{(.+?)\}\}');
+    var son = 0;
+    for (final m in re.allMatches(p)) {
+      if (m.start > son) spans.add(TextSpan(text: p.substring(son, m.start)));
+      final ad = m.group(1)!;
+      final kt = harita[ad];
+      spans.add(TextSpan(
+        text: ad,
+        style: TextStyle(color: renk, fontWeight: FontWeight.w800, decoration: TextDecoration.underline, decorationColor: renk),
+        recognizer: kt == null ? null : (TapGestureRecognizer()..onTap = () => terimKartiAc(context, kt.$1, kt.$2)),
+      ));
+      son = m.end;
+    }
+    if (son < p.length) spans.add(TextSpan(text: p.substring(son)));
+    return Text.rich(TextSpan(style: const TextStyle(fontSize: 18, height: 1.5, color: Color(0xFF1B1B1B)), children: spans));
   }
 }
 
