@@ -419,6 +419,8 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
     _git(onu(i), agac: i);
   }
 
+  Offset? _cift;
+
   void _dokun(Offset e) {
     final yk = yakinAgac;
     for (final c in cizim.reversed) {
@@ -499,7 +501,12 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
         Positioned.fill(
           child: GestureDetector(
             behavior: HitTestBehavior.opaque,
-            onTapUp: (g) => _dokun(g.localPosition),
+            // yürümek/dönmek için ÇİFT dokunuş (tek dokunuş yanlışlıkla kaymasın)
+            onDoubleTapDown: (g) => _cift = g.localPosition,
+            onDoubleTap: () {
+              final e = _cift;
+              if (e != null) _dokun(e);
+            },
             onScaleEnd: (d) {
               if (!_ikiParmak) _odakla();
               _ikiParmak = false;
@@ -542,7 +549,7 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                   decoration: BoxDecoration(color: const Color(0xCC101624), borderRadius: BorderRadius.circular(18)),
-                  child: Text('Yere dokun: yürü · kaydır: bak · iki parmak: yakınlaş', style: ts(Colors.white, 13)),
+                  child: Text('Yere çift dokun: yürü · kaydır: bak · iki parmak: yakınlaş', style: ts(Colors.white, 13)),
                 ),
               ),
             ),
