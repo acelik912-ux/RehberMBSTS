@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
 
+import '../agac_resim.dart';
 import 'bilgi_bahce3d.dart';
 import 'tahta_screen.dart';
 
@@ -14,12 +16,14 @@ class BilgiBahceScreen extends StatefulWidget {
 class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
   List<TahtaVeri>? _veri;
   int _sec = 0;
+  int _rev = 0; // resim değişince bahçe yeniden kurulur
+  bool _isliyor = false;
 
   @override
   void initState() {
     super.initState();
-    TahtaVeri.load().then((v) {
-      if (mounted) setState(() => _veri = v);
+    Future.wait([TahtaVeri.load(), agacResim.yukle()]).then((r) {
+      if (mounted) setState(() => _veri = r[0] as List<TahtaVeri>);
     });
   }
 
@@ -43,13 +47,18 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
             ),
         ],
       ),
-      body: v == null
+      body: v == null || _isliyor
           ? const Center(child: CircularProgressIndicator())
           : LayoutBuilder(builder: (context, c) {
               final b = v[_sec];
-              final agaclar = [for (final k in b.konular) BahceAgac(k.t, k.ic, k.renk, [for (final t in k.terimler) t.t])];
+              final taban = _sec == 0 ? 0 : v[0].konular.length;
+              final agaclar = [
+                for (var i = 0; i < b.konular.length; i++)
+                  BahceAgac(b.konular[i].t, b.konular[i].ic, b.konular[i].renk, [for (final t in b.konular[i].terimler) t.t],
+                      agacResim.yol('${b.id}_${b.konular[i].id}') ?? 'assets/bahce/agac_${((taban + i) % 17 + 1).toString().padLeft(2, '0')}.png'),
+              ];
               return Bahce3B(
-                key: ValueKey(b.id),
+                key: ValueKey('${b.id}_$_rev'),
                 agaclar: agaclar,
                 sahne: 'otlak',
                 W: c.maxWidth,
@@ -57,6 +66,7 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
                 pad: EdgeInsets.zero,
                 onTerim: (i, j) => terimKartiAc(context, b.konular[i], b.konular[i].terimler[j]),
                 onOpen: (i) => _liste(context, b.konular[i]),
+                onResim: (i) => _resimSec(context, '${b.id}_${b.konular[i].id}', b.konular[i].t),
               );
             }),
     );
@@ -89,5 +99,59 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
         ),
       ),
     );
+  }
+
+  // ağacın resmini telefondan değiştir (ya da aslına döndür)
+  Future<void> _resimSec(BuildContext context, String anahtar, String ad) async {
+    var zemin = true;
+    final var_ = agacResim.yol(anahtar) != null;
+    final sonuc = await showModalBottomSheet<String>(
+      context: context,
+      useRootNavigator: true,
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, set) => SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('$ad ağacının resmi', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
+              const SizedBox(height: 8),
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text('Düz zemini sil (şeffaf yap)'),
+                subtitle: const Text('Beyaz ya da düz arka planlı resimler için'),
+                value: zemin,
+                onChanged: (v) => set(() => zemin = v),
+              ),
+              FilledButton.icon(icon: const Icon(Icons.photo_library), label: const Text('Galeriden seç'), onPressed: () => Navigator.pop(ctx, 'sec')),
+              if (var_) ...[
+                const SizedBox(height: 8),
+                OutlinedButton.icon(icon: const Icon(Icons.restore), label: const Text('Aslına döndür'), onPressed: () => Navigator.pop(ctx, 'sil')),
+              ],
+            ]),
+          ),
+        ),
+      ),
+    );
+    if (sonuc == null || !mounted) return;
+    if (sonuc == 'sil') {
+      await agacResim.sil(anahtar);
+      if (mounted) setState(() => _rev++);
+      return;
+    }
+    final f = await ImagePicker().pickImage(source: ImageSource.gallery);
+    if (f == null || !mounted) return;
+    setState(() => _isliyor = true);
+    try {
+      final kaynak = await rgbaCoz(await f.readAsBytes());
+      final r = await gorselHazirla(kaynak, zemin: zemin && !kaynak.saydamVar, tol: 28, hedefOran: 0.75);
+      await agacResim.kaydet(anahtar, r.png);
+    } catch (e) {
+      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('Resim işlenemedi: $e')));
+    }
+    if (mounted) setState(() {
+      _isliyor = false;
+      _rev++;
+    });
   }
 }

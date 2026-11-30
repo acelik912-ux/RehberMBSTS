@@ -3,6 +3,7 @@
 // Her konu bir ağaçtır; ağacın önünde durunca terimler ağacın üstünde etiket olarak belirir, dokununca anlamı açılır.
 // Kendiliğinden kıpırdayan bir şey yok: sahne yalnızca kullanıcı hareket ettirirken değişir.
 import 'dart:convert';
+import 'dart:io';
 import 'dart:math' as math;
 import 'dart:typed_data';
 import 'dart:ui' as ui;
@@ -21,7 +22,8 @@ class BahceAgac {
   final String ad, emoji;
   final Color renk;
   final List<String> terimler;
-  const BahceAgac(this.ad, this.emoji, this.renk, this.terimler);
+  final String resim; // 'assets/...' ya da kullanıcının resmi: 'dosya:<sürüm>:<yol>'
+  const BahceAgac(this.ad, this.emoji, this.renk, this.terimler, this.resim);
 }
 
 const _goz = 1.55, _agacH = 4.4, _aralik = 4.4, _yanX = 2.5, _yolW = 0.85;
@@ -196,7 +198,7 @@ bool _ipucuGoruldu = false;
 
 Future<void> _resim(String p) async {
   if (_resimler.containsKey(p)) return;
-  final bayt = (await rootBundle.load(p)).buffer.asUint8List();
+  final bayt = p.startsWith('dosya:') ? await File(p.substring(p.indexOf(':', 6) + 1)).readAsBytes() : (await rootBundle.load(p)).buffer.asUint8List();
   final codec = await ui.instantiateImageCodec(bayt);
   _resimler[p] = (await codec.getNextFrame()).image;
 }
@@ -247,6 +249,7 @@ class Bahce3B extends StatefulWidget {
   final EdgeInsets pad;
   final void Function(int) onOpen; // ağacın önündeyken ona dokunma: konunun tüm terim listesi
   final void Function(int i, int j) onTerim; // ağacın j. terimi
+  final void Function(int i) onResim; // ağacın resmini değiştir
   const Bahce3B({
     super.key,
     required this.agaclar,
@@ -256,6 +259,7 @@ class Bahce3B extends StatefulWidget {
     required this.pad,
     required this.onOpen,
     required this.onTerim,
+    required this.onResim,
   });
   @override
   State<Bahce3B> createState() => _Bahce3BState();
@@ -292,7 +296,7 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
     super.initState();
     for (var i = 0; i < n; i++) {
       final p = agacPos(i);
-      agaclar.add(_Agac('assets/bahce/otlak_agac_${i % 4}.png', p.dx, p.dy, i));
+      agaclar.add(_Agac(widget.agaclar[i].resim, p.dx, p.dy, i));
     }
     final yollar = {for (final a in agaclar) if (a.src != null) a.src!};
     Future.wait(yollar.map(_resim)).whenComplete(() {
@@ -617,6 +621,16 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
               ),
             ),
             const SizedBox(width: 8),
+            GestureDetector(
+              onTap: () => widget.onResim(i),
+              child: Container(
+                width: 40,
+                height: 40,
+                margin: const EdgeInsets.only(right: 8),
+                decoration: BoxDecoration(color: const Color(0xFF26324D), shape: BoxShape.circle, border: Border.all(color: R.gold, width: 1.4)),
+                child: const Icon(Icons.image_outlined, color: Colors.white, size: 21),
+              ),
+            ),
             Container(
               width: 40,
               height: 40,
