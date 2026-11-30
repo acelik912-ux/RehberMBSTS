@@ -171,3 +171,170 @@ Nesâî | Sünen sahibi | Titiz tenkit | Sünen | nesai
 Muvatta' | İmam Mâlik'in eseri | İlk sistematik eser | Fıkıh bablarıyla | muvatta
 Müsned | Sahâbî sırasıyla eser | Ahmed b. Hanbel | Musned | musned
 Cami-sünen-mucem | Eser türleri | Kitapları sınıflandırma | Câmi' her konuyu içerir | cami
+
+== kuran | KUR'AN BİLGİSİ | #1B5E20
+
+## vahiy | 1 · Vahiy ve iniş | ✨ | #1B5E20
+Vahiy | Allah'ın peygamberine bilgi ulaştırması | Kur'an'ın kaynağını açıklar | Hira'da inen ilk âyetler (Alak 1–5)
+Nüzûl | Kur'an'ın indirilmesi | İniş sürecini ve süresini anlatır | 23 yıl içinde indi
+Tencîm | Kur'an'ın olaylara göre parça parça inmesi | Gönülde yer etmesini ve ezberi kolaylaştırır | 23 yıllık iniş süreci | tencim
+Tedrîc | Hükümlerin aşama aşama gelmesi | Toplumu yavaş yavaş hazırlar | İçki yasağının kademeli gelmesi | tencim
+Esbâb-ı nüzûl | Âyetin inmesine sebep olan olay veya soru | Âyetin bağlamını anlamayı sağlar | Bir soru üzerine inen âyet | esbab-i-nuzul
+Mekkî-Medenî | Hicretten önce inenler Mekkî, sonra inenler Medenî | Sûrelerin konusunu ve üslûbunu ayırır | Mekkî sûrelerde iman, medenîlerde hükümler öne çıkar | mekki-medeni
+
+## cem | 2 · Cem' ve mushaf | 📜 | #7A4E9A
+Kâtib-i vahiy | Vahyi yazan sahâbî | Kur'an'ın yazılı kaydını güvenceye alır | Zeyd b. Sâbit
+Zeyd b. Sâbit | Kur'an'ın toplanmasında görev alan baş kâtip | İki toplamanın (cem', istinsah) ortak ismi | Ebû Bekir ve Osman dönemi | kuran-tarihi
+Cem' | Kur'an'ın Hz. Ebû Bekir döneminde tek mushafta toplanması | Kaybolma riskine karşı güvence sağlar | Yemâme Savaşı'ndan sonra | kuran-tarihi
+İstinsah | Mushafın Hz. Osman döneminde çoğaltılması | Okunuş ayrılıklarını önler | Mushafların büyük şehirlere gönderilmesi | kuran-tarihi
+Harekeleme | Mushafa okumayı kolaylaştıran işaretlerin eklenmesi | Arap olmayanlar için okumayı kolaylaştırır | Ebü'l-Esved ed-Düelî | harekeleme
+Kıraat | Kur'an'ın Hz. Peygamber'den nakledilen okunuş biçimleri | Okunuş farklarını düzenler | Yedi kıraat imamı | kiraat
+Hafs | Âsım kıraatinin Hafs rivayeti | En yaygın okunuş biçimi | Türkiye'deki mushaflar | kiraat
+
+## ilim | 3 · Kur'an ilimleri | 🔍 | #1E88A8
+Ulûmu'l-Kur'ân | Kur'an'ın anlaşılmasına yardım eden ilimler | Kur'an'ı doğru anlamanın temeli | Esbâb-ı nüzûl, nâsih-mensûh | ulumul-kuran
+Muhkem-müteşâbih | Anlamı açık âyet / birden çok ihtimali olan âyet | Âyetleri anlam açıklığına göre ayırır | Müteşâbihi muhkeme göre anlamak | muhkem-mutesabih
+Nâsih-mensûh | Eski hükmü kaldıran / kaldırılan hüküm | Hükümlerdeki zaman sırasını gösterir | Önceki hükmün sonradan kalkması | nasih-mensuh
+Vücûh-nezâir | Aynı kelimenin farklı / aynı anlamlarda kullanılması | Kelime anlamını ayırt eder | "Ümmet" kelimesinin farklı anlamları | vucuh-nezair
+Mübhemât | Adı verilmeden anılan kişi, yer ve zamanlar | Kapalı ifadeyi belirler | Zamirle anlatılan kişiler | mubhemat
+Siyak-sibak | Âyetin önü ve ardı, yani bağlam | Kelimenin anlamını bağlamdan çıkarır | Komşu âyetlere bakmak | siyak-sibak
+Sünnetin beyânı | Sünnetin Kur'an'ı açıklaması | Kapalı ifadeyi açar | Orta namazın açıklanması | sunnetin-beyani
+
+## tecvid | 4 · Tecvid | 🎙️ | #A8402F
+Tecvid | Harfleri mahrecinden ve sıfatlarıyla doğru okuma ilmi | Okuma hatalarını önler | Harfi çıkış yerinden okumak
+Mahrec | Harfin çıktığı yer | Harfleri birbirinden ayırır | Ayn harfi boğazın ortasından çıkar
+Sakin nun ve tenvin | Sakin nun ve tenvinde dört kural | Sesin hangi harften önce nasıl okunacağını belirler | İzhâr, idgam, iklâb, ihfâ | nun-sakin
+Sakin mim | Sakin mimde üç kural | Mimden sonra gelen harfe göre okunur | İhfâ-i şefevî, idgam-ı misleyn, izhâr-ı şefevî | mim-sakin
+İdgam | Sakin harfi sonraki harfin içine katmak | Okumada akıcılık sağlar | Misleyn, mütecâniseyn, mütekâribeyn | idgam
+Med | Med harflerinde sesi uzatmak | Okunuşun ritmini belirler | Tabiî, muttasıl, munfasıl, lâzım, âriz, lîn | med
+Vakıf | Okumayı durdurma şekilleri ve işaretleri | Anlamı bozmadan nefes alınacak yeri gösterir | Revm, işmâm, kasr, tûl | vakf
+
+## kissa | 5 · Kıssalar | 📖 | #B8860B
+Kıssa | Kur'an'da geçmiş toplumların anlatımı | Ders ve öğüt verir | Yûsuf sûresi
+Âd | Hûd peygamberin kavmi | Helak edilen kavimlerin örneği | Güçlü yapılar kuran Âd kavmi | kavimler
+Semûd | Sâlih peygamberin kavmi | Helak edilen kavimlerin örneği | Nâka (deve) mucizesi | kavimler
+Medyen | Şuayb peygamberin kavmi | Ölçü ve tartıda hileye karşı uyarı | Ölçü ve tartıda hile | kavimler
+Ashâb-ı Kehf | Mağarada uyuyan gençler | "Ashâb" gruplarından biri | Kehf sûresi | ashab-gruplari
+Ashâb-ı Fîl | Kâbe'yi yıkmaya gelen fil sahipleri | "Ashâb" gruplarından biri | Fîl sûresi | ashab-gruplari
+Ashâb-ı Uhdûd | Hendek sahipleri | "Ashâb" gruplarından biri | Burûc sûresi | ashab-gruplari
+İsrâiliyat | Yahudi ve Hristiyan kaynaklarından girmiş rivayetler | Kıssaların ayrıntılarında dikkat gerektirir | Kıssa ayrıntıları | israiliyat
+
+## sure | 6 · Sûre ve âyet bilgisi | 🔢 | #3D7A3A
+Sûre | Kur'an'ın 114 bölümü | Kur'an'ın düzenini gösterir | Fâtiha ilk, Nâs son
+Âyet | Sûrenin her cümlesi | Ezber ve okuma birimi | Toplam 6236 (yaygın sayım)
+Cüz | Kur'an'ın otuz bölümü | Ezber ve hatim planını kolaylaştırır | Ramazan'da cüz okumak
+Besmele | Sûre başlarındaki "Bismillâhirrahmânirrahîm" | Her sûreye başlangıç yapar | Tevbe sûresinde yoktur
+En uzun - en kısa | Bakara en uzun, Kevser en kısa sûre | Sıkça sorulan temel bilgi | 286 ve 3 âyet
+Secde âyeti | Okununca tilavet secdesi gereken âyetler | Okuyan ve dinleyen için secde sorumluluğu | A'râf 206, ilk secde âyeti
+
+== tefsir | TEFSİR | #6A1B9A
+
+## temel | 1 · Temel kavramlar | 📘 | #6A1B9A
+Tefsir | Kur'an'ı açıklama ilmi | Âyetin anlamını ortaya koyar | Âyeti sebep ve bağlamla açıklamak
+Te'vil | Âyeti muhtemel anlamlardan birine yöneltme | Kapalı veya müteşâbih ifadeyi yorumlar | Müteşâbih âyetlerin yorumu
+Müfessir | Tefsir yazan âlim | Tefsir geleneğinin taşıyıcısı | Taberî, Kurtubî, Elmalılı
+Esbâb-ı nüzûl | Âyetin inmesine sebep olan olay | Âyetin bağlamını anlamayı sağlar | Bir soru üzerine inen âyet | esbab-i-nuzul
+Siyak-sibak | Âyetin önü ve ardı, yani bağlam | Kelimenin anlamını bağlamdan çıkarır | Komşu âyetlere bakmak | siyak-sibak
+Hükmen merfû | Sahâbînin gaybî bir konuda söylediği, Peygamber'e dayanan söz | Rivayet tefsirinde delil değeri taşır | Gayba dair sahâbî sözü | sahabe-tabiun-tefsiri
+
+## donem | 2 · Tefsirde dönemler | ⏳ | #1E88A8
+Hz. Peygamber dönemi | Tefsirin ilk ve en yetkili açıklayıcısı | Doğru anlamın ölçüsüdür | Nahl 44: "Sana indirileni insanlara açıkla"
+Sahâbe dönemi | Sahâbîlerin Kur'an'ı açıklaması | Vahyin indiği ortamı bilen nesil | İbn Abbâs, İbn Mes'ûd | sahabe-tabiun-tefsiri
+Tâbiûn dönemi | Sahâbîleri gören neslin tefsiri | Tefsir rivayetlerini sonrakilere taşır | Mücâhid | sahabe-tabiun-tefsiri
+Tedvîn dönemi | Tefsir rivayetlerinin kitaplarda toplanması | Yazılı tefsir geleneğini başlatır | Taberî'nin tefsiri
+Tefsir ekolleri | Sahâbe döneminde üç merkezde tefsir okulları | Tefsirin yayılış çevresini gösterir | Mekke, Medine, Kûfe | tefsir-ekolleri
+
+## ekol | 3 · Sahâbe ekolleri | 🏫 | #7A4E9A
+Mekke ekolü | İbn Abbâs'ın çevresinde oluşan tefsir okulu | Rivayet ve dil bilgisini birleştirir | İbn Abbâs ve öğrencileri | tefsir-ekolleri
+Medine ekolü | Übey b. Ka'b çevresindeki tefsir okulu | Medine'de sahâbî tefsiri | Übey b. Ka'b | tefsir-ekolleri
+Kûfe ekolü | İbn Mes'ûd çevresindeki tefsir okulu | Irak'ta tefsir geleneği | İbn Mes'ûd | tefsir-ekolleri
+İbn Abbâs | Hibrü'l-ümme ve Tercümânü'l-Kur'ân lakaplı sahâbî | En büyük sahâbî müfessiri | Peygamber'in amcasının oğlu | ibn-abbas
+Abdullah b. Mes'ûd | Kûfe ekolünün önde gelen sahâbî müfessiri | Irak tefsirinin kaynağı | Kûfe ekolü | tefsir-ekolleri
+Übey b. Ka'b | Medine ekolünün önde gelen sahâbî müfessiri | Kıraat ve tefsirde otorite | Medine ekolü | tefsir-ekolleri
+
+## cesit | 4 · Tefsir çeşitleri | 🧩 | #B8860B
+Rivayet tefsiri | Kur'an'ı Kur'an, sünnet ve sahâbî sözüyle açıklar | Nakle dayanır | Taberî | rivayet-tefsiri
+Dirayet tefsiri | Dil, akıl ve içtihatla açıklar | Re'y tefsiri olarak da bilinir | Râzî, Beyzâvî | dirayet-tefsiri
+İşârî tefsir | Zahirî anlamın yanında sûfîlerin iç işaretlerini açıklar | Mânevî yorum sunar | Sûfî tefsiri | isari-tefsir
+İlmî tefsir | Âyetleri bilimsel bulgularla yorumlar | Çağın bilgisiyle açıklama yapar | Tantâvî Cevherî | ilmi-tefsir
+Modern tefsir | Çağdaş sorunlara Kur'an'dan cevap arar | Güncel sorulara bakış sunar | el-Menâr, Fazlurrahman | ilmi-tefsir
+Mezhebî tefsir | Âyetleri mezhebin görüşünü destekleyecek biçimde yorumlar | Mezhep eğilimlerini yansıtır | Mezhep yorumları | mezhebi-tefsir
+Lügavî tefsir | Dil ve kelime inceleme ağırlıklı tefsir | Kelimenin anlamını açıklar | Filolojik tefsir | diger-tefsir-turleri
+Ahkâm tefsiri | Hüküm âyetlerini konu edinen tefsir | Fıkhî hükümleri çıkarır | Kurtubî | diger-tefsir-turleri
+Konulu tefsir | Kur'an'ı konuya göre ele alan tefsir | Bir konuyu bütüncül inceler | Tek konu etrafında âyetler | diger-tefsir-turleri
+İctimâî tefsir | Toplum sorunlarına odaklanan tefsir | Toplumsal sorulara bakış sunar | Muhammed Abduh çizgisi | diger-tefsir-turleri
+
+## usul | 5 · Tefsir usûlü | 🛠️ | #3D7A3A
+Mücmel | Kısa ve kapalı ifade | Açıklama (tebyîn) ister | Namaz, zekât emri | sunnetin-beyani
+Mübhem | Belirsiz bırakılmış ifade | Ayrıntı (tafsîl) ister | Kapalı bırakılan ayrıntı | sunnetin-beyani
+Mutlak | Kayıtsız bırakılmış ifade | Sınırlandırma (takyîd) ister | Kayıtsız emir | sunnetin-beyani
+Müşkil | Anlaşılması zor ifade | Açıklama (tavzîh) ister | Orta namazın hangisi olduğu | sunnetin-beyani
+İsrâiliyat | Yahudi ve Hristiyan kaynaklarından tefsire giren rivayetler | Kıssa ayrıntılarında dikkat gerektirir | Kıssa ayrıntıları | israiliyat
+Mekkî-medenî bilgisi | Âyetin iniş yerine ve zamanına göre bağlamı | Tefsirde dönem bilgisini sağlar | Hicretten önce–sonra | mekki-medeni
+
+## eser | 6 · Ünlü tefsirler | 📚 | #6B3A1E
+Taberî | Câmiu'l-beyân müellifi | Rivayet tefsirinin en önemli kaynağı | Câmiu'l-beyân | rivayet-tefsiri
+İbn Kesîr | Tefsîrü'l-Kur'âni'l-azîm müellifi | Rivayet tefsirinin önemli temsilcisi | Tefsîrü'l-Kur'âni'l-azîm
+Kurtubî | el-Câmi' li-ahkâmi'l-Kur'ân müellifi | Ahkâm tefsirinin önde gelen eseri | Fıkhî hükümler
+Zemahşerî | el-Keşşâf müellifi | Dil ve belâgat ağırlıklı tefsir | el-Keşşâf
+Fahreddîn er-Râzî | Mefâtîhu'l-gayb müellifi | Dirayet tefsirinin önemli temsilcisi | Mefâtîhu'l-gayb
+Elmalılı Hamdi Yazır | Hak Dini Kur'an Dili müellifi | Türkçe önemli tefsir | Hak Dini Kur'an Dili
+Seyyid Kutub | Fî Zilâli'l-Kur'ân müellifi | Çağdaş tefsir | Fî Zilâli'l-Kur'ân
+
+== siyer | SİYER VE İSLAM TARİHİ | #8B4513
+
+## once | 1 · İslam öncesi | 🏜️ | #8B4513
+Cahiliye | İslam öncesi Arap dönemi | Mekke'deki ortamı anlatır | Nebatîler, Gassânîler | cahiliye-devletleri
+Kusay | Mekke'nin görevlerini düzenleyen ata | Kureyş'in yönetim düzenini kurar | Sikâye, rifâde, nedve, livâ | kusay
+Fil Vakası | Ebrehe'nin Kâbe'ye saldırı girişimi | Hz. Peygamber'in doğum yılına denk gelir | Fîl sûresi
+Hılfü'l-fudûl | Zulme uğrayanı koruma antlaşması | Peygamberlik öncesi adalet örneği | Hz. Peygamber'in katıldığı antlaşma
+Ficâr savaşları | Haram aylarda yapılan savaşlar | Mekke'deki gerginliği gösterir | Hz. Peygamber'in gençlik yılları
+Hacerülesved hakemliği | Kâbe'nin yenilenmesinde taşın yerleştirilmesi | Muhammedü'l-Emîn olarak güvenilirliği gösterir | Taşı örtüye koyup yerleştirmesi
+
+## mekke | 2 · Mekke dönemi | 🕋 | #A8402F
+Hira ve ilk vahiy | Vahyin başladığı olay | Peygamberliğin başlangıcı | Alak sûresinin ilk âyetleri
+Gizli davet | Davetin üç yıl gizli yürütülmesi | İlk Müslümanları hazırlar | Dârü'l-Erkam
+Açık davet | Safa tepesindeki ilk açık çağrı | Kureyş'in tepkisini doğurur | Safa tepesi
+Habeşistan hicreti | Baskı altındaki Müslümanların Habeşistan'a göçü | Müslümanlara güvenli bir yurt sağlar | Necâşî'nin himayesi | hicret
+Şi'b-i Ebî Tâlib | Müslümanlara uygulanan boykot | Zor dönemi ifade eder | Üç yıl süren boykot
+Hüzün yılı | Hz. Hatice ve Ebû Tâlib'in vefatı | Destek kaybını anlatır | Peygamber'in en zor dönemlerinden
+İsrâ ve Mi'râc | Mescid-i Harâm'dan Mescid-i Aksâ'ya, oradan göğe yolculuk | Beş vakit namazın farz kılınması | Hüzün yılı sonrası
+Akabe biatları | Medineli grupların Peygamber'e verdiği söz | Hicretin zeminini hazırlar | Birinci ve ikinci Akabe | hicret
+
+## medine | 3 · Medine dönemi | 🌴 | #3D7A3A
+Hicret | Mekke'den Medine'ye göç | Hicrî takvimin başlangıcı | Hz. Peygamber ve Hz. Ebû Bekir | hicret
+Muhâcir-ensâr | Mekke'den gelenler ve Medineliler | İki topluluğun kaynaşmasını gösterir | Kardeşleştirme (muâhât)
+Mescid-i Nebî | Hz. Peygamber'in Medine'de yaptırdığı mescit | Toplumun merkezini oluşturur | Medine'de ibadet ve eğitim yeri
+Medine Vesikası | Medine'deki toplulukların hak ve görevlerini belirleyen anlaşma | İlk yazılı toplum sözleşmesi örneği | Müslüman, Yahudi, müşrik gruplar | medine-vesikasi
+Ashâb-ı Suffe | Mescid-i Nebî'nin bir köşesinde barınan öğrenciler | İlim öğrenmeye kendini veren topluluk | Suffe | ashab-i-suffe
+Kıble değişimi | Kudüs'ten Kâbe'ye dönülmesi | Hicretin ikinci yılında yaşandı | Kıble yönünün Kâbe olması
+Hudeybiye | Mekke ile yapılan barış antlaşması | Fetih yolunu açar | Hicretin altıncı yılı
+Mekke'nin fethi | Mekke'nin barışla alınması | Mekke'nin Müslümanlara geçişi | Hicretin sekizinci yılı
+Veda Haccı | Hz. Peygamber'in son haccı | Veda hutbesini içerir | Hicretin onuncu yılı
+
+## gazve | 4 · Savaşlar | ⚔️ | #6B3A1E
+Gazve | Hz. Peygamber'in bizzat katıldığı sefer | Seriyyeden ayırmak için kullanılır | Bedir, Uhud | gazveler
+Seriyye | Hz. Peygamber'in katılmadığı askerî birlik | Gazveden ayırmak için kullanılır | Komutanın gönderilen birlik | gazveler
+Bedir | Müslümanların kazandığı ilk büyük savaş | Mekke ile mücadelenin dönüm noktası | Hicretin ikinci yılı | gazveler
+Uhud | Okçuların yerini terk etmesiyle yaşanan savaş | Disiplinin önemini gösterir | Hicretin üçüncü yılı | gazveler
+Hendek | Medine'nin hendekle savunulduğu savaş | Savunma stratejisi örneği | Selman-ı Fârisî'nin önerisi | gazveler
+Hayber | Yahudi kalelerinin alındığı sefer | Medine çevresinin güvenliğini sağlar | Hicretin yedinci yılı | gazveler
+Mûte | Bizans sınırında yapılan savaş | Müslümanların Bizans'la ilk büyük karşılaşması | Hicretin sekizinci yılı | gazveler
+Huneyn | Mekke'nin fethinden sonraki savaş | Hevâzin ve Sakîf kabilelerine karşı | Hicretin sekizinci yılı | gazveler
+Tebük | Bizans sınırına yapılan son sefer | Medine'nin kuzey sınırını korur | Hicretin dokuzuncu yılı | gazveler
+
+## halife | 5 · Dört Halife | 👥 | #0F5C63
+Hz. Ebû Bekir | İlk halife | Ridde savaşlarını yürüttü, Kur'an'ı topladı | Cem'-i Kur'an | ebu-bekir
+Hz. Ömer | İkinci halife | Divan teşkilatını kurdu, hicrî takvimi başlattı | Divan teşkilatı | omer
+Hz. Osman | Üçüncü halife | Mushafı çoğalttı | İstinsah | osman
+Hz. Ali | Dördüncü halife | İç karışıklıklarla karşılaştı | Cemel, Sıffîn | ali
+Cemel Vakası | Hz. Âişe, Talha ve Zübeyr ile Hz. Ali arasındaki karşılaşma | İlk iç savaşlardan biri | Basra | cemel
+Sıffîn Savaşı | Hz. Ali ile Muâviye arasındaki savaş | Hakemlik (tahkim) olayıyla sonuçlanır | Sıffîn | siffin
+Tahkim | Savaşın hakemle çözülmesi | Hâricîlerin ortaya çıkışına yol açar | Ebû Mûsâ el-Eş'arî ve Amr b. Âs | tahkim
+
+## devlet | 6 · Emevî, Abbâsî ve sonrası | 🏛️ | #4B4B4B
+Emevîler | Muâviye ile başlayan Şam merkezli hanedan | İlk saltanat düzeni | Kerbelâ, Harre | emeviler
+Mevâlî | Arap olmayan Müslümanlar | Toplumsal yapıyı etkileyen bir gruptur | Fetihlerle İslam'a girenler | mevali
+Abbâsîler | Bağdat merkezli hanedan | İlmî faaliyetlerin merkezi olur | Beytü'l-hikme | abbasiler
+İslam devletleri | Merkezden ayrılan bölgesel devletler | İslam dünyasının siyasi çeşitliliğini gösterir | İdrîsîler, Ağlebîler | islam-devletleri
+İlk Türk-İslam eserleri | Karahanlılar döneminde yazılan Türkçe eserler | Türk kültürünün İslamlaşmasını gösterir | Kutadgu Bilig | turk-islam-eserleri

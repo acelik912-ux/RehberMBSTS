@@ -36,13 +36,17 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
         title: const Text('Bilgi bahçesi'),
         actions: [
           if (v != null)
-            Padding(
-              padding: const EdgeInsets.only(right: 8),
-              child: SegmentedButton<int>(
-                showSelectedIcon: false,
-                segments: [for (var i = 0; i < v.length; i++) ButtonSegment(value: i, label: Text(v[i].t))],
-                selected: {_sec},
-                onSelectionChanged: (s) => setState(() => _sec = s.first),
+            PopupMenuButton<int>(
+              tooltip: 'Konu seç',
+              initialValue: _sec,
+              onSelected: (i) => setState(() => _sec = i),
+              itemBuilder: (_) => [for (var i = 0; i < v.length; i++) PopupMenuItem(value: i, child: Text(v[i].t))],
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12),
+                child: Row(mainAxisSize: MainAxisSize.min, children: [
+                  Text(v[_sec].t, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
+                  const Icon(Icons.arrow_drop_down),
+                ]),
               ),
             ),
         ],
@@ -51,7 +55,7 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
           ? const Center(child: CircularProgressIndicator())
           : LayoutBuilder(builder: (context, c) {
               final b = v[_sec];
-              final taban = _sec == 0 ? 0 : v[0].konular.length;
+              final taban = [for (var j = 0; j < _sec; j++) v[j].konular.length].fold<int>(0, (a, b) => a + b);
               final agaclar = [
                 for (var i = 0; i < b.konular.length; i++)
                   BahceAgac(b.konular[i].t, b.konular[i].ic, b.konular[i].renk, [for (final t in b.konular[i].terimler) t.t],

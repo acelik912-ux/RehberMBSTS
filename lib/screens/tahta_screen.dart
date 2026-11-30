@@ -139,7 +139,8 @@ class _TahtaScreenState extends State<TahtaScreen> {
       appBar: AppBar(
         title: const Text('Beyaz tahta'),
         actions: [
-          IconButton(tooltip: 'Hikâyeye git', icon: const Icon(Icons.auto_stories), onPressed: _hikayeyeGit),
+          if (v != null && (_hikaye[v[_sec].id] ?? const <HikayeBolum>[]).isNotEmpty)
+            IconButton(tooltip: 'Hikâyeye git', icon: const Icon(Icons.auto_stories), onPressed: _hikayeyeGit),
           IconButton(tooltip: 'Hepsini sığdır', icon: const Icon(Icons.fit_screen), onPressed: _sigdir),
         ],
       ),
@@ -148,13 +149,22 @@ class _TahtaScreenState extends State<TahtaScreen> {
           : Column(children: [
               Padding(
                 padding: const EdgeInsets.fromLTRB(12, 8, 12, 4),
-                child: SegmentedButton<int>(
-                  segments: [for (var i = 0; i < v.length; i++) ButtonSegment(value: i, label: Text(v[i].t))],
-                  selected: {_sec},
-                  onSelectionChanged: (s) => setState(() {
-                    _sec = s.first;
-                    _fitted = false;
-                  }),
+                child: SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(children: [
+                    for (var i = 0; i < v.length; i++)
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: ChoiceChip(
+                          label: Text(v[i].t),
+                          selected: _sec == i,
+                          onSelected: (_) => setState(() {
+                            _sec = i;
+                            _fitted = false;
+                          }),
+                        ),
+                      ),
+                  ]),
                 ),
               ),
               const Padding(
