@@ -71,6 +71,10 @@ void main() {
 
   testWidgets('ana sayfa ve bağlantılı metin çizilir', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    // Ana sayfa tembel liste: düğme sayısı arttıkça "Hadis" ekran dışında kalıyordu; uzun bir ekran kullan.
+    tester.view.physicalSize = const Size(1000, 6000);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
     await tester.pumpWidget(const MaterialApp(home: HomeScreen()));
     await tester.pump();
     expect(find.text('Rehber MBSTS'), findsOneWidget);
