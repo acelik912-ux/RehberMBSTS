@@ -1,0 +1,133 @@
+# Fıkıh terim örnekleri. Biçim:  terim; takma ad; ...  |  kısa anlam  |  küçük örnek
+# Fıkıh maddelerinde kalın yazılan bu terimlere dokununca kart açılır. Tahtadaki terimler (assets/content/tahta.json) otomatik eklenir;
+# burada olanlar yalnızca eksikleri tamamlar. Anahtarlar harf-işaret ayrımı yapmadan eşleşir (â=a, ı=i, ' yok sayılır).
+Rükün | Bir ibadetin ya da akdin ayrılmaz parçası | Namazda rükû ve secde rükündür; nikâhta icap ve kabul rükündür.
+Sıhhat – fesâd – butlân; sahih; fâsid; bâtıl | Sahih: rükün ve şartları tam; fâsid: aslı var, bir vasfı bozuk; bâtıl: rüknü eksik | Faizli satış fâsid, ölü hayvan satışı bâtıldır.
+Azîmet – ruhsat; azîmet; ruhsat | Azîmet asıl hüküm; ruhsat zorluk sebebiyle getirilen kolaylık | Yolcunun orucu sonra kazâ etmek üzere bırakması ruhsat, tutması azîmettir.
+Farz-ı ayın | Her mükellefin bizzat yapması gereken farz | Beş vakit namaz.
+Farz-ı kifâye | Bir kısım Müslüman yapınca diğerlerinden düşen farz | Cenaze namazını bir grubun kılması yeter.
+Aynî ↔ Kifâî | Aynî herkesin, kifâî topluluğun sorumluluğu | Namaz aynî, cenaze namazı kifâîdir.
+Muayyen ↔ Muhayyer | Muayyen tek bir şey, muhayyer seçenekten biri istenir | Yemin kefareti seçmelidir: on yoksulu doyurmak ya da giydirmek (oruç ancak güç yetmezse).
+Mutlak ↔ Mukayyed (muvakkat); muvakkat; mukayyed | Vakitle sınırlı olan ve olmayan farz | Beş vakit namaz muvakkattır; vakit belirtilmemiş adak orucu mutlaktır.
+Muhadded ↔ Gayr-i muhadded | Miktarı belli olan ve olmayan farz | Zekât oranı muhaddeddir; sadakanın miktarı belirli değildir.
+Sünnet-i müekkede; müekkede | Hz. Peygamber'in sürekli yaptığı, pek az terk ettiği sünnet | Sabah namazının iki rekât sünneti.
+Gayr-i müekkede | Peygamber'in ara sıra terk ettiği sünnet | İkindi namazının farzdan önceki dört rekâtı.
+Mendup / müstehap / âdâb; müstehap; mendup | Yapana sevap, terk edene günah olmayan davranış | Yatsıyı gecenin üçte birine kadar geciktirmek.
+Tahrîmen mekruh | Harama yakın mekruh; kaçınmak gerekir | Namazın vâciplerinden birini bilerek terk etmek.
+Tenzîhen mekruh | Helale yakın mekruh; terki daha iyi | Hanefî'de kedi artığıyla abdest almak.
+Sarih icmâ; sarih | Her müçtehidin görüşünü açıkça söylemesiyle oluşan icmâ | Bütün müçtehitlerin aynı hükmü tek tek bildirmesi.
+Sükûtî icmâ; sükûtî | Biri görüş bildirir, diğerleri itiraz etmeden susar | Hz. Ömer'in bir kararına sahâbenin itiraz etmemesi.
+İnkırâzu'l-asr | İcmâ için, devrin müçtehitlerinin hepsinin ölmesini şart koşan görüş | Bazı usulcüler, görüş değiştirme ihtimali bitsin diye bunu arar; Hanefîler aramaz.
+Asl; fer' | Asl: hükmü delille belli olan olay; fer': hükmü bilinmeyen yeni olay | Kıyasta şarap asl, uyuşturucu fer'dir.
+Zâhir | Anlamı açıkça anlaşılan ifade | "Namazı kılın" emrinin farz oluşu.
+Munzabıt; münâsip; müteaddî | İllette aranan nitelikler: belirgin, hükme uygun, başka olaylara geçebilen | İskerlik (sarhoşluk) illeti şaraptan diğer içkilere geçer.
+Feth-i zerâi' | Zararsız olan yola, amaca ulaştırdığı için izin verme | Cuma için yola çıkmak, vacibe götürdüğü için gerekir.
+Furûk; kavâid | Furûk: benzer görünen konuların farkları; kavâid: fıkıh kâideleri | "Şüphe ile yakîn zâil olmaz" bir fıkıh kâidesidir.
+Edebü'l-kâdî | Hâkimin görev ve yargılama usulüne dair bölüm | Hâkimin iki tarafı eşit dinlemesi.
+Harâc | Fethedilen arazilerden alınan vergi | Ebû Yûsuf'un Kitâbü'l-Harâc'ı bu vergiyi anlatır.
+Ahkâmu's-sultâniyye | Devlet yönetimi ve idare hukuku eserleri | Mâverdî'nin eseri bu adı taşır.
+Siyer | Fıkıhta devletler hukuku ve savaş-barış hükümleri | İmam Muhammed'in es-Siyerü'l-kebîr'i.
+Mebsût | Serahsî'nin geniş Hanefî fıkıh kitabı | Hanefî kaynaklarında sıkça anılır.
+Minhâc; Minhâcü't-tâlibîn | Nevevî'nin Şâfiî fıkhına ait özet kitabı | Şâfiî çevrelerinde ders kitabı olarak okutulur.
+er-Risâle | Şâfiî'nin fıkıh usulüne dair ilk sistematik eseri | Delilleri Kur'an, sünnet, icmâ, kıyas diye ele alır.
+Mukayyet su; mukayyet | Meyve, çiçek gibi şeylerle adı değişmiş su | Çay, limonata ile abdest alınamaz.
+Necâset-i galîza | Ağır pislik; avuç içi büyüklüğünü aşınca namaz engellenir | İdrar, kan, dışkı bir dirhemden fazla bulaşırsa.
+Necâset-i hafîfe | Hafif pislik; elbisenin dörtte birinden azı affedilir | Yenmeyen hayvanın idrarı.
+İstincâ | İhtiyaçtan sonra temizlenmek | Tuvalet sonrası su ile ya da taşla temizlenme.
+Umûm-i belvâ | Herkesi zorlayan genel durum için kolaylık | Yağmurdan yola sıçrayan çamurun affedilmesi.
+Müstemel | Abdest ya da guslü yapılmış, kullanılmış su | Leğende biriken abdest suyu tekrar abdest için kullanılmaz.
+Niyet | İbadeti kalbin yapmaya yönelmesi | Namaza kalben "öğle namazını kılıyorum" diye yönelmek.
+Muvâlât | Abdestte uzuvlar kurumadan ardı ardına yıkamak | Yüzü yıkadıktan sonra uzuvlar kurumadan kolları yıkamak.
+Delk | Abdestte uzuvları ovmak | Kolları yıkarken elle ovmak.
+Mazmaza; istinşak | Ağıza ve buruna su vermek | Abdestte üç kere ağzı ve burnu yıkamak.
+Hayız (âdet); hayız | Kadında düzenli kanama dönemi | Bu dönemde namaz kılınmaz, oruç tutulmaz.
+Nifas (lohusalık); nifas | Doğumdan sonraki kanama dönemi | Bu dönemde namaz kılınmaz, oruç tutulmaz.
+Mest üzerine mesh | Mest üzerine ıslak elle mesh etmek | Mukim bir gün bir gece, yolcu üç gün üç gece mesh eder.
+İsfâr; tağlîs | Sabah vaktini ağartmak / karanlıkta kılmak | Sabahı hava aydınlanınca kılmak (isfâr) Hanefî'de efdaldir.
+İbrâd | Sıcak mevsimde öğleyi serinlikte kılmak | Yaz günü öğleyi serin vakitte kılmak.
+Teharrî | Kıble belli olmayınca araştırarak bir yöne karar vermek | Sahrada kıbleyi araştırıp yönünü seçmek.
+Şürûk; istivâ; gurûb | Güneşin doğuşu, tam tepede olması, batışı | Bu vakitlerde nafile ve kazâ namaz başlanmaz.
+Tâdîl-i erkân | Rükûda ve secdede bir an durmak | Başı kaldırmadan hemen secdeye gitmemek.
+Kunut | Vitir namazındaki dua | Vitirin üçüncü rekâtında okunur.
+Tilâvet secdesi | Secde âyeti okununca yapılan secde | A'râf 206'yı okuyunca secde etmek.
+Sübhâneke | Namaza başlarken okunan sena | İftitah tekbirinden sonra okunur.
+Ameli kesîr | Namazın şeklini bozacak kadar çok hareket | Üç ardışık adım atmak namazı bozar.
+Tenahnuh; kahkaha | Ağır öksürük / yüksek sesle gülme | Namazda kahkaha ile gülmek namazı bozar, abdesti de bozar.
+İtimâd; kavme; celse | Namazda rükûdan doğrulma ve iki secde arasındaki oturuş | Rükûdan doğrulup bir an durmak.
+Teverrük | Son oturuşta sol kalçanın üzerine oturma | Şâfiî'de son oturuş böyledir.
+Müfteriz; müteneffil | Farz kılan / nafile kılan kimse | Nafile kılan, farz kılan imama uyabilir; farz kılan, nafile kılana uyamaz (Hanefî).
+İstihlâf; istînâf | İmamın yerine başkasını bırakma / namazı baştan alma | Abdesti bozulan imam yerine birini geçirir.
+Muhâzât | Kadının erkeğin hizasında namaza durması | Aynı hizada kılınca erkeğin namazı bozulur (Hanefî).
+Faite | Kazâya kalmış namaz | Uyuyakalınan sabah namazı faitedir.
+Sâhib-i tertîb; tertip | Kazâ namazı bulunana, o vakti vaktinden önce kılma sırası | Altı vakitten az kazâsı olan, önce kazâyı kılar.
+Müdrik; mesbûk; lâhik | Cemaate başından/sonradan yetişen, abdesti bozulan | Mesbûk, imam selâm verince kaçırdığını tamamlar.
+Cem-i takdim; cem-i te'hir; takdim; te'hir | İki namazı öne alma / geciktirme | Arafat'ta öğle ile ikindiyi öğle vaktinde kılmak (takdim).
+Müzdelife | Arafat'tan sonra geceleme yeri | Akşamla yatsı birlikte burada kılınır.
+Arafat | Haccın vakfe yeri | 9 Zilhicce'de vakfe yapılır.
+Kamîs; izâr; lifâfe | Cenazenin üç kefen parçası: gömlek, belden aşağı, sargı | Erkeğe kefen üç parçadır.
+Nâmî; havl | Zekâtta malın üreyen cinsten olması ve bir yıl geçmesi | Altın ve gümüş yıl dolunca zekâta konu olur.
+Hedy | Hacda kesilen kurban | Temettu ve kıran haccında hedy kesilir.
+İhsâr; fevât | Hacca engel çıkma / vakfeyi kaçırma | Yol kapanınca ihramdan çıkıp kurban kesmek.
+Udhiyye | Bayramda kesilen kurban | Gücü yeten kişinin koyun ya da hisseli büyükbaş kesmesi.
+Akîka | Yeni doğan çocuk için kesilen kurban | Yedinci günde kesilir.
+Münakit; gamûs; lağv | Yemin türleri | Gamûs: geçmişe dair bile bile yalan yemin; lağv: dili alışkanlıkla yemin.
+Zıhâr | Eşini kendine mahrem biriyle benzetme | "Sen bana annem gibisin" demek; keffâret gerekir.
+İstihâze; müstehâza | Hayız ve nifas dışındaki kanama / bu hâldeki kadın | İstihâzeli kadın ibadete devam eder.
+Kurû' | Hayız ya da temizlik dönemi (iddette) | Boşanan kadın üç kurû bekler.
+İstibrâ | Cariyeyi satın alınca bekleme | Cariyenin rahim temizliği için bir hayız beklenir.
+Sahih halvet | Eşlerin ilişkiye engeli olmayan baş başalığı | Mehrin tamamlanmasına yol açar.
+Ric'î talak | Rücû edilebilen talak | Birinci ve ikinci talak iddet içinde geri alınabilir.
+Bâin talak | Rücû edilemeyen talak | Üçüncü talak sonrası ancak yeni nikâhla geri dönülür.
+İhdâd (yas) | Dul kadının süs ve zînetten kaçınması | Kocası ölen kadın yas tutar.
+Mehr-i müsemmâ; mehr-i misil | Belirlenen mehir / emsal mehir | Mehir belirtilmemişse emsalinin mehri esas alınır.
+Hülle | Üç talak sonrası yeniden evlenme amacıyla yapılan hileli nikâh | Sırf dönmek için yapılan evlilik caiz değildir.
+Îlâ; liân | Eşle ilişkiyi bırakma yemini / zina iftirasında karşılıklı yemin | Dört ay ilişkiyi bırakma yemini îlâdır.
+Bid'î; ahsen; hasen | Talak şekilleri: sünnete aykırı / en güzel / güzel | Hayızda talak bid'îdir; temizlik döneminde tek talak ahsendir.
+Gabin; tağrîr | Satışta fahiş aldanma / aldatma | Değerinin çok üstünde satmak gabindir.
+İhtikâr; necş | Stokçuluk / sahte alıcı gösterip fiyatı yükseltme | Kıtlıkta malı gizleyip pahalı satmak ihtikârdır.
+Hıyâr | Akdi bozma hakkı | Ayıp bulununca malı iade etmek.
+Zebh; nahr | Hayvanı boğazından / göğsünden kesme | Koyun zebhedilir, deve nahredilir.
+Cârih | Avda silah ya da avcı hayvanla yaralama | Eğitilmiş köpekle yapılan av helaldir.
+Zekât-ı şer'iyye | Şer'î ölçülerle verilen zekât | Nisabı aşan malın kırkta biri.
+İbadât; muâmelât; ukûbât | Fıkıh bölümleri: ibadet, işlemler, cezalar | Namaz ibadât, satış muâmelât, hırsızlık cezası ukûbâttır.
+Hakkullah; hakkul'ibâd | Allah'a ve kullara ait haklar | Namaz hakkullah, borç hakkul'ibâddır.
+Veli | Küçük ya da kadının evlenmesinde yetkili kişi | Baba kızını evlendirmede velidir.
+Vasiyet | Ölümden sonrası için yapılan tasarruf | Malın üçte birine kadar vasiyet edilebilir.
+Zevi'l-erhâm | Ashâbü'l-ferâiz ve asabe dışındaki akrabalar | Teyze, dayı, kız çocuğunun çocukları.
+Ehliyet | Hak ve borç sahibi olma ve eylem yapabilme yeteneği | Küçük akdini velisi aracılığıyla yapar.
+İrade beyanı | Kişinin akit iradesini açıklaması | "Sattım" – "aldım" demek.
+Fâsid şart | Akdin gereğine aykırı şart | "Malı satarım ama kullanma" şartı geçersizdir.
+Cumhur | Âlimlerin çoğunluğu | Cumhura göre sünnet delil kabul edilir.
+İcap ve kabul | Akdin iki yönlü beyanı | Satıcı "sattım", alıcı "kabul ettim".
+Velayet; vesâyet | Küçüğün kişiliği / malı üzerindeki yetki | Baba çocuğun velisi; mirası yöneten vasî.
+Teçhiz ve tekfin | Cenazeyi hazırlama ve kefenleme | Ölenin giderleri miras bölünmeden önce çıkarılır.
+Hibe; âriyet; karz; vedîa | Bağış, ödünç kullandırma, borç verme, emanet | Kitabı geri almak üzere vermek âriyettir.
+Sarf | Para ile para ya da altın-gümüş alışverişi | Dövizi dövizle değiştirme eşit ve peşin olur.
+Rehin; kefâlet; havâle; vekâlet | Borç güvenceleri ve yetki verme | Borca karşılık arabayı rehin vermek.
+Mudârebe | Bir tarafın sermaye, diğerinin emek verdiği ortaklık | Sermayeyi veren, emeği veren kâr paylaşır.
+Müzâraa; müsâkât | Toprak / bağ-bahçe işletme ortaklığı | Toprağı işletip ürünü paylaşmak.
+İnân; ebdân; a'mâl; sanâyi'; vücûh | Şirket çeşitleri | Emekle ortaklık (ebdân), itibarla ortaklık (vücûh).
+Murâbaha; tevliye; vazîa | Kâr ekleyerek / maliyetine / zararına satış | Maliyetine %10 kâr ekleyip satmak murâbahadır.
+Arâyâ; müzâbene | Ağaçtaki yaş hurmayı kuruyla değişme | Müzâbene yasaktır, arâyâ ruhsat verilen istisnadır.
+Teâtî; îne | Sözsüz alışveriş / peşin vadeli hileli satış | Pazarda fiyatı bilip parayı verip malı almak teâtîdir.
+Mütekavvim / gayr-i mütekavvim | Değer sayılan ve sayılmayan mal | Şarap Müslüman için mütekavvim değildir.
+Mislî / kıyemî | Benzeri bulunan / bulunmayan mal | Buğday mislî, tablo kıyemîdir.
+Menkul / gayr-i menkul | Taşınır / taşınmaz mal | Ev gayr-i menkul, araba menkuldür.
+Şirb; mecrâ; mesîl; mürûr; teallî | Su ve geçiş hakları | Komşunun arazisinden geçiş hakkı (mürûr).
+İkrar; şehâdet; nükûl; kitâbet | İspat araçları | Davalının borcu kabul etmesi ikrardır.
+Karîne / emare; karîne | Dolaylı delil | Şüpheliden çıkan hırsızlık malı bir emaredir.
+Sebep | Hükmün varlığını gerektiren şey | Namaz vaktinin girmesi namazın sebebidir.
+Şart | Yokluğu hükmün yokluğunu gerektiren, varlığı hükmü doğurmayan şey | Abdest namazın şartıdır; abdestli olmak tek başına namaz doğurmaz.
+Mâni' | Hükmün doğmasını engelleyen şey | Katil, öldürdüğü kişiye mirasçı olamaz.
+Hüküm | Allah'ın mükellefin davranışlarına dair hitabı | Namazın farz, içkinin haram olması.
+İllet | Kıyasta hükmün dayandığı ortak neden | Şarabı haram kılan sarhoş edicilik, diğer içkilere de geçer.
+İfrad | Yalnızca hac için ihrama girmek | Umre yapmadan sadece haccı yapmak; hedy gerekmez.
+Temettu' | Önce umre, ihramdan çıkıp aynı yıl hac | Umreyi yapıp ihramdan çıkar, hac günlerinde yeniden ihrama girer; hedy keser.
+Kırân | Umre ve haccı tek ihramla birlikte yapmak | Hacı ihramdan çıkmadan hacca kadar devam eder; hedy keser.
+İlk tahallül | Taşlama ve tıraştan sonra, cinsel ilişki dışındaki yasakların kalkması | Bayramda şeytan taşlayıp tıraş olan hacı rahatlar.
+Büyük (ikinci) tahallül; büyük tahallül | Ziyaret tavafından sonra bütün ihram yasaklarının kalkması | Ziyaret tavafını bitiren hacı eşiyle de normal yaşantısına döner.
+Nafaka | Eş ve yakınların geçimini karşılama yükümü | Koca, eşinin yiyecek, giyecek ve barınma ihtiyacını karşılar.
+Nesep | Soy bağı | Evlilik içinde doğan çocuğun nesebi babasına sabit olur.
+Mesken | Barınma hakkı | İddet bekleyen kadın boşandığı evde kalır.
+Mirasçılık; mirasçı | Ölenin malına hak kazanma | Eş, çocuk, ana-baba mirasçıdır.
+Adak kurbanı | Adanan kurban | Hanefî'de sahibi adak kurbanından yiyemez, tamamı yoksullara verilir.

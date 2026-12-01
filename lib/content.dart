@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import 'terim.dart';
+
 /// Sınav alanı (Hadis, Fıkıh ...).
 class Area {
   final String id;
@@ -146,6 +148,7 @@ class Content {
   Content(this.entries, this.questions);
 
   static Future<Content> load() async {
+    await TerimSozluk.yukle();
     final manifest = jsonDecode(await rootBundle.loadString('assets/content/index.json')) as Map<String, dynamic>;
     final map = <String, Entry>{};
     for (final f in List<String>.from(manifest['files'])) {

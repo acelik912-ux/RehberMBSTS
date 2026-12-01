@@ -187,6 +187,40 @@ def parse_tahta(allent, errors):
     return {'b': tahtalar}
 
 
+def terim_norm(s):
+    """Dart'taki TerimSozluk.norm ile birebir aynı olmalı."""
+    s = s.replace('İ', 'i').replace('I', 'ı').lower()
+    for a, b in (('â', 'a'), ('î', 'i'), ('û', 'u'), ('ı', 'i'), ('ş', 's'), ('ğ', 'g'), ('ü', 'u'), ('ö', 'o'), ('ç', 'c')):
+        s = s.replace(a, b)
+    return ''.join(c for c in s if c.isalnum())
+
+
+def build_terim(tahta, errors):
+    """Fıkıh terim sözlüğü: tahtadaki fıkıh terimleri + content/terim_ornek.txt. Anahtar: terim_norm."""
+    sozluk = {}
+    for b in tahta['b']:
+        if b['id'] != 'fikih':
+            continue
+        for k in b['k']:
+            for x in k['x']:
+                sozluk[terim_norm(x['t'])] = [x['t'], x['a'], x['o']]
+    n = 0
+    for raw in (ROOT / 'content/terim_ornek.txt').read_text(encoding='utf-8').splitlines():
+        ln = raw.strip()
+        if not ln or ln.startswith('#'):
+            continue
+        f = [x.strip() for x in ln.split('|')]
+        if len(f) != 3 or not all(f):
+            errors.append('terim_ornek 3 alan olmalı: ' + ln[:50])
+            continue
+        adlar = [a.strip() for a in f[0].split(';') if a.strip()]
+        for a in adlar:
+            sozluk.setdefault(terim_norm(a), [adlar[0], f[1], f[2]])
+        n += 1
+    print(f'terim sözlüğü: {len(sozluk)} anahtar ({n} satır dosyadan)')
+    return sozluk
+
+
 def parse_hikaye(tahta, errors):
     """content/hikaye.txt -> {tahta-id: [bölüm]}; {{Terim}} işaretleri tahtadaki terimlerle doğrulanır."""
     import re
@@ -274,6 +308,7 @@ def main():
     (OUT / 'saray.json').write_text(json.dumps(parse_saray(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     tahta = parse_tahta(allent, errors)
     (OUT / 'tahta.json').write_text(json.dumps(tahta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'terim.json').write_text(json.dumps(build_terim(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

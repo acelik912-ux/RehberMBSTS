@@ -2,6 +2,8 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../terim.dart';
+
 /// Madde metnini çizer.
 /// Satır biçimleri:  "## Başlık", "- madde", "> ipucu kutusu", "!! tuzak kutusu", "%% akılda tut kutusu", "&& emoji | sahne kutusu".
 /// Satır içi: **kalın**, [[madde-id]] veya [[madde-id|görünen yazı]] (dokununca o maddeye gider).
@@ -10,7 +12,10 @@ class RichBody extends StatefulWidget {
   final bool Function(String id) exists;
   final void Function(String id) onLink;
   final double fontSize;
-  const RichBody({super.key, required this.text, required this.exists, required this.onLink, this.fontSize = 16});
+
+  /// Doğruysa kalın yazılan fıkıh terimlerine dokununca anlam + örnek kartı açılır.
+  final bool terimli;
+  const RichBody({super.key, required this.text, required this.exists, required this.onLink, this.fontSize = 16, this.terimli = false});
 
   @override
   State<RichBody> createState() => _RichBodyState();
@@ -83,7 +88,24 @@ class _RichBodyState extends State<RichBody> {
       } else if (m.group(2) != null && m.group(2)!.trim().startsWith('http')) {
         out.add(_urlSpan(m.group(2)!.trim(), (m.group(3) ?? 'bağlantıyı aç').trim(), linkColor));
       } else if (m.group(1) != null) {
-        out.add(TextSpan(text: m.group(1), style: const TextStyle(fontWeight: FontWeight.w700)));
+        final terim = widget.terimli ? TerimSozluk.bul(m.group(1)!) : null;
+        if (terim != null) {
+          final r = TapGestureRecognizer()..onTap = () => TerimSozluk.ac(context, terim);
+          _recs.add(r);
+          out.add(TextSpan(
+            text: m.group(1),
+            recognizer: r,
+            style: TextStyle(
+              fontWeight: FontWeight.w700,
+              decoration: TextDecoration.underline,
+              decorationStyle: TextDecorationStyle.dotted,
+              decorationColor: const Color(0xFFB8860B),
+              decorationThickness: 2,
+            ),
+          ));
+        } else {
+          out.add(TextSpan(text: m.group(1), style: const TextStyle(fontWeight: FontWeight.w700)));
+        }
       } else {
         final id = m.group(2)!.trim();
         final label = (m.group(3) ?? m.group(2))!.trim();

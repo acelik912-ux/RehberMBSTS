@@ -21,6 +21,7 @@ import 'package:rehber_mbsts/screens/notebook_screen.dart';
 import 'package:rehber_mbsts/screens/quiz_screen.dart';
 import 'package:rehber_mbsts/screens/settings_screen.dart';
 import 'package:rehber_mbsts/screens/tahta_screen.dart';
+import 'package:rehber_mbsts/terim.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
 import 'package:rehber_mbsts/widgets/not_katman.dart';
@@ -367,5 +368,15 @@ void main() {
         }
       }
     }
+  });
+
+  test('fıkıh terim sözlüğü: kalın terimler bulunur, örnek dolu', () async {
+    await TerimSozluk.yukle();
+    for (final k in ['Farz-ı ayın', 'sebep', 'Rükün', 'İfrad', 'Sıhhat – fesâd – butlân', 'Hayız (âdet)', 'Mutlak su']) {
+      final t = TerimSozluk.bul(k);
+      expect(t, isNotNull, reason: k);
+      expect(t![2], isNotEmpty, reason: k);
+    }
+    expect(TerimSozluk.bul('Alakasız bir cümle'), isNull);
   });
 }
