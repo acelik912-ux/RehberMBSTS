@@ -22,6 +22,7 @@ import 'package:rehber_mbsts/screens/quiz_screen.dart';
 import 'package:rehber_mbsts/screens/settings_screen.dart';
 import 'package:rehber_mbsts/screens/tahta_screen.dart';
 import 'package:rehber_mbsts/terim.dart';
+import 'package:rehber_mbsts/vhki.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
 import 'package:rehber_mbsts/widgets/not_katman.dart';
@@ -378,5 +379,15 @@ void main() {
       expect(t![2], isNotEmpty, reason: k);
     }
     expect(TerimSozluk.bul('Alakasız bir cümle'), isNull);
+  });
+
+  test('VHKİ rehberi: bölümler ve kartlar yüklenir', () async {
+    final v = await VhkiVeri.yukle();
+    expect(v.bolumler.length, greaterThanOrEqualTo(10));
+    expect(v.kartSayisi, greaterThan(40));
+    for (final b in v.bolumler) {
+      expect(b.bloklar, isNotEmpty, reason: b.id);
+    }
+    expect(v.bolumler.any((b) => b.bloklar.any((x) => x.k == 'e' && x.l.length > 3)), isTrue);
   });
 }

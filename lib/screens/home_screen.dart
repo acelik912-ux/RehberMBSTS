@@ -8,6 +8,7 @@ import '../widgets/read_bar.dart';
 import 'area_screen.dart';
 import 'cards_screen.dart';
 import 'dil_screen.dart';
+import 'vhki_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'saray_screen.dart';
 import 'tahta_screen.dart';
@@ -150,6 +151,14 @@ class HomeScreen extends StatelessWidget {
                 sub: '1100+ satır: cümle, kalıp, 900+ kelime · tanı testi · tekrar',
                 color: const Color(0xFFB8860B),
                 onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'dil'), builder: (_) => const DilScreen())),
+              ),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.assignment_ind,
+                label: 'VHKİ rehberi',
+                sub: 'Veri hazırlama memurluğu: şartlar, müfredat, dilekçe, resmî yazışma',
+                color: const Color(0xFF8E3B46),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'vhki'), builder: (_) => const VhkiScreen())),
               ),
               const SizedBox(height: 18),
               Text('Alanlar', style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),

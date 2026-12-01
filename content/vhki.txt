@@ -1,0 +1,448 @@
+# VHKİ (Veri Hazırlama ve Kontrol İşletmeni) rehberi. Biçim:
+#   # id | Başlık | emoji | #renk      yeni bölüm
+#   h: alt başlık      p: paragraf      - madde      ! uyarı/not kutusu
+#   th: a | b | c  (tablo başlığı)      t: a | b | c  (tablo satırı)
+#   e: örnek başlığı  → ardından  > satırları (kopyalanabilir örnek metin)
+#   q: soru | cevap   (hızlı tekrar kartı)
+# Kaynak: Diyanet 2026 VHKİ (Taşra) sınav duyurusu, ilgili kanun/yönetmelikler. Kendi cümlelerimizle yazılmıştır.
+
+# genel | VHKİ nedir? Yol haritası | 🧭 | #2B4C7E
+p: **Veri Hazırlama ve Kontrol İşletmeni (VHKİ)**, 657 sayılı Kanun'a göre **Genel İdare Hizmetleri** sınıfında bir memur unvanıdır. Müftülük ve Başkanlık birimlerinde evrak kayıt, yazışma hazırlama, bilgisayara veri girme ve girilen verileri kontrol etme, dosyalama ve arşiv gibi büro işlerini yürütür.
+h: İki ayrı yol var
+- **Kurum içi (görevde yükselme):** Diyanet'te zaten 4/A memuru olanlar, açılan duyuruya DİBBYS üzerinden başvurur; yazılı + sözlü sınav yapılır. Bu rehberin ana konusu bu yoldur.
+- **Dışarıdan (KPSS):** Ön lisans/lisans mezunları KPSS puanıyla kurumların ilanlarına tercih yapar; çoğu kadroda MEB onaylı **Bilgisayar İşletmenliği Sertifikası** aranır.
+! Din hizmetleri sınıfındakilerin (imam-hatip, müezzin-kayyım vb.) başvurup başvuramayacağı **her duyurunun şartlarına** bağlıdır. 2026 duyurusunda "eşdeğer kadro/kademe" ve "alt görev" şartı var; kendi unvanının uygun olup olmadığını duyuru metninden ve İnsan Kaynakları'ndan mutlaka teyit et.
+h: Örnek duyuru: 2026 (Taşra)
+t: Kadro | 150 Veri Hazırlama ve Kontrol İşletmeni
+t: Başvuru | 08–20 Nisan 2026, saat 16.30'a kadar, DİBBYS (İKYS) üzerinden
+t: Ücret | 750 TL; 21–22 Nisan 2026'da sinavodeme.diyanet.gov.tr'den
+t: Sınav yeri | Ankara; yazılı + sözlü
+t: Atama | Başarılı adaylardan kadro sayısı kadar asıl, o kadar da yedek; kurum içi naklen atama
+p: Duyurular her yıl değişebilir (kadro sayısı, tarih, şartlar). Her zaman güncel duyuruyu insankaynaklari.diyanet.gov.tr adresinden oku.
+q: VHKİ hangi hizmet sınıfındadır? | Genel İdare Hizmetleri.
+q: VHKİ kurum içi atamasında sınav kaç aşamadır? | İki: yazılı ve sözlü.
+q: Kurum içi yolda başvuru nereden yapılır? | DİBBYS (İKYS) sınav ekranından, adayın kendisi tarafından.
+
+# sart | Başvuru şartları ve belgeler | 📋 | #A8402F
+p: 2026 duyurusuna göre şartlar şunlardı (yeni duyuruda değişebilir):
+- Halen Başkanlık teşkilatında 657 sayılı Kanun'un **4/A** maddesine göre (kadrolu memur) çalışıyor olmak.
+- 657 sayılı Kanun'un **68. maddesinin (B) bendi** kapsamındaki kadrolara atanmak için gereken **hizmet süresine** sahip olmak ve görevde yükselmeye tabi kadro için atanabileceği kadronun **alt görevlerinden birinde** çalışmış olmak.
+- En az **lise veya dengi** okul mezunu olmak.
+- Başkanlık teşkilatında en az **2 yıl** görev yapmış olmak.
+- **Bilgisayar işletmenliği ya da bilgisayar kullanma** eğitiminde başarı belgesi/sertifikası olmak; ya da öğrenimi sırasında bilgisayar dersi aldığını gösteren **transkript**.
+- Atama ve Yer Değiştirme Yönetmeliği'nin **44. maddesindeki eşdeğer kadrolarda, 6. veya 7. kademedeki** bir unvanda çalışıyor olmak ve diğer kademelerde müktesebi bulunmamak.
+h: Ek durumlar
+- 633 sayılı Kanun'un 10/A maddesi gereği sözleşme süresince bulunduğu yerde bir yıl daha çalışma zorunluluğu olanlar da başvurabilir.
+- Aylıksız izin dahil, mevzuatına göre izinli olanlar başvurabilir.
+- Görev süreleri **DİBBYS (İKYS) verilerine** göre hesaplanır; sisteme işlenmemiş süre sayılmaz.
+h: Başvuru öncesi kontrol listesi
+- DİBBYS'te kimlik, öğrenim, hizmet ve görev bilgileri doğru ve eksiksiz mi?
+- Bilgisayar belgesi/transkript PDF olarak hazır mı?
+- Başvuruyu 16.30 kapanışından saatler önce yap; son güne bırakma.
+- Başvuru onayını bekle, ücreti belirtilen iki günde yatır; yatırmayan sınava giremez.
+- Engel durumuna göre özel talebin varsa (okuyucu, ayrı salon) başvuru ekranında belirt; sonradan değerlendirilmez.
+- Başvuru tamamlandıktan sonra bilgi değiştirilemez; iade yoktur.
+! Gerçeğe aykırı belge veya beyan, başvuru ve sınavın geçersiz sayılmasına yol açar.
+q: Bilgisayar şartı hangi belgelerle sağlanır? | Bilgisayar işletmenliği/kullanma başarı belgesi veya sertifikası ya da öğrenimde bilgisayar dersini gösteren transkript.
+q: Başkanlıkta en az kaç yıl görev şartı vardı? | 2 yıl.
+q: Görev sürelerinin hesabında hangi veri esastır? | DİBBYS (İKYS) verileri.
+
+# sinav | Sınavın işleyişi ve puanlama | 🎯 | #3F7A3A
+h: Aşamalar
+- **Yazılı sınav:** Çoktan seçmeli test, Ankara'da. Başarılı olanlardan puan sırasına göre **kadro sayısının 5 katı** aday sözlüye çağrılır (son adayla eşit puandakiler de çağrılır).
+- **Sözlü sınav:** Komisyon her adayı ayrı ayrı puanlar.
+h: Sözlü puan tablosu (her üye, toplam 100)
+th: Başlık | Puan
+t: Yazılı sınav konularındaki bilgi düzeyi | 50
+t: Konuyu kavrayıp özetleme, ifade, muhakeme | 10
+t: Liyakat, temsil kabiliyeti, tutum ve davranışın göreve uygunluğu | 10
+t: Özgüven, ikna kabiliyeti, inandırıcılık | 10
+t: Genel kültür ve genel yetenek | 10
+t: Bilimsel ve teknolojik gelişmelere açıklık | 10
+h: Başarı ve sıralama
+- Yazılı ve sözlü **100 tam puan** üzerinden değerlendirilir.
+- Yazılıdan en az **60**, sözlüden en az **70** almak gerekir.
+- Sıralama, yazılı ve sözlü puanların **aritmetik ortalamasına** göre yapılır.
+- Eşitlikte sırayla: **hizmet süresi fazla olan**, **daha üst öğrenim bitiren**, **mezuniyet notu yüksek olan**.
+- Kadro kadar asıl, kadro kadar yedek ilan edilir.
+h: İtiraz ve diğer
+- Soru itirazı: sınav tarihinden itibaren **5 iş günü**. Sonuç itirazı: sonuçların yayımından itibaren **5 iş günü**. İtirazlar ıslak imzalı dilekçeyle posta yoluyla yapılır; e-posta kabul edilmez. İtiraz sonucu en geç **10 iş günü** içinde bildirilir.
+- Sınava kimlik (nüfus cüzdanı, kimlik kartı veya pasaport) ve Sınav Giriş Belgesi ile girilir; başka belge kimlik sayılmaz.
+- Katılana hiçbir ödeme yapılmaz; hakkı olup girmeyenin hakkı düşer.
+- Duyuruda soru sayısı ve soru başına puan belirtilmemişti; hazırlığı bu belirsizliğe göre geniş tut.
+q: Yazılıdan en az kaç puan gerekir? | 60.
+q: Sözlüden en az kaç puan gerekir? | 70.
+q: Sözlüye kaç aday çağrılır? | Kadro sayısının 5 katı (eşit puanlılar dahil).
+q: Eşitlikte ilk ölçüt nedir? | Hizmet süresi fazla olmak.
+q: Başarı puanı nasıl hesaplanır? | Yazılı ve sözlü puanların aritmetik ortalaması.
+q: Sözlüde bilgi düzeyi kaç puan? | 50 (diğer beş başlık 10'ar).
+
+# mufredat | Müfredat: 20 konu ve nasıl çalışılır | 📚 | #6A4C93
+p: 2026 duyurusundaki **20 yazılı sınav konusu** aşağıdadır. Duyuruda konu başına soru sayısı belirtilmemişti; dengeli çalış, ama mevzuat kısmı (13–20 ve 5–12) genelde en çok puan getirdiği için ihmal etme.
+h: A) Dinî bilgiler (uygulamadaki mevcut bölümlerle çalışılır)
+t: 1 | Kur'an-ı Kerim (Tarih, Tecvid, Meal, Tefsir) | Uygulamada: Kur'an Bilgisi + Tefsir
+t: 2 | İlmihal (İtikad, İbadet, Helaller ve Haramlar) | Uygulamada: Fıkıh ve İlmihal + Akaid ve Kelam
+t: 3 | İslam Tarihi | Uygulamada: Siyer ve İslam Tarihi
+h: B) Dil ve genel mevzuat
+t: 4 | Türkçe Yazım Kuralları | Bu rehber → "Türkçe yazım kuralları"
+t: 5 | T.C. Anayasası | Bu rehber → "Anayasa"
+t: 6 | 657 sayılı Devlet Memurları Kanunu | Bu rehber → "657 sayılı Kanun"
+t: 7 | 633 sayılı Diyanet İşleri Başkanlığı Kuruluş ve Görevleri Hakkında Kanun | Bu rehber → "633 ve Başkanlık mevzuatı"
+t: 8 | 4982 sayılı Bilgi Edinme Hakkı Kanunu | Bu rehber → "Dilekçe, bilgi edinme"
+t: 9 | 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun | Bu rehber → "Dilekçe, bilgi edinme"
+t: 10 | 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun | Bu rehber → "4483 ve 5018 ve 6245"
+t: 11 | 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu | Bu rehber → "4483 ve 5018 ve 6245"
+t: 12 | 6245 sayılı Harcırah Kanunu | Bu rehber → "4483 ve 5018 ve 6245"
+h: C) Başkanlık yönetmelikleri ve uygulama
+t: 13 | Diyanet İşleri Başkanlığı Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği | "Başkanlık yönetmelikleri"
+t: 14 | Diyanet İşleri Başkanlığı Görev ve Çalışma Yönetmeliği | "Başkanlık yönetmelikleri"
+t: 15 | Diyanet İşleri Başkanlığı Atama ve Yer Değiştirme Yönetmeliği | "Başkanlık yönetmelikleri"
+t: 16 | Diyanet İşleri Başkanlığı Disiplin Amirleri Yönetmeliği | "Başkanlık yönetmelikleri"
+t: 17 | Kur'an Kursları Yönetmeliği | "Başkanlık yönetmelikleri"
+t: 18 | Taşınır Mal Yönetmeliği | "Taşınır mal"
+t: 19 | Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik | "Resmî yazışma"
+t: 20 | Başkanlık Hizmet ve Faaliyet Alanları | "633 ve Başkanlık mevzuatı"
+h: Çalışma yöntemi
+- Önce **sayıları ve süreleri** ezberle (gün, ay, yıl, üye sayısı, madde numarası). Mevzuat sorularının çoğu bunlardır.
+- Her kanun için tek cümle: "Bu kanun neyi düzenler, kim yetkili, süre kaç gün?"
+- Resmî metni mutlaka **mevzuat.gov.tr** ve **mevzuat.diyanet.gov.tr** adresinden oku; bu rehber özet ve hatırlatmadır, yerini tutmaz.
+! Mevzuat sık değişir. Bu rehberdeki sayıları sınavdan önce güncel metinle karşılaştır. Aşağıda yönetmelik bölümlerinin ayrıntısı bilerek kısa tutuldu; çünkü madde madde metni resmî kaynaktan okumak gerekir.
+q: Sınavda kaç yazılı konu başlığı vardı? | 20.
+q: Anayasa'nın Diyanet'e ayrılmış maddesi kaçtır? | 136.
+
+# yazim | Türkçe yazım kuralları | ✍️ | #B8860B
+h: Bitişik / ayrı yazılanlar
+- **de/da bağlaç** ayrı yazılır ve ünlü uyumuna uymaz: "Ben de geldim." **-de/-da hâl eki** bitişiktir: "evde, okulda".
+- **ki bağlaç** ayrı: "Duydum ki geliyormuş." Sıfat yapan **-ki** bitişik: "bugünkü, evdeki, benimki". Bitişik yazılan bağlaçlar: **mademki, sanki, çünkü, belki**; ayrı yazılanlar: **şöyle ki, ne yazık ki, yine de, belki de**.
+- **mi** soru eki ayrı: "Geldi mi?" Ek fiille: "Gelmiş miydi?" (mi ayrı, ek mi'ye bitişir).
+- **ile** ayrı ya da ek olarak bitişik yazılır: "Ali ile Veli", "arabayla, kalemle".
+- Bitişik: **birçok, hiçbir, herkes, hiçbiri, birtakım, hepsi, bazı**. Ayrı: **bir şey, her şey, hiç kimse, pek çok, her zaman, her türlü**.
+- Birleşik fiil: ses düşmesi/türemesi olanlar bitişik: **kaybetmek, affetmek, reddetmek, hissetmek, emretmek, halletmek**. Diğerleri ayrı: "yardım etmek, rica etmek, kabul etmek".
+- Pekiştirmeli sözcükler bitişik: **apaçık, bembeyaz, kıpkırmızı, sapsarı, masmavi**.
+- Karıştırılanlar: **yalnız** (yanlız değil), **yanlış** (yalnış değil), **herhâlde**, **mutlaka**, **orijinal** (orjinal değil).
+h: Büyük harf
+- Cümle başı, özel adlar, kurum adlarının her sözcüğü: "Diyanet İşleri Başkanlığı, Millî Eğitim Bakanlığı".
+- **Kurum adı kısaltması** büyük: "DİB, TBMM, TDK". Ünvanlar adla birlikte büyük: "Başkan Ali Kaya"; tek başına küçük: "başkan toplantıya geldi".
+- Gün ve ay adları cümle ortasında küçük: "pazartesi, nisan"; tarihte rakamlar: 04.04.2027.
+- Kitap, gazete, sûre adları büyük: "Bakara Sûresi".
+h: Noktalama ve sayı
+- Resmî yazıda tarih **gg.aa.yyyy** (örn. 20.04.2026) biçimindedir.
+- Sıra sayıları rakamla yazılırsa **nokta** konur: "1. madde", "3. sınıf", "20. yüzyıl".
+- Özel adlara ve kurum adlarına gelen ekler **kesmeyle** ayrılır: "Ahmet'e, TBMM'de, Diyanet İşleri Başkanlığı'na". Genel anlamdaki "başkanlık, müftülük" sözcükleri kesme almaz.
+- "Ve" yerine "&" kullanılmaz; "vs." / "vb." ve "vb." sonunda nokta olur.
+h: Sık yapılan yazım yanlışları
+th: Yanlış | Doğru
+t: yanlız | yalnız
+t: herkez | herkes
+t: şöyleki | şöyle ki
+t: hiçbirşey | hiçbir şey
+t: birşey | bir şey
+t: herşey | her şey
+t: yalnış | yanlış
+t: pekçok | pek çok
+t: yinede | yine de
+t: orjinal | orijinal
+t: dahada | daha da
+q: "de" bağlacı bitişik mi ayrı mı yazılır? | Ayrı yazılır ("Ben de geldim"); hâl eki olan -de/-da bitişiktir.
+q: Resmî yazıda tarih nasıl yazılır? | gg.aa.yyyy (örn. 04.04.2027).
+q: "birçok" nasıl yazılır? | Bitişik.
+q: "Hiç kimse" nasıl yazılır? | Ayrı.
+
+# anayasa | T.C. Anayasası (özet) | 🏛️ | #7A5A3A
+h: Genel esaslar (1–9)
+t: 1 | Devletin şekli: Cumhuriyet
+t: 2 | Cumhuriyetin nitelikleri: demokratik, laik, sosyal hukuk devleti; insan haklarına saygılı; Atatürk milliyetçiliğine bağlı; Başlangıçtaki temel ilkelere dayalı
+t: 3 | Devletin bütünlüğü, resmî dili (Türkçe), bayrağı, millî marşı, başkenti (Ankara)
+t: 4 | İlk üç madde değiştirilemez, değiştirilmesi teklif edilemez
+t: 6 | Egemenlik kayıtsız şartsız Millet'indir
+t: 7 | Yasama yetkisi Türkiye Büyük Millet Meclisi'nindir, devredilemez
+t: 8 | Yürütme yetkisi ve görevi Cumhurbaşkanı tarafından kullanılır
+t: 9 | Yargı yetkisi bağımsız mahkemelerce kullanılır
+h: Temel hak ve ödevler
+- **10:** Kanun önünde eşitlik. **17:** Kişinin dokunulmazlığı. **24:** Din ve vicdan hürriyeti. **25:** Düşünce ve kanaat hürriyeti. **26:** İfade hürriyeti. **74:** **Dilekçe, bilgi edinme ve Kamu Denetçisine başvuru hakkı.**
+- **67:** Seçme ve seçilme hakkı. **68–69:** Siyasi partiler.
+h: Yasama ve yürütme
+- TBMM **600** milletvekilinden oluşur (**75**); seçimler **5 yılda** bir yapılır (**77**); seçilme yaşı **18** (**76**).
+- Cumhurbaşkanı **5 yıl** için halk tarafından seçilir (**101**); en fazla iki kez seçilebilir.
+- Anayasa Mahkemesi **15** üyeden oluşur (**146**); Hâkimler ve Savcılar Kurulu **13** üyedir (**159**).
+h: Kamu görevlileri
+- **128:** Devletin ve diğer kamu tüzel kişilerinin genel idare esaslarına göre yürütmekle yükümlü oldukları asli ve sürekli görevler memurlar ve diğer kamu görevlileri eliyle görülür.
+- **129:** Memurların ödevleri; disiplin cezalarına karşı yargı yolu kapatılamaz (ihtilaf yargı yoluna açıktır).
+h: Diyanet (136)
+p: "Genel idare içinde yer alan **Diyanet İşleri Başkanlığı**, **laiklik ilkesi doğrultusunda**, bütün siyasî görüş ve düşünüşlerin dışında kalarak ve **millî dayanışma ve bütünleşmeyi** amaç edinerek, özel kanununda gösterilen görevleri yerine getirir." (Özetlenmiştir.)
+q: Anayasa'nın Diyanet maddesi kaç? | 136.
+q: Dilekçe ve bilgi edinme hakkı hangi maddededir? | 74.
+q: TBMM kaç üyelidir? | 600.
+q: Seçimler kaç yılda bir yapılır? | 5 yılda bir.
+q: Anayasa Mahkemesi kaç üyelidir? | 15.
+q: Değiştirilemez maddeler hangileri? | İlk üç madde (1, 2, 3); değiştirilmesi teklif bile edilemez (madde 4).
+
+# k657 | 657 sayılı Devlet Memurları Kanunu | ⚖️ | #A8402F
+h: İstihdam şekilleri (madde 4)
+t: 4/A | Kadrolu memur (sürekli görev)
+t: 4/B | Sözleşmeli personel
+t: 4/C | Geçici personel
+t: 4/D | Sürekli işçi
+h: Hizmet sınıfları (madde 36)
+p: Dokuz sınıf: **Genel İdare Hizmetleri, Teknik Hizmetler, Sağlık Hizmetleri ve Yardımcı Sağlık Hizmetleri, Eğitim ve Öğretim Hizmetleri, Avukatlık Hizmetleri, Din Hizmetleri, Emniyet Hizmetleri, Mülki İdare Amirliği Hizmetleri, Yardımcı Hizmetler.** VHKİ ilk sınıftadır.
+h: Memuriyete giriş şartları (madde 48, özet)
+- Türk vatandaşı olmak; 18 yaşını doldurmuş olmak; kamu haklarından mahrum bulunmamak.
+- Devletin güvenliğine, anayasal düzene karşı suçlar ile zimmet, rüşvet, hırsızlık, dolandırıcılık gibi belirli suçlardan hüküm giymemiş olmak (af olsa bile).
+- Askerlikle ilişiği bulunmamak; görevini sürekli yapmaya engel hastalığı olmamak.
+- Güvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak.
+h: İzinler
+th: İzin | Süre
+t: Yıllık izin (madde 102) | Hizmeti 1–10 yıl olanlara 20 gün, 10 yıldan fazla olanlara 30 gün
+t: Evlenme izni (104) | 7 gün
+t: Ölüm izni (104) | Eş, çocuk, ana-baba, kardeş için 7 gün
+t: Doğum izni (104) | Doğumdan önce 8, sonra 8 hafta; çoğul gebelikte öncesi 10 hafta
+t: Babalık izni (104) | 10 gün (eşi doğum yapan memur)
+p: Yıllık izin parçalar hâlinde de kullanılabilir. Hastalık izni sağlık raporuna dayanır. İzin sürelerini (özellikle doğum ve babalık) sınavdan önce güncel kanun metninden teyit et.
+h: Disiplin (madde 124–131, 125 ana madde)
+th: Ceza | Özellik
+t: Uyarma | Memura görevinde ve davranışlarında dikkatli olması gerektiğinin yazı ile bildirilmesi
+t: Kınama | Görevinde ve davranışlarında kusurlu olduğunun yazı ile bildirilmesi
+t: Aylıktan kesme | Brüt aylıktan 1/30 ile 1/8 arası kesinti
+t: Kademe ilerlemesinin durdurulması | 1 ile 3 yıl arası kademe ilerlemesinin durdurulması
+t: Devlet memurluğundan çıkarma | Memuriyetle ilişkinin kesilmesi (en ağır ceza)
+- **Savunma hakkı** (129): Ceza verilmeden önce yazılı savunma alınır; savunma süresi **7 gün**.
+- Disiplin cezalarına itiraz süresi tebliğden itibaren **7 gündür**.
+h: Görevde yükselme (madde 68)
+p: Bazı kadrolara atanmak için belirli **hizmet süresi, eğitim düzeyi ve görevde yükselme sınavı** aranır. VHKİ gibi unvanlar "görevde yükselmeye tabi" olabilir; bu yüzden duyuruda **68(B)** hizmet süresi şartı vardır.
+q: 4/A ne demektir? | Kadrolu memur.
+q: 4/B ne demektir? | Sözleşmeli personel.
+q: 10 yıldan fazla hizmeti olana yıllık izin kaç gün? | 30 gün.
+q: Savunma süresi kaç gündür? | 7 gün.
+q: Evlenme ve ölüm izni kaç gündür? | 7'şer gün.
+q: En ağır disiplin cezası nedir? | Devlet memurluğundan çıkarma.
+q: 657'de kaç hizmet sınıfı vardır? | 9.
+
+# k633 | 633 ve Başkanlık mevzuatı | 🕌 | #0F5C63
+h: 633 sayılı Kanun
+p: **633 sayılı Diyanet İşleri Başkanlığı Kuruluş ve Görevleri Hakkında Kanun** (kabul: 22 Haziran 1965). Başkanlığın görevi: **İslam dininin inanç, ibadet ve ahlak esasları ile ilgili işleri yürütmek, din konusunda toplumu aydınlatmak ve ibadet yerlerini yönetmek.**
+- Başkanlık **genel idare içinde** yer alır (Anayasa 136); **Başkan** Cumhurbaşkanınca atanır.
+- Merkez teşkilatı; **taşra teşkilatı** (il ve ilçe müftülükleri) ve **yurt dışı teşkilatı** vardır.
+- **Din İşleri Yüksek Kurulu**: dinî konularda karar ve görüş bildiren en üst ilmî kuruldur.
+- Din görevlileri (müftü, vaiz, imam-hatip, müezzin-kayyım, Kur'an kursu öğreticisi) **din hizmetleri sınıfındadır**.
+h: Başkanlığın hizmet alanları (özet)
+- Din hizmetleri (cami, mescit, vaaz, hutbe, irşat) • Kur'an kursları ve örgün dışı din eğitimi • Yayın hizmetleri • Hac ve umre organizasyonu • Yurt dışı din hizmetleri • Din Hizmetleri Genel Müdürlüğü, Eğitim Hizmetleri, İnsan Kaynakları, Strateji, Hukuk, Bilgi İşlem gibi birimlerin desteğiyle.
+p: Birim adları ve sayıları teşkilat yapısına göre değişir; sınavdan önce Başkanlığın internet sitesindeki güncel teşkilat şemasına bak.
+h: Başkanlık yönetmelikleri (nasıl çalışılır)
+p: Aşağıdaki beş yönetmeliği **resmî metinden oku**; özetle hangi soruyu bekleyeceğini hatırlatıyorum.
+th: Yönetmelik | Odak
+t: Görevde Yükselme ve Unvan Değişikliği | Hangi kadrolarda sınav, hizmet süresi, sınav konuları ve aşamaları, başarı puanı, itiraz
+t: Görev ve Çalışma | Birimlerin görevleri, müftülük teşkilatı, unvan görev tanımları (VHKİ dahil)
+t: Atama ve Yer Değiştirme | Eşdeğer kadrolar (madde 44), naklen atama, yer değiştirme esasları, hizmet puanı
+t: Disiplin Amirleri | Hangi amir hangi cezayı verir, disiplin kurulları
+t: Kur'an Kursları | Kurs türleri, öğretici görevleri, kayıt ve devam
+! Bu beş yönetmeliğin madde numaraları ve sayıları bilerek yazılmadı: yanlış sayı ezberletmektense güncel metinden okumanı öneririm.
+q: Anayasa'nın hangi maddesi Diyanet'i düzenler? | 136.
+q: 633 sayılı Kanun'un konusu nedir? | Diyanet İşleri Başkanlığının kuruluş ve görevleri.
+q: Atama ve Yer Değiştirme Yönetmeliği'nde eşdeğer kadrolar hangi maddededir? | 44. madde (2026 duyurusunda anılan).
+
+# dilekce | Dilekçe, bilgi edinme ve itiraz | 📝 | #B8860B
+h: 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun
+- Dilekçe: bir kişinin **kendisiyle veya kamuyla ilgili dilek ve şikâyetini** yetkili makamlara **yazılı** bildirmesidir.
+- Dilekçe hakkı **Türk vatandaşlarının** ve karşılıklılık esasına göre Türkiye'de ikamet eden **yabancıların** hakkıdır. Dilekçe, yetkili makama veya TBMM'ye verilebilir.
+- Dilekçede şunlar bulunur: **ad ve soyad, ikametgâh adresi, imza** (tüzel kişide merkez ve imza yetkilisi).
+- Kamu kurumları dilekçeye **en geç 30 gün içinde** yazılı cevap verir (ilgili ve yetkili makam belli ise).
+- Dilekçede **hakaret, saygısızlık, tehdit** bulunmamalıdır.
+h: 4982 sayılı Bilgi Edinme Hakkı Kanunu
+- Herkes kamu kurumlarında bulunan **bilgi ve belgeye erişme** hakkına sahiptir; amaç: eşitlik, tarafsızlık, açıklık ve **saydamlık**.
+- Cevap süresi **15 iş günü**. Başka birimden bilgi gerekirse veya iki kuruma sorulacaksa **30 iş günü**.
+- Başvuru **yazılı** veya **elektronik** yapılır; başvuruda ad, soyad, imza, adres ve talebin konusu olmalıdır. Kurum fotokopi/CD bedelini bildirir; ücret yatırılınca bilgi verilir.
+- Ret hâlinde başvuru sahibi, tebliğden itibaren **15 gün içinde Bilgi Edinme Değerlendirme Kurulu'na (BEDK)** itiraz edebilir; Kurul **30 iş günü** içinde karar verir. İtiraz, yargı yolu süresini durdurur.
+- İstisnalar (özet): devlet sırrı, ülke güvenliği ve dış ilişkiler, ekonomik çıkarlar, adli ve idari soruşturma, özel hayatın gizliliği, haberleşmenin gizliliği, ticari sır, fikrî ve sınaî haklar, kurum içi düzenleme, kurum içi görüş ve bilgi/belge.
+h: İkisinin farkı
+th: | Dilekçe (3071) | Bilgi edinme (4982)
+t: Konu | Dilek ve şikâyet | Bilgi veya belge talebi
+t: Süre | 30 gün | 15 iş günü (30 iş günü)
+t: İtiraz | Yargı yolu / idari başvuru | 15 gün içinde BEDK
+h: Dilekçe nasıl hazırlanır?
+- Üstte **makam** (örn. "…Müftülüğüne"), ortada **konu** (isteğe bağlı) ve metin, altta **imza ve adres** olur.
+- Makam alt veya eşitse "**rica ederim**", üst makama ise "**arz ederim**" kullanılır.
+- Metin kısa, nezaketli ve somut olmalı: **ne istiyorsun, hangi gerekçeyle, hangi tarih/belgeyle?**
+- Tarih ve imza mutlaka olsun. Kimlik no, telefon, adres bilgisi ekle.
+- Posta ile gidecekse **ıslak imzalı** ve kimlik fotokopisi ekli olsun (VHKİ duyurusundaki itiraz şartı gibi).
+e: 1) Sınav sonucuna itiraz dilekçesi
+> DİYANET İŞLERİ BAŞKANLIĞI
+> İnsan Kaynakları Genel Müdürlüğüne
+> ANKARA
+>
+> Konu: Yazılı sınav sonucuna itiraz
+>
+> 04.04.2027 tarihinde yapılan [sınav adı] yazılı sınavına [başvuru/sınav giriş belgesi no] ile girdim. [Soru no.] sorusunun cevabının [gerekçe] nedeniyle hatalı olduğunu düşünüyorum. Gereğinin yapılarak değerlendirilmesini ve sonucun adresime bildirilmesini arz ederim.
+>
+> [GG.AA.YYYY]
+> İmza
+> Ad Soyad
+> T.C. Kimlik No: [...]
+> Adres: [...]
+> Tel: [...]
+> Ek: Sınav giriş belgesi örneği, kimlik fotokopisi
+e: 2) Yıllık izin dilekçesi
+> [İL/İLÇE] MÜFTÜLÜĞÜNE
+>
+> [GG.AA.YYYY] – [GG.AA.YYYY] tarihleri arasında [X] gün yıllık iznimi kullanmak istiyorum. Gereğini arz ederim.
+>
+> [GG.AA.YYYY]
+> İmza
+> Ad Soyad
+> Unvan: [...]
+> Adres / Tel: [...]
+e: 3) Bilgi edinme başvurusu
+> DİYANET İŞLERİ BAŞKANLIĞI
+> Bilgi Edinme Birimine
+>
+> 4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamında, aşağıdaki bilgi/belgenin tarafıma verilmesini talep ediyorum: [talep edilen bilgi/belge: tarih, sayı, konu]. Cevabın [e-posta/posta] ile gönderilmesini rica ederim.
+>
+> [GG.AA.YYYY]
+> İmza
+> Ad Soyad
+> Adres / E-posta: [...]
+e: 4) Nakil (tayin) isteği dilekçesi
+> [İL/İLÇE] MÜFTÜLÜĞÜNE
+>
+> [Unvan] olarak görev yapmaktayım. [Gerekçe: eş durumu, sağlık, öğrenim vb.] nedeniyle [İL/İLÇE] müftülüğüne atanmak istiyorum. Belgeler ektedir. Gereğini arz ederim.
+>
+> [GG.AA.YYYY]
+> İmza
+> Ad Soyad
+> Ek: [belgeler]
+e: 5) Savunma yazısı
+> [AMİR/MAKAM]'a
+>
+> [GG.AA.YYYY] tarihli [yazı no] sayılı yazı ile hakkımda [olay] nedeniyle savunmam istenmiştir. Savunmam aşağıdadır: [olay, tarih, saat, kendi yaptıkların, kanıt/belgeler]. Bilgilerinize arz ederim.
+>
+> [GG.AA.YYYY]
+> İmza
+> Ad Soyad / Unvan
+q: Dilekçeye en geç kaç gün içinde cevap verilir? | 30 gün (3071).
+q: Bilgi edinme cevabı kaç iş günü? | 15 iş günü (30 iş günü gerekirse).
+q: Bilgi edinme reddinde itiraz nereye, kaç gün içinde? | Bilgi Edinme Değerlendirme Kurulu'na, tebliğden itibaren 15 gün.
+q: Dilekçede mutlaka bulunması gereken üç şey? | Ad soyad, adres, imza.
+q: "Arz ederim" kime kullanılır? | Üst makama; eşit/alt makama "rica ederim".
+
+# yazisma | Resmî yazışma kuralları | 📨 | #2B4C7E
+h: Dayanak
+p: Resmî yazışmalar **"Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik"** ile belirlenir (Cumhurbaşkanı Kararı: 9.6.2020, sayı 2646; Resmî Gazete: 10.6.2020, sayı 31151). Bütün kamu kurumlarını kapsar. Eski yönetmelikler 1994, 2004 ve 2015'te çıkmıştır.
+h: Ortam
+- **Elektronik ortam** (EBYS, güvenli e-imza) ve **fiziksel ortam** (el yazısıyla atılan imza); yazışmanın esas ortamı elektronik ortamdır.
+- Gizlilik dereceli belgeler (ÇOK GİZLİ, GİZLİ, ÖZEL) ayrı kurallarla fiziksel ortamda işlenir; **HİZMETE ÖZEL** kısıtlı dağıtılır.
+h: Biçim
+- Yazı tipi: **Times New Roman 12 punto** (veya Arial 11). Zorunlu hâllerde metin **9 puntoya**, iletişim bilgileri **8 puntoya** kadar düşürülebilir.
+- Normal yazı stili kullanılır; metin kısmında **kalın harf kullanılmaz** (yalnızca "süreli" ve "gizlilik" ibareleri hariç).
+- Kâğıt **A4**; üst yazının ekleri için kâğıdın iki yüzü de kullanılabilir.
+h: Belgenin bölümleri (sırasıyla)
+- **Başlık:** Kurumun adı (üstte ortalı, büyük harfle). **Sayı:** Belge numarası; elektronik belgede "E-" ile başlar. **Tarih** (imza günü, gg.aa.yyyy) **Konu:** Kısa ve öz, bir satırı geçmez. **Muhatap:** Yazının gönderildiği makam. **Metin:** Giriş, gelişme, sonuç. **İmza:** Ad, unvan. **Ek:** Eklenen belgeler. **Dağıtım / Bilgi:** Gönderilen diğer makamlar. **İlgi:** Cevaplanan yazı (a, b, c harfleriyle).
+h: Dilsel kurallar
+- "Sayın", "Muhterem", "Aziz" gibi hitaplar yerine **muhatap makam** adı yazılır: "…Müftülüğüne".
+- Gereği yoksa uzun cümle kurma; **tek konu, tek yazı**.
+- Kapanış kalıpları: **"Bilgilerinizi rica ederim."**, **"Gereğini rica ederim."**, **"Bilgilerinizi ve gereğini rica ederim."**; üst makama: **"Bilgilerinize arz ederim."**
+h: Süreler ve havale
+- **Acele** belgelerde "ACELE" ibaresi, **günlü** belgelerde "GÜNLÜDÜR" ibaresi bulunur. Süreli belgelere süresi içinde cevap verilir.
+- **Havale:** Gelen evrak kayda alınır, ilgili birime/personele havale edilir; **paraf** ve imza ile kayıt altına alınır.
+- Evrak kayıt: gelen evrak defteri (veya EBYS) ve giden evrak defteri tutulur; dosyalama **Standart Dosya Planı**'na göre yapılır.
+e: Örnek: üst yazı (resmî yazı)
+> T.C.
+> DİYANET İŞLERİ BAŞKANLIĞI
+> [İl/İlçe] Müftülüğü
+>
+> Sayı : E-12345678-010.06-123456
+> Konu : Personel bilgileri hakkında
+>
+> [MUHATAP MAKAM]
+>
+> İlgi : a) [GG.AA.YYYY] tarihli ve [sayı] sayılı yazı.
+>
+> İlgi (a) yazı ile müftülüğümüz personelinin bilgilerinin güncellenmesi istenmiştir. Bu kapsamda hazırlanan liste ekte sunulmuştur.
+>
+> Bilgilerinizi ve gereğini rica ederim.
+>
+> [Ad Soyad]
+> [Unvan]
+>
+> Ek: Personel listesi (1 sayfa)
+> Dağıtım: [...]
+! Sayı biçimi ve ayrıntılar kuruma göre değişebilir; örnek metin bir şablondur. Sınavda tarih biçimi, yazı tipi/punto, bölüm sırası ve kapanış kalıpları sık sorulur.
+q: Resmî yazışma yönetmeliği ne zaman yayımlandı? | 10 Haziran 2020 (RG 31151).
+q: Resmî yazıda yazı tipi ve punto nedir? | Times New Roman 12 (veya Arial 11).
+q: Tarih biçimi nedir? | gg.aa.yyyy.
+q: Konu kısmı nasıl olmalı? | Kısa ve öz, tek satır.
+q: Elektronik belge sayısı hangi harfle başlar? | E-.
+
+# k4483 | 4483, 5018, 6245 ve Taşınır Mal | 💼 | #5B6775
+h: 4483 sayılı Kanun (Memurların yargılanması)
+- Memur ve diğer kamu görevlilerinin **görevleri sırasında veya görevleri nedeniyle** işledikleri suçlarda soruşturma için **izin** gerekir.
+- İzni, görevlinin bağlı olduğu **en üst amir** (kimi durumlarda vali/kaymakam) verir; izin vermeye yetkili makam bir **ön inceleme** yaptırır.
+- Karar (izin verilmesi/verilmemesi) **itiraz edilebilir**; itiraz süresi **kararın tebliğinden itibaren 10 gündür** ve Bölge İdare Mahkemesi veya Danıştay'a yapılır.
+- **Ağır cezalık suçüstü hâlleri** ile bazı suçlar (örn. rüşvet, zimmet gibi belirli suç tipleri) izne tabi değildir.
+h: 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu
+p: Kamu kaynaklarının **hesap verebilirlik, saydamlık ve mali disiplin** ilkeleriyle yönetilmesini düzenler.
+th: Kavram | Anlamı
+t: Harcama yetkilisi | Bütçede ödenek tahsis edilen birimin yöneticisi; harcamanın sorumlusu
+t: Gerçekleştirme görevlisi | Harcama talimatı üzerine işlemleri yapan; alım, ihale vb.
+t: Muhasebe yetkilisi | Ödemeyi yapan; muhasebe kayıtlarını tutan
+t: Ön mali kontrol | Harcama öncesi mali işlemlerin uygunluğunu denetleme
+t: İç kontrol | Kurumun amaçlarına uygun, mevzuata uygun çalışmasını sağlayan süreçler
+t: İç denetim | Bağımsız ve nesnel güvence, danışmanlık
+t: Sayıştay | Dış denetim; mali işlemleri ve hesapları denetler
+- Bütçe yılı **takvim yılıdır** (1 Ocak – 31 Aralık).
+- **Ödenek**: bütçeyle verilen harcama izni; **bütçe**: gelir ve gider tahminleri.
+- Diyanet İşleri Başkanlığı **genel bütçeli** idaredir.
+h: 6245 sayılı Harcırah Kanunu
+p: Devlet memurlarına **geçici veya sürekli görevle başka yere gitmeleri** hâlinde yapılacak ödemeleri düzenler.
+- **Gündelik:** Görev yerinde yapılan yemek, konaklama gibi giderlerin karşılığı (gösterge ve katsayıyla hesaplanır).
+- **Yol masrafı:** Gidiş-dönüş yolculuk gideri.
+- **Yer değiştirme (sürekli görev) harcırahı:** Atama ile yer değiştirenlere; aile masrafı, taşıma gideri.
+- **Geçici görev yolluğu** ve **sürekli görev yolluğu** ayrımını bil.
+p: Tutarlar (gündelik katsayısı, sınırlar) her yıl güncellendiği için ezberleme; kavramları ve ayrımı bil.
+h: Taşınır Mal Yönetmeliği
+- **Taşınır:** Devlet malı olan, yerinden kaldırılabilir her türlü mal (mobilya, bilgisayar, araç, kırtasiye…).
+- **Taşınır kayıt ve kontrol yetkilisi:** Taşınırları giriş-çıkış ve sayım kayıtlarıyla tutan; ambar sorumlusu.
+- **Taşınır işlem fişi:** Her giriş/çıkış bu fişle yapılır.
+- **Taşınır sayım ve döküm cetveli:** Yıl sonunda sayımla çıkarılır.
+- **Taşınır mal yönetim hesabı:** Yıl sonunda hazırlanıp ilgili mercilere sunulur.
+- **Tüketim malzemesi** (kullanılınca biten) ve **dayanıklı taşınır** (uzun süre kullanılan) ayrımı vardır.
+- **Harcama yetkilisi** taşınırın korunmasından, **taşınır kayıt yetkilisi** kayıtlardan sorumludur.
+q: 4483'e göre karara itiraz süresi kaç gün? | 10 gün.
+q: Bütçe yılı ne zaman başlar? | 1 Ocak.
+q: Harcama yetkilisi kimdir? | Bütçede ödenek tahsis edilen birimin yöneticisi.
+q: Ödemeyi kim yapar? | Muhasebe yetkilisi.
+q: 6245 hangi kanundur? | Harcırah Kanunu.
+q: Taşınır sayımı ne zaman yapılır? | Her yıl sonunda.
+
+# plan | 12 haftalık çalışma planı ve sözlü hazırlık | 🗓️ | #3F7A3A
+h: Haftalık plan (yaklaşık 12 hafta)
+th: Hafta | Konu
+t: 1 | Duyuru ve şartlar, sınav yapısı, puanlama
+t: 2 | Türkçe yazım kuralları, noktalama
+t: 3 | Anayasa (temel esaslar, haklar, kamu görevlileri, 136)
+t: 4–5 | 657 sayılı Kanun (istihdam, sınıflar, izinler, disiplin)
+t: 6 | 633 sayılı Kanun ve Başkanlık hizmet alanları
+t: 7 | 3071 ve 4982 (dilekçe, bilgi edinme)
+t: 8 | 4483, 5018, 6245
+t: 9 | Başkanlık yönetmelikleri (5 adet)
+t: 10 | Taşınır mal ve resmî yazışma
+t: 11 | Din bilgileri: Kur'an, ilmihal, İslam tarihi (bu uygulamadaki bölümler)
+t: 12 | Genel tekrar, deneme, sözlü çalışması
+h: Günlük çalışma ritmi
+- 40 dakika konu okuma + 20 dakika sorular. Her bölümün sonundaki **hızlı tekrar** kartlarını kendin cevapla.
+- Haftada bir **tekrar günü**: önceki haftaların kartlarını ve kendi yazdığın notları yokla.
+- Mevzuat sorularında sayı ve süreleri ayrı bir not defterinde topla (Defterim).
+h: Sözlü sınav için hazırlık (100 puan)
+- **Bilgi (50):** Yazılı konularından kısa, net cevap ver. "Bilmiyorum" demek yerine "kesin hatırlamıyorum, ama şuna dayanır" de.
+- **Özetleme/ifade (10):** Bir paragrafı bir dakikada özetleme alıştırması yap.
+- **Liyakat/temsil (10):** Düzgün kıyafet, sakin ses, göz teması, saygılı hitap.
+- **Özgüven/ikna (10):** Cevaplarını "kısa gerekçe + örnek" kalıbıyla ver.
+- **Genel kültür (10):** Güncel gelişmeleri takip et; Başkanlığın hizmet alanlarını örnekle anlat.
+- **Bilim ve teknoloji (10):** Dijital dönüşüm, e-devlet, yapay zekâ gibi başlıklarda görüşünü kısaca ifade et.
+- **Sık sorulanlar:** "Neden VHKİ olmak istiyorsun?", "Veri güvenliği ve gizlilik nedir?", "Bir evrakı nasıl işlersin?", "Amirinle görüş ayrılığı olursa ne yaparsın?", "Hata yaparsan ne yaparsın?"
+h: Sınav günü kontrol listesi
+- Sınav Giriş Belgesi (çıktı) ve kimlik (nüfus cüzdanı, kimlik kartı veya pasaport).
+- Siyah kurşun kalem, silgi, saat (sınav izin veriyorsa).
+- Sınav yerine erken git; telefon ve yasaklı eşyaları bırak.
+- Soru itirazı için soru kitapçığı türünü ve numaralarını not et (5 iş günü içinde).
+! Sözlü sınava çağrılma, yazılı puanın yanında "kadro sayısının 5 katı" sınırına bağlıdır; yazılıyı ihmal etme.
+q: Sözlüye çağrılırken kaç katı aday alınır? | 5 katı.
+q: Sınav günü hangi iki belge zorunlu? | Sınav Giriş Belgesi ve kimlik.

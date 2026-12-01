@@ -221,6 +221,59 @@ def build_terim(tahta, errors):
     return sozluk
 
 
+def parse_vhki(errors):
+    """content/vhki.txt -> assets/content/vhki.json (bölümler ve bloklar)."""
+    bol, cur, ornek = [], None, None
+    nq = 0
+    for raw in (ROOT / 'content/vhki.txt').read_text(encoding='utf-8').splitlines():
+        ln = raw.rstrip()
+        if not ln.strip():
+            continue
+        if ln.startswith('# '):
+            f = [x.strip() for x in ln[2:].split('|')]
+            if len(f) == 4 and f[3].startswith('#') and len(f[3]) == 7:
+                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'c': f[3], 'b': []}
+                bol.append(cur)
+            continue  # diğer '# ' satırları açıklama
+        if cur is None:
+            continue
+        if ln.startswith('>'):
+            if ornek is None:
+                errors.append('vhki: ">" satırı örnek başlığından önce: ' + ln[:40])
+            else:
+                ornek['l'].append(ln[1:].strip() if len(ln) > 1 else '')
+            continue
+        ornek = None
+        if ln.startswith('p: '):
+            cur['b'].append({'k': 'p', 'x': ln[3:].strip()})
+        elif ln.startswith('h: '):
+            cur['b'].append({'k': 'h', 'x': ln[3:].strip()})
+        elif ln.startswith('- '):
+            cur['b'].append({'k': 'b', 'x': ln[2:].strip()})
+        elif ln.startswith('! '):
+            cur['b'].append({'k': 'n', 'x': ln[2:].strip()})
+        elif ln.startswith(('th: ', 't: ')):
+            k = 'th' if ln.startswith('th: ') else 't'
+            cur['b'].append({'k': k, 'r': [x.strip() for x in ln[len(k) + 2:].split('|')]})
+        elif ln.startswith('e: '):
+            ornek = {'k': 'e', 'x': ln[3:].strip(), 'l': []}
+            cur['b'].append(ornek)
+        elif ln.startswith('q: '):
+            f = [x.strip() for x in ln[3:].split('|', 1)]
+            if len(f) != 2 or not all(f):
+                errors.append('vhki soru: ' + ln[:50])
+            else:
+                cur['b'].append({'k': 'q', 's': f[0], 'a': f[1]})
+                nq += 1
+        else:
+            errors.append('vhki satırı tanınmadı: ' + ln[:50])
+    for b in bol:
+        if not b['b']:
+            errors.append('vhki bölümü boş: ' + b['id'])
+    print(f'vhki: {len(bol)} bölüm, {nq} kart')
+    return bol
+
+
 def parse_hikaye(tahta, errors):
     """content/hikaye.txt -> {tahta-id: [bölüm]}; {{Terim}} işaretleri tahtadaki terimlerle doğrulanır."""
     import re
@@ -310,6 +363,7 @@ def main():
     (OUT / 'tahta.json').write_text(json.dumps(tahta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'terim.json').write_text(json.dumps(build_terim(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'vhki.json').write_text(json.dumps(parse_vhki(errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps({'files': files, 'questions': 'sorular.json', 'saray': 'saray.json', 'maskeler': 'maskeler.json'}, ensure_ascii=False), encoding='utf-8')
