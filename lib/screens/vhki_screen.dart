@@ -225,7 +225,7 @@ class _Ornek extends StatelessWidget {
 class _Kart extends StatefulWidget {
   final String soru, cevap;
   final Color renk;
-  const _Kart({required this.soru, required this.cevap, required this.renk});
+  const _Kart({super.key, required this.soru, required this.cevap, required this.renk});
 
   @override
   State<_Kart> createState() => _KartState();
