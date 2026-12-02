@@ -22,6 +22,7 @@ import 'package:rehber_mbsts/screens/quiz_screen.dart';
 import 'package:rehber_mbsts/screens/settings_screen.dart';
 import 'package:rehber_mbsts/screens/tahta_screen.dart';
 import 'package:rehber_mbsts/terim.dart';
+import 'package:rehber_mbsts/screens/vhki_screen.dart';
 import 'package:rehber_mbsts/vhki.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
@@ -393,5 +394,14 @@ void main() {
       expect(b.bloklar, isNotEmpty, reason: b.id);
     }
     expect(v.bolumler.any((b) => b.bloklar.any((x) => x.k == 'e' && x.l.length > 3)), isTrue);
+  });
+
+  test('VHKİ bölümleri sesle okunacak parçalara çevrilir', () async {
+    final v = await VhkiVeri.yukle();
+    for (final b in v.bolumler) {
+      final it = vhkiOkunacak(b);
+      expect(it, isNotEmpty, reason: b.id);
+      expect(it.every((x) => x.text.trim().isNotEmpty), isTrue, reason: b.id);
+    }
   });
 }

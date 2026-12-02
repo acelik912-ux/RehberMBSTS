@@ -60,10 +60,70 @@ class Reader extends ChangeNotifier {
       final ok = await _tts.isLanguageAvailable('tr-TR');
       turkishMissing = ok != true;
       await _tts.setLanguage('tr-TR');
-      await _tts.setPitch(1.0);
+      await _applyVoice();
     } catch (e) {
       debugPrint('tts: $e');
     }
+  }
+
+  /// Cihazdaki Türkçe sesler: {name, locale}. Boş olabilir.
+  Future<List<Map<String, String>>> voices() async {
+    try {
+      final v = await _tts.getVoices as List?;
+      return [
+        for (final x in v ?? const [])
+          if (x is Map && '${x['locale']}'.toLowerCase().replaceAll('_', '-').startsWith('tr'))
+            {'name': '${x['name']}', 'locale': '${x['locale']}'},
+      ]..sort((a, b) => a['name']!.compareTo(b['name']!));
+    } catch (_) {
+      return [];
+    }
+  }
+
+  /// Ad, erkek sesi gibi görünüyor mu? Cihaz cinsiyet bilgisi vermediği için addan tahmin edilir
+  /// (Samsung "smtm", Google "tmc"/"ama" ve "male"). Yanılırsa Ayarlar → Okuyucu sesi'nden elle seçilir.
+  static bool maleLike(String name) {
+    final n = name.toLowerCase();
+    if (n.contains('female')) return false;
+    return n.contains('male') || n.contains('smtm') || n.contains('-tmc-') || n.contains('-ama-');
+  }
+
+  /// Seçili sesi (yoksa erkek gibi görünen ilk sesi) uygular; hiç erkek ses yoksa perdeyi biraz düşürür.
+  Future<void> _applyVoice() async {
+    var pitch = 1.0;
+    try {
+      final vs = await voices();
+      Map<String, String>? pick;
+      if (store.ttsVoice.isNotEmpty) {
+        for (final v in vs) {
+          if (v['name'] == store.ttsVoice) pick = v;
+        }
+      }
+      if (pick == null && store.ttsVoice.isEmpty) {
+        final males = vs.where((v) => maleLike(v['name']!)).toList();
+        // Önce cihazda kayıtlı (internet istemeyen) olanlar: adında "network" geçmeyenler.
+        males.sort((a, b) => (a['name']!.contains('network') ? 1 : 0).compareTo(b['name']!.contains('network') ? 1 : 0));
+        if (males.isNotEmpty) pick = males.first;
+        if (pick == null) pitch = 0.8;
+      }
+      if (pick != null) await _tts.setVoice(pick);
+    } catch (e) {
+      debugPrint('tts voice: $e');
+    }
+    await _tts.setPitch(pitch);
+  }
+
+  /// Ayarlardan ses seçilince: [name] boşsa otomatik.
+  Future<void> setVoiceName(String name, {String sample = 'Merhaba, ben okuyucu sesiyim.'}) async {
+    store.ttsVoice = name;
+    store.save();
+    await _init();
+    await _tts.setLanguage('tr-TR');
+    await _applyVoice();
+    await _tts.setSpeechRate(store.ttsRate);
+    await _tts.stop();
+    await _tts.speak(sample);
+    notifyListeners();
   }
 
   Future<void> setRate(double r) async {
@@ -142,6 +202,7 @@ class Reader extends ChangeNotifier {
     } finally {
       try {
         await _tts.setLanguage('tr-TR');
+        await _applyVoice();
         await _tts.setSpeechRate(rate);
       } catch (_) {}
     }

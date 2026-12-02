@@ -3,7 +3,9 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../tts.dart';
 import '../vhki.dart';
+import '../widgets/read_bar.dart';
 
 /// **kalın** işaretli metni çizer.
 List<InlineSpan> _zengin(String s, {Color? renk}) {
@@ -80,6 +82,37 @@ class VhkiScreen extends StatelessWidget {
       );
 }
 
+/// Bölümü alt başlık alt başlık okunacak parçalara çevirir.
+List<ReadItem> vhkiOkunacak(VhkiBolum b) {
+  final out = <ReadItem>[];
+  var baslik = b.baslik;
+  final m = StringBuffer();
+  void bitir() {
+    if (m.toString().trim().isNotEmpty) out.add(ReadItem(baslik, '$baslik.\n$m'));
+    m.clear();
+  }
+
+  for (final x in b.bloklar) {
+    switch (x.k) {
+      case 'h':
+        bitir();
+        baslik = x.x;
+      case 'p' || 'b':
+        m.writeln('${clean(x.x)}.');
+      case 'n':
+        m.writeln('Not: ${clean(x.x)}.');
+      case 't':
+        m.writeln('${x.r.map(clean).where((e) => e.isNotEmpty).join(': ')}.');
+      case 'e':
+        m.writeln('Örnek metin: ${clean(x.x)}. Metni ekranda görebilirsin.');
+      case 'q':
+        m.writeln('Soru: ${clean(x.x)}. Cevap: ${clean(x.a)}.');
+    }
+  }
+  bitir();
+  return out;
+}
+
 /// Tek bölümün içeriği.
 class VhkiBolumScreen extends StatelessWidget {
   final VhkiBolum bolum;
@@ -138,10 +171,13 @@ class VhkiBolumScreen extends StatelessWidget {
       }
     }
     tabloBitir();
-    return Scaffold(
-      appBar: AppBar(title: Text(bolum.baslik, overflow: TextOverflow.ellipsis)),
-      body: SelectionArea(
-        child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: w),
+    // Metin seçme (SelectionArea) bilerek yok: basılı tutma baloncuk işaretlemeye ayrılır.
+    return Readable(
+      label: bolum.baslik,
+      items: () => vhkiOkunacak(bolum),
+      child: Scaffold(
+        appBar: AppBar(title: Text(bolum.baslik, overflow: TextOverflow.ellipsis)),
+        body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: w),
       ),
     );
   }
@@ -292,15 +328,19 @@ class _VhkiTekrarScreenState extends State<VhkiTekrarScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(
-          title: Text('Hızlı tekrar (${_liste.length})'),
-          actions: [IconButton(tooltip: 'Karıştır', icon: const Icon(Icons.shuffle), onPressed: () => setState(_karistir))],
-        ),
-        body: ListView.builder(
-          padding: const EdgeInsets.all(12),
-          itemCount: _liste.length,
-          itemBuilder: (_, i) => _Kart(key: ValueKey('$_sira-$i'), soru: _liste[i].$1.x, cevap: _liste[i].$1.a, renk: _liste[i].$2),
+  Widget build(BuildContext context) => Readable(
+        label: 'Hızlı tekrar',
+        items: () => [for (final k in _liste) ReadItem(k.$1.x, 'Soru: ${clean(k.$1.x)}. Cevap: ${clean(k.$1.a)}.')],
+        child: Scaffold(
+          appBar: AppBar(
+            title: Text('Hızlı tekrar (${_liste.length})'),
+            actions: [IconButton(tooltip: 'Karıştır', icon: const Icon(Icons.shuffle), onPressed: () => setState(_karistir))],
+          ),
+          body: ListView.builder(
+            padding: const EdgeInsets.all(12),
+            itemCount: _liste.length,
+            itemBuilder: (_, i) => _Kart(key: ValueKey('$_sira-$i'), soru: _liste[i].$1.x, cevap: _liste[i].$1.a, renk: _liste[i].$2),
+          ),
         ),
       );
 }

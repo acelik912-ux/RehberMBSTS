@@ -72,6 +72,7 @@ class Store extends ChangeNotifier {
   final Map<String, int> quizWrong = {}; // soru metni hash -> yanlış sayısı
   final List<String> history = [];
   double ttsRate = 0.5;
+  String ttsVoice = ''; // '' = otomatik (erkek sesi aranır)
   bool remindOn = false;
   int remindH = 20, remindM = 30;
   final List<DenemeResult> denemeler = [];
@@ -124,6 +125,7 @@ class Store extends ChangeNotifier {
       ..clear()
       ..addAll(List<String>.from(j['hist'] ?? const []));
     ttsRate = (j['tts'] as num?)?.toDouble() ?? 0.5;
+    ttsVoice = (j['ttsv'] as String?) ?? '';
     final rem = (j['rem'] as Map?) ?? const {};
     remindOn = rem['on'] == true;
     remindH = (rem['h'] as num?)?.toInt() ?? 20;
@@ -156,6 +158,7 @@ class Store extends ChangeNotifier {
         'qw': quizWrong,
         'hist': history,
         'tts': ttsRate,
+        'ttsv': ttsVoice,
         'rem': {'on': remindOn, 'h': remindH, 'm': remindM},
         'dnm': denemeler.map((d) => d.toJson()).toList(),
         'vk': visual,

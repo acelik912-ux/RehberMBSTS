@@ -58,6 +58,47 @@ class _SettingsScreenState extends State<SettingsScreen> {
         child: _page(context),
       );
 
+  Future<void> _sesSec() async {
+    final vs = await reader.voices();
+    if (!mounted) return;
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Okuyucu sesi'),
+        content: SizedBox(
+          width: double.maxFinite,
+          child: ListView(shrinkWrap: true, children: [
+            const Text('Dokununca ses seçilir ve kısa bir örnek okunur. Cihaz erkek/kadın bilgisi vermediği için doğru sesi denemeyle bul.', style: TextStyle(fontSize: 13)),
+            RadioListTile<String>(
+              value: '',
+              groupValue: store.ttsVoice,
+              title: const Text('Otomatik (erkek sesi aranır)'),
+              onChanged: (v) async {
+                await reader.setVoiceName('');
+                if (ctx.mounted) Navigator.pop(ctx);
+                if (mounted) setState(() {});
+              },
+            ),
+            if (vs.isEmpty) const Padding(padding: EdgeInsets.all(8), child: Text('Cihazda Türkçe ses listesi alınamadı. Telefon ayarlarından "Metin okuma" motoruna Türkçe ses yükle.')),
+            for (final v in vs)
+              RadioListTile<String>(
+                value: v['name']!,
+                groupValue: store.ttsVoice,
+                title: Text(v['name']!, style: const TextStyle(fontSize: 14)),
+                subtitle: Reader.maleLike(v['name']!) ? const Text('erkek sesi olabilir') : null,
+                onChanged: (x) async {
+                  await reader.setVoiceName(v['name']!);
+                  if (ctx.mounted) Navigator.pop(ctx);
+                  if (mounted) setState(() {});
+                },
+              ),
+          ]),
+        ),
+        actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Kapat'))],
+      ),
+    );
+  }
+
   Widget _page(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Ayarlar')),
@@ -78,6 +119,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
             onTap: _pickTime,
           ),
           const Divider(),
+          ListTile(
+            leading: const Icon(Icons.record_voice_over),
+            title: const Text('Okuyucu sesi'),
+            subtitle: Text(store.ttsVoice.isEmpty ? 'Otomatik (erkek sesi aranır)' : store.ttsVoice),
+            onTap: _sesSec,
+          ),
           ListTile(
             leading: const Icon(Icons.save_alt),
             title: const Text('Yedekle / geri yükle'),
