@@ -7,7 +7,6 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../app_state.dart';
 import '../content.dart';
-import '../store.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 
