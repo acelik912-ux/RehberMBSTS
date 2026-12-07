@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:rehber_mbsts/screens/sinavlar_screen.dart';
 import 'package:rehber_mbsts/app_state.dart';
 import 'package:rehber_mbsts/content.dart';
 import 'package:rehber_mbsts/reminder.dart';
@@ -33,6 +34,7 @@ import 'package:rehber_mbsts/widgets/rich_body.dart';
 import 'package:rehber_mbsts/screens/note_editor.dart';
 
 void main() {
+  sinavTestleri();
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('içerik yüklenir, bütün bağlantılar ve soru konuları var olan maddelere gider', () async {
@@ -403,5 +405,12 @@ void main() {
       expect(it, isNotEmpty, reason: b.id);
       expect(it.every((x) => x.text.trim().isNotEmpty), isTrue, reason: b.id);
     }
+  });
+}
+
+void sinavTestleri() {
+  test('sınav neti: doğru - yanlış/4', () {
+    expect(sinavNet(40, 8), 38);
+    expect(sinavNet(0, 4), -1);
   });
 }

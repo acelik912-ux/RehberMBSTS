@@ -85,6 +85,70 @@ def parse_questions():
     return out
 
 
+DAGILIM = {'fikih': 20, 'kuran': 7, 'tefsir': 7, 'kelam': 7, 'hadis': 7, 'siyer': 7, 'mezhep': 3, 'dinler': 2}
+
+
+def parse_sinavlar(allent, errors):
+    """content/sinav/sNNN.txt (sorular.txt ile aynı biçim) -> assets/content/sinav_NNN.json + sinavlar.json.
+    Her sınav: 60 soru, alan dağılımı ÖSYM gibi, 5 şık, tek doğru, açıklama zorunlu."""
+    d = ROOT / 'content/sinav'
+    nos = []
+    if not d.exists():
+        return nos
+    for f in sorted(d.glob('s*.txt')):
+        m = re.match(r's(\d+)\.txt$', f.name)
+        if not m:
+            continue
+        n = int(m.group(1))
+        qs = []
+        for block in re.split(r'\n\s*\n', f.read_text(encoding='utf-8').strip()):
+            lines = [l for l in block.strip().split('\n') if l.strip()]
+            if not lines or not lines[0].startswith('?? '):
+                errors.append(f'sınav {n}: blok başlığı yok: {block[:40]}')
+                continue
+            head = lines[0][3:].split('|')
+            q = {'a': head[0].strip(), 'e': head[1].strip() if len(head) > 1 else '', 'q': '', 's': [], 'c': -1, 'x': ''}
+            text, ncorrect = [], 0
+            for l in lines[1:]:
+                mm = re.match(r'^(\*?)([A-E])\) (.*)$', l)
+                if mm:
+                    if mm.group(1):
+                        q['c'] = len(q['s'])
+                        ncorrect += 1
+                    if mm.group(2) != 'ABCDE'[len(q['s'])]:
+                        errors.append(f'sınav {n}: şık sırası bozuk: {q["q"][:40]}')
+                    q['s'].append(mm.group(3).strip())
+                elif l.startswith('= '):
+                    q['x'] = l[2:].strip()
+                else:
+                    text.append(l.strip())
+            q['q'] = ' '.join(text)
+            where = f'sınav {n} s{len(qs) + 1}'
+            if len(q['s']) != 5 or ncorrect != 1:
+                errors.append(f'{where}: 5 şık ve tek doğru olmalı')
+            if len(q['x']) < 25:
+                errors.append(f'{where}: açıklama yok/kısa')
+            if q['a'] not in AREAS:
+                errors.append(f'{where}: alan {q["a"]}')
+            if q['e'] and q['e'] not in allent:
+                errors.append(f'{where}: madde yok {q["e"]}')
+            if len(set(x.lower() for x in q['s'])) != len(q['s']):
+                errors.append(f'{where}: aynı şık iki kez')
+            qs.append(q)
+        if len(qs) != 60:
+            errors.append(f'sınav {n}: {len(qs)} soru (60 olmalı)')
+        cnt = {}
+        for q in qs:
+            cnt[q['a']] = cnt.get(q['a'], 0) + 1
+        if cnt != DAGILIM:
+            errors.append(f'sınav {n}: dağılım {cnt}')
+        if len(set(q['q'] for q in qs)) != len(qs):
+            errors.append(f'sınav {n}: yinelenen soru metni')
+        (OUT / f'sinav_{n:03d}.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        nos.append(n)
+    return nos
+
+
 def parse_saray(allent, errors):
     """content/saray.txt -> assets/content/saray.json (duraklar + turlar)."""
     duraklar, turlar, cur = [], [], None
@@ -358,6 +422,7 @@ def main():
             errors.append(f'soru maddesi yok: {q["e"]}')
         if q['a'] not in AREAS:
             errors.append(f'soru alanı: {q["a"]}')
+    (OUT / 'sinavlar.json').write_text(json.dumps(parse_sinavlar(allent, errors)), encoding='utf-8')
     (OUT / 'saray.json').write_text(json.dumps(parse_saray(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     tahta = parse_tahta(allent, errors)
     (OUT / 'tahta.json').write_text(json.dumps(tahta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

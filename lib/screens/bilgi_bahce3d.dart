@@ -491,7 +491,7 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
           top: top,
           width: 160,
           child: Center(
-            child: GestureDetector(onTap: () => _sec(i), child: _Levha('${widget.agaclar[i].emoji} ${widget.agaclar[i].ad}', i == yk, widget.agaclar[i].renk)),
+            child: GestureDetector(onTap: () => _sec(i), child: _Levha(widget.agaclar[i].ad, i == yk, widget.agaclar[i].renk)),
           ),
         ),
       );
@@ -622,7 +622,7 @@ class _Bahce3BState extends State<Bahce3B> with SingleTickerProviderStateMixin {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text('${a.emoji} ${a.ad}', maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(Colors.white, 14, FontWeight.w700)),
+                  Text(a.ad, maxLines: 1, overflow: TextOverflow.ellipsis, style: ts(Colors.white, 14, FontWeight.w700)),
                   Text('${a.terimler.length} terim · hepsini liste olarak aç', style: ts(R.sub, 12, FontWeight.w500)),
                 ],
               ),

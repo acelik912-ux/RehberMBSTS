@@ -21,6 +21,25 @@ class VhkiBolum {
   VhkiBolum(this.id, this.baslik, this.ikon, this.renk, this.bloklar);
 
   List<VhkiBlok> get kartlar => bloklar.where((b) => b.k == 'q').toList();
+
+  /// Alt başlık (h:) gruplarına böler; ilk başlıktan önceki giriş metni "Genel bilgi" olur.
+  /// 3B bahçede her grubun başlığı ağacın üstünde bir etiket olur.
+  List<(String, List<VhkiBlok>)> get gruplar {
+    final out = <(String, List<VhkiBlok>)>[];
+    var ad = 'Genel bilgi';
+    var cur = <VhkiBlok>[];
+    for (final b in bloklar) {
+      if (b.k == 'h') {
+        if (cur.isNotEmpty) out.add((ad, cur));
+        ad = b.x;
+        cur = [];
+      } else {
+        cur.add(b);
+      }
+    }
+    if (cur.isNotEmpty) out.add((ad, cur));
+    return out;
+  }
 }
 
 class VhkiVeri {

@@ -3,7 +3,9 @@ import 'package:image_picker/image_picker.dart';
 
 import '../agac_resim.dart';
 import 'bilgi_bahce3d.dart';
+import '../vhki.dart';
 import 'tahta_screen.dart';
+import 'vhki_screen.dart';
 
 /// Bilgi bahçesi: her konu bir ağaç. Yürü, ağacın önünde dur, terimlere dokun.
 class BilgiBahceScreen extends StatefulWidget {
@@ -15,6 +17,7 @@ class BilgiBahceScreen extends StatefulWidget {
 
 class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
   List<TahtaVeri>? _veri;
+  VhkiVeri? _vhki;
   int _sec = 0;
   int _rev = 0; // resim değişince bahçe yeniden kurulur
   bool _isliyor = false;
@@ -22,8 +25,13 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
   @override
   void initState() {
     super.initState();
-    Future.wait([TahtaVeri.load(), agacResim.yukle()]).then((r) {
-      if (mounted) setState(() => _veri = r[0] as List<TahtaVeri>);
+    Future.wait([TahtaVeri.load(), agacResim.yukle(), VhkiVeri.yukle()]).then((r) {
+      if (mounted) {
+        setState(() {
+          _veri = r[0] as List<TahtaVeri>;
+          _vhki = r[2] as VhkiVeri;
+        });
+      }
     });
   }
 
@@ -40,11 +48,14 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
               tooltip: 'Konu seç',
               initialValue: _sec,
               onSelected: (i) => setState(() => _sec = i),
-              itemBuilder: (_) => [for (var i = 0; i < v.length; i++) PopupMenuItem(value: i, child: Text(v[i].t))],
+              itemBuilder: (_) => [
+                for (var i = 0; i < v.length; i++) PopupMenuItem(value: i, child: Text(v[i].t)),
+                if (_vhki != null) PopupMenuItem(value: v.length, child: const Text('VHKİ rehberi')),
+              ],
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12),
                 child: Row(mainAxisSize: MainAxisSize.min, children: [
-                  Text(v[_sec].t, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
+                  Text(_sec >= v.length ? 'VHKİ rehberi' : v[_sec].t, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
                   const Icon(Icons.arrow_drop_down),
                 ]),
               ),
@@ -53,7 +64,9 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
       ),
       body: v == null || _isliyor
           ? const Center(child: CircularProgressIndicator())
-          : LayoutBuilder(builder: (context, c) {
+          : _sec >= v.length
+              ? _vhkiBahce()
+              : LayoutBuilder(builder: (context, c) {
               final b = v[_sec];
               final taban = [for (var j = 0; j < _sec; j++) v[j].konular.length].fold<int>(0, (a, b) => a + b);
               final agaclar = [
@@ -73,6 +86,40 @@ class _BilgiBahceScreenState extends State<BilgiBahceScreen> {
                 onResim: (i) => _resimSec(context, '${b.id}_${b.konular[i].id}', b.konular[i].t),
               );
             }),
+    );
+  }
+
+  /// VHKİ rehberi bahçesi: her bölüm bir ağaç, ağacın üstünde yalnız alt başlıklar; dokununca o başlığın metni açılır.
+  Widget _vhkiBahce() {
+    final vh = _vhki!;
+    return LayoutBuilder(builder: (context, c) {
+      final agaclar = [
+        for (var i = 0; i < vh.bolumler.length; i++)
+          BahceAgac(vh.bolumler[i].baslik, '', vh.bolumler[i].renk, [for (final g in vh.bolumler[i].gruplar) g.$1],
+              agacResim.yol('vhki_${vh.bolumler[i].id}') ?? 'assets/bahce/agac_${((i * 3) % 17 + 1).toString().padLeft(2, '0')}.png'),
+      ];
+      return Bahce3B(
+        key: ValueKey('vhki_$_rev'),
+        agaclar: agaclar,
+        sahne: 'otlak',
+        W: c.maxWidth,
+        H: c.maxHeight,
+        pad: EdgeInsets.zero,
+        onTerim: (i, j) => _vhkiAc(context, vh.bolumler[i], j),
+        onOpen: (i) => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'vhki:${vh.bolumler[i].id}'), builder: (_) => VhkiBolumScreen(bolum: vh.bolumler[i]))),
+        onResim: (i) => _resimSec(context, 'vhki_${vh.bolumler[i].id}', vh.bolumler[i].baslik),
+      );
+    });
+  }
+
+  void _vhkiAc(BuildContext context, VhkiBolum b, int j) {
+    final g = b.gruplar[j];
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        settings: RouteSettings(name: 'vhki:${b.id}:$j'),
+        builder: (_) => VhkiBolumScreen(bolum: VhkiBolum(b.id, g.$1, b.ikon, b.renk, g.$2)),
+      ),
     );
   }
 

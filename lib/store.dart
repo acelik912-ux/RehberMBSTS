@@ -76,6 +76,7 @@ class Store extends ChangeNotifier {
   bool remindOn = false;
   int remindH = 20, remindM = 30;
   final List<DenemeResult> denemeler = [];
+  final Map<int, List<int>> sinav = {}; // hazır sınav no -> cevaplar (-1 boş, 0-4 şık, 9 boş bırakıldı)
   final Map<String, List<String>> attach = {}; // yer anahtarı (ör. e:abdest, d:bs-selam-1) -> eklenen resim dosyaları
   final Map<String, List<Bubble>> bubbles = {}; // sayfa anahtarı (ör. e:abdest, home) -> baloncuk notlar
   final Map<String, CardState> dilCards = {}; // 'satırId|dilNo' -> aralıklı tekrar kartı
@@ -133,6 +134,9 @@ class Store extends ChangeNotifier {
     denemeler
       ..clear()
       ..addAll((j['dnm'] as List? ?? []).map((e) => DenemeResult.fromJson(e as Map<String, dynamic>)));
+    sinav
+      ..clear()
+      ..addAll(((j['snv'] as Map?) ?? const {}).map((k, v) => MapEntry(int.parse(k as String), [for (final x in v as List) (x as num).toInt()])));
     dilCards
       ..clear()
       ..addAll(((j['wc'] as Map?) ?? const {}).map((k, v) => MapEntry(k as String, CardState.fromJson(v as Map<String, dynamic>))));
@@ -161,6 +165,7 @@ class Store extends ChangeNotifier {
         'ttsv': ttsVoice,
         'rem': {'on': remindOn, 'h': remindH, 'm': remindM},
         'dnm': denemeler.map((d) => d.toJson()).toList(),
+        'snv': {for (final e in sinav.entries) '${e.key}': e.value},
         'vk': visual,
         'att': attach,
         'bb': bubbles.map((k, v) => MapEntry(k, v.map((b) => b.toJson()).toList())),

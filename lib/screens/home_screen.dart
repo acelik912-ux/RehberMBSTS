@@ -9,6 +9,7 @@ import 'area_screen.dart';
 import 'cards_screen.dart';
 import 'dil_screen.dart';
 import 'vhki_screen.dart';
+import 'sinavlar_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'saray_screen.dart';
 import 'tahta_screen.dart';
@@ -151,6 +152,14 @@ class HomeScreen extends StatelessWidget {
                 sub: '1100+ satır: cümle, kalıp, 900+ kelime · tanı testi · tekrar',
                 color: const Color(0xFFB8860B),
                 onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'dil'), builder: (_) => const DilScreen())),
+              ),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.fact_check,
+                label: 'ÖSYM tarzı sınavlar',
+                sub: '60 soruluk hazır sınavlar, anında açıklamalı',
+                color: const Color(0xFF2B4C7E),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'osym-sinavlar'), builder: (_) => const SinavlarScreen())),
               ),
               const SizedBox(height: 10),
               _Action(
