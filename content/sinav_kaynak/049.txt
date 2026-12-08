@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde temizlik konusunda "necaset-i galîza" ne demektir?
++ Dirhem miktarından fazlası namazı engelleyen ağır pislik
+- Hafif pislik
+- Temiz su
+- Güzel koku
+- Toprak
+= İdrar, kan ve gaita ağır necasettir; bir dirhemden fazlası namaza engeldir.
+
+?? fikih
+"Necaset-i hafîfe" ne demektir?
++ Elbisenin dörtte birinden fazlasını kaplamadıkça namaza engel olmayan hafif pislik
+- Ağır pislik
+- Temiz su
+- Güzel koku
+- Toprak
+= Yenmesi helâl hayvanların idrarı hafif necasettir.
+
+?? fikih
+Pis olan elbiseyi temizlemenin yolu nedir?
++ Su ile yıkamak
+- Kurutmak
+- Silkelemek
+- Boyamak
+- Koku sürmek
+= Necaset su ile giderilir.
+
+?? fikih
+Güneşte kuruyan toprak üstündeki pislik hakkında Hanefî hüküm nedir?
++ İzi gidince yer temizlenir
+- Hiç temizlenmez
+- Yıkanır
+- Yakılır
+- Gömülür
+= Hanefîlerde güneş ve rüzgâr yer üzerindeki pisliği temizler.
+
+?? fikih
+Deri tabaklanınca hükmü nedir?
++ Temiz olur
+- Pis kalır
+- Haram olur
+- Mekruh olur
+- Yenmez
+= Hadiste deri tabaklanınca temiz olur buyrulur.
+
+?? fikih
+Domuz derisi tabaklanırsa hükmü nedir?
++ Temiz olmaz
+- Temiz olur
+- Mubah olur
+- Mekruh olur
+- Sünnet olur
+= Domuz necâset-i ayn olduğu için tabaklama temizlemez.
+
+?? fikih
+İnsan saçı hakkında Hanefî hüküm nedir?
++ Temizdir ama kullanılması mekruhtur
+- Pis
+- Haram
+- Farz
+- Sünnet
+= Saç kullanımı insana saygı gereği sınırlıdır.
+
+?? fikih
+Müşrik kimsenin tuttuğu su hakkında hüküm nedir?
++ Temizdir
+- Pis
+- Haram
+- Mekruh
+- Farz
+= Kitap ehlinin yemeği de helâldir.
+
+?? fikih
+Ehl-i Kitâb'ın kestiği hayvanın hükmü nedir?
++ Helâldir
+- Haramdır
+- Mekruhtur
+- Farzdır
+- Sünnettir
+= Mâide 5'te Kitap ehlinin yemeği helâl kılınmıştır.
+
+?? fikih
+Mecûsînin kestiği hayvanın hükmü nedir?
++ Haramdır
+- Helâldir
+- Mekruhtur
+- Farzdır
+- Sünnettir
+= Mecûsîler Kitap ehli sayılmaz.
+
+?? fikih
+Müslümanın evlenemeyeceği kişilerden biri hangisidir?
++ Süt kardeşi
+- Komşu kızı
+- Uzak akraba
+- Arkadaşının kızı
+- Meslektaşı
+= Nisâ 23'te süt ana ve süt kardeşler haram kılınmıştır.
+
+?? fikih
+Müslüman erkek hangi dinden kadınla evlenebilir?
++ Kitap ehli kadınla
+- Putperestle
+- Mecûsîyle
+- Dinsizle
+- Hindu ile
+= Mâide 5 iffetli Kitap ehli kadınla evlenmeyi caiz kılar.
+
+?? fikih
+Müslüman kadın gayrimüslim erkekle evlenebilir mi?
++ Hayır
+- Evet
+- Yalnız Yahudiyle
+- Yalnız Hristiyanla
+- Yalnız bazı şartlarla
+= Mümtehine 10 buna izin vermez.
+
+?? fikih
+Nikâhta velî olarak kimler öncelikli kabul edilir?
++ Baba, dede ve erkek kardeşler gibi yakın akrabalar
+- Komşular
+- Arkadaşlar
+- Yabancılar
+- Çocuklar
+= Velâyet yakınlık sırasına göre belirlenir.
+
+?? fikih
+Evlilikte "hıtbe" ne demektir?
++ Evlilik teklifi (kız isteme)
+- Boşama
+- Mehir
+- Çeyiz
+- Düğün
+= Hıtbe nişan öncesi talep aşamasıdır.
+
+?? fikih
+Başkasının nişanlısını istemek hakkında hüküm nedir?
++ Haramdır
+- Mubahtır
+- Sünnettir
+- Farzdır
+- Müstehaptır
+= Hadiste bir kimsenin kardeşinin hıtbesi üzerine hıtbe etmesi yasaklanmıştır.
+
+?? fikih
+Nikâhın ilanı hangi hükümdedir?
++ Sünnet
+- Haram
+- Mekruh
+- Mubah
+- Farz
+= Hadiste nikâhı ilan edin buyrulur.
+
+?? fikih
+Düğün yemeği (velîme) hangi hükümdedir?
++ Sünnet
+- Farz
+- Haram
+- Mekruh
+- Mubah
+= Hadiste bir koyunla da olsa velîme yapın denir.
+
+?? fikih
+Velîmeye davet edilmenin hükmü nedir?
++ Kabul etmek sünnettir
+- Yasak
+- Haram
+- Mekruh
+- Mubah
+= Meşru bir davete icabet etmek sünnettir.
+
+?? kuran
+"Yâ eyyühe'n-nebiyyü" hitabıyla başlayan sûreler hangileridir?
++ Talâk ve Tahrîm gibi sûreler
+- Fâtiha
+- Kevser
+- Nâs
+- Asr
+= Talâk ve Tahrîm sûreleri bu hitapla başlar.
+
+?? kuran
+"Kâf, Hâ, Yâ, Ayn, Sâd" hangi sûrenin başında yer alır?
++ Meryem
+- Tâhâ
+- Yâsîn
+- Hûd
+- Kehf
+= Meryem sûresi bu harflerle başlar.
+
+?? kuran
+"Tâ, Hâ" hangi sûrenin başındadır?
++ Tâhâ
+- Meryem
+- Yâsîn
+- Hûd
+- Kehf
+= Tâhâ sûresi bu harflerle başlar.
+
+?? kuran
+"Yâ, Sîn" hangi sûrenin başındadır?
++ Yâsîn
+- Meryem
+- Tâhâ
+- Hûd
+- Kehf
+= Yâsîn sûresi bu harflerle başlar.
+
+?? kuran
+"Nûn" harfiyle başlayan sûre hangisidir?
++ Kalem
+- Meryem
+- Tâhâ
+- Yâsîn
+- Hûd
+= Kalem sûresi "Nûn" ile başlar.
+
+?? kuran
+"Sâd" harfiyle başlayan sûre hangisidir?
++ Sâd
+- Kâf
+- Kalem
+- Meryem
+- Tâhâ
+= Sâd sûresi bu harfle başlar.
+
+?? kuran
+"Kâf" harfiyle başlayan sûre hangisidir?
++ Kâf
+- Sâd
+- Kalem
+- Meryem
+- Tâhâ
+= Kâf sûresi bu harfle başlar.
+
+?? tefsir
+Tefsir terimi olarak "tasdîk" ne demektir?
++ Önceki kitapları doğrulama
+- İptal etme
+- Reddetme
+- Yok sayma
+- Değiştirme
+= Kur'an önceki kitapları tasdik eder.
+
+?? tefsir
+"Müheymin" ne demektir?
++ Koruyucu, gözetici
+- Yok edici
+- İptal edici
+- Değiştirici
+- Saklayıcı
+= Mâide 48'de Kur'an önceki kitapların müheymini olarak anılır.
+
+?? tefsir
+"Nâsih" ne demektir?
++ Hükmü kaldıran
+- Hükmü doğrulayan
+- Hükmü yazan
+- Hükmü saklayan
+- Hükmü okuyan
+= Nesh uygulamasında nâsih sonraki hükmü ifade eder.
+
+?? tefsir
+"Mensûh" ne demektir?
++ Hükmü kaldırılan
+- Hükmü doğrulanan
+- Hükmü yazılan
+- Hükmü saklanan
+- Hükmü okunan
+= Mensûh önceki hükmü ifade eder.
+
+?? tefsir
+Neshin Kur'an'da dayanağı olarak gösterilen âyet hangisidir?
++ Bakara 106
+- Fâtiha 1
+- Kevser 1
+- Nâs 1
+- Asr 1
+= Bakara 106'da âyet nesh edildiğinde daha hayırlısı getirilir buyrulur.
+
+?? tefsir
+"Hükm" kelimesi Kur'an'da neyi ifade eder?
++ Yargı ve hüküm
+- Savaş
+- Mal
+- Güç
+- Şöhret
+= Kur'an'da hüküm kelimesi yargı anlamındadır ve hüküm Allah'a aittir.
+
+?? tefsir
+"Şûrâ" ne demektir?
++ Danışma
+- Savaş
+- Ticaret
+- Hac
+- Zekât
+= Şûrâ 38'de müminlerin işleri aralarında danışmadır buyrulur.
+
+?? kelam
+Ehl-i sünnette "Allah'ın birliği" ilkesine ne denir?
++ Tevhid
+- Şirk
+- Küfür
+- Nifak
+- İsyan
+= Tevhid Allah'ın birliğini ifade eder.
+
+?? kelam
+"Şirk" ne demektir?
++ Allah'a ortak koşmak
+- Allah'ı birlemek
+- Tevbe
+- Sabır
+- Şükür
+= Şirk affedilmeyen büyük günahtır.
+
+?? kelam
+"Küfür" ne demektir?
++ Hakkı örtmek, inkâr
+- İman
+- Tevbe
+- Sabır
+- Şükür
+= Küfür inkâr anlamındadır.
+
+?? kelam
+"İlhâd" ne demektir?
++ Allah'ı inkâr
+- Tevhid
+- Tevbe
+- Sabır
+- Şükür
+= İlhâd Allah'ın varlığını reddetmek veya ayetleri çarpıtmaktır.
+
+?? kelam
+"İrtidâd" ne demektir?
++ Müslümanın dinden dönmesi
+- İslâm'a girme
+- Tevbe
+- Sabır
+- Şükür
+= İrtidâd dinden çıkmaktır.
+
+?? kelam
+"Nübüvvet" ve "risâlet" arasındaki fark nedir?
++ Nebî vahiy alır, resûl yeni kitap veya şeriat getirir
+- Aynıdır
+- Nebî yazar
+- Resûl yazmaz
+- Fark yoktur
+= Her resûl nebîdir ama her nebî resûl değildir.
+
+?? kelam
+"Peygamberlere iman" ne demektir?
++ Hepsinin Allah'ın elçisi olduğunu kabul etmek
+- Bir kısmını reddetmek
+- Hiçbirini kabul etmemek
+- Yalnız Muhammed'i kabul etmek
+- Yalnız Îsâ'yı kabul etmek
+= Bakara 285'te müminler peygamberler arasında ayrım yapmaz.
+
+?? hadis
+"Bir Müslümanın başka bir Müslüman üzerindeki hakları" hadisinde hangi hak vardır?
++ Selâm vermek ve hastayı ziyaret etmek
+- Savaş
+- Mal
+- Güç
+- Şöhret
+= Hadiste altı hak sayılır.
+
+?? hadis
+"Hastayı ziyaret etmek" hadiste nasıl nitelenir?
++ Sevaptır
+- Günahtır
+- Haramdır
+- Mekruhtur
+- Yasaktır
+= Hasta ziyareti müslümanlar arasında sevap kazandıran davranıştır.
+
+?? hadis
+"Dua" hadiste nasıl nitelenir?
++ İbâdetin özüdür
+- Önemsizdir
+- Haramdır
+- Mekruhtur
+- Yasaktır
+= Hadiste dua ibadetin iliğidir buyrulur.
+
+?? hadis
+"İstiğfar" hadiste nasıl nitelenir?
++ Çıkış yolu ve rızık kapısıdır
+- Önemsizdir
+- Haramdır
+- Mekruhtur
+- Yasaktır
+= İstiğfara devam eden için Allah çıkış yolu verir.
+
+?? hadis
+"Kur'an okumak" hadiste nasıl nitelenir?
++ Her harfine on sevap vardır
+- Önemsizdir
+- Haramdır
+- Mekruhtur
+- Yasaktır
+= Hadiste her harf için on sevap bildirilir.
+
+?? hadis
+"Sadaka" hadiste nasıl nitelenir?
++ Günahı söndürür
+- Önemsizdir
+- Haramdır
+- Mekruhtur
+- Yasaktır
+= Su ateşi söndürür gibi sadaka günahı söndürür.
+
+?? hadis
+"Utanma" hadiste nasıl nitelenir?
++ İmandandır
+- Önemsizdir
+- Haramdır
+- Mekruhtur
+- Yasaktır
+= Haya imanın bir şubesidir.
+
+?? siyer
+Hz. Peygamber'in Medine'de ilk inşa ettiği yapı hangisidir?
++ Mescid-i Nebevî
+- Kâbe
+- Mescid-i Aksâ
+- Kubâ
+- Kıbleteyn
+= Hz. Peygamber ilk olarak Kubâ'da sonra Mescid-i Nebevî'yi yaptırmıştır.
+
+?? siyer
+Hz. Peygamber'in Mekke'den ayrılırken arkasında bıraktığı kişi kimdir?
++ Hz. Ali
+- Hz. Ömer
+- Hz. Osman
+- Hz. Bilâl
+- Hz. Zeyd
+= Hz. Ali yatağında yatmış ve emanetleri iade etmiştir.
+
+?? siyer
+Hicret yolunda Hz. Peygamber'e rehberlik eden kişi kimdir?
++ Abdullah b. Uraykıt
+- Ebû Bekir
+- Ömer
+- Ali
+- Bilâl
+= Abdullah b. Uraykıt yolu bilen rehberdi.
+
+?? siyer
+Hz. Peygamber'in Medine'ye girişinde okunan karşılama sözleri nedir?
++ Tala'al-bedru aleynâ
+- Allâhu ekber
+- Lâ ilâhe illallâh
+- Elhamdülillâh
+- Besmele
+= Medineliler bu sözlerle karşılamıştır.
+
+?? siyer
+Uhud'dan sonra Hz. Peygamber'in yaptığı sefer hangisidir?
++ Hamrâülesed
+- Bedir
+- Hendek
+- Huneyn
+- Tebük
+= Hamrâülesed seferi Uhud'un ertesi günü yapılmıştır.
+
+?? siyer
+Ebû Süfyân Uhud'dan sonra ne ilan etmiştir?
++ Gelecek yıl Bedir'de buluşma
+- Savaşın bittiğini
+- Hicreti
+- Fethi
+- Zekâtı
+= Bedir-i Mev'id olarak bilinir.
+
+?? siyer
+Hz. Peygamber'in Bedir'deki dualarında ne söylemiştir?
++ Allah'tan yardım dilemiştir
+- Savaş ilan etmiştir
+- Hac yapmıştır
+- Ticaret yapmıştır
+- Kaçmıştır
+= Enfâl 9'da müminlerin yardım dilediği bildirilir.
+
+?? mezhep
+Caferî mezhebinin imamı kimdir?
++ Câfer es-Sâdık
+- Ebû Hanîfe
+- Mâlik
+- Şâfiî
+- Ahmed
+= Câfer es-Sâdık Ehl-i Beyt imamlarındandır.
+
+?? mezhep
+Caferî mezhebinde on iki imamın sonuncusu kimdir?
++ Muhammed el-Mehdî
+- Câfer es-Sâdık
+- Hz. Ali
+- Hz. Hüseyin
+- Hz. Hasan
+= Onikinci imam Mehdî olarak beklenir.
+
+?? mezhep
+Caferî mezhebine göre farklı olan ibadet uygulaması hangisidir?
++ Namazları birleştirme alışkanlığı
+- Oruç
+- Hac
+- Zekât
+- Namaz
+= Caferîlikte iki namazı birleştirmek yaygındır.
+
+?? dinler
+Hinduizmde üç büyük tanrı hangileridir?
++ Brahma, Vişnu, Şiva
+- Buda, Konfüçyüs, Lao
+- Zeus, Apollo, Hermes
+- Odin, Thor, Loki
+- Ra, Osiris, İsis
+= Hinduizm'de Trimurti üç ana tanrı grubudur.
+
+?? dinler
+Budizm'de Dört Asil Gerçek ne anlatır?
++ Acı ve kurtuluş yolunu
+- Savaşı
+- Ticareti
+- Hacca gitmeyi
+- Evlenmeyi
+= Dört Asil Gerçek Buda'nın temel öğretisidir.
+
+?? fikih
+Namazda kıyamda eller Hanefîlerde nereye bağlanır?
++ Göbeğin altına
+- Göğsün üstüne
+- Yanlara salınır
+- Boyna
+- Dizlere
+= Hanefîlerde erkekler elleri göbek altında bağlar.
