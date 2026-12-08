@@ -1,0 +1,539 @@
+?? fikih
+Abdest veya gusül almayı gerektiren hükmî kirlilik hangi terimle ifade edilir?
++ Hades
+- Necâset
+- İstibrâ
+- Kerâhet
+- Hayız
+= Hades, abdestsizlik (hades-i asgar) ve cünüplük gibi büyük kirlilik (hades-i ekber) olarak ikiye ayrılır.
+
+?? fikih
+"Hades-i ekber" hangi durumu ifade eder?
++ Guslü gerektiren büyük kirlilik
+- Abdesti bozan küçük kirlilik
+- Elbisedeki görünür pislik
+- Namazdaki yanılma
+- Vaktin girmemesi
+= Hades-i ekberden gusülle, hades-i asgardan abdestle temizlenilir.
+
+?? fikih
+Def-i hâcetten sonra pislik bulaşan yerin su veya kurutucu bir şeyle temizlenmesine ne denir?
++ İstincâ
+- İstibrâ
+- İstinşâk
+- Madmaza
+- Tahlîl
+= İstincâ, tuvalet ihtiyacından sonra yapılan temizliktir.
+
+?? fikih
+Küçük abdestten sonra idrar kalıntısının tamamen kesildiğinden emin olmaya ne denir?
++ İstibrâ
+- İstincâ
+- İstinşâk
+- Tertîb
+- Muvâlât
+= İstibrâ, idrar damlasının kalmadığından emin olunması için yapılır.
+
+?? fikih
+Abdest ve gusülde ağza su verip çalkalamaya ne denir?
++ Madmaza
+- İstinşâk
+- İstinsâr
+- Delk
+- Tahlîl
+= Madmaza ağzı, istinşâk ise burnu yıkamaktır.
+
+?? fikih
+Abdestte burna su çekmeye ne denir?
++ İstinşâk
+- Madmaza
+- İstincâ
+- İstibrâ
+- Teslîs
+= Burna su çekmek istinşâk, sümkürmek ise istinsâr diye adlandırılır.
+
+?? fikih
+Abdest organlarını önceki organ kurumadan ara vermeden yıkamaya ne denir?
++ Muvâlât
+- Tertîb
+- Delk
+- Tahlîl
+- Teslîs
+= Muvâlât, Hanefîlere göre abdestin sünnetlerindendir.
+
+?? fikih
+Yara veya kırık üzerine sarılan sargıya fıkıhta ne denir?
++ Cebîre
+- Mest
+- Sütre
+- Huff
+- Mihrâb
+= Cebîrenin üzeri abdest ve gusülde mesh edilir.
+
+?? fikih
+Namazda rükûdan doğrulup ayakta kısa süre durmaya ne denir?
++ Kavme
+- Celse
+- Ka'de
+- Kıyam
+- Sücûd
+= Kavme rükûdan sonraki doğrulmadır, iki secde arasındaki oturuşa ise celse denir.
+
+?? fikih
+Namazda iki secde arasındaki kısa oturuşa ne denir?
++ Celse
+- Kavme
+- Ka'de-i ûlâ
+- Ka'de-i ahîre
+- Kıyam
+= Celse, birinci secdeden kalkıp ikinci secdeye varmadan önce kısa süre oturmaktır.
+
+?? fikih
+Rükû ve secde gibi rükünleri organlar yatışacak şekilde yerine getirmeye ne denir?
++ Ta'dîl-i erkân
+- Tertîb
+- Muvâlât
+- Kunût
+- İkâme
+= Hanefîlerde ta'dîl-i erkân namazın vâciplerindendir.
+
+?? fikih
+Dört rekâtlı bir namazda ikinci rekâttan sonra yapılan oturuşa ne denir?
++ Ka'de-i ûlâ
+- Ka'de-i ahîre
+- Celse
+- Kavme
+- Teverrük
+= Hanefîlerde ilk oturuş vâcip, son oturuş (ka'de-i ahîre) farzdır.
+
+?? fikih
+Namaza başlarken alınan ve namazı başlatan tekbire ne denir?
++ İftitah tekbiri
+- Teşrik tekbiri
+- Zevâid tekbiri
+- İntikal tekbiri
+- Kunut tekbiri
+= Hanefîlere göre iftitah (tahrîme) tekbiri namazın şartlarındandır.
+
+?? fikih
+Bayram namazlarında fazladan alınan tekbirlere ne ad verilir?
++ Zevâid tekbirleri
+- İftitah tekbiri
+- Teşrik tekbirleri
+- İntikal tekbirleri
+- Tahrîme tekbiri
+= Hanefîlere göre bayram namazının her rekâtında üçer zevâid tekbiri alınır.
+
+?? fikih
+Namaz kılan kişinin önüne, önünden geçilmesin diye konulan nesneye ne denir?
++ Sütre
+- Mihrâb
+- Minber
+- Kürsü
+- Mahfil
+= Sütre, namaz kılanın önünü belirlemek için dikilen çubuk vb. nesnedir.
+
+?? fikih
+Cemaate sonradan katılıp ilk rekâtlardan bir kısmını kaçıran kişi hangi terimle anılır?
++ Mesbûk
+- Lâhik
+- Müdrik
+- Münferid
+- Müezzin
+= Mesbûk, imam selâm verdikten sonra kalkıp kaçırdığı rekâtları tamamlar.
+
+?? fikih
+İmamla namaza başladığı halde uyuma veya abdestin bozulması gibi bir sebeple bazı rekâtları kaçıran kişiye ne denir?
++ Lâhik
+- Mesbûk
+- Müdrik
+- Münferid
+- Muktedî
+= Lâhik kaçırdığı rekâtları imamın arkasındaymış gibi kıraatsiz tamamlar.
+
+?? fikih
+Cemaate uymadan tek başına namaz kılan kişiye ne denir?
++ Münferid
+- Muktedî
+- Mesbûk
+- Müdrik
+- Lâhik
+= Münferid, namazını herhangi bir imama uymadan kılan kişidir.
+
+?? fikih
+Vitir namazının son rekâtında okunan özel dualara ne denir?
++ Kunût duaları
+- Sübhâneke
+- Tahiyyat
+- Salli-Bârik
+- Rabbenâ duaları
+= Hanefîlere göre vitrin son rekâtında rükûdan önce kunut okumak vâciptir.
+
+?? fikih
+Namazın sahih olması için bedenin örtülmesi gereken kısmını örtme şartına ne denir?
++ Setr-i avret
+- İstikbâl-i kıble
+- Taharet-i hükmiyye
+- Vakit
+- Niyet
+= Setr-i avret, namazdan önce yerine getirilmesi gereken şartlardandır.
+
+?? kuran
+Tecvidde tenvin veya sakin nûndan sonra boğaz harflerinden biri gelirse yapılan okumaya ne denir?
++ İzhar
+- İhfâ
+- İklâb
+- İdgâm
+- Kalkale
+= İzhar harfleri hemze, he, ayn, ha, ğayn ve hı olmak üzere altı tanedir.
+
+?? kuran
+Tenvin veya sakin nûndan sonra "bâ" harfi gelirse yapılan okumaya ne denir?
++ İklâb
+- İzhar
+- İhfâ
+- İdgâm-ı bilâ ğunne
+- Kalkale
+= İklâbda nûn sesi mîme çevrilerek ğunneli okunur.
+
+?? kuran
+Tenvin veya sakin nûndan sonra "lâm" veya "râ" gelirse yapılan okumaya ne denir?
++ İdgâm-ı bilâ ğunne
+- İdgâm-ı maa'l-ğunne
+- İzhar
+- İhfâ
+- İklâb
+= Bu iki harfte nûn sesi ğunnesiz olarak sonraki harfe katılır.
+
+?? kuran
+Kâf, tı, bâ, cîm ve dâl harfleri sakin olduğunda sarsılarak okunmasına ne denir?
++ Kalkale
+- Ğunne
+- İhfâ
+- Tefhîm
+- Sekte
+= Kalkale harfleri "kutbu ceddin" ifadesinde toplanır.
+
+?? kuran
+Med harfinden sonra aynı kelimede hemze gelmesiyle oluşan medde ne ad verilir?
++ Medd-i muttasıl
+- Medd-i munfasıl
+- Medd-i tabîî
+- Medd-i lâzım
+- Medd-i ârız
+= Muttasılda med harfi ile hemze aynı kelimede, munfasılda ayrı kelimelerdedir.
+
+?? kuran
+Okuma sırasında nefes almadan sesi kısa bir an kesmeye ne denir?
++ Sekte
+- Vakıf
+- Vasl
+- İbtidâ
+- Kat'
+= Hafs rivayetinde Kehf, Yâsîn, Kıyâme ve Mutaffifîn sûrelerinde birer yerde sekte yapılır.
+
+?? kuran
+Harfin ağızda ve boğazda çıktığı yere ne denir?
++ Mahreç
+- Sıfat
+- Ğunne
+- Med
+- Vakıf
+= Harflerin doğru telaffuzu mahreçlerinin doğru bilinmesine bağlıdır.
+
+?? tefsir
+Kur'an'ın nüzûlü, kıraati, neshi gibi konuları inceleyen ilimlerin genel adı nedir?
++ Ulûmü'l-Kur'ân
+- Ulûmü'l-hadîs
+- Usûlü'l-fıkh
+- İlmü'l-kelâm
+- İlmü'l-ferâiz
+= Ulûmü'l-Kur'ân, tefsire yardımcı bütün Kur'an ilimlerini kapsar.
+
+?? tefsir
+Âyetler ve sûreler arasındaki anlam bağını ve dizilişteki uyumu inceleyen ilim hangisidir?
++ Münâsebâtü'l-Kur'ân
+- Esbâbü'n-nüzûl
+- Garîbü'l-Kur'ân
+- Nâsih ve mensûh
+- Kıraat
+= Münâsebât ilmi âyetlerin sıralanışındaki hikmeti araştırır.
+
+?? tefsir
+Bir kelimenin Kur'an'ın farklı yerlerinde farklı anlamlarda kullanılmasını inceleyen ilim hangisidir?
++ Vücûh ve nezâir
+- Mübhemât
+- Fevâsıl
+- Emsâl
+- Aksâm
+= Vücûh bir kelimenin çeşitli anlamlarını, nezâir ise benzer kullanımları ifade eder.
+
+?? tefsir
+Kur'an'da adı açıkça verilmeyen kişi ve yerleri tespit etmeye çalışan ilim hangisidir?
++ Mübhemâtü'l-Kur'ân
+- Vücûh ve nezâir
+- Fevâsıl
+- Garîbü'l-Kur'ân
+- Münâsebât
+= Mübhemât ilmi isimleri belirtilmeyen şahıs, yer ve toplulukları araştırır.
+
+?? tefsir
+Âyetlerin sonunda yer alan ve nesirdeki secilere benzeyen kelimelere ne denir?
++ Fevâsıl
+- Aksâm
+- Emsâl
+- Hizb
+- Rub'
+= Fâsıla, âyetin son kelimesi olup çoğulu fevâsıldır.
+
+?? tefsir
+Sûre ve âyetlerin faziletlerini konu alan eser türüne ne ad verilir?
++ Fezâilü'l-Kur'ân
+- Garîbü'l-Kur'ân
+- Ahkâmü'l-Kur'ân
+- Kısasü'l-Kur'ân
+- Mecâzü'l-Kur'ân
+= Fezâil eserleri Kur'an okumanın ve belli sûrelerin faziletine dair rivayetleri toplar.
+
+?? tefsir
+Kur'an'daki hüküm âyetlerini fıkhî açıdan açıklayan eser türüne ne ad verilir?
++ Ahkâmü'l-Kur'ân
+- Fezâilü'l-Kur'ân
+- Garîbü'l-Kur'ân
+- Kısasü'l-Kur'ân
+- Esbâbü'n-nüzûl
+= Cessâs ile Ebû Bekir İbnü'l-Arabî'nin aynı adlı eserleri bu türün örnekleridir.
+
+?? kelam
+Peygamberin nübüvvetini doğrulamak üzere Allah'ın onun eliyle yarattığı olağanüstü olaya ne denir?
++ Mucize
+- Kerâmet
+- İrhâs
+- İstidrâc
+- Meûnet
+= Mucize peygamberin meydan okumasıyla (tehaddî) birlikte gerçekleşir.
+
+?? kelam
+Peygamberlik gelmeden önce peygamber olacak kişide görülen olağanüstü hallere ne denir?
++ İrhâs
+- Mucize
+- Kerâmet
+- İstidrâc
+- İhânet
+= Peygamberlik öncesi görülen olağanüstü haller irhâs olarak adlandırılır.
+
+?? kelam
+Allah'ın sevdiği salih bir müminde görülen olağanüstü hale ne denir?
++ Kerâmet
+- Mucize
+- İrhâs
+- İstidrâc
+- Sihir
+= Ehl-i sünnet velîlerin kerâmetini kabul eder ama onu mucizeyle eşit tutmaz.
+
+?? kelam
+İnkârcı veya günahkâr bir kimsenin isteğine uygun olarak gerçekleşip onu adım adım helâke götüren olağanüstü hale ne denir?
++ İstidrâc
+- Kerâmet
+- Mucize
+- İrhâs
+- Meûnet
+= İstidrâc, kişiye verilen ve onu gaflete düşüren bir mühlettir.
+
+?? kelam
+Peygamberlerin günah işlemekten korunmuş olmasını ifade eden sıfat hangisidir?
++ İsmet
+- Fetânet
+- Emânet
+- Sıdk
+- Tebliğ
+= Peygamberlerin sıfatları sıdk, emânet, tebliğ, fetânet ve ismet olarak sayılır.
+
+?? kelam
+Peygamberlerin üstün zekâ ve kavrayış sahibi olmasını ifade eden sıfat hangisidir?
++ Fetânet
+- İsmet
+- Emânet
+- Sıdk
+- Tebliğ
+= Fetânet, peygamberin vahyi anlayıp insanlara açıklayabilecek akıl ve feraset sahibi olmasıdır.
+
+?? kelam
+Peygamberlerin aldıkları vahyi eksiksiz insanlara ulaştırmasını ifade eden sıfat hangisidir?
++ Tebliğ
+- Fetânet
+- İsmet
+- Sıdk
+- Emânet
+= Mâide 67'de Resûl'e indirileni tebliğ etmesi emredilir.
+
+?? hadis
+Öğrencinin hadisi hocanın ağzından dinleyerek almasına ne denir?
++ Semâ'
+- Arz
+- İcâzet
+- Münâvele
+- Vicâde
+= Semâ' hadis almanın en güçlü yolu kabul edilir.
+
+?? hadis
+Öğrencinin hadisi hocaya okuyup hocanın onaylamasıyla almasına ne denir?
++ Arz
+- Semâ'
+- İcâzet
+- Mükâtebe
+- İ'lâm
+= Arzda öğrenci okur, hoca dinleyip doğrular; buna kıraat de denir.
+
+?? hadis
+Hocanın öğrencisine kendi rivayetlerini nakletme izni vermesine ne denir?
++ İcâzet
+- Semâ'
+- Arz
+- Vicâde
+- Vasiyet
+= İcâzet, rivayet yetkisinin hoca tarafından öğrenciye verilmesidir.
+
+?? hadis
+Hocanın kitabını öğrencisine verip ondan rivayet etmesine izin vermesine ne denir?
++ Münâvele
+- Mükâtebe
+- Semâ'
+- Arz
+- Vicâde
+= Münâvele elden ele vermek anlamına gelir.
+
+?? hadis
+Hocanın hadisleri yazarak öğrencisine göndermesine ne denir?
++ Mükâtebe
+- Münâvele
+- İcâzet
+- Semâ'
+- İ'lâm
+= Mükâtebe mektupla hadis nakli demektir.
+
+?? hadis
+Bir kimsenin, hocasından duymadan onun yazısıyla bulduğu hadisleri nakletmesine ne denir?
++ Vicâde
+- İcâzet
+- Semâ'
+- Arz
+- Münâvele
+= Vicâde ile alınan hadis "buldum" anlamındaki ifadelerle nakledilir.
+
+?? hadis
+Senedi Hz. Peygamber'e kadar ulaşan söz veya fiile ne denir?
++ Merfû'
+- Mevkûf
+- Maktû'
+- Mürsel
+- Munkatı'
+= Mevkûf rivayet sahâbîde, maktû' rivayet tâbiîde son bulur.
+
+?? siyer
+İslâm öncesi Arap toplumunun inanç ve yaşayış biçimini ifade eden terim hangisidir?
++ Câhiliye
+- Fetret
+- Bi'set
+- Hicret
+- Ridde
+= Câhiliye, İslâm'dan önceki dönemin bilgisizlik ve taşkınlık hâlini anlatır.
+
+?? siyer
+İki peygamber arasında vahyin kesintiye uğradığı döneme ne denir?
++ Fetret
+- Câhiliye
+- Bi'set
+- İsrâ
+- Hicret
+= Hz. Îsâ ile Hz. Muhammed arasındaki dönem fetret devri olarak anılır.
+
+?? siyer
+Mekke'de haksızlığa uğrayanlara yardım için kurulan ve gençliğinde Hz. Peygamber'in de katıldığı anlaşma hangisidir?
++ Hılfu'l-fudûl
+- Medine Vesikası
+- Hudeybiye Antlaşması
+- Akabe Biatı
+- Rıdvan Biatı
+= Hz. Peygamber sonraki yıllarda da bu erdemliler anlaşmasını övmüştür.
+
+?? siyer
+Kureyş'in önemli işleri görüştüğü istişare meclisine ne denir?
++ Dârü'n-nedve
+- Dâru'l-Erkam
+- Suffe
+- Ukâz
+- Beytülmal
+= Dârü'n-nedve, Kusay b. Kilâb tarafından kurulmuştur.
+
+?? siyer
+İslâm'ı ilk kabul eden öncü Müslümanlara ne denir?
++ Sâbikûn-ı evvelûn
+- Tâbiîn
+- Muhadramûn
+- Mevâlî
+- Tulekâ
+= Tevbe 100'de muhâcir ve ensârdan ilk öncüler övülür.
+
+?? siyer
+Hz. Muhammed'e peygamberlik görevinin verilmesine ne denir?
++ Bi'set
+- Fetret
+- Hicret
+- Ridde
+- Mi'râc
+= Bi'set, 610 yılında Hira'da ilk vahyin gelmesiyle başlar.
+
+?? siyer
+Hicaz'da kurulan ve şiir yarışmalarıyla tanınan en ünlü Arap panayırı hangisidir?
++ Ukâz
+- Mina
+- Bedir
+- Hayber
+- Tebük
+= Ukâz, câhiliye Araplarının ticaret ve edebiyat buluşma yeriydi.
+
+?? mezhep
+Sıffîn'deki hakem olayından sonra Hz. Ali'nin ordusundan ayrılan topluluğa ne denir?
++ Hâricîler
+- Mürcie
+- Mutezile
+- Kaderiyye
+- Cebriyye
+= Hâricîler "hüküm ancak Allah'ındır" sloganıyla tahkimi reddetmiştir.
+
+?? mezhep
+Büyük günah işleyenin durumuyla ilgili hükmü ahirete bırakma anlayışına ne denir?
++ İrcâ
+- İ'tizâl
+- Tekfîr
+- Takiyye
+- Ric'at
+= Mürcie adını ertelemek anlamındaki irca kelimesinden almıştır.
+
+?? mezhep
+Hâricîlerin en aşırı kolu olarak bilinen grup hangisidir?
++ Ezârika
+- İbâdıyye
+- Zeydiyye
+- İsmâiliyye
+- Kerrâmiyye
+= Ezârika Nâfi' b. Ezrak'a nisbet edilir; ılımlı kol İbâdıyye günümüze ulaşmıştır.
+
+?? dinler
+Hristiyanlıkta Tanrı'nın Îsâ'da beden aldığı inancına ne denir?
++ Enkarnasyon
+- Teslis
+- Vaftiz
+- Evharistiya
+- Reform
+= Enkarnasyon, Hristiyanlıkta tanrının insan bedeninde göründüğü inancıdır.
+
+?? dinler
+Hristiyanlıkta ekmek ve şarapla yapılan, Îsâ'nın son akşam yemeğini anan ayine ne denir?
++ Evharistiya
+- Vaftiz
+- Konfirmasyon
+- Enkarnasyon
+- Teslis
+= Evharistiya (komünyon) kilisenin temel ayinlerindendir.
