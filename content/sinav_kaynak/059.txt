@@ -1,0 +1,539 @@
+?? fikih
+Evlenecek kişiler arasında din, soy, mal ve meslek gibi yönlerden denkliğe ne denir?
++ Kefâet
+- Velâyet
+- Hıtbe
+- Mehir
+- Nafaka
+= Hanefîlerde kefâet daha çok kadın ve velîsinin hakkı olarak görülür.
+
+?? fikih
+Nikâh sırasında miktarı açıkça belirlenen mehre ne denir?
++ Mehr-i müsemmâ
+- Mehr-i misil
+- Mehr-i muaccel
+- Mehr-i müeccel
+- Nafaka
+= Miktar belirlenmemişse kadının emsaline göre mehr-i misil gerekir.
+
+?? fikih
+Nikâhta mehir belirlenmemişse kadının emsallerine göre takdir edilen mehre ne denir?
++ Mehr-i misil
+- Mehr-i müsemmâ
+- Mehr-i muaccel
+- Mehr-i müeccel
+- Mut'a
+= Mehr-i misil kadının akrabası olan emsal kadınların mehrine bakılarak belirlenir.
+
+?? fikih
+Nikâhta peşin ödenmesi kararlaştırılan mehre ne denir?
++ Mehr-i muaccel
+- Mehr-i müeccel
+- Mehr-i misil
+- Mehr-i müsemmâ
+- Nafaka
+= Sonraya bırakılan mehre mehr-i müeccel denir.
+
+?? fikih
+İddet içinde kocanın yeni nikâha gerek olmadan eşine dönebildiği boşamaya ne denir?
++ Talâk-ı ric'î
+- Talâk-ı bâin
+- Hul'
+- Li'ân
+- Zıhâr
+= Ric'î talâkta iddet bitmeden ric'at yapılabilir.
+
+?? fikih
+Evliliği hemen sona erdiren ve dönüş için yeni nikâh gerektiren boşamaya ne denir?
++ Talâk-ı bâin
+- Talâk-ı ric'î
+- İlâ
+- Zıhâr
+- Ric'at
+= Bâin talâkta küçük ayrılık olur; yeni akit ve yeni mehirle tekrar evlenilebilir.
+
+?? fikih
+Üç talâkla meydana gelen ve aynı kişiyle ancak başka bir evlilikten sonra evlenmeyi mümkün kılan ayrılığa ne denir?
++ Beynûnet-i kübrâ
+- Beynûnet-i suğrâ
+- Ric'at
+- Hul'
+- İlâ
+= Bakara 230'da üçüncü talâktan sonraki hüküm bildirilir.
+
+?? fikih
+Kadının bir bedel karşılığında kocasıyla anlaşarak boşanmasına ne denir?
++ Hul'
+- İlâ
+- Zıhâr
+- Li'ân
+- Tefrîk
+= Bakara 229'da kadının fidye vererek ayrılmasına izin verilir.
+
+?? fikih
+Kocanın eşine dört ay veya daha uzun süre yaklaşmamaya yemin etmesine ne denir?
++ İlâ
+- Zıhâr
+- Li'ân
+- Hul'
+- Ric'at
+= Bakara 226'da ilâ yapanlara dört ay bekleme süresi tanınır.
+
+?? fikih
+Kocanın eşini annesinin sırtı gibi kendisine haram sayan sözüne ne denir?
++ Zıhâr
+- İlâ
+- Li'ân
+- Hul'
+- Talâk
+= Mücâdele sûresinin 1-4. âyetlerinde zıhâr ve kefâreti anlatılır.
+
+?? fikih
+Kocanın eşini zina ile suçlayıp dört şahit getiremediğinde eşlerin hâkim önünde karşılıklı yeminleşmesine ne denir?
++ Li'ân
+- Kazf
+- Zıhâr
+- İlâ
+- Hul'
+= Nûr sûresinin 6-9. âyetlerinde li'ân usulü bildirilir.
+
+?? fikih
+Ric'î talâktan sonra iddet içinde eşe geri dönmeye ne denir?
++ Ric'at
+- Hul'
+- İlâ
+- Tefrîk
+- İkâle
+= Ric'at sözle veya fiille yapılabilir.
+
+?? fikih
+Küçük çocuğun bakım ve büyütülmesi hakkına ne denir?
++ Hidâne
+- Velâyet
+- Vesâyet
+- Nafaka
+- Kefâlet
+= Hidânede küçük çocuğun bakımında annenin önceliği vardır.
+
+?? fikih
+Eş ve çocukların yiyecek, giyecek ve mesken ihtiyaçlarının karşılanmasına ne denir?
++ Nafaka
+- Mehir
+- Hidâne
+- Çeyiz
+- Velîme
+= Nafaka, evlilikte kocanın yükümlülüklerindendir.
+
+?? fikih
+Miras hukukunu ve paylaşımını konu edinen ilme ne denir?
++ Ferâiz
+- Siyer
+- Usûl
+- Kelâm
+- Akâid
+= Ferâiz ilmi mirasçıların paylarını hesaplar.
+
+?? fikih
+Paylarını Kur'an ve sünnet belirlemiş mirasçılara ne denir?
++ Ashâbü'l-ferâiz
+- Asabe
+- Zevi'l-erhâm
+- Mevlâ'l-muvâlât
+- Mûsâ leh
+= Eşler, anne, baba ve kızlar ashâbü'l-ferâizdendir.
+
+?? fikih
+Pay sahiplerinden arta kalan mirası alan, ölünün erkek tarafından yakınlarına ne denir?
++ Asabe
+- Ashâbü'l-ferâiz
+- Zevi'l-erhâm
+- Mûsî
+- Vasî
+= Oğul, erkek kardeş ve amca asabeye örnektir.
+
+?? fikih
+Pay sahibi ve asabe olmayan, dayı ve teyze gibi akrabalara ne denir?
++ Zevi'l-erhâm
+- Asabe
+- Ashâbü'l-ferâiz
+- Mevâlî
+- Mûsâ leh
+= Hanefîlere göre pay sahibi ve asabe yoksa zevi'l-erhâm mirasçı olur.
+
+?? fikih
+Pay sahiplerinin payları toplamı mirası aştığında payların oranlı olarak azaltılmasına ne denir?
++ Avl
+- Redd
+- Hacb
+- Tereke
+- Tahâruc
+= Avl ilk kez Hz. Ömer döneminde uygulanmıştır.
+
+?? fikih
+Bir mirasçının başka bir mirasçı sebebiyle mirastan tamamen veya kısmen mahrum kalmasına ne denir?
++ Hacb
+- Avl
+- Redd
+- Tereke
+- İrs
+= Örneğin oğul bulunduğunda ölünün kardeşleri mirastan düşer.
+
+?? kuran
+Yedi meşhur kıraate üç imamın okuyuşunun eklenmesiyle oluşan kıraatlere ne denir?
++ Kırâat-ı aşere
+- Kırâat-ı seb'a
+- Kırâat-ı şâzze
+- Ahruf-ı seb'a
+- Kırâat-ı erbaa
+= On kıraat imamının okuyuşları mütevâtir kabul edilir.
+
+?? kuran
+Sahih kıraat şartlarını taşımayan okuyuşlara ne denir?
++ Şâz kıraat
+- Mütevâtir kıraat
+- Meşhur kıraat
+- Kırâat-ı aşere
+- Tarîk
+= Şâz kıraat Kur'an'dan sayılmaz ve namazda okunmaz.
+
+?? kuran
+Kıraat ilminde bir imamın okuyuşunu ondan doğrudan nakleden kişiye ne denir?
++ Râvi
+- Tarîk
+- Vecih
+- Kâri
+- Hâfız
+= Örneğin Hafs, Âsım'ın iki râvisinden biridir.
+
+?? kuran
+Kıraat ilminde râviden sonra gelen nakil yoluna ne denir?
++ Tarîk
+- Râvi
+- Vecih
+- Rivayet
+- İsnad
+= Kıraat ilminde imam, râvi, tarîk ve vecih şeklinde bir sıralama vardır.
+
+?? kuran
+Mushafta benzer harfleri birbirinden ayırmak için nokta konulmasına ne denir?
++ İ'câm
+- Teşkîl
+- Ta'şîr
+- Tahmîs
+- Tecvîd
+= Harflerin noktalanması Emevîler döneminde yaygınlaşmıştır.
+
+?? kuran
+Mushafta harflere hareke işaretleri konulmasına ne denir?
++ Teşkîl
+- İ'câm
+- Ta'şîr
+- Tahmîs
+- Tertîl
+= Bugünkü hareke işaretleri Halîl b. Ahmed'in sistemine dayanır.
+
+?? kuran
+Kur'an'ı başından sonuna kadar okuyup bitirmeye ne denir?
++ Hatim
+- Mukabele
+- Tilâvet
+- Hıfz
+- Talim
+= Ramazan'da cüz cüz takip edilerek yapılan okumaya ise mukabele denir.
+
+?? tefsir
+Benzetmenin taraflarından biri söylenmeden yapılan mecaza belâgatte ne denir?
++ İstiâre
+- Kinâye
+- Teşbih
+- Cinas
+- Seci
+= İstiâre, teşbihe dayanan ve benzetme unsurlarından biri düşürülen mecazdır.
+
+?? tefsir
+İki şey arasında ortak bir özellik sebebiyle yapılan benzetmeye ne denir?
++ Teşbih
+- İstiâre
+- Kinâye
+- Mecâz-ı mürsel
+- Tevriye
+= Teşbihin unsurları benzeyen, benzetilen, benzetme yönü ve edatıdır.
+
+?? tefsir
+Asıl anlamın da kastedilebildiği dolaylı anlatıma ne denir?
++ Kinâye
+- İstiâre
+- Teşbih
+- Seci
+- Cinas
+= Kinâyede söz hem gerçek hem uzak anlamıyla anlaşılabilir.
+
+?? tefsir
+Sözü yerinde ve duruma uygun söyleme sanatını inceleyen ilme ne denir?
++ Belâgat
+- Nahiv
+- Sarf
+- Lügat
+- Arûz
+= Belâgat ilmi meânî, beyân ve bedî' kısımlarından oluşur.
+
+?? tefsir
+Belâgatın, cümleyi durumun gereğine uygun kurmayı inceleyen dalına ne denir?
++ Meânî
+- Beyân
+- Bedî'
+- Nahiv
+- Sarf
+= Meânî ilmi takdim-tehir, hazf ve icâz gibi konuları inceler.
+
+?? tefsir
+Belâgatın, teşbih, mecaz ve kinâye gibi anlatım yollarını inceleyen dalına ne denir?
++ Beyân
+- Meânî
+- Bedî'
+- Lügat
+- Arûz
+= Beyân, bir anlamı farklı yollarla ifade etmeyi öğretir.
+
+?? tefsir
+Belâgatın, söz süslemelerini inceleyen dalına ne denir?
++ Bedî'
+- Beyân
+- Meânî
+- Nahiv
+- Sarf
+= Cinas, tıbâk ve seci gibi sanatlar bedî' ilminde incelenir.
+
+?? kelam
+Vücûd, kıdem, bekâ ve vahdâniyet gibi yalnız Allah'a ait sıfatlar hangi grupta yer alır?
++ Zâtî sıfatlar
+- Subûtî sıfatlar
+- Fiilî sıfatlar
+- Haberî sıfatlar
+- Mânevî sıfatlar
+= Zâtî sıfatlar Allah'tan başka hiçbir varlıkta bulunmaz.
+
+?? kelam
+Hayat, ilim, semi', basar, irade, kudret, kelâm ve tekvîn sıfatları hangi grupta yer alır?
++ Subûtî sıfatlar
+- Zâtî sıfatlar
+- Haberî sıfatlar
+- Selbî sıfatlar
+- Fiilî sıfatlar
+= Subûtî sıfatların benzeri insanlarda sınırlı şekilde bulunur.
+
+?? kelam
+Yed, vech ve istivâ gibi Kur'an ve hadiste bildirilen sıfatlara ne denir?
++ Haberî sıfatlar
+- Zâtî sıfatlar
+- Subûtî sıfatlar
+- Fiilî sıfatlar
+- Mânevî sıfatlar
+= Ehl-i sünnet bu sıfatları teşbihe düşmeden kabul eder veya tevil eder.
+
+?? kelam
+İnsanın fiilini Allah'ın yaratması, insanın ise iradesiyle ona yönelip sorumlu olması hangi terimle ifade edilir?
++ Kesb
+- Tevellüd
+- Cebr
+- Tefvîz
+- Halk-ı ef'âl
+= Eş'arî ve Mâtürîdîler insan fiillerini kesb kavramıyla açıklar.
+
+?? kelam
+Mutezile'nin "Allah'ın kulları için en uygun olanı yaratması gerekir" görüşüne ne denir?
++ Aslah
+- Kesb
+- Tevellüd
+- İrcâ
+- Tefvîz
+= Ehl-i sünnet Allah'a herhangi bir şeyin vâcip olmayacağını savunur.
+
+?? kelam
+Ahirette müminlerin Allah'ı görmesi meselesine kelâmda ne ad verilir?
++ Rü'yetullah
+- Tecellî
+- Keşf
+- İlham
+- Vahiy
+= Ehl-i sünnet rü'yeti kabul eder, Mutezile ise reddeder.
+
+?? kelam
+Mutezile'nin bir fiilin başka bir fiili doğurması anlayışını ifade eden terim hangisidir?
++ Tevellüd
+- Kesb
+- Aslah
+- Cebr
+- İrcâ
+= Örneğin atılan taşın camı kırması tevellüde örnek gösterilir.
+
+?? hadis
+Hadis râvilerinin hayatlarını ve güvenilirliklerini inceleyen ilme ne denir?
++ Ricâl ilmi
+- Garîbü'l-hadîs
+- Muhtelifü'l-hadîs
+- Nâsihu'l-hadîs
+- Şerhu'l-hadîs
+= Ricâl ilmi râvilerin doğum, ölüm, hocalar ve öğrencilerini araştırır.
+
+?? hadis
+Zahiren birbirine aykırı görünen hadisleri uzlaştıran ilme ne denir?
++ Muhtelifü'l-hadîs
+- Ricâl ilmi
+- Garîbü'l-hadîs
+- İlelü'l-hadîs
+- Mustalahu'l-hadîs
+= İmam Şâfiî'nin İhtilâfü'l-hadîs adlı eseri bu alanın ilk örneklerindendir.
+
+?? hadis
+Hadislerdeki az kullanılan ve anlaşılması güç kelimeleri açıklayan ilme ne denir?
++ Garîbü'l-hadîs
+- Muhtelifü'l-hadîs
+- Ricâl ilmi
+- İlelü'l-hadîs
+- Nâsihu'l-hadîs
+= İbnü'l-Esîr'in en-Nihâye adlı eseri bu alanın meşhur eseridir.
+
+?? hadis
+Râvinin hocasından duymadığı bir hadisi duymuş izlenimi verecek şekilde nakletmesine ne denir?
++ Tedlîs
+- İrsâl
+- İdrâc
+- Kalb
+- Iztırâb
+= Tedlîs yapan râviye müdellis denir.
+
+?? hadis
+Râvinin hadis metnine kendi sözünü karıştırmasıyla oluşan hadise ne denir?
++ Müdrec
+- Müdellis
+- Maklûb
+- Muzdarib
+- Muallel
+= İdrâc çoğunlukla açıklama amacıyla yapılan eklemelerdir.
+
+?? hadis
+Senedi veya metni birbirini tutmayan farklı şekillerde rivayet edilen hadise ne denir?
++ Muzdarib
+- Müdrec
+- Maklûb
+- Mürsel
+- Muallak
+= Iztırâb, farklı rivayetler arasında tercih yapılamamasıdır.
+
+?? hadis
+Senedinde ardı ardına iki veya daha fazla râvi düşen hadise ne denir?
++ Mu'dal
+- Munkatı'
+- Mürsel
+- Muallak
+- Muttasıl
+= Ardışık olmayan yerlerden râvi düşmesine munkatı' denir.
+
+?? siyer
+Hz. Ebû Bekir döneminde dinden dönenler ve zekâtı reddedenlerle yapılan savaşlara ne denir?
++ Ridde savaşları
+- Cemel Vak'ası
+- Sıffîn Savaşı
+- Kadisiye Savaşı
+- Yermük Savaşı
+= Ridde savaşları sonunda Arap Yarımadası'nda birlik yeniden sağlandı.
+
+?? siyer
+Hz. Ömer döneminde askerlerin ve maaş alanların kaydının tutulduğu teşkilata ne denir?
++ Divan
+- Beytülmal
+- Emsâr
+- Hisbe
+- Şurta
+= Divan teşkilatı devletin mali düzenini sağlamıştır.
+
+?? siyer
+İslâm devletinde kamu hazinesine ne ad verilir?
++ Beytülmal
+- Divan
+- Hisbe
+- Emsâr
+- Dârü'n-nedve
+= Beytülmal, Hz. Ömer döneminde düzenli bir kurum hâline gelmiştir.
+
+?? siyer
+Hz. Ömer döneminde fethedilen bölgelerde kurulan Kûfe, Basra ve Fustat gibi garnizon şehirlerine ne denir?
++ Emsâr
+- Ribât
+- Sugûr
+- Avâsım
+- Medâin
+= Emsâr şehirleri zamanla ilim ve kültür merkezlerine dönüşmüştür.
+
+?? siyer
+Hz. Ömer döneminde Hicaz'da yaşanan büyük kıtlık yılına ne denir?
++ Âmü'r-ramâde
+- Âmü'l-hüzn
+- Âmü'l-vüfûd
+- Âmü'l-fîl
+- Âmü'l-cemâa
+= Bu kıtlıkta Hz. Ömer halkın ihtiyaçlarını bizzat gözetmiştir.
+
+?? siyer
+Hz. Ali ile Hz. Âişe, Talha ve Zübeyr taraftarları arasında yaşanan savaşa ne denir?
++ Cemel Vak'ası
+- Sıffîn Savaşı
+- Nehrevan Savaşı
+- Kerbelâ Vak'ası
+- Harre Vak'ası
+= Savaş, Hz. Âişe'nin bindiği deveden dolayı Cemel adını almıştır.
+
+?? siyer
+Hz. Ali ile Muâviye arasında yapılan ve ardından tahkim olayının yaşandığı savaş hangisidir?
++ Sıffîn Savaşı
+- Cemel Vak'ası
+- Nehrevan Savaşı
+- Kerbelâ Vak'ası
+- Yermük Savaşı
+= Sıffîn'den sonraki tahkim, Hâricîlerin ortaya çıkmasına yol açmıştır.
+
+?? mezhep
+Mutezile'nin büyük günah işleyeni ne mümin ne kâfir sayan ilkesine ne denir?
++ el-Menzile beyne'l-menzileteyn
+- el-Va'd ve'l-vaîd
+- et-Tevhîd
+- el-Adl
+- el-Emr bi'l-ma'rûf
+= Mutezile'ye göre büyük günah işleyen tevbe etmezse ebedî cehennemde kalır.
+
+?? mezhep
+Mutezile'nin Allah'ın vaadini ve tehdidini mutlaka yerine getireceği ilkesine ne denir?
++ el-Va'd ve'l-vaîd
+- el-Menzile beyne'l-menzileteyn
+- et-Tevhîd
+- el-Adl
+- el-Kesb
+= Bu ilke Mutezile'nin şefaati sınırlı görmesine yol açmıştır.
+
+?? mezhep
+Mutezile'nin beş esasından biri olan iyiliği emredip kötülükten alıkoyma ilkesine ne denir?
++ el-Emr bi'l-ma'rûf ve'n-nehy ani'l-münker
+- el-Va'd ve'l-vaîd
+- el-Menzile beyne'l-menzileteyn
+- el-Aslah
+- el-Kesb
+= Mutezile'nin beş esası tevhid, adl, va'd-vaîd, menzile ve emr-i bi'l-ma'rûftur.
+
+?? dinler
+Hinduizmde ruhun doğum ve ölümle süren döngüsüne ne denir?
++ Samsara
+- Moksha
+- Karma
+- Dharma
+- Nirvana
+= Moksha bu döngüden kurtuluşu ifade eder.
+
+?? dinler
+Budizmde arzuların sönmesiyle ulaşılan kurtuluş hâline ne denir?
++ Nirvana
+- Samsara
+- Karma
+- Sangha
+- Mantra
+= Nirvana, acının kaynağı olan arzuların tamamen sönmesidir.
