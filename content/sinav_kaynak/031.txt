@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlere göre sabah namazının farzından önce kılınan sünnet kaç rekâttır?
++ İki
+- Dört
+- Altı
+- Sekiz
+- Bir
+= Sabahın sünneti iki rekâttır ve sünnetlerin en kuvvetlisidir.
+
+?? fikih
+Öğle namazının ilk sünneti Hanefîlere göre kaç rekâttır?
++ Dört
+- İki
+- Üç
+- Altı
+- Sekiz
+= Öğlenin ilk sünneti dört rekât, son sünneti iki rekâttır.
+
+?? fikih
+Akşam namazının farzı kaç rekâttır?
++ Üç
+- İki
+- Dört
+- Beş
+- Bir
+= Akşam namazı gündüz namazının vitri sayılır ve üç rekâttır.
+
+?? fikih
+Yatsı namazının farzı kaç rekâttır?
++ Dört
+- İki
+- Üç
+- Beş
+- Altı
+= Yatsının farzı dört rekât, ardından iki rekât sünnet ve üç rekât vitir gelir.
+
+?? fikih
+Vitir namazı Hanefîlere göre hangi hükümdedir?
++ Vâcip
+- Farz
+- Sünnet-i müekkede
+- Mübah
+- Mekruh
+= Hanefîlerde vitir farz ile sünnet arasında vâcip sayılır.
+
+?? fikih
+Seferî olan yolcu dört rekâtlı farzı kaç rekât kılar?
++ İki
+- Üç
+- Dört
+- Bir
+- Altı
+= Hanefîlerde kasr yolcu için azimettir, yani zorunludur.
+
+?? fikih
+Hanefîlere göre seferîlik için asgari yolculuk mesafesi yaklaşık kaç saatlik yürüyüştür?
++ Üç günlük
+- Bir saatlik
+- Yarım günlük
+- Bir haftalık
+- İki saatlik
+= Bu mesafe yaklaşık 90 km olarak kabul edilir.
+
+?? fikih
+Cuma namazının farz oluşu için gereken şartlardan biri hangisidir?
++ Şehirde veya kasabada mukim olmak
+- Seferi olmak
+- Kadın olmak
+- Hasta olmak
+- Köle olmak
+= Cuma şehirde mukim, sağlıklı, hür erkeklere farzdır.
+
+?? fikih
+Cuma namazının hutbesi hangi hükümdedir?
++ Cuma namazının şartıdır
+- Mübahtır
+- Mekruhtur
+- Haramdır
+- Hiç gerekmez
+= Hutbesiz Cuma sahih olmaz.
+
+?? fikih
+İmamın arkasında Fâtiha okumak Hanefîlere göre nasıldır?
++ Okunmaz, sükût edilir
+- Farzdır
+- Vâciptir
+- Sünnettir
+- Yüksek sesle okunur
+= Hanefîler A'râf 204'e dayanarak muktedînin sustuğunu söyler.
+
+?? fikih
+Sehiv secdesi kaç secdeden oluşur?
++ İki
+- Bir
+- Üç
+- Dört
+- Beş
+= Sehiv secdesi iki secdeden oluşur.
+
+?? fikih
+Sehiv secdesi namazın hangi aşamasında yapılır?
++ Son oturuşta selâmdan önce
+- Namazın başında
+- Namazdan sonra uzun süre geçince
+- Rükûda
+- İkinci rekâtta
+= Hanefîlere göre selâmdan sonra da yapılabilir, ancak son oturuş esastır.
+
+?? fikih
+Cenaze namazında hangi şart aranmaz?
++ Vakit
+- Abdest
+- Kıble
+- Setr-i avret
+- Cenazenin hazır olması
+= Cenaze namazı belirli bir vakte bağlı değildir.
+
+?? fikih
+Hanefîlere göre cenaze namazı hangi hükümdedir?
++ Farz-ı kifâye
+- Farz-ı ayn
+- Vâcip
+- Sünnet
+- Müstehap
+= Birkaç kişi kılarsa diğerlerinin sorumluluğu düşer.
+
+?? fikih
+Kefen bezi erkek için en az kaç parçadır (sünnet)?
++ Üç
+- Bir
+- İki
+- Beş
+- Yedi
+= Erkekte izar, gömlek ve lifâfe; kadında beş parçadır.
+
+?? fikih
+Kadın için sünnet kefen kaç parçadır?
++ Beş
+- Üç
+- Yedi
+- İki
+- Bir
+= Kadında ayrıca başörtüsü ve göğüs bağı eklenir.
+
+?? fikih
+Oruç tutmanın başlangıcı hangi vakitle belirlenir?
++ İmsak vakti
+- Güneş doğuşu
+- Öğle
+- İkindi
+- Akşam
+= Oruç imsak vaktinden akşama kadar sürer.
+
+?? fikih
+Unutarak yemek içmek orucu bozar mı?
++ Bozmaz
+- Bozar
+- Keffâret gerektirir
+- Fidye gerektirir
+- Kurban gerektirir
+= Hadiste unutan kişiye Allah'ın yedirip içirdiği bildirilir.
+
+?? fikih
+Hacda Arafat vakfesi hangi hükümdedir?
++ Farz
+- Vâcip
+- Sünnet
+- Müstehap
+- Mübah
+= "Hac Arafat'tır" hadisi bunu ifade eder.
+
+?? fikih
+Hacda Müzdelife'de vakfe Hanefîlere göre nasıldır?
++ Vâciptir
+- Farzdır
+- Mübahtır
+- Haramdır
+- Mekruhtur
+= Müzdelife vakfesi vâcip sayılır ve terki dem gerektirir.
+
+?? kuran
+Nisâ sûresi kaç âyettir?
++ 176
+- 120
+- 200
+- 286
+- 100
+= Nisâ sûresi Medenîdir ve 176 âyetten oluşur.
+
+?? kuran
+Bakara sûresi kaç âyettir?
++ 286
+- 200
+- 176
+- 120
+- 111
+= Kur'an'ın en uzun sûresidir.
+
+?? kuran
+Kur'an'ın en kısa sûresi hangisidir?
++ Kevser
+- İhlâs
+- Asr
+- Nasr
+- Fil
+= Kevser üç âyetten oluşur.
+
+?? kuran
+"Fil" sûresi hangi olayı anlatır?
++ Ebrehe'nin Kâbe'yi yıkma girişimini
+- Nûh'un tufanını
+- Bedir'i
+- Hicreti
+- Mi'râc'ı
+= Fil sûresi Mekke'de inmiştir ve Ebrehe ordusunun helâkini anlatır.
+
+?? kuran
+"Kureyş" sûresi neyi hatırlatır?
++ Kureyş'in ticaret yolculuklarını ve emniyetini
+- Tufanı
+- Hicreti
+- Bedir'i
+- Fetih'i
+= Sûre kış ve yaz kervanlarına işaret eder.
+
+?? kuran
+"Mâûn" sûresi hangi davranışları eleştirir?
++ Yetimi itmek ve yoksulu doyurmamak
+- Namazı uzun kılmak
+- Hac yapmak
+- Oruç tutmak
+- Zekât vermek
+= Mâûn dinde riyâyı ve toplumsal duyarsızlığı kınar.
+
+?? kuran
+Kur'an'da Hz. Peygamber'in adı "Muhammed" olarak kaç sûrede doğrudan geçer?
++ Dört sûrede
+- Bir sûrede
+- On sûrede
+- Hiç geçmez
+- Yirmi sûrede
+= Âl-i İmrân, Ahzâb, Muhammed ve Fetih sûrelerinde geçer.
+
+?? tefsir
+Kıraat ilminde "tecvid" ne demektir?
++ Harfleri mahrecinden doğru okumak
+- Âyetleri saymak
+- Sûreleri sıralamak
+- Mushafı çoğaltmak
+- Kıssaları anlatmak
+= Tecvid Kur'an'ı kurallarına uygun okuma ilmidir.
+
+?? tefsir
+Kur'an'da "tilâvet secdesi" yaklaşık kaç yerdedir (Hanefî)?
++ On dört
+- Üç
+- Yirmi
+- Kırk
+- Yedi
+= Hanefîlere göre Hac sûresinde bir secde bulunur.
+
+?? tefsir
+"Sebeb-i nüzûl" bilgisi hangi rivayetlerden elde edilir?
++ Sahâbe ve tâbiûn rivayetlerinden
+- Şiirlerden
+- Efsanelerden
+- Rüyalardan
+- Takvimlerden
+= İniş sebepleri tanıkların aktardığı rivayetlerle bilinir.
+
+?? tefsir
+"Nâsih-mensûh" konusu neyle ilgilidir?
++ Bir hükmün sonraki bir hükümle kaldırılması
+- Kıssaların sıralanması
+- Harf sayısı
+- Sûre adları
+- Secde âyetleri
+= Neshin varlığı ve kapsamı müfessirler arasında tartışmalıdır.
+
+?? tefsir
+Kur'an'da "mesel" (örnek) kullanımı neyi amaçlar?
++ Anlaşılmayı ve ibreti kolaylaştırmayı
+- Hukuk koymayı
+- Tarih yazmayı
+- Sayı vermeyi
+- Takvim oluşturmayı
+= Örnekler soyut gerçekleri somutlaştırır.
+
+?? tefsir
+"İsrâiliyyât" ne demektir?
++ Yahudi ve Hristiyan kaynaklı tefsir rivayetleri
+- Hadis kitapları
+- Kıraat farkları
+- Secde âyetleri
+- Mushaf nüshaları
+= Tefsirde bunlara dikkatle yaklaşılması gerekir.
+
+?? tefsir
+Taberî'nin tefsirinin adı nedir?
++ Câmiu'l-Beyân
+- el-Keşşâf
+- Mefâtîhu'l-Gayb
+- Envâru't-Tenzîl
+- Rûhu'l-Meânî
+= Eser rivâyet tefsirinin ilk büyük örneğidir.
+
+?? kelam
+İslâm'ın şartları kaçtır?
++ Beş
+- Üç
+- Altı
+- Yedi
+- Dört
+= Kelime-i şehâdet, namaz, oruç, zekât ve hac şartlardır.
+
+?? kelam
+İmanın şartları kaçtır?
++ Altı
+- Beş
+- Yedi
+- Dört
+- Üç
+= Allah, melekler, kitaplar, peygamberler, ahiret ve kader.
+
+?? kelam
+Allah'ın "Hay" sıfatı ne anlama gelir?
++ Diri olması
+- Gören olması
+- Bilen olması
+- Konuşan olması
+- Güçlü olması
+= Hay, ezelî ve ebedî hayat sahibi anlamındadır.
+
+?? kelam
+Allah'ın "Basîr" sıfatı ne anlama gelir?
++ Her şeyi görmesi
+- Her şeyi işitmesi
+- Her şeyi bilmesi
+- Yaratması
+- Rızık vermesi
+= Basar, subûtî sıfatlardandır.
+
+?? kelam
+"Semî'" sıfatı ne anlama gelir?
++ Her şeyi işitmesi
+- Her şeyi görmesi
+- Her şeyi bilmesi
+- Her şeye gücü yetmesi
+- Rızık vermesi
+= Semî' de subûtî sıfatlardandır.
+
+?? kelam
+"Selbî sıfatlar" neyi ifade eder?
++ Allah'tan noksanlığı uzaklaştıran sıfatları
+- Allah'ın fiillerini
+- Peygamber sıfatlarını
+- Melek sıfatlarını
+- İnsan sıfatlarını
+= Vahdâniyet, kıdem ve bekâ buna örnektir.
+
+?? kelam
+Peygamberlerin "fetânet" sıfatı ne demektir?
++ Zeki ve akıllı olmaları
+- Doğru sözlü olmaları
+- Emin olmaları
+- Tebliğ etmeleri
+- Günahsız olmaları
+= Fetânet peygamberlerin temel sıfatlarındandır.
+
+?? hadis
+Kütüb-i Sitte'den Sünen-i Ebû Dâvûd'un konusu ağırlıklı olarak nedir?
++ Ahkâm hadisleri
+- Kıssalar
+- Şiirler
+- Tarih
+- Sûreler
+= Ebû Dâvûd'un Sünen'i fıkıh bablarına göre düzenlenmiştir.
+
+?? hadis
+Muvatta kimin eseridir?
++ İmam Mâlik
+- Buhârî
+- Müslim
+- Tirmizî
+- Nesâî
+= Muvatta hadis ve Medine ameli bir arada toplayan erken bir eserdir.
+
+?? hadis
+"Sahih" hadisin şartlarından biri hangisidir?
++ Râvilerin adil ve zâbıt olması
+- Râvinin tek olması
+- Metnin kısa olması
+- Senedin yazılı olması
+- Hadisin tanınmaması
+= Sahih hadiste bağlantılı sened, şaz ve illetten uzak olma da aranır.
+
+?? hadis
+"Hasen" hadis ile sahih arasındaki fark nedir?
++ Hasende râvinin zabtı biraz daha hafiftir
+- Hasen uydurmadır
+- Hasen mürseldir
+- Hasen kudsîdir
+- Fark yoktur
+= Hasen, sahihten bir derece aşağıda ama delil olabilen hadistir.
+
+?? hadis
+"Zayıf" hadis hangi alanda daha müsamahalı kabul edilir?
++ Fezâil-i a'mâl
+- Akaid
+- Helal-haram
+- Hükümler
+- Hudut
+= Bu konuda belirli şartlarla zayıf hadisle amel edilebileceği söylenmiştir.
+
+?? hadis
+Hadis "şâhid" ve "mütâbi'" ne işe yarar?
++ Hadisi başka yollarla desteklemeye
+- Hadisi iptale
+- Senedi silmeye
+- Metni değiştirmeye
+- Râvi eklemeye
+= Destekleyici rivayetler hadisin derecesini yükseltebilir.
+
+?? hadis
+Buhârî'nin Sahîh'inin tam adında hangi kelime geçer?
++ el-Câmiu's-Sahîh
+- el-Müsned
+- el-Muvatta
+- es-Sünen
+- el-Mu'cem
+= Eser el-Câmiu'l-müsnedü's-sahîh adıyla de anılır.
+
+?? siyer
+Akabe Biatları kimler arasında yapılmıştır?
++ Hz. Peygamber ile Medineliler
+- Hz. Peygamber ile Kureyş
+- Hz. Peygamber ile Bizans
+- Hz. Peygamber ile Habeşliler
+- Hz. Peygamber ile Hıristiyanlar
+= Birinci ve ikinci Akabe biatları hicretin zeminini hazırlamıştır.
+
+?? siyer
+Hicret sırasında Hz. Peygamber ve Hz. Ebû Bekir hangi mağarada saklanmıştır?
++ Sevr
+- Hira
+- Eshâb-ı Kehf
+- Uhud
+- Arafat
+= Mekkeliler izlerini takip ederek mağaraya ulaşmıştır.
+
+?? siyer
+Medine'de ilk kurulan mescit hangisidir?
++ Kubâ Mescidi
+- Mescid-i Haram
+- Mescid-i Aksâ
+- Kıbleteyn
+- Hendek
+= Hz. Peygamber Medine'ye girmeden önce Kubâ'da mescit yaptırmıştır.
+
+?? siyer
+Kıblenin Mescid-i Aksâ'dan Kâbe'ye çevrilmesi hangi yılda olmuştur?
++ Hicretin ikinci yılında
+- Hicretten önce
+- Hicretin onuncu yılında
+- Fetih yılında
+- Hudeybiye yılında
+= Bu olay Kıbleteyn Mescidi'yle de anılır.
+
+?? siyer
+Hendek Savaşı'nda savunma yöntemini kim önermiştir?
++ Selmân-ı Fârisî
+- Hz. Ömer
+- Hz. Ali
+- Hz. Hamza
+- Hz. Hâlid
+= Hendek kazma fikri İran kaynaklı bir savunma yöntemidir.
+
+?? siyer
+Mekke'nin fethi hangi yılda gerçekleşmiştir?
++ Hicretin sekizinci yılında
+- Hicretin ikinci yılında
+- Hicretin beşinci yılında
+- Hicretin onuncu yılında
+- Hicretten önce
+= Fetih büyük ölçüde kan dökülmeden gerçekleşmiştir.
+
+?? siyer
+Veda Haccı hangi yılda yapılmıştır?
++ Hicretin onuncu yılı
+- Hicretin ikinci yılı
+- Hicretin beşinci yılı
+- Hicretin sekizinci yılı
+- Hicretten önce
+= Veda Hutbesi Arafat'ta okunmuştur.
+
+?? mezhep
+Mâtürîdî hangi şehre nispet edilir?
++ Semerkant
+- Basra
+- Bağdat
+- Kurtuba
+- Kahire
+= Mâtürîdî kelâm ekolünün kurucusudur.
+
+?? mezhep
+Eş'arî kelâmının kurucusu kimdir?
++ Ebü'l-Hasan el-Eş'arî
+- Mâtürîdî
+- Gazzâlî
+- Râzî
+- İbn Teymiyye
+= Eş'arî önce Mutezile'ye mensuptu, sonra ayrıldı.
+
+?? mezhep
+Ehl-i sünnet kelâmında iki büyük ekol hangileridir?
++ Eş'arîlik ve Mâtürîdîlik
+- Hâricîlik ve Mutezile
+- Şîa ve Zeydiyye
+- Bâtınîlik ve Ehl-i hadîs
+- Cebriyye ve Mürcie
+= Bu iki ekol Ehl-i sünnetin itikadî kolları sayılır.
+
+?? dinler
+Budizmin kurucusu kimdir?
++ Siddhartha Gautama
+- Konfüçyüs
+- Zerdüşt
+- Mahavira
+- Lao Tzu
+= Buda "uyanmış kişi" anlamında bir unvandır.
+
+?? dinler
+Hristiyanlıkta teslis inancı neyi ifade eder?
++ Baba, Oğul ve Kutsal Ruh birliğini
+- Tek tanrıyı
+- Üç peygamberi
+- Üç kitabı
+- Üç meleği
+= Kur'an teslis inancını eleştirir.
