@@ -12,8 +12,9 @@ css = '''<style>body{font-family:DejaVu Sans,sans-serif;font-size:12.5px;line-he
 .x{background:#F3F6FB;border-radius:9px;padding:7px 10px;margin-top:6px}</style>'''
 h = '<html><head><meta charset="utf-8">' + css + '</head><body>'
 h += f'<h1>📝 ÖSYM tarzı Sınav {no}</h1><div class="cap">60 soru. Şıka dokununca doğru yeşil, yanlış seçim kırmızı görünür; her durumda açıklama çıkar. Örnek: aşağıda ilk 8 soru, ilkinde yanlış seçim gösterildi.</div>'
-for i, q in enumerate(qs[:8]):
-    h += f'<div class="q"><div class="al">{AD[q["a"]]}</div><b>{i+1}. {H.escape(q["q"])}</b>'
+sec = [q for q in qs if '\n' in q['q']][:6] + [q for q in qs if '\n' not in q['q']][:2]
+for i, q in enumerate(sec):
+    h += f'<div class="q"><div class="al">{AD[q["a"]]}</div><b>{i+1}. {H.escape(q["q"]).replace(chr(10), "<br>")}</b>'
     wrong = (q['c'] + 1) % 5 if i == 0 else None
     for k, o in enumerate(q['s']):
         c = 'd' if k == q['c'] else ('y' if k == wrong else '')
