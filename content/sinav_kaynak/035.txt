@@ -1,0 +1,539 @@
+?? fikih
+Müslümanın borçlu iken ölmesi halinde mirastan önce ne yapılır?
++ Önce cenaze masrafları ve borçlar ödenir
+- Miras hemen dağıtılır
+- Vasiyet önce uygulanır
+- Mal hazineye gider
+- Borçlar silinir
+= Terekeden önce techiz-tekfin, sonra borç, sonra vasiyet, sonra miras gelir.
+
+?? fikih
+Mirasta kız çocuğunun payı tek ise ne kadardır (oğul yoksa)?
++ Yarım
+- Üçte bir
+- Dörtte bir
+- Tamamı
+- Altıda bir
+= Nisâ 11'e göre tek kıza mirasın yarısı verilir.
+
+?? fikih
+Mirasta ana-baba çocuk bulunduğunda her birine ne kadar düşer?
++ Altıda bir
+- Yarım
+- Üçte bir
+- Dörtte bir
+- Sekizde bir
+= Çocuk varsa ana ve babaya altıda bir pay verilir.
+
+?? fikih
+Çocuğu olmayan ölenin eşi (koca) mirastan ne alır?
++ Yarım
+- Dörtte bir
+- Sekizde bir
+- Üçte bir
+- Tamamı
+= Çocuk yoksa kocaya miras yarısı düşer.
+
+?? fikih
+Çocuğu olan ölenin eşi (kadın) mirastan ne alır?
++ Sekizde bir
+- Dörtte bir
+- Yarım
+- Üçte bir
+- Altıda bir
+= Çocuk varsa kadına sekizde bir pay düşer.
+
+?? fikih
+Erkek çocuk kız çocuğuna göre mirastan ne kadar alır?
++ Kızın iki katı
+- Eşit
+- Yarısı
+- Üç katı
+- Dörtte biri
+= Nisâ 11'de erkeğe iki kadının payı kadar pay verilmiştir.
+
+?? fikih
+Mirasa engel olan durum hangisidir?
++ Mirasçının murisi öldürmesi
+- Fakirlik
+- Uzaklık
+- Hastalık
+- Şöhret
+= Hadis uyarınca katil mirastan mahrumdur.
+
+?? fikih
+Dinleri farklı kişiler arasında miras konusunda Hanefî hüküm nedir?
++ Müslümanla gayrimüslim birbirine mirasçı olmaz
+- Birbirlerine mirasçı olur
+- Yalnız kadınlar alır
+- Yalnız erkekler alır
+- Yarı yarıya paylaşılır
+= Hadiste müslümanın kâfire, kâfirin müslümana mirasçı olmayacağı bildirilir.
+
+?? fikih
+Alım satımda "gabn-ı fâhiş" ne demektir?
++ Fiyatta aşırı aldatma
+- Küçük fark
+- Tartı hatası
+- Para eksikliği
+- Hıyâr şartı
+= Aşırı aldanma durumunda hâkim iptale karar verebilir.
+
+?? fikih
+Aldatma (gış) alışverişte hangi hükümdedir?
++ Haramdır
+- Mübahtır
+- Müstehaptır
+- Farzdır
+- Sünnettir
+= Hadiste "bizi aldatan bizden değildir" buyrulur.
+
+?? fikih
+İhtikâr (karaborsacılık) hakkında hüküm nedir?
++ Haramdır
+- Mübahtır
+- Müstehaptır
+- Sünnettir
+- Farzdır
+= Halkın ihtiyacı olan malı biriktirip pahalıya satmak yasaktır.
+
+?? fikih
+Fâsid satış ile bâtıl satış arasındaki fark Hanefîlere göre nedir?
++ Fâsid satış aslen geçerli ama sıfatı bozuk, bâtıl hiç geçerli değildir
+- İkisi aynıdır
+- Bâtıl geçerlidir
+- Fâsid haramdır
+- Bâtıl mekruhtur
+= Fâsid akit kabzla mülkiyet doğurabilir, bâtıl doğurmaz.
+
+?? fikih
+Hanefîlere göre zekâtta bir malın nisap miktarına ulaşması ne demektir?
++ İhtiyaç fazlası olarak belirlenen asgari miktarı bulması
+- Malın yarısı kadar
+- Her türlü mal
+- Yalnız altın
+- Yalnız gümüş
+= Nisap, zekât farz olması için aranan asgari miktardır.
+
+?? fikih
+Zekâtı hangi mallar için hasat zamanında verilir?
++ Ziraî ürünler
+- Altın
+- Gümüş
+- Ticaret malı
+- Hayvan
+= Öşür hasat zamanında ödenir.
+
+?? fikih
+Hanefîlere göre yağmurla sulanan tarım ürününde öşür oranı nedir?
++ Onda bir
+- Yirmide bir
+- Kırkta bir
+- Beşte bir
+- Yarısı
+= Sulama masrafı varsa yirmide bir verilir.
+
+?? fikih
+Zekât verilecek sekiz sınıf hangi sûrede sayılmıştır?
++ Tevbe 60
+- Bakara 1
+- Nisâ 1
+- Mâide 1
+- Hac 1
+= Tevbe 60'da fakirler, miskinler gibi sınıflar sayılır.
+
+?? fikih
+"Müellefe-i kulûb" kimlerdir?
++ Kalpleri İslâm'a ısındırılmak istenenler
+- Fakirler
+- Borçlular
+- Yolcular
+- Köleler
+= Zekâtın sekiz sınıfından biridir.
+
+?? fikih
+"Fî sebîlillâh" zekât sınıfı kimlerdir?
++ Allah yolunda mücadele edenler
+- Zenginler
+- Esirler
+- Çocuklar
+- Hastalar
+= Zekât harcama alanlarından biridir.
+
+?? fikih
+Hanefîlere göre seyyid ve Hâşimoğullarına zekât verilebilir mi?
++ Hayır, verilemez
+- Evet, verilir
+- Yalnız fakirlerine
+- Yalnız hacda
+- Yalnız bayramda
+= Hadiste sadakanın Muhammed âline helâl olmadığı bildirilir.
+
+?? kuran
+Kur'an'da ismi geçen ilk peygamber hangisidir (sûre sırasına göre Bakara'da)?
++ Âdem
+- Nûh
+- İbrâhîm
+- Mûsâ
+- Îsâ
+= Bakara 30-37'de Âdem'in yaratılışı anlatılır.
+
+?? kuran
+Kur'an'da en çok adı geçen peygamber kimdir?
++ Mûsâ
+- Nûh
+- İbrâhîm
+- Yûsuf
+- Îsâ
+= Mûsâ'nın adı Kur'an'da en çok geçen peygamber ismidir.
+
+?? kuran
+Kur'an'da adı geçen tek kadın kimdir?
++ Meryem
+- Hatice
+- Âişe
+- Fâtıma
+- Hâcer
+= Meryem Kur'an'da adıyla anılan tek kadındır.
+
+?? kuran
+Kur'an'da hangi sûre hanımların haklarını ve çocukların haklarını ayrıntılı işler?
++ Nisâ
+- Fâtiha
+- Kevser
+- İhlâs
+- Asr
+= Nisâ sûresi aile ve miras hükümlerini içerir.
+
+?? kuran
+"Ahzâb" kelimesi ne anlama gelir?
++ Gruplar, ittifak kuvvetleri
+- Taşlar
+- Yıldızlar
+- Dağlar
+- Denizler
+= Hendek Savaşı'nda müşrik gruplar Ahzâb olarak anılır.
+
+?? kuran
+"Fetih" sûresi hangi olayla ilgilidir?
++ Hudeybiye
+- Bedir
+- Uhud
+- Hendek
+- Tebük
+= Fetih 1 apaçık bir fetih müjdesidir.
+
+?? kuran
+"Kamer" sûresi hangi mûcizeye işaret eder?
++ Ayın yarılması
+- Denizin yarılması
+- Asanın yılana dönüşmesi
+- Gökten sofra inmesi
+- Ölünün dirilmesi
+= Kamer 1'de saatin yaklaştığı ve ayın yarıldığı bildirilir.
+
+?? tefsir
+"Mekkî" sûre ile "Medenî" sûre ayrımı neye dayanır?
++ Hicretten önce veya sonra inmesine
+- Sûrenin uzunluğuna
+- Sûrenin adına
+- Âyet sayısına
+- Harf sayısına
+= Hicretten önce inenler Mekkî, sonra inenler Medenî sayılır.
+
+?? tefsir
+Kur'an'da "Yâ eyyühe'n-nâs" hitabı hangi sûrelerde daha çok geçer?
++ Mekkî sûrelerde
+- Yalnız Medenî sûrelerde
+- Hiçbirinde
+- Yalnız Bakara'da
+- Yalnız Nisâ'da
+= Yâ eyyühe'n-nâs Mekkî, yâ eyyühe'llezîne âmenû Medenî hitabı olarak bilinir.
+
+?? tefsir
+"Yâ eyyühe'llezîne âmenû" hitabı kimlere yöneliktir?
++ Mü'minlere
+- Kâfirlere
+- Münafıklara
+- Çocuklara
+- Meleklere
+= Bu hitap şekli Medenî sûrelerde yaygındır.
+
+?? tefsir
+"Ehl-i Kitâb" kimlerdir?
++ Yahudi ve Hristiyanlar
+- Müşrikler
+- Münafıklar
+- Mecûsîler
+- Putperestler
+= Kur'an'da Ehl-i Kitâb'a ayrı hitaplar vardır.
+
+?? tefsir
+Kur'an'da "münafık" kavramı hangi dönemle özdeşleşir?
++ Medine dönemi
+- Mekke dönemi
+- Cahiliye dönemi
+- Habeşistan hicreti
+- Tâif dönemi
+= Münafıklar Medine'de ortaya çıkmıştır.
+
+?? tefsir
+"Beyyine" kelimesi ne anlama gelir?
++ Açık delil
+- Gizli bilgi
+- Savaş
+- Mal
+- Gece
+= Beyyine sûresi bu kelimeyle başlar.
+
+?? tefsir
+Kur'an'da "Sırât-ı müstakîm" ne anlama gelir?
++ Dosdoğru yol
+- Eğri yol
+- Dar yol
+- Uzun yol
+- Karanlık yol
+= Fâtiha 6'da bu yol için dua edilir.
+
+?? kelam
+İslâm'da "ihsan" ne demektir?
++ Allah'ı görüyormuş gibi ibadet etmek
+- Para vermek
+- Hac yapmak
+- Savaşmak
+- Oruç tutmak
+= Cibrîl hadisinde ihsan bu şekilde tanımlanır.
+
+?? kelam
+Cibrîl hadisinde sorulan üç konu nedir?
++ İslâm, iman, ihsan
+- Namaz, oruç, hac
+- Kader, kaza, ecel
+- Zekât, sadaka, hac
+- Melek, kitap, peygamber
+= Hadis dinin üç boyutunu öğretir.
+
+?? kelam
+Âhirette amellerin tartılması neyle ifade edilir?
++ Mizan
+- Sırat
+- Kevser
+- Havz
+- Şefaat
+= Enbiyâ 47'de kıyamet günü adalet terazileri kurulacağı bildirilir.
+
+?? kelam
+Sırat köprüsü neyi ifade eder?
++ Cehennem üzerinden geçilecek köprüyü
+- Cennet kapısını
+- Mahşer meydanını
+- Kabri
+- Dünyayı
+= Sırat ahiret hayatındaki geçiş olarak bildirilir.
+
+?? kelam
+Hz. Muhammed'in ahirette havuzu nasıl adlandırılır?
++ Havz-ı Kevser
+- Havz-ı Hızır
+- Havz-ı Mevlâ
+- Havz-ı Zemzem
+- Havz-ı Tûr
+= Havz-ı Kevser rivayetlerde bildirilir.
+
+?? kelam
+İsrâfil Sûr'a kaç kez üfürür?
++ İki kez (fenâ ve ba's)
+- Bir kez
+- Üç kez
+- Yedi kez
+- Hiç
+= Zümer 68'de iki üfürüşün sonuçları bildirilir.
+
+?? kelam
+Kıyametin büyük alametlerinden biri hangisidir?
++ Güneşin batıdan doğması
+- Yağmurun yağması
+- Mevsimlerin değişmesi
+- Gün batımı
+- Gece-gündüz
+= Hadislerde güneşin batıdan doğması büyük alametler arasında sayılır.
+
+?? hadis
+Hz. Peygamber'in "Cibrîl hadisi" kaynağı hangi sahâbîdir?
++ Ömer b. Hattâb
+- Ebû Hüreyre
+- Âişe
+- Enes
+- İbn Mes'ûd
+= Hadisi Hz. Ömer rivayet etmiştir.
+
+?? hadis
+En çok hadis rivayet eden sahâbî kimdir?
++ Ebû Hüreyre
+- Hz. Ömer
+- Hz. Ali
+- Hz. Osman
+- Bilâl
+= Ebû Hüreyre'nin rivayetleri en fazladır.
+
+?? hadis
+Hz. Peygamber'in hadislerini yazılı olarak kaydeden sahâbîlerden biri kimdir?
++ Abdullah b. Amr b. Âs
+- Bilâl
+- Ebû Zer
+- Selmân
+- Enes
+= Abdullah'ın sahifesi "es-Sahîfetü's-Sâdıka" adıyla bilinir.
+
+?? hadis
+Hadislerin resmî olarak tedvinini emreden halife kimdir?
++ Ömer b. Abdülazîz
+- Hz. Ömer
+- Hz. Osman
+- Hz. Ali
+- Hz. Muâviye
+= Emevî halifesi Ömer b. Abdülazîz hadislerin toplanmasını istemiştir.
+
+?? hadis
+Hadis uydurma sebeplerinden biri hangisidir?
++ Siyasî ve mezhebî taassup
+- Hadis sevgisi
+- Kur'an eğitimi
+- Namaz
+- Oruç
+= Fırka taassubu ve dünyevî çıkarlar uydurmaya yol açmıştır.
+
+?? hadis
+Hadis ilminde "tahammül" ne demektir?
++ Hadisi alıp öğrenme
+- Hadisi unutma
+- Hadisi yok etme
+- Hadisi çevirme
+- Hadisi yazma
+= Hadisi rivayet etmeye "eda" denir.
+
+?? hadis
+"Mübeşşerûn bi'l-cenne" kimlerdir?
++ Hayatlarında cennetle müjdelenen on sahâbî
+- On melek
+- On peygamber
+- On şehit
+- On âlim
+= Aşere-i mübeşşere olarak bilinir.
+
+?? siyer
+Hz. Peygamber'in Mekke'den Medine'ye hicretinden sonra kurulan ilk devlet düzeni nedir?
++ Medine şehir devleti
+- İmparatorluk
+- Krallık
+- Aşiret konfederasyonu
+- Haçlı devleti
+= Medine Vesikası bu düzenin temelidir.
+
+?? siyer
+İslâm tarihinde "Fetih" olarak anılan olay hangisidir?
++ Mekke'nin fethi
+- Bedir
+- Uhud
+- Hendek
+- Tebük
+= Hicretin 8. yılında Mekke fethedilmiştir.
+
+?? siyer
+Mekke fethinde Hz. Peygamber Kâbe'deki putlara ne yapmıştır?
++ Yıktırmıştır
+- Korumuştur
+- Saklamıştır
+- Sergilemiştir
+- Satmıştır
+= Esnâm temizlenmiş ve Kâbe tevhide açılmıştır.
+
+?? siyer
+Mekke fethinde Hz. Peygamber'in genel tavrı nedir?
++ Genel af
+- İntikam
+- Esaret
+- Soygun
+- Sürgün
+= "Gidin, hepiniz serbestsiniz" sözüyle bilinir.
+
+?? siyer
+Hz. Peygamber'in kızı Fâtıma kiminle evlenmiştir?
++ Hz. Ali
+- Hz. Osman
+- Hz. Ömer
+- Hz. Ebû Bekir
+- Hz. Zübeyr
+= Hasan ve Hüseyin bu evlilikten doğmuştur.
+
+?? siyer
+Hasan ve Hüseyin Hz. Peygamber'in neyidir?
++ Torunları
+- Oğulları
+- Kardeşleri
+- Amcaları
+- Dayıları
+= Hz. Peygamber onları çok severdi.
+
+?? siyer
+Hz. Peygamber'in vefat ettiği yaş yaklaşık kaçtır?
++ Altmış üç
+- Kırk
+- Elli
+- Yetmiş
+- Seksen
+= Hz. Peygamber 63 yaşında vefat etmiştir.
+
+?? mezhep
+Zâhirîlik mezhebinin en bilinen âlimi kimdir?
++ İbn Hazm
+- Ebû Hanîfe
+- Mâlik
+- Şâfiî
+- Ahmed
+= Zâhirîlik nasların zâhirine bağlı kalan bir mezheptir.
+
+?? mezhep
+Evzâî hangi bölgede etkili olmuş fakihtir?
++ Şam
+- Medine
+- Kûfe
+- Basra
+- Mısır
+= Evzâî mezhebi zamanla yok olmuştur.
+
+?? mezhep
+Hanefî mezhebi hangi devlette resmî mezhep olarak yaygınlaşmıştır?
++ Osmanlı
+- Fâtımî
+- Safevî
+- Murâbıtlar
+- Muvahhidler
+= Osmanlı'da kadılar Hanefî fıkhına göre karar verirdi.
+
+?? dinler
+Budizm hangi ülkede doğmuştur?
++ Hindistan
+- Çin
+- Japonya
+- İran
+- Mısır
+= Buda Hindistan'da yaşamıştır.
+
+?? dinler
+Hristiyanlıkta "Havâriler" kimlerdir?
++ Hz. İsa'nın yakın takipçileri
+- Peygamberler
+- Melekler
+- Şehitler
+- Hahamlar
+= Kur'an'da havârîler Hz. Îsâ'nın yardımcıları olarak anılır.
+
+?? fikih
+Fıtır sadakası ne zaman verilmelidir?
++ Ramazan bayramı namazından önce
+- Kurban bayramında
+- Yılın sonunda
+- Cuma günü
+- Muharrem'de
+= Bayram namazından önce verilmesi sünnettir, böylece yoksullar bayrama hazırlanır.
