@@ -1,0 +1,539 @@
+?? fikih
+Hanefî mezhebine göre yara veya kırık üzerindeki sargıya (cebîre) mesh için hangisi doğrudur?
+A) Sargı değişince mesh yeniden zorunludur
+B) Yalnız gusülde mesh edilir
+*C) Sargı abdestsiz sarılmış olsa da üzerine mesh edilebilir
+D) Sargının tamamını mesh etmek şarttır
+E) Sargı düşerse mesh devam eder
+= Sargı abdestsiz sarılmış olsa da mesh yapılabilir; çoğunu mesh etmek yeter, sargı düşerse mesh bozulur, değişince yenilenmesi müstehaptır.
+
+?? fikih
+Seferde (yolculukta) kılınamayan dört rekâtlı bir farz, yolculuk bittikten sonra nasıl kaza edilir?
+A) Yalnız sünnetiyle birlikte
+*B) İki rekât olarak
+C) Dört rekât olarak
+D) Üç rekât olarak
+E) Kaza edilmez
+= Seferde kaçan dört rekâtlı namaz, mukim olunduktan sonra da iki rekât kaza edilir.
+
+?? fikih
+Dinden çıkıp tekrar Müslüman olan kimsenin eski namazları hakkında hangisi doğrudur?
+A) Yalnız farzları kaza eder
+B) Yalnız sünnetleri kaza eder
+*C) Kaza etmez
+D) Bir yıllık kaza eder
+E) Hepsini kaza eder
+= Mürtet olan kimse yeniden Müslüman olunca dinden çıkmadan önceki namazlarını kaza etmez.
+
+?? fikih
+Zekât için "bir yıl geçmesi" şartı hangi mallarda aranmaz?
+*A) Toprak ürünlerinde ve maden-definede
+B) Hayvanlarda
+C) Paralarda
+D) Ticaret mallarında
+E) Altın ve gümüşte
+= Havelân-ı havl; hayvan, ticaret malı, altın-gümüş ve parada aranır; toprak ürününde her hasatta öşür verilir, maden ve definede bulunduğunda humus (1/5) gerekir.
+
+?? fikih
+Maden ve define bulunduğunda verilmesi gereken pay ne kadardır?
+A) Onda bir
+*B) Beşte bir (humus)
+C) Kırkta bir
+D) Yarısı
+E) Yirmide bir
+= Maden ve define bulunduğu anda beşte bir (humus) verilir.
+
+?? fikih
+Ebû Hanîfe'ye göre öşürde nisap konusunda hangisi doğrudur?
+A) Yalnız yağmurla sulanan üründen verilir
+*B) Nisap aranmaz; az veya çok her üründen verilir
+C) Yılda iki ay beklenir
+D) Beş vesk nisabı şarttır
+E) Yalnız tahıldan verilir
+= Ebû Hanîfe öşürde nisap aramaz; İmâmeyn ve diğer mezhepler beş vesk nisabı şart koşar.
+
+?? fikih
+Umre ve haccın tek ihramla, arada ihramdan çıkmadan yapıldığı hac türü hangisidir?
+A) İfrâd
+B) Temettu'
+*C) Kırân
+D) Fevât
+E) İhsâr
+= Kırânda umre ve hac tek ihramla yapılır ve hedy vaciptir.
+
+?? fikih
+Haccta bayramın birinci günü tıraş olunca gerçekleşen ve cinsel ilişki yasağının devam ettiği aşamaya ne denir?
+A) Telbiye
+B) Ziyaret tavafı
+C) Veda tavafı
+*D) İlk tahallül
+E) Büyük tahallül
+= İlk tahallülde ihram yasaklarının çoğu kalkar ama eşle cinsel ilişki yasağı ziyaret tavafına kadar sürer; ziyaret tavafından sonra büyük tahallül olur.
+
+?? fikih
+Hanefî mezhebinde akîka kurbanının hükmü hangisidir?
+A) Haram
+B) Farz
+C) Sünnet-i müekkede
+D) Vacip
+*E) Mübah
+= Hanefîde bayram kurbanı (udhiyye), hedy ve adak kurbanı vaciptir; akîka ise mübahtır.
+
+?? fikih
+Aşağıdakilerden hangisi adanabilir (geçerli adak) olur?
+A) Birini ziyaret etmek
+B) Ezan okumak
+C) Abdest almak
+*D) Fakire para vermek
+E) Kaza namazı kılmak
+= Adak, cinsinden farz veya vacip bir ibadet bulunan, bizzat ibadet olan şeyler için geçerlidir; sadaka adanabilir, abdest adanamaz.
+
+?? fikih
+Hanefî mezhebine göre nikâhın rüknü hangisidir?
+A) İcap, kabul ve veli
+B) İcap, kabul ve iki şahit
+C) Yalnız şahit
+D) Yalnız mehir
+*E) Yalnızca icap ve kabul
+= Hanefîde nikâhın rüknü sadece icap ve kabuldur; Şâfiîde veli ve iki şahit de rükündür.
+
+?? fikih
+Miras hukukunda hem ashâbü'l-ferâiz hem asabe olabilen mirasçı kimdir?
+A) Oğul
+*B) Baba
+C) Anne
+D) Eş
+E) Kız kardeş
+= Baba, çocuk varsa 1/6 pay sahibi, yalnız kız varsa hem 1/6 hem asabe, hiç çocuk yoksa asabe olur.
+
+?? fikih
+Karşılıksız ve kullanım amaçlı bir akit hangisidir?
+A) Hibe
+B) İcâre
+C) Karz
+D) Bey'
+*E) Âriyet
+= Karşılıksız+mülk devri hibe, bedelli+mülk devri bey', karşılıksız+kullanım âriyet, bedelli+kullanım icâredir.
+
+?? fikih
+Bir Müslüman başkasının şarabını telef ederse tazmin gerekir mi?
+A) Gerekir, tam bedeli ödenir
+*B) Gerekmez; şarap Müslüman için mütekavvim mal sayılmaz
+C) Yarısı ödenir
+D) Yalnız gayrimüslim için gerekir
+E) Hâkim kararına bağlıdır
+= Müslüman için şarap ve domuz değerli (mütekavvim) mal sayılmadığından telef edilirse tazmin gerekmez.
+
+?? fikih
+Başkasının arazisinden geçme hakkına ne denir?
+A) Mesîl
+B) Mecrâ
+C) Teallî
+D) Şirb
+*E) Mürûr
+= İrtifak haklarından mürûr geçit hakkıdır; şirb su alma, mecrâ su geçirme, mesîl atık su akıtma, teallî üst kat hakkıdır.
+
+?? fikih
+Yetkisi olmadığı hâlde başkası adına hukukî işlem yapan kişiye ne denir ve işlemi nasıl geçerli olur?
+A) Veli; hâkim onayıyla
+B) Vasi; kendi kararıyla
+C) Kayyım; noterle
+*D) Fuzûlî; adına yapılanın onayıyla
+E) Vekil; hemen geçerli
+= Fuzûlînin işlemi mevkuf olup adına işlem yapılan kişi onaylarsa geçerli olur.
+
+?? fikih
+İspat vasıtalarından yazılı belge (tapu gibi) hangi adla anılır?
+A) Nükûl
+*B) Kitâbet
+C) İkrar
+D) Yemin
+E) Şehâdet
+= Kitâbet yazılı belgedir; nükûl ise yemin etmekten kaçınmadır.
+
+?? fikih
+Miktarı nasla değil devlete bırakılan cezalara ne denir?
+A) Kefâret
+*B) Ta'zîr
+C) Had
+D) Diyet
+E) Kısas
+= Had miktarı nasla belirlenir, kısas misliyle karşılıktır, ta'zîr ise yetkili makamın takdirine bırakılan cezadır.
+
+?? fikih
+Hanefî mezhebinde Cuma namazının cemaat sayısı imam hariç en az kaçtır?
+A) On iki
+B) İki
+*C) Üç
+D) Yüz
+E) Kırk
+= Hanefîde imam hariç üç kişi (Ebû Yûsuf'a göre iki), Mâlikîde on iki, Şâfiî ve Hanbelîde kırk kişi aranır.
+
+?? fikih
+Hanefî mezhebinde yolcunun namazı kısaltması (kasr) hangi hükümdedir?
+A) Müstehap
+B) Ruhsat (isteğe bağlı)
+C) Mekruh
+*D) Azîmet (zorunlu)
+E) Mübah
+= Hanefîde kasr azîmettir; Şâfiîde ruhsattır.
+
+?? kuran
+Vakıfta ötreli harfte sesi çıkarmadan yalnızca dudakları büzmeye ne ad verilir?
+A) İhfâ
+B) Tûl
+C) Revm
+D) Kasr
+*E) İşmâm
+= İşmâmda ses yoktur, dudak büzme işareti vardır; revmde ise harekenin üçte biri gizli sesle okunur.
+
+?? kuran
+Sakin mimden sonra "be" harfi gelirse hangi kural uygulanır?
+*A) İhfâ-i şefevî
+B) İzhâr-ı şefevî
+C) İdgam bilâ-gunne
+D) İklâb
+E) İdgam-ı misleyn
+= Sakin mimden sonra be gelirse dudakta gizlenerek gunneyle okunur (ihfâ-i şefevî).
+
+?? kuran
+Sakin mimden sonra vav veya fe harfi gelirse hangi kural uygulanır?
+*A) İzhâr-ı şefevî (idgam yapılmaz)
+B) İklâb
+C) İdgam bilâ-gunne
+D) İhfâ-i şefevî
+E) İdgam-ı misleyn
+= Mim sakinden sonra vav ve fe geldiğinde idgam yapılmaz, mim açıkça okunur.
+
+?? kuran
+Kur'an'ın 23 yılda parça parça inmesine ne denir?
+A) Esbâb
+B) Kıraat
+*C) Tencîm
+D) Tedrîc
+E) Nesh
+= Tencîm Kur'an'ın olaylara göre parça parça inmesidir; dayanağı İsrâ 106 ve Furkân 32'dir.
+
+?? kuran
+Aynı kelimenin farklı âyetlerde farklı anlamlarda kullanılmasına ne denir?
+A) Mübhemât
+B) Siyak
+C) Nezâir
+*D) Vücûh
+E) Nesh
+= Vücûh aynı kelimenin farklı anlamlarda, nezâir farklı yerlerde aynı anlamda kullanılmasıdır.
+
+?? kuran
+Mümtehine sûresi hangi olayın ardından inmiştir?
+A) Mekke'nin fethi
+*B) Hudeybiye sonrası Medine'ye gelen kadın muhacirler
+C) Tebük Seferi
+D) Hendek Savaşı
+E) Bedir Savaşı
+= Mümtehine sûresi, Hudeybiye'den sonra iman edip Medine'ye gelen kadın muhacirler üzerine inmiştir.
+
+?? kuran
+Kıraat ilminde bir imamın raviden aldığı kıraata nispet edilen okuyuşa ne ad verilir?
+*A) Tarik
+B) Vecih
+C) Cüz
+D) Revm
+E) İşmâm
+= Tarik raviden alan kimseye nispet edilen kıraattir; vecih ise okuyucunun tercihine bağlı okuyuş farklarıdır.
+
+?? tefsir
+"Hibrü'l-ümme" lakaplı en büyük sahabe müfessiri kimdir?
+*A) Abdullah b. Abbâs
+B) Enes b. Mâlik
+C) Abdullah b. Mes'ûd
+D) Hz. Âişe
+E) Übey b. Ka'b
+= İbn Abbas "Hibrü'l-ümme" ve "Tercümânü'l-Kur'ân" lakaplarıyla anılır; Mekke tefsir ekolünün kurucusudur.
+
+?? tefsir
+Mekke tefsir ekolünün önde gelen talebelerinden biri kimdir?
+*A) Mücâhid
+B) Zeyd b. Eslem
+C) Muhammed b. Ka'b
+D) Mesrûk
+E) Alkame
+= Mekke ekolü İbn Abbas'a dayanır; öğrencileri Mücâhid, İkrime, Atâ ve Saîd b. Cübeyr'dir.
+
+?? tefsir
+İlk dilbilimsel tefsirlerden biri olan Meâni'l-Kur'ân kime aittir?
+A) Nesefî
+*B) Ferrâ
+C) Taberî
+D) Zemahşerî
+E) Beyzâvî
+= Ferrâ'nın Meâni'l-Kur'ân'ı erken dönem dilbilimsel tefsirlerdendir.
+
+?? tefsir
+Mefâtîhu'l-Gayb'ın yazarı Fahreddin er-Râzî hangi kelâm çizgisindedir?
+A) Şîa
+B) Mu'tezile
+C) Mâtürîdî
+D) Hâricî
+*E) Eş'arî
+= Râzî Eş'arî kelâmcıdır; tefsiri kelâmî ve felsefî tartışmalarla bilinir.
+
+?? tefsir
+Namaz, zekât, hac gibi emirlerin nasıl yapılacağını sünnetin açıklaması hangi sınıfa girer?
+*A) Mücmelin tebyîni
+B) Mutlakın takyîdi
+C) Nâsihin mensûha etkisi
+D) Müşkilin tavzîhi
+E) Mübhemin tafsîli
+= Lafzın kendisinden kaynaklanan kapalılığın sünnetle açıklanması mücmelin tebyînidir.
+
+?? tefsir
+Mâide 44'ü günah işleyen Müslümanları da kapsayacak şekilde tekfir yönünde yorumlayan tefsir örneği hangisini temsil eder?
+*A) Mezhebî tefsir (Hâricî)
+B) Dilbilimsel tefsir
+C) Rivayet tefsiri
+D) İlmî tefsir
+E) İşârî tefsir
+= Âyeti, günahkâr Müslümanı da kâfir sayacak şekilde yorumlamak Hâricî mezhebî tefsir örneğidir.
+
+?? tefsir
+Ebü'l-Leys es-Semerkandî'nin Bahrü'l-Ulûm tefsiri için hangisi doğrudur?
+A) İlmî tefsirdir
+B) Yalnız fıkıh içerir
+C) Mu'tezilî tefsirdir
+*D) İlmî (bilimsel) yönü yoktur
+E) Yalnız dil işler
+= Bahrü'l-Ulûm rivayet, dirayet, kıraat ve işârî yorum içerir; ilmî yönü yoktur.
+
+?? kelam
+Eş'arî, Mu'tezile'den ayrılmadan önce kimin öğrencisiydi?
+A) Vâsıl b. Atâ
+B) Cehm b. Safvân
+C) Hasan-ı Basrî
+*D) Cübbâî
+E) Kadı Abdülcebbâr
+= Eş'arî kırk yaşına kadar Mu'tezilî idi; hocası Cübbâî'dir.
+
+?? kelam
+Sıfatları inkâr ettikleri için "Muattıla" olarak anılan fırka hangisidir?
+A) Mürcie
+B) Haricîler
+C) Kaderiyye
+*D) Cehmiyye
+E) Mâtürîdiyye
+= Cehm b. Safvân'a nispet edilen Cehmiyye sıfatları nefyettiği için Muattıla diye anılır.
+
+?? kelam
+Mu'tezile'ye göre tevhid ilkesi neyi gerektirir?
+A) Kur'an'ın ezelî olduğunu
+B) İnsanın mecbur olduğunu
+C) Sıfatların hepsini zâttan ayrı kabul etmeyi
+*D) Allah'ın zâtından ayrı ezelî sıfatlar kabul edilmemesini
+E) Peygamberlerin masum olmadığını
+= Mu'tezile birden çok kadîm olmasın diye zâttan ayrı ezelî sıfat kabul etmez; bu görüş Kur'an'ın yaratılmış sayılmasına götürmüştür.
+
+?? kelam
+Mu'tezile'nin "adl" ilkesinin sonuçlarından biri hangisidir?
+A) İnsanın iradesi yoktur
+B) Şefaat büyük günahkârlar içindir
+*C) Kul kendi fiilinin yaratıcısıdır
+D) Büyük günah işleyen kâfirdir
+E) Allah her fiili yaratır
+= Adl ilkesine göre adil Allah kuluna kötülüğü yaratıp sonra cezalandırmaz; bu yüzden kul kendi fiilinin yaratıcısıdır.
+
+?? kelam
+Mu'tezile'nin va'd ve vaîd ilkesine göre Hz. Peygamber'in şefaati kimler içindir?
+A) Yalnız meleklere
+*B) Müminlerin derecesinin yükselmesi için
+C) Şefaat yoktur, hepsi cehennemdedir
+D) Büyük günahkârların kurtuluşu için
+E) Yalnız kâfirler için
+= Mu'tezile'ye göre tövbesiz ölen büyük günahkâr ebedî cehennemlik olur; şefaat ise müminlerin derecesini yükseltmek içindir.
+
+?? kelam
+Ateşle pamuğun yanması arasında akılla ispatlanabilir zorunlu bir bağ olmadığını savunan görüş hangi konuya girer?
+A) Hudûs
+B) Kesb
+*C) İlliyet (Gazzâlî)
+D) Ba's
+E) İmkân
+= Gazzâlî'ye göre tabiattaki düzen Allah'ın âdetidir (âdetullah); Allah dilerse mucizeyle bunu değiştirir.
+
+?? kelam
+Tekvîn sıfatını ayrı bir sübûtî sıfat sayan ekol hangisidir?
+A) Cebriyye
+B) Şîa
+C) Mu'tezile
+D) Eş'arîlik
+*E) Mâtürîdîlik
+= Mâtürîdîler tekvîni ezelî ve ayrı bir sıfat sayar; Eş'arîler ise kudret sıfatının bir taalluku olarak görür.
+
+?? hadis
+Ferd sanılan bir hadisin aynı sahabiden gelen başka bir rivayet yoluyla desteklenmesine ne denir?
+A) Cerh
+B) Şâhid
+C) Tahrîc
+*D) Mütâbaa
+E) İ'tibâr
+= Aynı sahabiden gelen destek mütâbi, başka sahabiden gelen aynı mana ise şâhiddir.
+
+?? hadis
+Bir hadisin başka bir sahabiden aynı manada rivayet edilmesine ne denir?
+A) Metrûk
+B) Mütâbi
+*C) Şâhid
+D) Müdrec
+E) Mu'dal
+= Şâhid, başka bir sahabiden aynı manada gelen rivayettir; destek arama işine ise i'tibâr denir.
+
+?? hadis
+İ'tibâr kavramı ne anlama gelir?
+A) Bir hadis kitabı
+B) Bir hadis çeşidi
+C) Uydurma hadis
+*D) Tek ravili hadisin başka rivayet yollarını araştırma yöntemi
+E) Bir ravi tabakası
+= İ'tibâr bir hadis çeşidi değil, mütâbi ve şâhid aramaya yönelik yöntemdir.
+
+?? hadis
+Görünüşte sahih iken bütün rivayet yolları toplanınca ortaya çıkan gizli kusura ne ad verilir?
+*A) İllet
+B) Şüzûz
+C) Ta'dîl
+D) Mutâbaa
+E) Metrûk
+= İllet, sahih görünen hadisin gizli kusurudur; illetli hadise muallel (ma'lûl) denir.
+
+?? hadis
+Ravinin kendi açıklamasını hadis metnine katmasıyla oluşan hadis türü hangisidir?
+*A) Müdrec
+B) Maklûb
+C) Münker
+D) Muztarib
+E) Musahhaf
+= Müdrec, ravi sözünün hadise katılmasıdır; örnekte "abdesti tam alın" kısmı Ebû Hüreyre'nin sözüdür.
+
+?? hadis
+Yalan söylemekle itham edilen ravinin tek başına rivayet ettiği hadise ne ad verilir?
+A) Münker
+B) Mevzû
+C) Şâz
+D) Mürsel
+*E) Metrûk
+= Yalanı kesinleşirse hadis mevzû, yalanla itham edilirse metrûk olur.
+
+?? hadis
+Her tabakasında en az iki ravisi bulunan hadise ne ad verilir?
+A) Garîb
+B) Meşhur
+*C) Azîz
+D) Ferd
+E) Mütevâtir
+= Azîz hadisin senedinin her tabakasında en az iki ravi vardır; meşhurda üç ravi aranır.
+
+?? siyer
+Mûte Savaşı'nda ilk üç komutan sırasıyla kimlerdir?
+A) Hz. Hamza, Zeyd, Hâlid
+*B) Zeyd b. Hârise, Câfer b. Ebû Tâlib, Abdullah b. Revâha
+C) Hâlid b. Velîd, Zeyd, Câfer
+D) Zübeyr, Talha, Sa'd
+E) Hz. Ali, Hz. Ömer, Hz. Osman
+= Üç komutan şehit düşünce ordunun başına Hâlid b. Velîd getirilmiştir.
+
+?? siyer
+Uhud Savaşı'nda Peygamberimizin kendi görüşüne rağmen ne yapıldığı bilinir?
+A) Hendek kazıldı
+B) Şehirde savunma yapıldı
+C) Antlaşma imzalandı
+*D) Çoğunluğa uyup şehir dışına çıkıldı
+E) Hayber kuşatıldı
+= Peygamber çoğunluğun görüşüne uyup şehir dışına çıktı; okçuların tepeyi terk etmesiyle yenilgi yaşandı.
+
+?? siyer
+Mısır hangi halife döneminde ve hangi komutanla fethedilmiştir?
+*A) Hz. Ömer; Amr b. Âs
+B) Emevîler; Mûsâ b. Nusayr
+C) Hz. Ebû Bekir; Hâlid b. Velîd
+D) Hz. Osman; Muâviye
+E) Hz. Ali; Mâlik el-Eşter
+= Mısır Hz. Ömer döneminde Amr b. Âs komutasında fethedilmiştir.
+
+?? siyer
+Hz. Ebû Bekir döneminde Bizans'a karşı yapılan ve Hâlid b. Velîd'in komuta ettiği savaş hangisidir?
+A) Mûte
+B) Yermük
+C) Nehavend
+D) Kadisiye
+*E) Ecnâdeyn
+= Ecnâdeyn (13/634) Suriye ve Filistin'in kapısını açan savaştır.
+
+?? siyer
+Süfyânî dönemi nasıl sona ermiş ve hangi hanedan başlamıştır?
+A) Cemel ile; Haricîler
+B) Harre ile; Selçuklular
+*C) II. Muâviye'nin ölümüyle; Mervânîler
+D) Kerbelâ ile; Fâtımîler
+E) Abbâsî ihtilaliyle; Emevîler
+= II. Muâviye veliaht bırakmadan ölünce Mervân b. Hakem halife seçildi ve Mervânîler dönemi başladı.
+
+?? siyer
+Moğolları Aynicâlût'ta durdurup Haçlılara son veren Sünnî devlet hangisidir?
+A) Muvahhidler
+B) Gazneliler
+C) Fâtımîler
+D) İdrîsîler
+*E) Memlükler
+= Memlükler Mısır ve Suriye'de hüküm sürmüş, Osmanlı 1517'de onlara son vermiştir.
+
+?? siyer
+Kutadgu Bilig'in yazarı kimdir?
+A) Kaşgarlı Mahmud
+B) Nizâmülmülk
+C) Ahmed Yesevî
+D) Edib Ahmed Yüknekî
+*E) Yusuf Has Hâcib
+= Kutadgu Bilig Karahanlılar döneminde Yusuf Has Hâcib tarafından yazılmıştır.
+
+?? mezhep
+On iki imama inanan, Şia'nın en kalabalık kolu hangisidir?
+A) Zeydiyye
+B) Nusayrîlik
+*C) İmâmiyye
+D) İsmâiliyye
+E) Dürzîlik
+= İmâmiyye imametin nasla Hz. Ali soyuna ait olduğunu, imamların masum olduğunu ve on ikinci imamın gaybette olduğunu kabul eder.
+
+?? mezhep
+Kitâbü'l-Mecmû' adlı kitabı bulunan, Hz. Ali'ye uluhiyet atfeden aşırı Şiî fırka hangisidir?
+*A) Nusayrîlik
+B) Dürzîlik
+C) Bâbîlik
+D) Yezîdîlik
+E) Zeydiyye
+= Nusayrîlik Muhammed b. Nusayr'a nispet edilir ve Suriye ile Hatay'da yaşar.
+
+?? mezhep
+Fâtımî devletinin dayandığı, "Küni-Kader" ilkesiyle anılan Bâtınî kol hangisidir?
+A) Zeydiyye
+B) İmâmiyye
+C) Nusayrîlik
+D) Kadiyânîlik
+*E) İsmâilîlik
+= İsmâilîlik imametin Ca'fer es-Sâdık'tan sonra büyük oğlu İsmail'e geçtiğini kabul eder.
+
+?? dinler
+Hristiyanlığın kutsal kitabının ikinci bölümü olan Yeni Ahit kaç kitaptan oluşur?
+A) 39
+B) 12
+*C) 27
+D) 4
+E) 66
+= Yeni Ahit 27 kitaptan oluşur: dört İncil, Resullerin İşleri, mektuplar ve Vahiy.
+
+?? dinler
+Mecûsîlikte ölülerin topraktan kirlenmesin diye bırakıldığı yapıya ne denir?
+A) Pagoda
+*B) Dahme
+C) Gurdvara
+D) Kilise
+E) Sinagog
+= Zerdüştlükte ölüler toprağı kirletmesin diye Dahme (sessizlik kulesi) üzerine bırakılır.
