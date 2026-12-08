@@ -1,0 +1,570 @@
+?? fikih
+Ali arabasını Veli'ye satmış, ancak teslim etmeden önce araba Ali'nin elindeyken kazada hasar görmüştür.
+Hanefîlere göre bu durumda aşağıdakilerden hangisi doğrudur?
++ Hasar satıcıya aittir; alıcı akdi feshedebilir
+- Hasar alıcıya aittir
+- Hasar iki tarafa eşit bölünür
+- Alıcı hasarlı arabayı almak zorundadır
+- Satış kendiliğinden fâsid olur ve satıcı ceza öder
+= Satılan mal teslim edilinceye kadar satıcının sorumluluğundadır.
+
+?? fikih
+Hanefîlere göre satın alınan taşınır bir malın teslim alınmadan başkasına satılması hakkında aşağıdakilerden hangisi doğrudur?
++ Caiz değildir
+- Her durumda caizdir
+- Kâr edilmezse caizdir
+- Yalnızca yiyeceklerde caizdir
+- Sünnettir
+= Hadiste teslim alınmadan malın satılması yasaklanmıştır.
+
+?? fikih
+İnternet üzerinden yapılan alışverişlerle ilgili aşağıdakilerden hangisi doğrudur?
++ İcâb ve kabul gerçekleşip mal belirli olduğu sürece caizdir; malı görmeden alanın görünce cayma hakkı vardır
+- Akit meclisi aynı olmadığı için her durumda bâtıldır
+- Yalnızca peşin ödemede caizdir
+- Yalnızca kitap alımında caizdir
+- Mal görülmediği için haramdır
+= Uzaktan yapılan akitlerde de rıza ve belirlilik esastır; hıyâr-ı ru'yet alıcıyı korur.
+
+?? fikih
+Katılım bankasının müşterinin istediği malı satın alıp üzerine belirli bir kâr ekleyerek ona vadeli satması hangi akde dayanır?
++ Murâbaha
+- Mudârebe
+- Selem
+- Tevliye
+- İcâre
+= Murâbahada malın maliyeti ve eklenen kâr alıcıya açıklanır.
+
+?? fikih
+Hz. Peygamber'in işçinin ücretiyle ilgili tavsiyesi aşağıdakilerden hangisidir?
++ İşçiye ücretini teri kurumadan verin
+- İşçiye ücretini yıl sonunda verin
+- İşçiye ücret vermek sünnet değildir
+- İşçiye yalnızca yemek verin
+- İşçinin ücretini işi bitirmeden ödeyin
+= Hadis, emeğin karşılığının geciktirilmeden ödenmesini öğütler.
+
+?? fikih
+Ali'nin sermaye, Veli'nin emek koyduğu bir mudârebe ortaklığında Veli'nin kusuru olmadan zarar oluşmuştur.
+Bu zararla ilgili aşağıdakilerden hangisi doğrudur?
++ Maddi zararı sermaye sahibi Ali üstlenir; Veli emeğinin karşılığını alamaz
+- Zararı tamamen Veli öder
+- Zarar iki ortağa eşit bölünür
+- Zararı devlet karşılar
+- Veli, Ali'ye faiz öder
+= Mudârebede kusur yoksa sermaye zararı sermayedara, emek kaybı ise çalışana aittir.
+
+?? fikih
+Hanefîlere göre alacaklının rehin olarak aldığı maldan faydalanması hakkında aşağıdakilerden hangisi doğrudur?
++ Rehinden faydalanamaz; çünkü bu faiz şüphesi taşır
+- Dilediği gibi faydalanabilir
+- Rehini satıp parasını kullanabilir
+- Rehini kiraya verip kirasını alabilir
+- Rehini hediye edebilir
+= Rehin yalnızca alacağın güvencesidir; ondan sağlanan fayda ödünç karşılığı fazlalık sayılır.
+
+?? fikih
+Borçlunun isteğiyle kefil olan bir kişi borcu alacaklıya ödemiştir.
+Bu kişinin durumu nedir?
++ Ödediği miktarı asıl borçludan isteyebilir
+- Hiçbir şey isteyemez
+- Ödediğinin iki katını isteyebilir
+- Yalnızca yarısını isteyebilir
+- Borçlunun mirasçılarından isteyemez
+= Borçlunun emriyle kefil olan kişi ödediğini ona rücû ederek isteyebilir.
+
+?? fikih
+Bir baba oğluna bir ev hibe etmiş ve evi teslim etmiştir; daha sonra hibeden dönmek istemektedir.
+Hanefîlere göre bu mümkün müdür?
++ Mümkün değildir; mahrem akrabaya yapılan hibeden dönülemez
+- Her zaman mümkündür
+- Mahkeme kararıyla mümkündür
+- Evin yarısı için mümkündür
+- Oğlu evlenirse mümkündür
+= Hanefîlere göre mahrem akrabaya ve eşe yapılan hibeden rücû edilemez.
+
+?? fikih
+Vakıf mallarıyla ilgili,
+I. Satılamaz.
+II. Miras yoluyla mirasçılara geçmez.
+III. Vakfedenin koyduğu meşru şartlara uyulur.
+ifadelerinden hangileri doğrudur?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= "Vâkıfın şartı şâriin nassı gibidir" ilkesi, meşru vakıf şartlarına uyulmasını ifade eder.
+
+?? fikih
+İsrâ 23'teki "Anne babaya öf bile deme" yasağından, onları dövmenin öncelikle haram olduğu sonucu çıkarılmıştır.
+Hanefî usûlünde bu çıkarım hangi delâlet türüdür?
++ Delâletü'n-nass
+- İbâretü'n-nass
+- İşâretü'n-nass
+- İktizâü'n-nass
+- Mefhûm-ı muhâlif
+= Sözün anlamından, daha kuvvetli olarak aynı hükmün başka bir duruma uygulanmasına delâletü'n-nass denir.
+
+?? fikih
+Nisâ 23'teki "Anneleriniz size haram kılındı" ifadesinden "onlarla evlenmek haram kılındı" anlamının çıkarılması hangi delâlettir?
++ İktizâü'n-nass
+- İbâretü'n-nass
+- İşâretü'n-nass
+- Delâletü'n-nass
+- Mefhûm-ı muhâlif
+= Sözün doğru anlaşılabilmesi için zorunlu olarak takdir edilen anlama iktizâü'n-nass denir.
+
+?? fikih
+Mecelle'deki "Ezmanın tağayyürü ile ahkâmın tağayyürü inkâr olunamaz" kaidesi ne anlatır?
++ Örfe dayalı hükümlerin zamanın değişmesiyle değişebileceğini
+- Kesin nasların zamanla değişebileceğini
+- İbadetlerin zamanla değiştirileceğini
+- Hükümlerin hiçbir zaman değişmeyeceğini
+- Yalnızca ceza hükümlerinin değişebileceğini
+= Kaide nassa değil, örf ve maslahata dayalı hükümlerle ilgilidir.
+
+?? fikih
+Bir yol genişletme çalışmasında, toplumun yararı için bir kişinin evi bedeli ödenerek kamulaştırılmıştır.
+Bu uygulama hangi Mecelle kaidesiyle açıklanabilir?
++ Umumi zararı önlemek için özel zarar tercih edilir
+- Kesin bilgi şüpheyle ortadan kalkmaz
+- Âdet hakemdir
+- İşler maksatlarına göredir
+- Asıl olan beraat-i zimmettir
+= Mecelle'ye göre toplumun zararını önlemek için bireysel zarar göze alınabilir.
+
+?? fikih
+Kesimden önce hayvanın elektrikle sersemletilmesi hakkında Diyanet'in görüşü hangisidir?
++ Hayvan kesim anında canlı ise ve uygulama onu öldürmüyorsa caizdir
+- Her durumda haramdır
+- Sersemletilen hayvan mutlaka mekruhtur
+- Yalnızca kurbanlarda caizdir
+- Sersemletme zorunludur
+= Önemli olan hayvanın kesim sırasında canlı olması ve İslâmî usule göre kesilmesidir.
+
+?? fikih
+Hanefîlere göre zekâtın toplandığı yerden başka bir beldeye gönderilmesi hakkında aşağıdakilerden hangisi doğrudur?
++ Akrabalar veya daha muhtaç olanlar için gönderilmesi caizdir
+- Hiçbir şekilde caiz değildir
+- Zekât yalnızca Mekke'ye gönderilir
+- Başka beldeye gönderilen zekât geçersizdir
+- Yalnızca yöneticinin izniyle caizdir
+= Kural olarak zekâtın bulunduğu yerin fakirlerine verilmesi esastır; ancak daha muhtaç olanlara göndermek caizdir.
+
+?? fikih
+Para karşılığı bilet alınıp kurayla büyük ikramiye kazanılan şans oyunlarının hükmü nedir?
++ Kumar niteliği taşıdığı için haramdır
+- Caizdir
+- Yalnızca hayır amaçlıysa caizdir
+- Sünnettir
+- Mekruh-ı tenzîhîdir
+= Bir tarafın kazancının diğerlerinin kaybına dayandığı şans oyunları kumar (meysir) kapsamındadır.
+
+?? fikih
+Bir vatandaşın işini yaptırabilmek için ilgili memura verdiği "hediye"nin hükmü nedir?
++ Rüşvettir ve haramdır
+- Hediye olduğu için sünnettir
+- Mubahtır
+- Memurun hakkıdır
+- Yalnızca mekruhtur
+= Hadiste rüşvet veren ve alana lanet edildiği bildirilir; görev sebebiyle verilen hediye rüşvet hükmündedir.
+
+?? fikih
+Mecelle'deki "Meşakkat teysîri celbeder" kaidesine aşağıdakilerden hangisi örnektir?
++ Ayakta duramayan hastanın namazı oturarak kılması
+- Hırsızlık haddinin uygulanması
+- Zekâtın kırkta bir olması
+- Nikâhta şahit bulunması
+- Kurbanın bayramda kesilmesi
+= Zorluk kolaylığı getirir; hastalık ve yolculuk gibi durumlarda ruhsatlar bu ilkeye dayanır.
+
+?? fikih
+Bir hayvanın kesim sırasında kesilmesi gereken damar ve borulardan Hanefîlere göre en az kaçının kesilmesi yeterlidir?
++ Dört borudan üçünün
+- Yalnızca birinin
+- Yalnızca ikisinin
+- Dördünün de mutlaka
+- Hiçbirinin
+= Ebû Hanîfe'ye göre yemek borusu, nefes borusu ve iki şah damardan herhangi üçünün kesilmesi yeterlidir.
+
+?? kuran
+"Yed'ûne" (يَدْعُونَ) kelimesindeki sakin dâl nasıl okunur?
++ Kalkale ile
+- Ğunne ile
+- İhfâ ile
+- İdgamla
+- Med ile
+= Dâl kalkale harflerinden olduğu için sakin olduğunda sarsıntılı okunur.
+
+?? kuran
+"Min mâin" ifadesinde sakin nûndan sonra mîm gelmesiyle hangi kural uygulanır?
++ İdgâm-ı maa'l-ğunne
+- İdgâm-ı bilâ ğunne
+- İzhar
+- İklâb
+- İhfâ
+= Mîm, ğunneli idgam harflerinden (yemnû) biridir.
+
+?? kuran
+"Semîun basîr" ifadesinde tenvinden sonra bâ gelmesiyle hangi kural uygulanır?
++ İklâb
+- İzhar
+- İhfâ
+- İdgâm-ı maa'l-ğunne
+- Kalkale
+= Tenvin veya sakin nûndan sonra bâ gelirse nûn sesi mîme dönüştürülür.
+
+?? kuran
+"Alîmun hakîm" ifadesinde tenvinden sonra ha (ح) gelmesiyle hangi kural uygulanır?
++ İzhar
+- İhfâ
+- İklâb
+- İdgâm-ı bilâ ğunne
+- İdgâm-ı maa'l-ğunne
+= Ha boğaz harflerinden olduğu için tenvin açıkça okunur.
+
+?? kuran
+"Hum fîhâ" ifadesinde sakin mîmden sonra fe gelmesiyle hangi kural uygulanır?
++ İzhar-ı şefevî
+- İhfâ-i şefevî
+- İdgâm-ı misleyn
+- İklâb
+- İhfâ
+= Sakin mîmden sonra fe ve vâv geldiğinde mîmin açıkça okunmasına özellikle dikkat edilir.
+
+?? kuran
+"Yâ eyyühe'l-kâfirûn" âyetinin sonunda durulduğunda "kâfirûn" kelimesinde hangi med oluşur?
++ Medd-i ârız
+- Medd-i muttasıl
+- Medd-i munfasıl
+- Medd-i lâzım
+- Medd-i ivaz
+= Vakıf sebebiyle son harf geçici olarak sakin olduğu için ârız med yapılır.
+
+?? kuran
+Tecvidde kalın okunan harflerle ilgili,
+I. Sâd
+II. Tı
+III. Sîn
+ifadelerinden hangileri kalın okunan harflerdendir?
++ I ve II
+- Yalnız I
+- Yalnız III
+- II ve III
+- I, II ve III
+= Sîn ince okunan (müstefile) harflerdendir.
+
+?? tefsir
+Kur'an'da imanla birlikte sıkça zikredilen ve dine uygun iyi işleri ifade eden kavram hangisidir?
++ Salih amel
+- Fesâd
+- Zulüm
+- İsrâf
+- Nifak
+= Kur'an'da "iman edip salih amel işleyenler" ifadesi sıkça geçer.
+
+?? tefsir
+Cibrîl hadisinde "Allah'ı görüyormuş gibi ibadet etmek" şeklinde tanımlanan kavram hangisidir?
++ İhsan
+- İslâm
+- İman
+- Takva
+- Tevekkül
+= Hadiste ihsan, "Sen O'nu görmesen de O seni görüyor" şuuruyla ibadet olarak açıklanır.
+
+?? tefsir
+Kur'an'da yeryüzünde düzeni bozmak anlamında kullanılan kavram hangisidir?
++ Fesâd
+- Islah
+- İhsan
+- Takva
+- Tezkiye
+= Kur'an fesat çıkaranları kınar ve ıslahı (düzeltmeyi) över.
+
+?? tefsir
+Kur'an'da "bir şeyi yerine koymamak" ve haksızlık anlamında kullanılan kavram hangisidir?
++ Zulüm
+- Adalet
+- Şükür
+- Sabır
+- Hilm
+= Lokmân 13'te şirk büyük bir zulüm olarak nitelenir.
+
+?? tefsir
+Kur'an'da nimeti inkâr etmek anlamındaki "küfran" kavramının zıddı hangisidir?
++ Şükür
+- Sabır
+- Tevbe
+- İhlâs
+- Tevekkül
+= İbrâhîm 7'de şükredene nimetin artırılacağı, nankörlük edene azap olduğu bildirilir.
+
+?? tefsir
+Şems 9'daki "Nefsini arındıran kurtuluşa ermiştir" ifadesinde geçen arınma kavramı hangisidir?
++ Tezkiye
+- Tahrif
+- Tevil
+- Tefsir
+- Tecvid
+= Tezkiye, nefsi kötülüklerden temizleyip güzel ahlâkla geliştirmektir.
+
+?? tefsir
+Kur'an'daki "din" kelimesinin anlamlarıyla ilgili,
+I. Hesap ve ceza (yevmi'd-dîn)
+II. İtaat ve boyun eğme
+III. Ticaret ve alışveriş
+ifadelerinden hangileri doğrudur?
++ I ve II
+- Yalnız I
+- Yalnız III
+- II ve III
+- I, II ve III
+= Din kelimesi Kur'an'da hesap günü, itaat ve inanç sistemi anlamlarında kullanılır.
+
+?? kelam
+Varlığı yalnızca maddeden ibaret gören ve ruh ile Allah gibi maddî olmayan varlıkları reddeden görüş hangisidir?
++ Materyalizm
+- Deizm
+- Panteizm
+- Teizm
+- Agnostisizm
+= Kelâmcılar âlemin sonradan olmasından hareketle materyalizmi eleştirmiştir.
+
+?? kelam
+Dinin toplumsal ve siyasal alandan çekilip bireysel alana sınırlanmasını savunan anlayışa ne denir?
++ Sekülerizm
+- Deizm
+- Panteizm
+- Gnostisizm
+- Fideizm
+= Sekülerizm, dinin kamusal hayattaki etkisinin azalmasını ifade eder.
+
+?? kelam
+Allah ile evreni özdeş sayan görüşe ne denir?
++ Panteizm
+- Deizm
+- Ateizm
+- Düalizm
+- Teizm
+= İslâm'a göre Allah yaratıcıdır, evren ise yaratılmıştır; ikisi özdeş değildir.
+
+?? kelam
+Bir kişi "Allah her şeye gücü yetiyorsa neden dünyada kötülük vardır?" diye sormaktadır.
+Kelâmcıların bu soruya verdiği cevaplardan en uygun olanı hangisidir?
++ Dünya imtihan yeridir; kötülükler de ilâhî hikmet çerçevesinde imtihanın parçasıdır
+- Allah kötülüklerden habersizdir
+- Kötülükleri Allah değil başka bir ilah yaratır
+- Kötülük gerçek değildir, hayaldir
+- Allah'ın gücü sınırlıdır
+= Mülk 2'de ölüm ve hayatın kimin daha güzel amel işleyeceğini sınamak için yaratıldığı bildirilir.
+
+?? kelam
+Yalnızca deney ve gözlemle elde edilen bilgiyi geçerli sayan felsefi akım hangisidir?
++ Pozitivizm
+- Nihilizm
+- Panteizm
+- Deizm
+- Mistisizm
+= İslâm bilgi anlayışında duyuların yanında akıl ve doğru haber de bilgi kaynağıdır.
+
+?? kelam
+Hiçbir değerin ve anlamın olmadığını savunan akım hangisidir?
++ Nihilizm
+- Pozitivizm
+- Materyalizm
+- Deizm
+- Agnostisizm
+= İslâm, hayatın bir anlamı ve amacı olduğunu bildirir.
+
+?? kelam
+Deizm ile İslâm arasındaki farklarla ilgili,
+I. Deizm vahyi reddeder, İslâm kabul eder.
+II. Deizm peygamberliği reddeder.
+III. Deizm bir yaratıcının varlığını reddeder.
+ifadelerinden hangileri doğrudur?
++ I ve II
+- Yalnız I
+- Yalnız III
+- II ve III
+- I, II ve III
+= Deizm yaratıcıyı kabul eder, ancak vahyi, peygamberliği ve Allah'ın âleme müdahalesini reddeder.
+
+?? hadis
+Kütüb-i Sitte müellifleri hangi asırda yaşamıştır?
++ Hicrî üçüncü asır
+- Hicrî birinci asır
+- Hicrî ikinci asrın başı
+- Hicrî beşinci asır
+- Hicrî yedinci asır
+= Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce hicrî üçüncü asırda eserlerini yazmıştır.
+
+?? hadis
+Kütüb-i Sitte, Muvatta, Müsned ve Dârimî'deki hadis lafızlarının fihristi olan eser hangisidir?
++ el-Mu'cemü'l-müfehres li-elfâzi'l-hadîs
+- Tuhfetü'l-eşrâf
+- Mîzânü'l-i'tidâl
+- el-Câmiu's-sağîr
+- Riyâzü's-Sâlihîn
+= Bu fihrist, bir hadisin içindeki kelimeden hareketle kaynağını bulmayı sağlar.
+
+?? hadis
+Diyanet İşleri Başkanlığının hadisleri konu başlıkları altında açıklayan çok ciltli eseri hangisidir?
++ Hadislerle İslâm
+- Kur'an Yolu
+- İlmihal
+- Fetvalar
+- Dini Kavramlar Sözlüğü
+= Hadislerle İslâm, hadisleri günümüz okuruna konu başlıklarıyla sunan bir Diyanet yayınıdır.
+
+?? hadis
+Kütüb-i Sitte'ye Muvatta, Ahmed b. Hanbel'in Müsned'i ve Dârimî'nin Sünen'inin eklenmesiyle oluşan dokuz kitaba ne denir?
++ Kütüb-i tis'a
+- Kütüb-i hamse
+- Sahîhayn
+- Sünen-i erbaa
+- Erbaîn
+= Kütüb-i tis'a, temel hadis kaynaklarının genişletilmiş listesidir.
+
+?? hadis
+Şâfiî fıkhına göre konuları düzenlenmiş geniş bir hadis eseri olan es-Sünenü'l-kübrâ'nın müellifi kimdir?
++ Beyhakî
+- Tahâvî
+- Dârekutnî
+- İbn Hacer
+- Nevevî
+= Beyhakî, Şâfiî mezhebinin delillerini hadislerle desteklemesiyle tanınır.
+
+?? hadis
+Hanefî fıkhının hadis delillerini ortaya koyan "Şerhu Meâni'l-âsâr" adlı eserin müellifi kimdir?
++ Tahâvî
+- Beyhakî
+- Buhârî
+- Müslim
+- Nesâî
+= Tahâvî bu eserinde farklı rivayetleri karşılaştırarak Hanefî görüşlerin delillerini açıklamıştır.
+
+?? hadis
+Sahîhayn ile ilgili,
+I. Buhârî ve Müslim'in Sahîh'leridir.
+II. Âlimlerce Kur'an'dan sonra en sahih kitaplar kabul edilmiştir.
+III. İçlerindeki bütün hadisler mütevâtirdir.
+ifadelerinden hangileri doğrudur?
++ I ve II
+- Yalnız I
+- Yalnız III
+- II ve III
+- I, II ve III
+= Sahîhayn'daki hadislerin büyük çoğunluğu âhâd rivayetlerdir.
+
+?? siyer
+Satuk Buğra Han'ın Müslüman olmasıyla İslâm'ı resmî din olarak kabul eden ilk Türk devleti hangisidir?
++ Karahanlılar
+- Gazneliler
+- Büyük Selçuklular
+- Osmanlılar
+- Tolunoğulları
+= Karahanlılar 10. yüzyılda İslâm'ı devlet olarak kabul etmiştir.
+
+?? siyer
+Hindistan'a düzenlediği seferlerle tanınan Gazneli hükümdarı kimdir?
++ Gazneli Mahmud
+- Tuğrul Bey
+- Alparslan
+- Satuk Buğra Han
+- Melikşah
+= Gazneli Mahmud, İslâm'ın Hindistan'da yayılmasında etkili olmuştur.
+
+?? siyer
+1040'ta Gaznelilere karşı kazanılarak Büyük Selçuklu Devleti'nin kurulmasını sağlayan savaş hangisidir?
++ Dandanakan
+- Malazgirt
+- Talas
+- Miryokefalon
+- Kösedağ
+= Dandanakan'dan sonra Selçuklular Horasan'a hâkim olmuştur.
+
+?? siyer
+Karahanlılar döneminde yazılan ve devlet yönetimine dair öğütler içeren "Kutadgu Bilig"in yazarı kimdir?
++ Yusuf Has Hâcib
+- Kâşgarlı Mahmud
+- Ahmed Yesevî
+- Nizâmülmülk
+- Edip Ahmed
+= Kutadgu Bilig, "mutluluk veren bilgi" anlamına gelir.
+
+?? siyer
+Türkçenin Araplara öğretilmesi amacıyla yazılan "Dîvânü Lügâti't-Türk"ün yazarı kimdir?
++ Kâşgarlı Mahmud
+- Yusuf Has Hâcib
+- Ahmed Yesevî
+- Kâtip Çelebi
+- Evliya Çelebi
+= Eser, Abbâsî halifesine sunulmuştur.
+
+?? siyer
+Osmanlılar ve hilafetle ilgili,
+I. Hilafet Yavuz Sultan Selim döneminde Osmanlılara geçmiştir.
+II. İstanbul Fatih Sultan Mehmed tarafından fethedilmiştir.
+III. Hilafet 1924'te kaldırılmıştır.
+ifadelerinden hangileri doğrudur?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= Hilafetin kaldırıldığı gün Diyanet İşleri Reisliği de kurulmuştur.
+
+?? siyer
+1260'ta Ayn Câlût'ta Moğolları durduran devlet hangisidir?
++ Memlükler
+- Eyyûbîler
+- Abbâsîler
+- Selçuklular
+- Fâtımîler
+= Ayn Câlût zaferi Moğolların Mısır'a ilerleyişini durdurmuştur.
+
+?? mezhep
+Müslümanların sömürgeciliğe karşı birleşmesi gerektiğini savunan "İttihâd-ı İslâm" düşüncesinin öncüsü kimdir?
++ Cemâleddîn Efgânî
+- Seyyid Ahmed Han
+- Muhammed b. Abdülvehhâb
+- İbn Teymiyye
+- Ahmed Cevdet Paşa
+= Efgânî, Muhammed Abduh'un da hocasıdır.
+
+?? mezhep
+Hindistan'da Aligarh'ta modern eğitim kurumu kurarak Müslümanların Batı bilimleriyle tanışmasını savunan düşünür kimdir?
++ Seyyid Ahmed Han
+- Muhammed İkbal
+- Mevdûdî
+- Cemâleddîn Efgânî
+- Reşîd Rızâ
+= Seyyid Ahmed Han'ın çalışmaları Aligarh Üniversitesi'nin temelini oluşturmuştur.
+
+?? mezhep
+"İslâm'da Dinî Düşüncenin Yeniden İnşası" adlı eseriyle tanınan şair ve düşünür kimdir?
++ Muhammed İkbal
+- Seyyid Ahmed Han
+- Muhammed Abduh
+- Hasan el-Bennâ
+- Mehmet Âkif Ersoy
+= İkbal, Pakistan'ın kuruluş düşüncesini de etkilemiştir.
+
+?? dinler
+Hinduizm kökenli olup Krişna'ya bağlılığı esas alan ve ISKCON olarak bilinen yeni dinî hareket hangisidir?
++ Hare Krişna
+- Bahâîlik
+- Mormonluk
+- Yehova Şahitleri
+- Kadıyânîlik
+= Hareket 1966'da ABD'de kurulmuştur.
+
+?? dinler
+Farklı dinlerden ve ezoterik öğretilerden unsurları birleştirerek bireysel ruhsallığı öne çıkaran yeni dinî akıma ne ad verilir?
++ New Age (Yeni Çağ)
+- Reform
+- Ortodoksi
+- Ekümenizm
+- Monoteizm
+= New Age akımında astroloji, meditasyon ve reenkarnasyon gibi unsurlar bir arada bulunur.
