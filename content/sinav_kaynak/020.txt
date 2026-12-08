@@ -1,0 +1,539 @@
+?? fikih
+Kesin delille sabit olan ve terki ceza gerektiren dinî hükme ne denir?
++ Farz
+- Vâcip
+- Sünnet
+- Mübah
+- Mekruh
+= Farzı inkâr eden dinden çıkar; terk eden büyük günah işler.
+
+?? fikih
+Hanefîlerde zannî delille sabit olan ve terki günah olan hükme ne denir?
++ Vâcip
+- Farz
+- Sünnet
+- Müstehap
+- Mübah
+= Hanefîler farz ile vâcibi ayırır, cumhur ayırmaz.
+
+?? fikih
+Yapılması da yapılmaması da eşit olan hükme ne denir?
++ Mübah
+- Farz
+- Vâcip
+- Haram
+- Mekruh tahrîmî
+= Mübahın yapılması sevap, terki günah gerektirmez.
+
+?? fikih
+Hanefîlerde "mekruh-ı tahrîmî" hükmü hangisine yakındır?
++ Harama
+- Farza
+- Sünnete
+- Mübaha
+- Müstehaba
+= Mekruh-ı tahrîmî haram derecesine yakın yasaktır.
+
+?? fikih
+Müstehap (mendup) olan şey için hüküm nedir?
++ Yapılırsa sevap kazanılır, terk edilirse günah olmaz
+- Terk edilirse günah olur
+- Yapılırsa günah olur
+- Yapılması yasaktır
+- Terki cezayı gerektirir
+= Müstehap fazilet kazandıran davranışlardır.
+
+?? fikih
+Edille-i şer'iyyenin (hükmün kaynaklarının) temel dördü hangisidir?
++ Kitap, sünnet, icmâ, kıyas
+- Kitap, rüya, hayal, fal
+- Örf, adet, tahmin, kıyas
+- Sünnet, gelenek, şiir, tarih
+- İcmâ, rüya, akıl, hayal
+= Bu dörtlü Hanefî ve Şâfiî usulünde esastır.
+
+?? fikih
+İcmâ nedir?
++ Bir dönemde müctehidlerin bir hüküm üzerinde birleşmesi
+- Bir kişinin hükmü
+- Halkın örfü
+- Rüyada görülen hüküm
+- Bir hâkimin kararı
+= İcmâ naslar kadar bağlayıcı kabul edilir.
+
+?? fikih
+Kıyas nedir?
++ Hakkında nas bulunmayan konuyu benzer nas bulunan konuya illet birliğiyle bağlamak
+- Rüyadan hüküm çıkarmak
+- Halkın isteğine uymak
+- Hükmü saklamak
+- Yeni âyet getirmek
+= Kıyas dört unsurdan oluşur: asıl, fer', hüküm ve illet.
+
+?? fikih
+İstihsân nedir?
++ Kıyasın verdiği sonuç yerine daha uygun ve güçlü gerekçeyi tercih etmek
+- Kıyasın tamamen terk edilmesi
+- Hükmü iptal etmek
+- Hükme itiraz etmek
+- Tamamen akıl yürütmek
+= İstihsân özellikle Hanefî usulünün tanınmış yöntemidir.
+
+?? fikih
+Hanefîlerde "örf" hakkında doğru olan nedir?
++ Nasla çelişmedikçe hükümde dikkate alınır
+- Nası her zaman geçersiz kılar
+- Hiçbir şekilde dikkate alınmaz
+- Yalnız ibadetlerde geçerlidir
+- Sadece evlilikte geçerlidir
+= Örf muamelât alanında önemli bir kaynak olabilir.
+
+?? fikih
+Toplum yararını gözeten, nasta açık dayanağı olmayan maslahata ne denir?
++ Mesâlih-i mürsele
+- İcmâ
+- Kıyas
+- İstishâb
+- İstihsân
+= Mâlikîlerde bu delil yaygın biçimde kullanılır.
+
+?? fikih
+Zarar doğurabilecek yola kapıyı kapatmak ilkesine ne denir?
++ Sedd-i zerâî'
+- İstishâb
+- İcmâ
+- Kıyas
+- Tahsîs
+= Zararın önlenmesi için meşru görünen yolun da yasaklanması anlamına gelir.
+
+?? fikih
+Bir şeyin önceki hâlinin devam ettiğini esas alan ilkeye ne denir?
++ İstishâb
+- İstihsân
+- Kıyas
+- İcmâ
+- Örf
+= Şüphe ile yakîn zâil olmaz ilkesi buna dayanır.
+
+?? fikih
+Zorunluluk hâlinde haramın mübah olması ilkesinin dayanağı olan âyet hangisidir?
++ Bakara 173
+- Fâtiha 1
+- Kevser 1
+- Nâs 1
+- Alak 1
+= Zorda kalanın günah işlemiş sayılmayacağı bildirilir.
+
+?? fikih
+Azîmet ve ruhsat kavramlarında "ruhsat" ne demektir?
++ Özür sebebiyle kolaylık tanınan hüküm
+- Asıl hüküm
+- Haram hüküm
+- Mekruh hüküm
+- İptal edilen hüküm
+= Yolcunun namazı kısaltması ruhsat örneğidir.
+
+?? fikih
+Fıkıhta "ehliyet" ne anlama gelir?
++ Hak sahibi olabilme ve fiillerinin hukuki sonuç doğurabilmesi
+- Zenginlik
+- Okuma yazma bilmek
+- Yaşlılık
+- Eğitim durumu
+= Ehliyet doğuştan başlar ve edâ ehliyeti akıl ve bülûğla tamamlanır.
+
+?? fikih
+Dinî sorumluluk (teklif) için aranan iki temel şart hangisidir?
++ Akıl ve bülûğ
+- Zenginlik ve yaş
+- Bilgi ve unvan
+- Cinsiyet ve meslek
+- Şehir ve yaşam
+= Akıl ve bülûğ olmadan teklif doğmaz.
+
+?? fikih
+Farz-ı kifâye ile farz-ı ayın arasındaki fark nedir?
++ Kifâyede bir kısmı yaptığında diğerlerinden düşer, ayında herkes sorumludur
+- İkisi aynıdır
+- Kifâye herkese farzdır
+- Ayın yalnız bir kişiye farzdır
+- Kifâye hiç farz değildir
+= Cenaze namazı farz-ı kifâyedir; beş vakit namaz farz-ı ayındır.
+
+?? fikih
+"Şüphe ile yakîn zâil olmaz" kuralı neyi ifade eder?
++ Kesin bilinen durum şüpheyle bozulmaz
+- Şüphe her zaman geçerlidir
+- Yakîn hiç değer taşımaz
+- Her şey şüphelidir
+- Hüküm yoktur
+= Bu kural abdest ve namaz gibi konularda sıkça kullanılır.
+
+?? fikih
+"Zarar ortadan kaldırılır" kuralı hangi kaide grubundandır?
++ Küllî fıkıh kaideleri
+- Hadis terimleri
+- Kıraat ilmi
+- Kelâm sıfatları
+- Siyer olayları
+= Mecelle'de yer alan kaidelerden biridir.
+
+?? kuran
+Âl-i İmrân 103'te hangi çağrı yapılmıştır?
++ Hep birlikte Allah'ın ipine sarılmak
+- Savaşmak
+- Hacca gitmek
+- Oruç tutmak
+- Zekât vermek
+= Âyet bölünmeyi yasaklayan ve birlik çağrısı yapan bir ifadedir.
+
+?? kuran
+"Dinde zorlama yoktur" ifadesi hangi âyettedir?
++ Bakara 256
+- Fâtiha 1
+- Kevser 1
+- Mâide 90
+- Nisâ 1
+= Âyet inanç özgürlüğünü vurgular.
+
+?? kuran
+Hucurât 13'te insanların neden kabile ve milletlere ayrıldığı bildirilir?
++ Tanışmaları için
+- Savaşmaları için
+- Üstünlük taslamaları için
+- Birbirlerini aşağılamaları için
+- Ayrılmaları için
+= Allah katında üstünlük takvadadır.
+
+?? kuran
+Mâide 3'te hangi müjde verilmiştir?
++ Dinin tamamlanması
+- Savaşın bitmesi
+- Mekke'nin fethi
+- Yeni bir şeriat gelmesi
+- Hicretin başlaması
+= Bu âyet Veda Haccı'nda Arafat'ta inmiştir.
+
+?? kuran
+İsrâ 23'te hangi emir yer alır?
++ Anne babaya iyilik etmek
+- Faiz yemek
+- Zekâtı terk etmek
+- Namazı terk etmek
+- Hacdan kaçınmak
+= Âyette "öf" bile denmemesi emredilir.
+
+?? kuran
+Ahzâb 21'e göre Hz. Peygamber müslümanlar için nedir?
++ Güzel örnek (üsve-i hasene)
+- Yalnız komutan
+- Yalnız tüccar
+- Yalnız şair
+- Yalnız hâkim
+= Allah'ı çok anan ve ahireti uman kimseler için örnek kabul edilir.
+
+?? kuran
+Nahl 125'te davetin nasıl yapılması istenir?
++ Hikmetle ve güzel öğütle
+- Zorla
+- Baskıyla
+- Gizlice
+- Kınayarak
+= Tartışma gerekirse en güzel biçimde yapılmalıdır.
+
+?? tefsir
+"Üsve-i hasene" ifadesi neyi anlatır?
++ Örnek alınacak güzel davranışı
+- Savaş düzenini
+- Hac menâsikini
+- Zekât nisabını
+- Miras payını
+= Bu kavram Hz. Peygamber'in örnekliğini vurgular.
+
+?? tefsir
+"Hikmet" kavramı tefsirde ne anlamdadır?
++ Doğru bilgi ve yerinde davranış
+- Servet
+- Güç
+- Unvan
+- Şöhret
+= Müfessirler hikmeti doğru bilgi, isabetli söz ve yerinde davranış olarak açıklamıştır.
+
+?? tefsir
+"Takvâ" kavramı tefsirde hangi anlamda kullanılır?
++ Allah'a karşı sorumluluk bilinci ve günahlardan sakınma
+- Servet biriktirme
+- Savaş hazırlığı
+- Şöhret
+- Güç gösterisi
+= Takvâ Kur'an'ın en çok vurguladığı kavramlardandır.
+
+?? tefsir
+Bakara 255 (Âyetü'l-Kürsî) hangi konuyu işler?
++ Allah'ın sıfatları ve hükümranlığı
+- Miras hükümleri
+- Nikâh hükümleri
+- Savaş kuralları
+- Zekât oranları
+= Âyetü'l-Kürsî tevhid ve ilâhî sıfatları açıklayan en kapsamlı âyetlerdendir.
+
+?? tefsir
+Yâsîn sûresi için "Kur'an'ın kalbi" ifadesi hangi kaynakta geçer?
++ Hadis rivayetlerinde
+- Şiirde
+- Kıssalarda
+- Coğrafya kitaplarında
+- Yalnız tefsirde
+= Bu rivayetin senedi konusunda tartışma vardır.
+
+?? tefsir
+Kur'an'da "Rahman" ve "Rahîm" isimleri neyi anlatır?
++ Allah'ın rahmet sıfatını
+- Allah'ın azabını
+- Allah'ın savaşını
+- Allah'ın yalnızlığını
+- Allah'ın unutkanlığını
+= Rahmân geniş rahmeti, Rahîm ise ahirette müminlere özel rahmeti anlatır.
+
+?? tefsir
+Kıssalarda adı verilmeyen kişi ve yerlere ne denir?
++ Mübhemât
+- Mücmel
+- Hâss
+- Müşterek
+- Mukayyed
+= Mübhemât ilmi bu belirsizlikleri incelemeye çalışır.
+
+?? kelam
+Peygamberlerin ortak sıfatları arasında hangisi yer alır?
++ Sıdk
+- Cehalet
+- Hıyanet
+- Kitmân
+- Zan
+= Sıdk, emânet, fetânet, ismet ve tebliğ peygamber sıfatlarıdır.
+
+?? kelam
+Allah'ın selbî sıfatları arasında hangisi sayılır?
++ Kıdem
+- İlim
+- Kudret
+- İrade
+- Kelâm
+= Selbî sıfatlar Allah'tan eksikliği uzaklaştıran sıfatlardır.
+
+?? kelam
+Cebriyye'nin kurucusu kabul edilen kişi kimdir?
++ Cehm b. Safvân
+- Vâsıl b. Atâ
+- Ma'bed el-Cühenî
+- Ebû Hanîfe
+- Eş'arî
+= Cebriyye kulun hiçbir iradesi olmadığını savunur.
+
+?? kelam
+Kaderiyye'nin ortaya çıkışıyla bilinen kişi kimdir?
++ Ma'bed el-Cühenî
+- Cehm b. Safvân
+- Vâsıl b. Atâ
+- Hasan-ı Basrî
+- Mâtürîdî
+= Kaderiyye kulun fiillerini kendisinin yarattığını savunur.
+
+?? kelam
+Haşr ne demektir?
++ Kıyamette bütün insanların bir araya toplanması
+- Hac yapmak
+- Dua etmek
+- Nafile oruç tutmak
+- Zekât vermek
+= Haşr ba's (dirilme) sonrası toplanmayı ifade eder.
+
+?? kelam
+Allah'ın "kıyâm bi-nefsihî" sıfatı ne demektir?
++ Varlığının kendi zatıyla kaim olması
+- Varlığının başkasına bağlı olması
+- Hiç bilmemesi
+- Zaman içinde yok olması
+- Kendisinin ortak olması
+= Allah hiçbir şeye muhtaç değildir.
+
+?? kelam
+Şîa'da imâmet anlayışı nasıl bir yerdedir?
++ İnanç esaslarından sayılır
+- Hiç önemsizdir
+- Yalnız fıkıh konusudur
+- Yalnız siyasi bir konudur
+- Yoktur
+= Ehl-i sünnet imâmeti fer'î sayar.
+
+?? hadis
+Sahâbî tanımı için hangisi doğrudur?
++ Hz. Peygamber'i iman hâlinde görüp müslüman olarak ölen kişi
+- Hz. Peygamber'i hiç görmeyen
+- Yalnız komşusu olan
+- Yalnız akrabası olan
+- Yalnız hanımları
+= Sahâbî tanımı çeşitli ölçülerle yapılsa da ana fikir budur.
+
+?? hadis
+Tâbiî kime denir?
++ Sahâbîyi görüp müslüman olarak ölen kişiye
+- Hz. Peygamber'i gören kişiye
+- Hiç sahâbî görmeyene
+- Yalnız tüccara
+- Yalnız komutana
+= Tâbiîn sahâbeden sonra gelen nesildir.
+
+?? hadis
+Buhârî ve Müslim'in kitaplarına birlikte ne denir?
++ Sahîhayn
+- Sünen
+- Müsned
+- Mu'cem
+- Cevâmi'
+= Sahîhayn'daki hadisler büyük çoğunlukla sahih kabul edilir.
+
+?? hadis
+"Kütüb-i Sitte" ifadesi kaç kitabı anlatır?
++ Altı
+- Üç
+- Dört
+- Yedi
+- Dokuz
+= Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce eserleri kastedilir.
+
+?? hadis
+Hadisin sahih olması için gerekli şartlardan biri hangisidir?
++ Şâz olmaması
+- Mutlaka uzun olması
+- Mutlaka kısa olması
+- Ravinin yaşlı olması
+- Ravinin zengin olması
+= Şâz güvenilir ravilere aykırı olan rivayettir.
+
+?? hadis
+Hasen hadis hakkında hangisi doğrudur?
++ Zabtı biraz hafif ravilerden gelen kabul edilebilir hadistir
+- Mevzû hadistir
+- Reddedilen hadistir
+- Hiç delil sayılmaz
+- Yalnız kadın ravilerden gelir
+= Hasen hadis sahih hadisten bir derece aşağıdadır.
+
+?? hadis
+Hadis rivayet usulünde "icâze" ne demektir?
++ Hocanın rivayet izni vermesi
+- Hadis uydurması
+- Hadis silmesi
+- Hadis değiştirmesi
+- Hadisten kaçınması
+= İcâze hadis alma ve nakil yöntemlerindendir.
+
+?? siyer
+Beş vakit namaz hangi olayda farz kılınmıştır?
++ Mi'rac
+- Hicret
+- Bedir
+- Uhud
+- Hendek
+= Mi'rac'ta başta elli vakit iken beş vakte indirilmiştir.
+
+?? siyer
+Hz. Âişe kimin kızıdır?
++ Ebû Bekir
+- Ömer
+- Osman
+- Ali
+- Hamza
+= Hz. Âişe Hz. Peygamber'in hanımlarından biridir.
+
+?? siyer
+Hz. Peygamber'in kızı Fâtıma kiminle evlenmiştir?
++ Hz. Ali
+- Hz. Ömer
+- Hz. Osman
+- Hz. Ebû Bekir
+- Hz. Zübeyr
+= Hasan ve Hüseyin bu evlilikten doğmuştur.
+
+?? siyer
+Zeyd b. Hârise hangi bakımdan Hz. Peygamber'e yakındır?
++ Evlatlığı ve azatlı kölesidir
+- Amcasıdır
+- Dayısıdır
+- Kardeşidir
+- Babasıdır
+= Zeyd Mûte'de komutan olarak şehit olmuştur.
+
+?? siyer
+Hz. Peygamber'in Medine'deki ilk cuma namazını kıldığı yer hangisidir?
++ Ranûnâ vadisi
+- Uhud
+- Hayber
+- Kubâ
+- Safâ
+= Hicretten sonra Medine'ye girmeden kılınmıştır.
+
+?? siyer
+Hz. Hatice'nin ticaret görevlisi olarak Hz. Peygamber'le Şam'a giden kişi kimdir?
++ Meysere
+- Bilâl
+- Zeyd
+- Ebû Bekir
+- Ömer
+= Hz. Peygamber, Hatice'nin ticaret malını Meysere ile birlikte götürmüştür.
+
+?? siyer
+Hz. Peygamber'in en uzun süre eşi olan hanımı kimdir?
++ Hz. Hatice
+- Hz. Âişe
+- Hz. Hafsa
+- Hz. Sevde
+- Hz. Zeyneb
+= Hatice yirmi beş yıl kadar birlikte yaşamıştır.
+
+?? mezhep
+Ehl-i sünnetin iki itikâdî ekolü hangileridir?
++ Eş'arîlik ve Mâtürîdîlik
+- Mutezile ve Şîa
+- Hâricîlik ve Mürcie
+- Cebriyye ve Kaderiyye
+- Zâhirîlik ve Bâtınîlik
+= İtikâdî ekoller fıkhî mezheplerden farklı bir kavramdır.
+
+?? mezhep
+Fıkıhta dört Sünnî mezhep hangileridir?
++ Hanefî, Mâlikî, Şâfiî, Hanbelî
+- Hanefî, Zeydî, Şiî, Hâricî
+- Mâlikî, Şîa, Mutezile, Cebriyye
+- Hanbelî, Kerrâmî, Zâhirî, Bâtınî
+- Şâfiî, Nusayrî, Dürzî, Bahâî
+= Bu dört mezhep Ehl-i sünnet içinde yaygın biçimde kabul görür.
+
+?? mezhep
+Alevî-Bektâşî geleneğinde Hacı Bektâş-ı Velî'nin kaynak eseri hangisidir?
++ Makâlât
+- Mesnevî
+- Divan-ı Hikmet
+- İhyâ
+- Gülistan
+= Makâlât tasavvufî görüşleri içeren bir eserdir.
+
+?? dinler
+Yahudiliğin ilk beş kitabına ne denir?
++ Tevrat (Pentateuch)
+- İncil
+- Zebur
+- Veda
+- Avesta
+= Tevrat Hz. Mûsâ'ya verilen kitap olarak bilinir.
+
+?? dinler
+Hristiyanlıkta Mesih inancı hangi kavramla ifade edilir?
++ Hristos (Mesih)
+- Nirvana
+- Dharma
+- Karma
+- Tao
+= Mesih "meshedilmiş" anlamındadır.
