@@ -1,0 +1,539 @@
+?? fikih
+Temizlikte "hades" ne demektir?
++ Abdest veya gusülle giderilen manevî kirlilik
+- Elbisedeki leke
+- Yerdeki pislik
+- Suyun bulanıklığı
+- Havadaki toz
+= Hades-i asgar abdestsizlik, hades-i ekber cünüplük hâlidir.
+
+?? fikih
+Necasetin namazdan önce temizlenmesinin hükmü nedir?
++ Şarttır
+- Müstehaptır
+- Mekruhtur
+- Mübahtır
+- Sünnettir
+= Beden, elbise ve namaz yeri necasetten temiz olmalıdır.
+
+?? fikih
+Temizlik için kullanılan taşla yapılan temizliğe ne denir?
++ İstincâ
+- İstibrâ
+- İstihâze
+- İstiskâ
+- İstihâre
+= İstincâ küçük veya büyük abdest sonrası temizlenmektir.
+
+?? fikih
+Bayram namazında hutbe ne zaman okunur?
++ Namazdan sonra
+- Namazdan önce
+- Hiç okunmaz
+- Ezandan önce
+- Arife günü
+= Cuma'da hutbe namazdan önce, bayramda sonra okunur.
+
+?? fikih
+Nikâh akdinde "icâb ve kabul" ne demektir?
++ Teklif ve kabul beyanı
+- Mehir miktarı
+- Düğün yemeği
+- Kefaret
+- Hıtbe
+= Tarafların karşılıklı irade beyanı ile nikâh kurulur.
+
+?? fikih
+Nikâhta kadının mehir hakkında hangi hak vardır?
++ İstediği oranda belirleyebilir
+- Hiç hak yoktur
+- Yalnız velîsi belirler
+- Yalnız devlet belirler
+- Yalnız kadı belirler
+= Mehrin miktarında taraflar anlaşır.
+
+?? fikih
+Hanefîlerde hıyâr-ı meclis hakkında hangisi doğrudur?
++ Kabul edilmez
+- Kabul edilir
+- Farzdır
+- Sünnettir
+- Vâciptir
+= Şâfiî ve Hanbelîler hıyâr-ı meclisi kabul eder.
+
+?? fikih
+Bir alışverişte "kapora" alınması hakkında yaygın görüş nedir?
++ Caiz ve alışverişin ciddiyet ifadesidir
+- Haramdır
+- Mekruhtur
+- Farzdır
+- Sünnettir
+= Kapora satış tamamlanınca bedele sayılır.
+
+?? fikih
+Zekât veren kişi için niyet nasıl bir hükümdedir?
++ Şarttır
+- Gereksizdir
+- Mekruhtur
+- Haramdır
+- Mübahtır
+= Niyet olmadan zekât sahih olmaz.
+
+?? fikih
+Zekât vermeyi geciktirmek hakkında hüküm nedir?
++ Mekruhtur, geciktirmek günahtır
+- Sünnettir
+- Farzdır
+- Mübahtır
+- Müstehaptır
+= Zekât ödeme zamanı geldiğinde geciktirilmemelidir.
+
+?? fikih
+Hacda ihram yasaklarından biri hangisidir?
++ Tırnak kesmek
+- Su içmek
+- Yürümek
+- Dua etmek
+- Zemzem içmek
+= Saç ve tırnak kesmek, koku sürmek, av yapmak yasaktır.
+
+?? fikih
+Hacda ihramlı iken avlanmak hakkında hüküm nedir?
++ Haramdır
+- Mübahtır
+- Sünnettir
+- Farzdır
+- Vâciptir
+= Mâide 95'te ihramlı iken av yasaklanmıştır.
+
+?? fikih
+Namazda secde edilirken ayak parmakları hakkında doğru olan nedir?
++ Kıbleye yönelmelidir
+- Havada olmalıdır
+- Birbirinden açık olmalıdır
+- Gizlenmelidir
+- Önemsizdir
+= Parmakların yere basması gerekir.
+
+?? fikih
+Namaz kılınan yerin kıbleye yönü şartının adı nedir?
++ İstikbâl-i kıble
+- Setr-i avret
+- İtidâl
+- Tumâninet
+- Teverrük
+= Kıbleye yönelmek namazın şartlarındandır.
+
+?? fikih
+Kıblesini bilemeyen kimse ne yapmalıdır?
++ Araştırıp en kuvvetli ihtimale göre kılar
+- Namazı terk eder
+- Her yöne kılar
+- Bekler
+- Başkasına yaptırır
+= Kıbleyi bilmeyen kimse tahri yapar.
+
+?? fikih
+Namazda bir şeye bakıp dalgınlaşmak hükmü nedir?
++ Mekruhtur, huşûyu bozar
+- Farzdır
+- Sünnettir
+- Vâciptir
+- Mübahtır
+= Namazda huşû (kalbin hazır olması) önemlidir; dalgınlık sevabı azaltır.
+
+?? fikih
+Cemaate yetişen kişinin tekbir alıp rükûa yetişmesi hakkında hüküm nedir?
++ Rükûa yetişen rekâta yetişmiş sayılır
+- Hiç sayılmaz
+- Üç rekât sayılır
+- Namaz bozulur
+- Yeniden başlar
+= Hanefî ve cumhura göre rekât sayılır.
+
+?? fikih
+Oruç tutarken göze ilaç damlatmak hakkında Hanefîlerde hüküm nedir?
++ Orucu bozmaz
+- Orucu bozar
+- Keffâret gerektirir
+- Fidye gerektirir
+- Haramdır
+= Gözden mideye bir yol olmadığı için bozmaz.
+
+?? fikih
+Oruçlu iken misvak kullanmak hükmü nedir?
++ Caizdir
+- Haramdır
+- Orucu bozar
+- Mekruhtur
+- Keffâret gerektirir
+= Misvak ağız temizliği için sünnettir.
+
+?? fikih
+Kadının hayızlı olduğu günlerde tutamadığı orucun hükmü nedir?
++ Sonradan kaza eder
+- Kaza etmez
+- Fidye verir
+- Kurban keser
+- Hiçbir şey gerekmez
+= Hayızlı kadın oruçları kaza eder, namazları ise kaza etmez.
+
+?? kuran
+Kur'an'da adı geçen "Tûr" ne anlama gelir?
++ Dağ
+- Deniz
+- Şehir
+- Göl
+- Çöl
+= Tûr, Mûsâ'ya hitap edilen Sînâ dağını ifade eder.
+
+?? kuran
+"Kevser" sûresinin adı ne anlama gelir?
++ Çokluk, cennet ırmağı
+- Güneş
+- Gece
+- Su
+- Ateş
+= Kevser Hz. Peygamber'e verilen hayır ve bolluğu ifade eder.
+
+?? kuran
+Kur'an'da "tesbih" kelimesi neyi ifade eder?
++ Allah'ı eksiklikten tenzih etmek
+- Taş toplamak
+- Zekât vermek
+- Savaşmak
+- Yürümek
+= Sübhânallah demek tesbihtir.
+
+?? kuran
+Kur'an'daki "zekât" kelimesi kaç kez namazla birlikte anılır?
++ Birçok kez
+- Hiç
+- Bir kez
+- İki kez
+- Beş kez
+= Kur'an'da namaz ve zekât sıkça birlikte emredilir.
+
+?? kuran
+Bakara sûresinin ilk âyetleri kimleri tanıtır?
++ Müttakîleri
+- Münafıkları
+- Kâfirleri
+- Yahudileri
+- Hristiyanları
+= İlk beş âyet müttakîlerin özelliklerini anlatır.
+
+?? kuran
+Fâtiha'nın ikinci âyetinde Allah'ın hangi niteliği vurgulanır?
++ Âlemlerin Rabbi olduğu
+- Savaşçı olduğu
+- Zengin olduğu
+- Yalnız insanların Rabbi olduğu
+- Yalnız meleklerin Rabbi olduğu
+= "Elhamdü lillâhi Rabbi'l-âlemîn" bu anlamı taşır.
+
+?? kuran
+"İhlâs" sûresi hangi konuyu işler?
++ Tevhid
+- Zekât
+- Hac
+- Miras
+- Cihad
+= İhlâs Allah'ın birliğini bildirir.
+
+?? tefsir
+Kur'an'da "hamd" ne demektir?
++ Allah'a şükür ve övgü
+- Savaş
+- Yürüyüş
+- Zekât
+- Korku
+= Hamd Fâtiha'nın ilk kelimesidir.
+
+?? tefsir
+Kur'an'da "tevekkül" kavramı hangi âyette anlam kazanır?
++ Âl-i İmrân 159
+- Fil 1
+- Kevser 1
+- İhlâs 1
+- Nâs 1
+= Âyet kararlı olunca Allah'a tevekkül edilmesini bildirir.
+
+?? tefsir
+Kur'an'da "sabır" kavramının karşılığı nedir?
++ Güçlüğe dayanıp Allah'a bağlı kalmak
+- Kaçmak
+- Şikâyet etmek
+- İsyan etmek
+- Ertelemek
+= Sabır Kur'an'ın sıkça vurguladığı ahlâkî erdemdir.
+
+?? tefsir
+Kur'an'da "zulüm" ne demektir?
++ Hakkı yerine koymamak, haksızlık
+- Yardım etmek
+- Zekât vermek
+- Oruç tutmak
+- Dua etmek
+= Zulüm haksızlık ve hakkın ihlâlidir.
+
+?? tefsir
+Kur'an'da "adalet" kavramı hangi âyette emredilir?
++ Nahl 90
+- Fil 1
+- Kevser 1
+- İhlâs 1
+- Felâk 1
+= Allah adaleti ve iyiliği emreder.
+
+?? tefsir
+Kur'an'da "ihsan" ne anlama gelir?
++ İyilik yapmak ve güzel yapmak
+- Zulmetmek
+- Savaşmak
+- Dilenmek
+- Unutmak
+= İhsan Cibril hadisinde de tanımlanmıştır.
+
+?? tefsir
+Kur'an'da "tevbe" kelimesi neyi ifade eder?
++ Allah'a dönmek
+- Savaş
+- Hac
+- Zekât
+- Namaz
+= Tevbe, Allah'a dönmek ve pişmanlık duymak anlamına gelir.
+
+?? kelam
+Allah'ın birliğini ifade eden terim hangisidir?
++ Tevhid
+- Şirk
+- Küfür
+- Nifak
+- Cebr
+= Tevhid, iman esaslarının merkezinde yer alan Allah'ın birliği inancıdır.
+
+?? kelam
+İmanın kalpte olması ne demektir?
++ Tasdik
+- İkrar
+- Amel
+- Ezber
+- Yalan
+= Tasdik, getirilen haberi kalben doğrulamak demektir.
+
+?? kelam
+Allah'ın isim ve sıfatlarını inkâr etmeye ne denir?
++ Ta'tîl
+- Tenzih
+- Teşbih
+- Tevhid
+- Tefviz
+= Ta'tîl Allah'ı sıfatsız saymaktır.
+
+?? kelam
+Allah'ı yaratılmışlara benzetmeye ne denir?
++ Teşbih
+- Tenzih
+- Tevhid
+- Tefviz
+- Ta'tîl
+= Teşbih Ehl-i sünnetçe reddedilir.
+
+?? kelam
+Mutezile'nin "el-menzile beyne'l-menzileteyn" ilkesi neyi ifade eder?
++ Büyük günahkârın ne mümin ne kâfir olduğunu
+- Allah'ın birliğini
+- Kaderi
+- Adaleti
+- Ahireti
+= Büyük günah işleyen fasık sayılır.
+
+?? kelam
+Ahirette amellerin tartılması ne ile ifade edilir?
++ Mizan
+- Sırat
+- Kevser
+- Hesap
+- Havz
+= Mizan, amellerin tartılacağı ölçüdür ve Kur'an'da zikredilmiştir.
+
+?? kelam
+Müslümanların ortak kabulüne göre son peygamber kimdir?
++ Hz. Muhammed
+- Hz. Îsâ
+- Hz. Mûsâ
+- Hz. İbrâhim
+- Hz. Nûh
+= Ahzâb 40'ta "peygamberlerin sonuncusu" olduğu bildirilir.
+
+?? hadis
+"Ameller niyetlere göredir" hadisini rivayet eden sahâbî kimdir?
++ Ömer b. Hattâb
+- Ebû Hüreyre
+- Âişe
+- Enes
+- Câbir
+= Bu hadis en meşhur hadislerdendir.
+
+?? hadis
+"Dini nasihattir" hadisini nakleden sahâbî kimdir?
++ Temîm ed-Dârî
+- Ebû Bekir
+- Ömer
+- Osman
+- Ali
+= Bu hadis Müslim'in Sahîh'inde yer alan meşhur bir hadistir.
+
+?? hadis
+Hz. Peygamber'in "Müslüman, elinden ve dilinden müslümanların zarar görmediği kimsedir" hadisi hangi konuyu işler?
++ Ahlâk ve güven
+- Zekât nisabı
+- Hac menâsiki
+- Miras payı
+- Cihad kuralı
+= Hadis müslümanlar arasında güveni vurgular.
+
+?? hadis
+Hadis ilminde "senedin âli olması" ne demektir?
++ Raviler arası sayının az olması
+- Çok olması
+- Mevzû olması
+- Mürsel olması
+- Zayıf olması
+= Âli senet, Hz. Peygamber'e daha az ravi ile ulaşan kısa isnattır.
+
+?? hadis
+Hadis ilminde "nâzil senet" ne demektir?
++ Raviler sayısının çok olduğu senet
+- Kısa senet
+- Mevzû senet
+- Mürsel senet
+- Mevkûf senet
+= Nâzil senet uzun isnattır.
+
+?? hadis
+"Muhaddis" kime denir?
++ Hadis ilminde uzman kişi
+- Kur'an hafızı
+- Fıkıh âlimi
+- Tarih yazarı
+- Dil bilgini
+= Muhaddis hadis rivayet ve incelemesiyle uğraşır.
+
+?? hadis
+"Hâfız" terimi hadis ilminde ne anlama gelir?
++ Çok sayıda hadisi ezberlemiş muhaddis
+- Kur'an hafızı
+- Şair
+- Hâkim
+- Mimar
+= Hadis hâfızı yüz binlerce hadis bildiği söylenen âlimlerdir.
+
+?? siyer
+Hz. Peygamber'in dedesinin vefatından sonra onu kim himaye etmiştir?
++ Amcası Ebû Tâlib
+- Hamza
+- Abbâs
+- Ebû Leheb
+- Ebû Süfyân
+= Ebû Tâlib Hz. Peygamber'i büyütmüştür.
+
+?? siyer
+İlk müslüman olan kölelerden biri kimdir?
++ Bilâl-i Habeşî
+- Ebû Cehil
+- Velîd
+- Utbe
+- Şeybe
+= Bilâl müşriklerin işkencesine uğramıştır.
+
+?? siyer
+Hz. Peygamber'in Mekke'de ilk açık davetine kimin tepkisi sert olmuştur?
++ Ebû Leheb
+- Ebû Bekir
+- Ali
+- Hamza
+- Ömer
+= Ebû Leheb'e Tebbet sûresi inmiştir.
+
+?? siyer
+Hz. Peygamber'in amcası Hamza hangi savaşta şehit düşmüştür?
++ Uhud
+- Bedir
+- Hendek
+- Hayber
+- Huneyn
+= Hamza Uhud'da Vahşî tarafından şehit edilmiştir.
+
+?? siyer
+Hz. Peygamber'in oğlu İbrâhim hangi yıl doğmuştur?
++ Hicretin sekizinci yılı
+- Hicretten önce
+- Birinci yıl
+- Beşinci yıl
+- Onuncu yıl
+= İbrâhim erken yaşta vefat etmiştir.
+
+?? siyer
+Sahâbenin hicretle Medine'ye gelişi ne ad verilir?
++ Muhacir
+- Ensâr
+- Tâbiîn
+- Hâricî
+- Mürcie
+= Mekke'den Medine'ye göç edenlere muhâcir denir.
+
+?? siyer
+Medine'de müslüman olup muhacirlere yardım eden Medinelilere ne denir?
++ Ensâr
+- Muhacir
+- Tâbiîn
+- Hâricî
+- Mürcie
+= Ensâr "yardım edenler" demektir.
+
+?? mezhep
+Mürcie fırkası neyle bilinir?
++ Günahın imana zarar vermediğini söylemesiyle
+- Büyük günahkârı kâfir saymasıyla
+- Kaderi inkârıyla
+- Akla yaslanmasıyla
+- Allah'ı cisim saymasıyla
+= Mürcie ertelemeci anlamına gelir.
+
+?? mezhep
+Bâtınîlik hangi anlayışı savunur?
++ Âyetlerin gizli bir iç anlamı olduğunu
+- Âyetlerin yalnız zâhir anlamı olduğunu
+- Hadis yazılamayacağını
+- Akıl kullanılamayacağını
+- Kıyas yapılamayacağını
+= Bâtınîler zâhirî anlamı ikinci plana atar.
+
+?? mezhep
+Ahmed b. Hanbel hangi şehirde yaşamıştır?
++ Bağdat
+- Medine
+- Kûfe
+- Basra
+- Şam
+= Müsned'ini orada telif etmiştir.
+
+?? dinler
+Hristiyanlıkta "vaftiz" ne anlama gelir?
++ Suya daldırma yoluyla yapılan arınma ve katılım ayini
+- Hac
+- Oruç
+- Zekât
+- Düğün
+= Vaftiz Hristiyanlığa girişin sembolüdür.
+
+?? dinler
+Yahudilikte "Sinagog" nedir?
++ İbadet ve toplanma yeri
+- Kutsal kitap
+- Ruhban sınıfı
+- Bayram
+- Yiyecek
+= Sinagog Yahudilerin ibadethanesidir.
