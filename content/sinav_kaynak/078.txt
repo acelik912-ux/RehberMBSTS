@@ -1,11 +1,12 @@
 ?? fikih
-Yatsı namazının vakti ne zaman sona erer?
-+ Fecr-i sâdık doğuncaya kadar
-- Gece yarısı
-- Şafak kaybolunca
-- Akşam ezanından bir saat sonra
-- Teheccüd vaktinde
-= Yatsının vakti fecre kadar devam eder; ancak gece yarısından sonraya bırakılması mekruhtur.
+Bir kişi yatsı namazını gece yarısından sonra, fecr-i sâdık doğmadan önce kılmıştır.
+Hanefîlere göre bu namaz hakkında hangisi doğrudur?
++ Vaktinde kılınmıştır; ancak gece yarısından sonraya bırakılması mekruhtur
+- Kazaya kalmıştır
+- Vakti girmeden kılındığı için geçersizdir
+- Sabah namazının vaktinde kılınmış sayılır
+- Ancak vitirle birlikte kılınırsa geçerlidir
+= Yatsının vakti fecre kadar devam eder; müstehap olan gecenin üçte birine kadar kılınmasıdır.
 
 ?? fikih
 Akşam namazının vakti hangi olayla sona erer?
@@ -555,10 +556,10 @@ Kader inkârcılarının görüşünü duyunca onlardan uzak olduğunu bildiren 
 = Amaterasu, Şinto inancındaki en önemli kamilerden biridir.
 
 ?? dinler
-Hristiyanlıkta Noel neyi kutlar?
-+ Îsâ'nın doğumunu
-- Îsâ'nın dirildiğine inanılan günü
-- Havarilere Kutsal Ruh'un inişini
-- Mûsâ'ya Tevrat'ın verilişini
-- Konstantin'in Hristiyan oluşunu
-= Paskalya ise Îsâ'nın dirildiğine inanılan günü anar.
+Ortodoks kiliselerinde saygı gösterilen, Îsâ, Meryem ve azizleri tasvir eden kutsal resimlere ne denir?
++ İkon
+- Mandala
+- Totem
+- Mantra
+- Stupa
+= İkonlara saygı meselesi Bizans'ta uzun tartışmalara yol açmıştır.

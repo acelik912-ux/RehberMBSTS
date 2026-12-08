@@ -38,13 +38,17 @@ D) Namazı iade etmez, nâfile sayılır
 = Rükûya yetişemeyen kişi o rekâtı kaçırmış sayılır; imamdan sonra kaçırdığı rekâtları tamamlar.
 
 ?? fikih
-Tavafın ilk üç şavtında erkeklerin omuzlarını silkerek, adımlarını kısaltıp çalımlı yürümesine ne denir?
-A) Telbiye
-B) Iztıbâ
-C) İstilâm
-D) Hervele
-*E) Remel
-= Iztıbâ ise ihramın üst örtüsünün sağ koltuk altından geçirilip sol omuz üzerine atılmasıdır.
+Hanefîlere göre tavaf çeşitleri ve hükümleriyle ilgili,
+I. Ziyaret tavafı - Farz
+II. Veda tavafı - Vâcip
+III. Kudüm tavafı - Sünnet
+eşleştirmelerinden hangileri doğrudur?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+*E) I, II ve III
+= Kudüm tavafı Mekke dışından gelen ifrad ve kıran haccı yapanlar için sünnettir.
 
 ?? fikih
 Aşağıdakilerden hangisi Hanefîlere göre ihramlı erkek için yasaklar arasında yer almaz?
@@ -371,13 +375,13 @@ D) Sonucun yalnızca insana bağlı olduğunu
 = Tevekkül, tembellik değil; tedbirle birlikte Allah'a güvenmektir.
 
 ?? kelam
-Ehl-i sünnete göre öldürülen bir kişi hakkında hangisi doğrudur?
-A) Öldürülen kişinin eceli yoktur
-*B) Kendi eceliyle ölmüştür; katil ise işlediği fiilden sorumludur
-C) Katil sorumlu değildir, çünkü ecel bellidir
-D) Eceli kesilmiştir ve aslında daha uzun yaşayacaktı
-E) Ölüm yalnızca hastalıkla gerçekleşir
-= Ecel tektir ve Allah'ın bilgisindedir; bu, katilin sorumluluğunu kaldırmaz.
+Ehl-i sünnete göre haram yoldan elde edilen kazanç hakkında hangisi doğrudur?
+A) Kul bundan sorumlu değildir
+*B) O da rızıktır; ancak kul haram yolu tercih ettiği için sorumludur
+C) Allah'ın bilgisi dışında gerçekleşir
+D) Rızık değildir; onu insan kendisi yaratmıştır
+E) Yalnızca helal kazanç Allah'ın takdiriyle olur
+= Mutezile haramı rızık saymazken Ehl-i sünnet, her şeyin Allah'ın takdiriyle olduğunu ve kulun tercihinden sorumlu olduğunu kabul eder.
 
 ?? kelam
 Büyük günah işleyen müminler için ahirette Hz. Peygamber'in şefaatini kabul etmeyen mezhep hangisidir?
@@ -487,13 +491,13 @@ E) I, II ve III
 = Akabe, Mekke ile Mina arasındaki bir geçittir.
 
 ?? siyer
-Kıblenin Mescid-i Aksâ'dan Kâbe'ye çevrilmesi ne zaman gerçekleşmiştir?
-A) Hicretten önce Mekke'de
-B) Veda Haccı'nda
-C) Hicretin beşinci yılında
-*D) Hicretin ikinci yılında
-E) Mekke'nin fethinde
-= Bakara 144'te kıblenin Mescid-i Harâm yönüne çevrildiği bildirilir.
+Uhud Savaşı'nda okçuların yerlerini terk etmesini fırsat bilerek Müslümanları arkadan kuşatan müşrik süvarilerinin komutanı kimdir?
+A) Ebû Süfyân
+B) Safvân b. Ümeyye
+C) İkrime b. Ebû Cehil
+*D) Hâlid b. Velîd
+E) Amr b. Âs
+= Hâlid b. Velîd daha sonra Müslüman olmuş ve "Seyfullah" lakabıyla anılmıştır.
 
 ?? siyer
 Hudeybiye'de Kureyş ile görüşmek üzere Mekke'ye elçi olarak gönderilen sahâbî kimdir?
@@ -559,10 +563,10 @@ E) Dört kast sistemini anlatır
 = Acıyı sona erdiren yol, Sekiz Dilimli Asil Yol olarak bilinir.
 
 ?? dinler
-Hristiyanlıktaki teslis inancı neyi ifade eder?
-A) Üç kutsal kitabı
-B) Üç kutsal şehri
-*C) Baba, Oğul ve Kutsal Ruh'tan oluşan üçlü tanrı anlayışını
-D) Üç büyük bayramı
-E) Üç peygambere inanmayı
-= Kur'an teslis inancını reddeder ve tevhidi bildirir (Nisâ 171).
+Hristiyanlıkta, Âdem'in işlediği günahın bütün insanlığa geçtiği inancına ne denir?
+A) Enkarnasyon
+B) Tövbe
+*C) Aslî günah
+D) Vaftiz
+E) Teslis
+= İslâm'a göre kimse başkasının günahını yüklenmez ve insan günahsız doğar.

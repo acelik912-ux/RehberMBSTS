@@ -38,13 +38,17 @@ Sabah namazında imam ikinci rekâtın rükûsundan doğrulduktan sonra cemaate 
 = Rükûya yetişemeyen kişi o rekâtı kaçırmış sayılır; imamdan sonra kaçırdığı rekâtları tamamlar.
 
 ?? fikih
-Tavafın ilk üç şavtında erkeklerin omuzlarını silkerek, adımlarını kısaltıp çalımlı yürümesine ne denir?
-+ Remel
-- Iztıbâ
-- İstilâm
-- Hervele
-- Telbiye
-= Iztıbâ ise ihramın üst örtüsünün sağ koltuk altından geçirilip sol omuz üzerine atılmasıdır.
+Hanefîlere göre tavaf çeşitleri ve hükümleriyle ilgili,
+I. Ziyaret tavafı - Farz
+II. Veda tavafı - Vâcip
+III. Kudüm tavafı - Sünnet
+eşleştirmelerinden hangileri doğrudur?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= Kudüm tavafı Mekke dışından gelen ifrad ve kıran haccı yapanlar için sünnettir.
 
 ?? fikih
 Aşağıdakilerden hangisi Hanefîlere göre ihramlı erkek için yasaklar arasında yer almaz?
@@ -371,13 +375,13 @@ Mâtürîdî kelâmcılarına göre kaza ve kader kavramlarıyla ilgili hangisi 
 = Tevekkül, tembellik değil; tedbirle birlikte Allah'a güvenmektir.
 
 ?? kelam
-Ehl-i sünnete göre öldürülen bir kişi hakkında hangisi doğrudur?
-+ Kendi eceliyle ölmüştür; katil ise işlediği fiilden sorumludur
-- Eceli kesilmiştir ve aslında daha uzun yaşayacaktı
-- Katil sorumlu değildir, çünkü ecel bellidir
-- Öldürülen kişinin eceli yoktur
-- Ölüm yalnızca hastalıkla gerçekleşir
-= Ecel tektir ve Allah'ın bilgisindedir; bu, katilin sorumluluğunu kaldırmaz.
+Ehl-i sünnete göre haram yoldan elde edilen kazanç hakkında hangisi doğrudur?
++ O da rızıktır; ancak kul haram yolu tercih ettiği için sorumludur
+- Rızık değildir; onu insan kendisi yaratmıştır
+- Allah'ın bilgisi dışında gerçekleşir
+- Kul bundan sorumlu değildir
+- Yalnızca helal kazanç Allah'ın takdiriyle olur
+= Mutezile haramı rızık saymazken Ehl-i sünnet, her şeyin Allah'ın takdiriyle olduğunu ve kulun tercihinden sorumlu olduğunu kabul eder.
 
 ?? kelam
 Büyük günah işleyen müminler için ahirette Hz. Peygamber'in şefaatini kabul etmeyen mezhep hangisidir?
@@ -487,13 +491,13 @@ ifadelerinden hangileri doğrudur?
 = Akabe, Mekke ile Mina arasındaki bir geçittir.
 
 ?? siyer
-Kıblenin Mescid-i Aksâ'dan Kâbe'ye çevrilmesi ne zaman gerçekleşmiştir?
-+ Hicretin ikinci yılında
-- Hicretten önce Mekke'de
-- Hicretin beşinci yılında
-- Mekke'nin fethinde
-- Veda Haccı'nda
-= Bakara 144'te kıblenin Mescid-i Harâm yönüne çevrildiği bildirilir.
+Uhud Savaşı'nda okçuların yerlerini terk etmesini fırsat bilerek Müslümanları arkadan kuşatan müşrik süvarilerinin komutanı kimdir?
++ Hâlid b. Velîd
+- Ebû Süfyân
+- İkrime b. Ebû Cehil
+- Amr b. Âs
+- Safvân b. Ümeyye
+= Hâlid b. Velîd daha sonra Müslüman olmuş ve "Seyfullah" lakabıyla anılmıştır.
 
 ?? siyer
 Hudeybiye'de Kureyş ile görüşmek üzere Mekke'ye elçi olarak gönderilen sahâbî kimdir?
@@ -559,10 +563,10 @@ Budizmdeki Dört Yüce Gerçek ile ilgili hangisi doğrudur?
 = Acıyı sona erdiren yol, Sekiz Dilimli Asil Yol olarak bilinir.
 
 ?? dinler
-Hristiyanlıktaki teslis inancı neyi ifade eder?
-+ Baba, Oğul ve Kutsal Ruh'tan oluşan üçlü tanrı anlayışını
-- Üç peygambere inanmayı
-- Üç kutsal kitabı
-- Üç büyük bayramı
-- Üç kutsal şehri
-= Kur'an teslis inancını reddeder ve tevhidi bildirir (Nisâ 171).
+Hristiyanlıkta, Âdem'in işlediği günahın bütün insanlığa geçtiği inancına ne denir?
++ Aslî günah
+- Teslis
+- Enkarnasyon
+- Vaftiz
+- Tövbe
+= İslâm'a göre kimse başkasının günahını yüklenmez ve insan günahsız doğar.

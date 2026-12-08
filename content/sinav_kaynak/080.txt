@@ -60,13 +60,14 @@ Hanefîlere göre bu kişi kaç rekât kılar?
 = Vakit içinde mukim imama uyan yolcu imama tâbi olarak dört rekât kılar.
 
 ?? fikih
-Hanefîlere göre yolcu bir kişi gittiği yerde en az kaç gün kalmaya niyet ederse mukim olur?
-+ On beş gün
-- Üç gün
-- Yedi gün
-- On gün
-- Bir ay
-= On beş günden az kalmaya niyet eden kişi seferîliğini sürdürür.
+Ankara'dan İzmir'e giden bir kişi orada on gün kalmaya niyet etmiştir.
+Hanefîlere göre bu kişi İzmir'de dört rekâtlı farz namazları nasıl kılar?
++ İki rekât kılar; çünkü on beş günden az kalmaya niyet etmiştir
+- Dört rekât kılar; çünkü şehre girmiştir
+- Üç rekât kılar
+- İlk beş gün iki, sonra dört rekât kılar
+- Namazları dönüşte kaza eder
+= Yolcu, bir yerde on beş gün veya daha fazla kalmaya niyet etmedikçe seferîliğini sürdürür.
 
 ?? fikih
 Hanefîlere göre cenaze namazının rükünleri nelerdir?
@@ -422,13 +423,13 @@ Tâbiînden birinin sahâbîyi zikretmeden doğrudan Hz. Peygamber'den rivayet e
 = Hanefîler ve Mâlikîler güvenilir tâbiînin mürsellerini delil olarak kabul eder.
 
 ?? hadis
-Senedinden art arda iki veya daha fazla râvinin düştüğü hadise ne denir?
-+ Mu'dal
+Aşağıdakilerden hangisi senedinde kopukluk bulunan hadis türlerinden biri değildir?
++ Muttasıl
 - Mürsel
 - Munkatı'
+- Mu'dal
 - Muallak
-- Mütevâtir
-= Râvilerin farklı yerlerden düştüğü hadise ise munkatı' denir.
+= Muttasıl, senedinde kopukluk olmayan, her râvinin bir öncekinden aldığı rivayettir.
 
 ?? hadis
 Hadîs-i kudsî ile ilgili,
@@ -510,13 +511,13 @@ Hz. Peygamber'in Tâif dönüşünde kendisine üzüm ikram eden ve Ninovalı ol
 = Hz. Peygamber, Addâs'a Yûnus peygamberin hemşehrisi olduğunu söylemiştir.
 
 ?? siyer
-Hicretten sonra Medine'deki Müslümanlar, Yahudiler ve diğer toplulukların hak ve sorumluluklarını belirleyen yazılı anlaşmaya ne ad verilir?
-+ Medine Vesikası
-- Hudeybiye Antlaşması
-- Akabe Biatı
-- Rıdvan Biatı
-- Hilfü'l-fudûl
-= Bu belge Medine'yi ortak savunma bakımından tek bir topluluk olarak düzenlemiştir.
+Hendek Savaşı'ndan sonra Benî Kurayza hakkında hüküm vermesi için hakem olarak seçilen sahâbî kimdir?
++ Sa'd b. Muâz
+- Sa'd b. Ebû Vakkâs
+- Ubâde b. Sâmit
+- Üseyd b. Hudayr
+- Abdullah b. Übey
+= Benî Kurayza, hakemi kendisi kabul etmiş ve Sa'd'ın hükmüne razı olmuştu.
 
 ?? siyer
 Bedir Savaşı'ndan sonra fidye veremeyen okuma-yazma bilen esirler nasıl serbest bırakılmıştır?
@@ -564,10 +565,11 @@ Yahudilikte Mişna ve Gemara'dan oluşan, sözlü geleneğin yazıya geçirilmi�
 = Talmud, Yahudi hukuku ve geleneğinin temel kaynaklarındandır.
 
 ?? dinler
-Hinduizmin en eski kutsal metinleri hangileridir?
-+ Vedalar
-- Tripitaka
-- Granth Sahib
-- Avesta
-- Kojiki
-= Vedalar dört bölümden oluşur; en eskisi Rig Veda'dır.
+Bir Hindu, bu hayatta yaptığı iyi ve kötü eylemlerin sonraki doğumlarını belirleyeceğine inanmaktadır.
+Bu inanç hangi kavramla ifade edilir?
++ Karma
+- Nirvana
+- Yoga
+- Mantra
+- Dharma
+= Karma, doğum-ölüm döngüsü (samsara) anlayışıyla birlikte düşünülür.
