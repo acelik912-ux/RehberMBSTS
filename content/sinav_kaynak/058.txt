@@ -1,0 +1,539 @@
+?? fikih
+Zekât için nisaba ulaşan malın üzerinden bir kamerî yıl geçmesi şartına ne denir?
++ Havl
+- Nisap
+- Öşür
+- Rikâz
+- Nemâ
+= Havlân-ı havl, nisaba ulaşan malın elde bir yıl kalmasıdır.
+
+?? fikih
+Zekâtın farz olması için sahip olunması gereken asgari mal ölçüsüne ne ad verilir?
++ Nisap
+- Havl
+- Öşür
+- Humus
+- Fidye
+= Nisap miktarı altında malı olana zekât düşmez.
+
+?? fikih
+Zekâta tabi malda aranan "artıcı, üreyici olma" niteliğine ne denir?
++ Nemâ
+- Havl
+- Rikâz
+- Sâime
+- Humus
+= Zekât malının ticaret veya üreme yoluyla artabilir olması şarttır.
+
+?? fikih
+Yılın çoğunu kırda otlayarak geçiren hayvanlara fıkıhta ne denir?
++ Sâime
+- Ma'lûfe
+- Âmile
+- Hedy
+- Udhiye
+= Hanefîlere göre hayvanlarda zekât sâime hayvanlardan verilir.
+
+?? fikih
+Toprak ürünlerinden verilen zekâta ne denir?
++ Öşür
+- Haraç
+- Cizye
+- Fıtır
+- Humus
+= Öşür, yağmurla sulanan üründe onda bir, emekle sulananda yirmide birdir.
+
+?? fikih
+Gömülü define veya madenden (rikâz) ayrılan beşte bir paya ne denir?
++ Humus
+- Öşür
+- Havl
+- Fey'
+- Haraç
+= Hadiste rikâzda beşte bir hak bulunduğu bildirilir.
+
+?? fikih
+Kalpleri İslâm'a ısındırılmak istenen kimselerden oluşan zekât sınıfına ne denir?
++ Müellefe-i kulûb
+- Gârimîn
+- İbnü's-sebîl
+- Âmilîn
+- Fukarâ
+= Tevbe 60'ta sayılan sekiz sınıftan biridir; Hz. Ömer döneminde bu pay verilmemiştir.
+
+?? fikih
+Borcunu ödeyemeyecek durumdaki borçlulardan oluşan zekât sınıfına ne denir?
++ Gârimîn
+- Müellefe-i kulûb
+- İbnü's-sebîl
+- Âmilîn
+- Rikâb
+= Gârimîn, meşru bir sebeple borçlanıp ödeyemeyenlerdir.
+
+?? fikih
+Memleketinde malı olsa da yolda parasız kalan yolcuya zekât sınıfı olarak ne denir?
++ İbnü's-sebîl
+- Gârimîn
+- Fî sebîlillâh
+- Âmilîn
+- Mesâkîn
+= İbnü's-sebîl yol oğlu demektir ve zekât alabilir.
+
+?? fikih
+Ramazan'da fecr doğmadan önce yenen yemeğe ne denir?
++ Sahur
+- İftar
+- İmsak
+- Fidye
+- Visâl
+= Hadiste sahur yemeğinde bereket olduğu bildirilir.
+
+?? fikih
+Arada iftar etmeden iki veya daha fazla gün oruca devam etmeye ne denir?
++ Visâl orucu
+- Nezir orucu
+- Kefâret orucu
+- Şek günü orucu
+- Nâfile oruç
+= Hz. Peygamber ümmetine visâl orucunu yasaklamıştır.
+
+?? fikih
+Ramazan'ın başlayıp başlamadığı şüpheli olan Şâban'ın otuzuncu gününe ne denir?
++ Yevmü'ş-şek
+- Arefe
+- Yevmü't-terviye
+- Eyyâm-ı bîz
+- Âşûrâ
+= Şek günü Ramazan niyetiyle oruç tutmak mekruhtur.
+
+?? fikih
+Oruç tutmaya gücü yetmeyen yaşlının her gün için verdiği bedele ne denir?
++ Fidye
+- Kefâret
+- Fıtır sadakası
+- Öşür
+- Hedy
+= Bakara 184'te oruca güç yetiremeyenlerin fidye vermesi bildirilir.
+
+?? fikih
+Hac veya umre için ihramsız geçilmemesi gereken sınır noktalarına ne denir?
++ Mîkat
+- Harem
+- Hıll
+- Mültezem
+- Hatîm
+= Mîkat yerleri Hz. Peygamber tarafından belirlenmiştir.
+
+?? fikih
+İhrama girerken söylenen "Lebbeyk Allâhümme lebbeyk" sözüne ne denir?
++ Telbiye
+- Tekbir
+- Tehlîl
+- Tesbih
+- Salvele
+= Hanefîlere göre telbiye niyetle birlikte ihramın şartıdır.
+
+?? fikih
+Tavafın ilk üç şavtında erkeklerin omuzlarını silkerek çalımlı yürümesine ne denir?
++ Remel
+- Iztıbâ
+- İstilâm
+- Hervele
+- Sa'y
+= Remel, ardından sa'y yapılacak tavaflarda erkeklerin yaptığı yürüyüştür.
+
+?? fikih
+İhram örtüsünü sağ koltuk altından geçirip sol omuz üzerine atarak sağ omzu açmaya ne denir?
++ Iztıbâ
+- Remel
+- İstilâm
+- Telbiye
+- Halk
+= Iztıbâ, remel yapılan tavafta erkeklerin yaptığı bir sünnettir.
+
+?? fikih
+Tavafta Hacer-i esved'i öpmeye veya el ile selâmlamaya ne denir?
++ İstilâm
+- Iztıbâ
+- Remel
+- Vakfe
+- Nefr
+= Kalabalıkta istilâm uzaktan el ile işaret ederek yapılır.
+
+?? fikih
+Kâbe kapısı ile Hacer-i esved arasındaki duvar kısmına ne denir?
++ Mültezem
+- Hatîm
+- Makam-ı İbrâhîm
+- Mîzâb
+- Rükn-i Yemânî
+= Mültezem, duaların kabul edildiği yerlerden sayılır.
+
+?? fikih
+Hacda Mina'da şeytan taşlanan yerlere ne denir?
++ Cemreler
+- Mîkatlar
+- Meşâir
+- Hatîm
+- Mültezem
+= Küçük, orta ve büyük olmak üzere üç cemre vardır.
+
+?? kuran
+Tenvin veya sakin nûndan sonra "ye, mîm, vâv, nûn" harflerinden biri gelirse yapılan okuma hangisidir?
++ İdgâm-ı maa'l-ğunne
+- İdgâm-ı bilâ ğunne
+- İzhar
+- İklâb
+- İhfâ
+= Bu dört harf "yemnû" kelimesinde toplanır.
+
+?? kuran
+Tenvin veya sakin nûndan sonra izhar, idgam ve iklâb harfleri dışındaki on beş harften biri gelirse yapılan okuma hangisidir?
++ İhfâ
+- İzhar
+- İklâb
+- İdgâm
+- Kalkale
+= İhfâda nûn sesi ğunneli olarak gizlenir.
+
+?? kuran
+Sakin mîmden sonra "bâ" harfi gelirse yapılan okumaya ne denir?
++ İhfâ-i şefevî
+- İzhar-ı şefevî
+- İdgâm-ı misleyn
+- İklâb
+- Kalkale
+= Dudak harfi olduğu için bu okumaya şefevî ihfâ denir.
+
+?? kuran
+Sakin mîmden sonra mîm ve bâ dışında bir harf gelirse yapılan okumaya ne denir?
++ İzhar-ı şefevî
+- İhfâ-i şefevî
+- İdgâm-ı misleyn
+- İklâb
+- İzhar-ı halkî
+= İzhar-ı şefevîde mîm açıkça okunur.
+
+?? kuran
+Kelime sonunda durulduğu için oluşan geçici sükûn sebebiyle meydana gelen med hangisidir?
++ Medd-i ârız
+- Medd-i lâzım
+- Medd-i muttasıl
+- Medd-i munfasıl
+- Medd-i tabîî
+= Ârız, sonradan arız olan (geçici) sükûn demektir.
+
+?? kuran
+Med harfinden sonra aslî sükûn veya şeddeli harf gelmesiyle oluşan med hangisidir?
++ Medd-i lâzım
+- Medd-i ârız
+- Medd-i lîn
+- Medd-i tabîî
+- Medd-i munfasıl
+= Lâzım medde sükûn kelimenin aslında bulunur.
+
+?? kuran
+Tecvidde kalın okunan hı, sâd, dâd, ğayn, tı, kâf ve zı harflerine ne denir?
++ Hurûf-ı müsta'liye
+- Hurûf-ı müstefile
+- Hurûf-ı kalkale
+- Hurûf-ı medd
+- Hurûf-ı şefeviyye
+= Müsta'liye harfleri dilin kökü yükseldiği için kalın okunur.
+
+?? tefsir
+Âyetlerin iç anlamlarına tasavvufî sezgiyle işaret eden tefsir türüne ne denir?
++ İşârî tefsir
+- Rivâyet tefsiri
+- Dirâyet tefsiri
+- Fıkhî tefsir
+- Mevzûî tefsir
+= Makbul işârî tefsir zâhirî anlamı reddetmeden iç anlamlara işaret eder.
+
+?? tefsir
+Kur'an'daki âyetleri belli bir konu etrafında toplayıp açıklayan tefsir türüne ne denir?
++ Mevzûî (konulu) tefsir
+- Tahlîlî tefsir
+- İşârî tefsir
+- Rivâyet tefsiri
+- Lügavî tefsir
+= Konulu tefsir, bir kavramın Kur'an bütünündeki kullanımını inceler.
+
+?? tefsir
+Kur'an'ı mushaf sırasına göre âyet âyet açıklayan tefsir türüne ne denir?
++ Tahlîlî tefsir
+- Mevzûî tefsir
+- İşârî tefsir
+- Nüzûl sırasına göre tefsir
+- İlmî tefsir
+= Klasik tefsirlerin çoğu tahlîlî yöntemle yazılmıştır.
+
+?? tefsir
+Âyetleri doğa bilimlerinin verileriyle ilişkilendirerek açıklayan tefsir türüne ne denir?
++ İlmî tefsir
+- İşârî tefsir
+- Fıkhî tefsir
+- Rivâyet tefsiri
+- Lügavî tefsir
+= İlmî tefsirin aşırıya kaçan örnekleri âlimlerce eleştirilmiştir.
+
+?? tefsir
+İlmî kurallara uymadan, yalnız kişisel görüşe dayanan ve kınanan tefsir hangi terimle anılır?
++ Re'y-i mezmûm
+- Re'y-i memdûh
+- Rivâyet tefsiri
+- İşârî tefsir
+- Mevzûî tefsir
+= Dil ve usûl kurallarına uygun yapılan yoruma ise re'y-i memdûh denir.
+
+?? tefsir
+Kur'an'ın anlamını başka bir dile aktaran çeviriye ne denir?
++ Meal
+- Tefsir
+- Te'vil
+- Hâşiye
+- Şerh
+= Kur'an'ın lafzen aynısı başka dilde verilemeyeceği için anlam çevirisine meal denir.
+
+?? tefsir
+Bir tefsir kitabına yazılan açıklayıcı notlardan oluşan esere ne denir?
++ Hâşiye
+- Meal
+- Telhîs
+- Lügat
+- Fihrist
+= Beydâvî tefsiri üzerine pek çok hâşiye yazılmıştır.
+
+?? kelam
+Ölümle kıyamet arasındaki âleme ne denir?
++ Berzah
+- Mahşer
+- A'râf
+- Sırat
+- Mîzan
+= Mü'minûn 100'de ölenlerin önünde diriliş gününe kadar bir berzah bulunduğu bildirilir.
+
+?? kelam
+Kıyamet günü insanların hesap için toplanacağı yere ne denir?
++ Mahşer
+- Berzah
+- A'râf
+- Me'vâ
+- İlliyyîn
+= Haşr, insanların hesap için bir araya toplanmasıdır.
+
+?? kelam
+Cennet ile cehennem arasında bulunan yüksek yere Kur'an'da ne denir?
++ A'râf
+- Berzah
+- Mahşer
+- Sırat
+- Sidre
+= A'râf sûresinin 46-49. âyetlerinde bu yerden söz edilir.
+
+?? kelam
+Ahirette Hz. Peygamber'e verilecek ve ümmetinin içeceği havuza ne denir?
++ Havz-ı Kevser
+- Selsebîl
+- Tesnîm
+- Firdevs
+- Me'vâ
+= Sahih hadislerde Hz. Peygamber'in havzından söz edilir.
+
+?? kelam
+Kıyamet koparken ve diriliş için İsrâfil'in üfleyeceği şeye ne denir?
++ Sûr
+- Levh
+- Kalem
+- Arş
+- Kürsî
+= Zümer 68'de sûra üfürülmesi ve dirilişin başlaması anlatılır.
+
+?? kelam
+Olmuş ve olacak her şeyin yazılı olduğu korunmuş levhaya ne denir?
++ Levh-i mahfûz
+- Arş
+- Kürsî
+- Sidre
+- Beyt-i ma'mûr
+= Burûc 22'de Kur'an'ın Levh-i mahfûzda bulunduğu bildirilir.
+
+?? kelam
+Kabirde ölüye soru soracağı bildirilen iki melek hangileridir?
++ Münker ve Nekîr
+- Hârût ve Mârût
+- Kirâmen kâtibîn
+- Mâlik ve Rıdvân
+- Cebrâil ve Mîkâil
+= Kabir sorgusu sahih hadislerde haber verilen gayb konularındandır.
+
+?? hadis
+Hadisleri fıkıh bablarına göre düzenleyen, ağırlıkla hüküm hadislerine yer veren eser türüne ne denir?
++ Sünen
+- Müsned
+- Mu'cem
+- Cüz
+- Etrâf
+= Ebû Dâvûd, Nesâî ve İbn Mâce'nin eserleri sünen türündendir.
+
+?? hadis
+Hadisleri rivayet eden sahâbîlerin adlarına göre sıralayan eser türüne ne denir?
++ Müsned
+- Sünen
+- Câmi'
+- Musannef
+- Erbaîn
+= Ahmed b. Hanbel'in Müsned'i bu türün en meşhur örneğidir.
+
+?? hadis
+İnanç, ibadet, ahlâk, tefsir ve siyer gibi bütün konulardaki hadisleri içeren eser türüne ne denir?
++ Câmi'
+- Sünen
+- Müsned
+- Mu'cem
+- Cüz
+= Buhârî'nin el-Câmiu's-sahîh'i bu türün örneğidir.
+
+?? hadis
+Hadisleri musannifin hocalarının adlarına göre alfabetik sıralayan eser türüne ne denir?
++ Mu'cem
+- Müsned
+- Sünen
+- Câmi'
+- Müstedrek
+= Taberânî'nin mu'cemleri bu türün meşhur örnekleridir.
+
+?? hadis
+Bir hadis kitabının şartlarına uyduğu halde o kitapta yer almayan hadisleri toplayan esere ne denir?
++ Müstedrek
+- Müstahrec
+- Etrâf
+- Zevâid
+- Erbaîn
+= Hâkim en-Nîsâbûrî'nin el-Müstedrek'i Buhârî ve Müslim'in şartlarına uyan hadisleri toplar.
+
+?? hadis
+Bir kitaptaki hadisleri, o kitabın müellifine uğramadan kendi senediyle yeniden rivayet eden esere ne denir?
++ Müstahrec
+- Müstedrek
+- Etrâf
+- Zevâid
+- Mu'cem
+= Müstahrecler, rivayetlerin farklı yollardan sağlamasını yapar.
+
+?? hadis
+Hadislerin yalnız baş kısmını verip hangi kaynaklarda hangi senetlerle geçtiğini gösteren eser türüne ne denir?
++ Etrâf
+- Müstahrec
+- Zevâid
+- Müsned
+- Cüz
+= Mizzî'nin Tuhfetü'l-eşrâf adlı eseri etrâf türünün meşhur örneğidir.
+
+?? siyer
+Hicretten sonra muhâcirlerle ensârın ikişer ikişer kardeş ilan edilmesine ne denir?
++ Muâhât
+- Mübâhale
+- Muvâdea
+- Musâlaha
+- Mubâyaa
+= Muâhât, Medine'de dayanışmayı güçlendiren bir uygulamadır.
+
+?? siyer
+Hudeybiye'de bir ağacın altında yapılan bağlılık sözleşmesine ne denir?
++ Bey'atü'r-Rıdvân
+- Akabe Biatı
+- Sakîfe Biatı
+- Hılfu'l-fudûl
+- Medine Vesikası
+= Fetih 18'de bu biate katılanlardan Allah'ın razı olduğu bildirilir.
+
+?? siyer
+Savaş sonunda düşmandan elde edilen mallara ne denir?
++ Ganimet
+- Fey'
+- Cizye
+- Haraç
+- Öşür
+= Enfâl 41'de ganimetin beşte birinin hükmü bildirilir.
+
+?? siyer
+Savaş yapılmadan düşmandan elde edilen mallara ne denir?
++ Fey'
+- Ganimet
+- Humus
+- Cizye
+- Haraç
+= Haşr sûresinin 6-7. âyetlerinde fey' malının hükmü anlatılır.
+
+?? siyer
+Necrân Hristiyanlarına teklif edilen, tarafların yalancı olana lanet dilemesine ne denir?
++ Mübâhale
+- Muâhât
+- Mubâyaa
+- Musâlaha
+- Muvâdea
+= Âl-i İmrân 61. âyet mübâhale âyeti olarak bilinir.
+
+?? siyer
+Arap kabilelerinin heyetler hâlinde Medine'ye gelip İslâm'ı kabul ettiği hicrî dokuzuncu yıla ne denir?
++ Âmü'l-vüfûd
+- Âmü'l-hüzn
+- Âmü'l-fîl
+- Âmü'r-ramâde
+- Âmü'l-cemâa
+= Mekke'nin fethinden sonra pek çok kabile Medine'ye heyet göndermiştir.
+
+?? siyer
+Tebük Seferi için büyük güçlükler içinde hazırlanan orduya ne ad verilir?
++ Ceyşü'l-usre
+- Ceyşü'l-fetih
+- Ashâb-ı Suffe
+- Ashâb-ı Bedr
+- Ensâr
+= Hz. Osman bu "zorluk ordusu"nun donatılmasına büyük katkı yapmıştır.
+
+?? mezhep
+Şîa'da imamların her türlü günahtan masum olduğu inancına ne denir?
++ İsmet-i imam
+- Gaybet
+- Ric'at
+- Takiyye
+- Bedâ
+= İmâmiyye, imamları peygamberler gibi masum kabul eder.
+
+?? mezhep
+İsnâaşeriyye'de on ikinci imamın gözlerden gizlendiği inancına ne denir?
++ Gaybet
+- Ric'at
+- Takiyye
+- Bedâ
+- Velâyet
+= Onikinci imamın gaybetten çıkıp Mehdî olarak döneceğine inanılır.
+
+?? mezhep
+Şîa'da tehlike anında inancını gizlemeye ne denir?
++ Takiyye
+- Gaybet
+- Ric'at
+- İsmet
+- Bedâ
+= Takiyye, can veya mal tehlikesinde gerçek inancı saklamaktır.
+
+?? dinler
+Yahudi sözlü geleneğinin yazıya geçirildiği, Mişna ve Gemara'dan oluşan eser hangisidir?
++ Talmud
+- Tora
+- Tanah
+- Kabala
+- Siddur
+= Talmud, Yahudi hukuku ve yorumunun temel kaynağıdır.
+
+?? dinler
+Yahudilikte dinî kurallara göre yenmesi uygun yiyeceklere ne denir?
++ Koşer
+- Tref
+- Mitzva
+- Pesah
+- Şabat
+= Koşer olmayan yiyeceklere tref denir.
