@@ -1,0 +1,539 @@
+?? fikih
+Vekâlet sözleşmesinde vekilin sorumluluğu hakkında hangisi doğrudur?
++ Müvekkil adına hareket eder, yetki dışına çıkarsa sorumlu olur
+- Hiç sorumlu olmaz
+- Her zaman kendi adına işlem yapar
+- Yalnız kadın olabilir
+- Yalnız hâkim olabilir
+= Vekil yetkisi çerçevesinde işlem yapar.
+
+?? fikih
+Ortaklık sözleşmesinde zarar nasıl paylaşılır?
++ Sermaye oranında
+- Eşit olarak
+- Yalnız emek veren öder
+- Hiç paylaşılmaz
+- Kâr oranında gizlice
+= Kâr anlaşılan oranda, zarar sermaye oranında paylaşılır.
+
+?? fikih
+Bir malın satışında "bey'-i muâtât" ne demektir?
++ Sözsüz, mal ve bedelin karşılıklı verilmesiyle yapılan satış
+- Yazılı noter satışı
+- Rehinli satış
+- Vadeli satış
+- Hibe
+= Çarşıda yapılan günlük alışverişler buna örnektir.
+
+?? fikih
+Bey'-i fuzûlî nedir?
++ Sahibinin izni olmadan başkasının malını satmak
+- Kendi malını satmak
+- Malı kiralamak
+- Malı bağışlamak
+- Malı rehin vermek
+= Sahibi izin verirse akit geçerli olur.
+
+?? fikih
+İcâre akdinde kiranın şartlarından biri hangisidir?
++ Bedel ve sürenin belli olması
+- Mal sahibinin zengin olması
+- Hâkim kararı
+- Noter onayı
+- Şahit sayısı
+= Kiralanan mal ve süre kesin olmalıdır.
+
+?? fikih
+Kiracının kiralanan şeyde meydana gelen zarardan sorumluluğu nedir?
++ Kendi kusuru varsa öder
+- Hiç ödemez
+- Her durumda öder
+- Mal sahibi öder
+- Devlet öder
+= Doğal eskime kiracıdan sorulmaz.
+
+?? fikih
+Kâr payı garanti edilen mudârebe hakkında hüküm nedir?
++ Fâsittir, kâr belirli bir oran olarak belirlenmelidir
+- Geçerlidir
+- Sünnettir
+- Farzdır
+- Mübahtır
+= Belirli bir miktarın garanti edilmesi ortaklığı bozar.
+
+?? fikih
+Borcun ödenmemesi hâlinde mal sahibinin yapabileceği şey nedir?
++ Rehni satarak alacağını almak
+- Borçluyu hapsetmek
+- Borçlunun evini yıkmak
+- Mala el koymak
+- Borçlunun tüm malına izinsiz el koymak
+= Rehin alacak için güvence sağlar.
+
+?? fikih
+Müflis (iflas eden) borçlunun malları hakkında hüküm nedir?
++ Alacaklılar arasında hakkaniyetle paylaştırılır
+- Hepsi birine verilir
+- Yok edilir
+- Devlete bırakılır
+- Hiç dokunulmaz
+= Hâkim alacaklılar arasında adil paylaştırma yapar.
+
+?? fikih
+Hanefîlerde ödünç (âriyet) verilen malın iadesi hakkında hüküm nedir?
++ Malın aynen iadesi gerekir
+- Bedeli iade edilir
+- Yarısı iade edilir
+- Hiç iade edilmez
+- Sadece kâr iade edilir
+= Âriyet kullanım hakkının bağışıdır.
+
+?? fikih
+Borç (karz) verilen paranın iadesi nasıl olur?
++ Misli (aynı miktarda) iade edilir
+- Kâr eklenerek iade edilir
+- Yarısı iade edilir
+- İade edilmez
+- Aynı para iadesi şarttır
+= Fazlalık şartı ribâ olur.
+
+?? fikih
+İslâm hukukunda "hıfz-ı mal" ne anlama gelir?
++ Malın korunması
+- Malın yok edilmesi
+- Malın saklanması
+- Malın dağıtılması
+- Malın kaybedilmesi
+= Hıfz-ı mal dinin korumayı amaçladığı beş esastan biridir.
+
+?? fikih
+İslâm hukukunda korunması amaçlanan beş temel değer hangisidir?
++ Din, can, akıl, nesil, mal
+- Din, şan, güç, servet, mevki
+- Akıl, güzellik, mal, dil, soy
+- Can, hurafe, mal, soy, dil
+- Savaş, barış, din, akıl, nesil
+= Bunlara "makâsıd-ı şerîa" denir.
+
+?? fikih
+Ticarette "yalan yere yemin etmek" hakkında hüküm nedir?
++ Büyük günahtır
+- Sünnettir
+- Mübahtır
+- Farzdır
+- Müstehaptır
+= Hadiste yalan yeminin kazancı bereketten mahrum bıraktığı bildirilir.
+
+?? fikih
+Ölçü ve tartıda hile yapmak hakkında hüküm nedir?
++ Haramdır
+- Mübahtır
+- Sünnettir
+- Farzdır
+- Mekruhtur
+= Mutaffifîn sûresi ölçüde hile yapanları uyarır.
+
+?? fikih
+Rüşvet hakkında hüküm nedir?
++ Haramdır, verenle alan lanetlenmiştir
+- Mübahtır
+- Sünnettir
+- Farzdır
+- Müstehaptır
+= Hadiste rüşvet alıp verenin lanetlendiği bildirilir.
+
+?? fikih
+Gıybet nedir?
++ Bir kimseyi arkasından hoşlanmayacağı şekilde anmak
+- Doğru söz söylemek
+- Dua etmek
+- Zikretmek
+- Öğüt vermek
+= Hucurât 12'de gıybet yasaklanmıştır.
+
+?? fikih
+Selâm vermenin hükmü nedir?
++ Sünnettir, alınması vâciptir
+- Farzdır
+- Haramdır
+- Mübahtır
+- Mekruhtur
+= Selâmı almak vâcip, vermek sünnettir.
+
+?? fikih
+Hapşırana ne denir?
++ "Yerhamükellâh" (Allah sana rahmet etsin)
+- "Elhamdülillâh"
+- "Estağfirullah"
+- "Sübhânallah"
+- "Lâ havle"
+= Hapşıran kişi "elhamdülillâh" der.
+
+?? fikih
+Yemek yerken besmele çekmenin hükmü nedir?
++ Sünnettir
+- Farzdır
+- Vâciptir
+- Haramdır
+- Mekruhtur
+= Unutulursa hatırlanınca "bismillâhi evvelehû ve âhirehû" denir.
+
+?? kuran
+Kur'an'da hangi sûre "Allah'ın evi" Kâbe'yi anar?
++ Kureyş
+- Kevser
+- Asr
+- Nâs
+- Felâk
+= Kureyş sûresi Kâbe'nin Rabbine kulluğa çağırır.
+
+?? kuran
+"Duhâ" sûresi hangi konuda teselli verir?
++ Hz. Peygamber'e
+- Hz. İbrâhim'e
+- Hz. Nûh'a
+- Hz. Yûsuf'a
+- Hz. Mûsâ'ya
+= Allah'ın onu terk etmediği bildirilir.
+
+?? kuran
+"İnşirâh" sûresinin temel mesajı nedir?
++ Zorlukla beraber kolaylık vardır
+- Savaş emri
+- Miras payları
+- Zekât oranları
+- Faiz yasağı
+= İnşirâh 5-6 bu mesajı verir.
+
+?? kuran
+"Asr" sûresinde zarardan kurtulanlar kimlerdir?
++ İman edip salih amel işleyenler, hakkı ve sabrı tavsiye edenler
+- Zenginler
+- Savaşçılar
+- Şairler
+- Tüccarlar
+= Sûre kısadır ve ana mesajı bu dört özelliktir.
+
+?? kuran
+"Mâûn" sûresi hangi davranışları eleştirir?
++ Yetimi itip kakmak ve namazdan gafil olmak
+- Hac yapmak
+- Zekât vermek
+- Oruç tutmak
+- Sadaka vermek
+= Sûre dinin sadece biçimsel ibadetten ibaret olmadığını vurgular.
+
+?? kuran
+"Lehab" (Tebbet) sûresi kimin hakkında inmiştir?
++ Ebû Leheb
+- Ebû Cehil
+- Ebû Süfyân
+- Velîd
+- Utbe
+= Ebû Leheb Hz. Peygamber'in amcasıdır.
+
+?? kuran
+"Nasr" sûresi hangi olaya işaret eder?
++ Mekke'nin fethine
+- Bedir'e
+- Uhud'a
+- Hendek'e
+- Hudeybiye'ye
+= Sûre Allah'ın yardımı ve fethi bildirir.
+
+?? tefsir
+"Salih amel" ifadesi tefsirde neyi anlatır?
++ Allah'ın hoşnutluğuna uygun iyi işleri
+- Yalnız namazı
+- Yalnız orucu
+- Yalnız haccı
+- Yalnız zekâtı
+= Salih amel iman ile birlikte anılır.
+
+?? tefsir
+"Müttakî" kimdir?
++ Allah'a karşı sorumluluk bilinciyle sakınan kişi
+- Zengin kişi
+- Güçlü kişi
+- Hâkim kişi
+- Şair kişi
+= Bakara 2-3 müttakîlerin özelliklerini sıralar.
+
+?? tefsir
+"Münafık" kimdir?
++ Dışarıda inandığını gösterip içinde inanmayan
+- İçinde inanıp dışında inkâr eden
+- Hiç inanmayan
+- Çok namaz kılan
+- Hacca giden
+= Münâfikûn sûresi bu konuyu işler.
+
+?? tefsir
+"Fasık" kimdir?
++ Allah'ın emirlerinden çıkan günahkâr
+- Dinden çıkmış kâfir
+- Peygamber
+- Melek
+- Evliya
+= Fısk itaatten sapmak anlamındadır.
+
+?? tefsir
+"Mü'min" kimdir?
++ Allah'a ve Peygamber'e iman eden
+- İnkâr eden
+- Şüphe eden
+- Ortak koşan
+- İsyan eden
+= Mü'min iman esaslarını kabul edendir.
+
+?? tefsir
+"Salât" kelimesi Kur'an'da hangi anlamlara gelir?
++ Namaz, dua ve rahmet
+- Yalnız savaş
+- Yalnız yemek
+- Yalnız yolculuk
+- Yalnız ticaret
+= Salât bağlama göre anlam kazanır.
+
+?? tefsir
+"Zekât" kelimesinin lügat anlamı nedir?
++ Temizlenme ve artma
+- Savaş
+- Yürüyüş
+- Ağırlık
+- Karanlık
+= Zekât malı ve nefsi arındırır.
+
+?? kelam
+Dinde "ibadet" ne demektir?
++ Allah'a kulluk ve saygı gösterme
+- Yalnız ticaret
+- Yalnız eğlence
+- Yalnız kazanç
+- Yalnız yolculuk
+= İbadet emir ve yasaklara uymayı da kapsar.
+
+?? kelam
+"İhlâs" kavramı ne anlama gelir?
++ Allah rızası için içten yapmak
+- Gösteriş
+- Korku
+- Kazanç
+- Alay
+= İbadetin kabul şartlarından biridir.
+
+?? kelam
+"Riya" nedir?
++ Gösteriş için ibadet etmek
+- İçten ibadet etmek
+- Gizli ibadet
+- Dua
+- Tevbe
+= Hadiste "küçük şirk" diye anılır.
+
+?? kelam
+Kibir hakkında hüküm nedir?
++ Haramdır, büyük günahlardandır
+- Mübahtır
+- Sünnettir
+- Farzdır
+- Vâciptir
+= İblis'in isyanı kibirle başlamıştır.
+
+?? kelam
+Hasetin tanımı nedir?
++ Başkasındaki nimetin yok olmasını istemek
+- Başkasına benzemek
+- Nimeti paylaşmak
+- Şükretmek
+- Dua etmek
+= Haset ahlâkî bir hastalıktır.
+
+?? kelam
+Şükür nedir?
++ Nimeti verene teşekkür edip nimeti doğru kullanmak
+- Nimeti saklamak
+- Nimeti unutmak
+- Nimeti reddetmek
+- Şikâyet etmek
+= İbrâhim 7'de şükrün nimeti artıracağı bildirilir.
+
+?? kelam
+Tevekkül ile tembellik arasındaki fark nedir?
++ Tevekkül tedbir alıp sonucu Allah'a bırakmaktır
+- İkisi aynıdır
+- Tevekkül çalışmamaktır
+- Tembellik tevekküldür
+- Tevekkül şikâyettir
+= Hz. Peygamber "Önce bağla, sonra tevekkül et" öğüdünü vermiştir.
+
+?? hadis
+"Mü'minler birbirine karşı nasıl olmalıdır?" sorusuna hadiste verilen örnek hangisidir?
++ Bir bina gibi birbirini destekler
+- Birbirinden bağımsız
+- Birbirine rakip
+- Birbirinden uzak
+- Birbirine düşman
+= Bu benzetme dayanışmayı vurgular.
+
+?? hadis
+"Komşusu açken tok yatan bizden değildir" mesajı hangi konuyu vurgular?
++ Komşuluk hakkı ve dayanışma
+- Hac
+- Zekât nisabı
+- Ticaret
+- Miras
+= Hadiste komşu hakkı önemle vurgulanır.
+
+?? hadis
+"İyiliğe vesile olan, iyiliği yapan gibidir" hadisinin kaynağı hangi eser grubundadır?
++ Kütüb-i Sitte
+- Şiir divanı
+- Tarih kitabı
+- Coğrafya kitabı
+- Tıp kitabı
+= Bu hadis Müslim ve Tirmizî gibi kaynaklarda geçer.
+
+?? hadis
+Hadislerde "hayâ imandandır" ifadesi neyi anlatır?
++ Utanma duygusunun imanın bir parçası olduğunu
+- Hayâsızlığın iyi olduğunu
+- Savaşın gerekli olduğunu
+- Servetin değerini
+- Namazın şartını
+= Hayâ güzel ahlâkın temelidir.
+
+?? hadis
+"Bir müslümanın diğerine hakkı beştir" hadisinde yer alan haklardan biri hangisidir?
++ Selâmı almak
+- Mal vermek
+- Evlenmek
+- Savaşmak
+- Hacca gitmek
+= Hasta ziyareti, cenazeye katılmak, daveti kabul etmek ve hapşırana dua da vardır.
+
+?? hadis
+Hasta ziyaretinin hükmü nedir?
++ Sünnettir
+- Farzdır
+- Haramdır
+- Mekruhtur
+- Mübahtır
+= Hasta ziyareti müslümanın hakkıdır.
+
+?? hadis
+"Doğruluk iyiliğe, iyilik cennete götürür" hadisi hangi ahlâk değerini öne çıkarır?
++ Doğruluk
+- Yalan
+- Hile
+- Kibir
+- Gıybet
+= Hadiste doğruluk imanla ilişkilendirilir.
+
+?? siyer
+Hz. Peygamber'in ilk eşi Hatice hangi yıl vefat etmiştir?
++ Hicretten üç yıl önce (nübüvvetin 10. yılı)
+- Hicretten sonra
+- Mekke fethinden sonra
+- Uhud'dan sonra
+- Bedir'den sonra
+= Bu yıl "hüzün yılı" diye anılır.
+
+?? siyer
+Medine'de müslümanlar arasında kurulan "Suffe" ne işe yarar?
++ Mescid-i Nebevî'de fakir sahâbîlerin kaldığı ve eğitim gördüğü yer
+- Hapishane
+- Pazar
+- Ordugâh
+- Hastane
+= Suffe ashabı ilim öğrenen fakir sahâbîlerdir.
+
+?? siyer
+Medine'de ilk pazar düzeni ne ile kurulmuştur?
++ Haksız kazancı engelleyen kuralla
+- Rüşvetle
+- Faizle
+- Hileyle
+- Zorbalıkla
+= Hz. Peygamber pazarda adaleti gözetmiştir.
+
+?? siyer
+Hz. Peygamber'in Mekke'de karşılaştığı en önemli engel nedir?
++ Müşriklerin baskısı
+- Kıtlık
+- Salgın
+- Sel
+- Deprem
+= Müslümanlar işkence ve boykotla karşılaşmıştır.
+
+?? siyer
+Hz. Peygamber'in vefatından sonra hilâfet kaç yıl sürmüştür (Râşid halifeler)?
++ Yaklaşık otuz yıl
+- Yüz yıl
+- Üç yıl
+- Beş yıl
+- Bin yıl
+= Dört halife dönemi yaklaşık otuz yıl sürmüştür.
+
+?? siyer
+Dört Halife sırasıyla kimlerdir?
++ Ebû Bekir, Ömer, Osman, Ali
+- Ömer, Ebû Bekir, Ali, Osman
+- Ali, Osman, Ömer, Ebû Bekir
+- Osman, Ali, Ebû Bekir, Ömer
+- Ebû Bekir, Osman, Ömer, Ali
+= Bu sıra Râşid halifelerin görev sırasıdır.
+
+?? siyer
+Hz. Peygamber'in vefatında müslümanları sakinleştiren konuşmayı yapan sahâbî kimdir?
++ Ebû Bekir
+- Ömer
+- Osman
+- Ali
+- Bilâl
+= Ebû Bekir "Muhammed ölmüştür, Allah ise ölmez" demiştir.
+
+?? mezhep
+Mu'tezile hangi ilkeyi merkeze alır?
++ Aklı ve adalet ilkesini
+- Yalnız hadisi
+- Yalnız kıyası
+- Yalnız tasavvufu
+- Yalnız örfü
+= Mutezile akla geniş yer verir.
+
+?? mezhep
+Ehl-i hadîs çizgisi hangi bölgede yaygınlaşmıştır?
++ Hicaz
+- Kûfe
+- Basra
+- Şam
+- Horasan
+= Ehl-i re'y ise Irak'ta gelişmiştir.
+
+?? mezhep
+Şîa'nın en yaygın kolu hangisidir?
++ İmâmiyye (İsnâ-aşeriyye)
+- Zeydiyye
+- İsmâiliyye
+- Nusayrîlik
+- Dürzîlik
+= İmâmiyye on iki imam öğretisini kabul eder.
+
+?? dinler
+Yahudilerin kutsal şehri hangisidir?
++ Kudüs
+- Roma
+- Mekke
+- Atina
+- Kahire
+= Kudüs üç dinin kutsal saydığı şehirdir.
+
+?? dinler
+Hristiyanlıkta "Noel" neyi anar?
++ Hz. Îsâ'nın doğumunu
+- Ölümünü
+- Göğe çıkışını
+- Vaftizini
+- Yaşamını
+= Noel Aralık ayında kutlanır.
