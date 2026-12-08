@@ -1,0 +1,539 @@
+?? fikih
+Namazda kıraat sırasında Fâtiha'dan sonra okunan sûreye ne denir?
++ Zammı sûre
+- Tahiyyat
+- Kunut
+- Salavat
+- İftitah
+= Zammı sûre okumak Hanefîlerde vâciptir.
+
+?? fikih
+Rükûdan sonra tam doğrulup durmaya ne denir?
++ Kavme
+- Celse
+- Teverrük
+- İtimâd
+- Tahrîme
+= Kavme ve celse Hanefîlerde vâciptir.
+
+?? fikih
+İki secde arasında oturmaya ne denir?
++ Celse
+- Kavme
+- Teverrük
+- Tahrîme
+- İstikbâl
+= Celsede kısa bir süre tam oturulur.
+
+?? fikih
+Namazın son oturuşunda okunan duaların başında hangisi vardır?
++ Tahiyyat
+- Sübhâneke
+- Kunut
+- Fâtiha
+- İhlâs
+= Tahiyyattan sonra salli-bârik ve dualar okunur.
+
+?? fikih
+Sübhâneke duası namazın neresinde okunur?
++ Kıyamın başında
+- Rükûda
+- Secdede
+- Selâmdan sonra
+- Kunutta
+= İftitah tekbirinden sonra okunur.
+
+?? fikih
+Ferâiz ilminde "farz sahibi" kimdir?
++ Kur'an'da payı belirlenen mirasçı
+- Yalnız erkek mirasçı
+- Yalnız çocuk
+- Yalnız yetim
+- Yalnız fakir
+= Eşler, anne baba ve kızlar farz sahibidir.
+
+?? fikih
+Hacda "mikât" geçildikten sonra ihrama girmeyen kişi ne yapar?
++ Dem (kurban) gerekir
+- Hiçbir şey gerekmez
+- Haccı terk eder
+- Oruç tutar
+- Namaz kılar
+= İhramsız mikâtı geçmek haccın vâciplerinden birini terk etmektir.
+
+?? fikih
+Şeytan taşlama sırasında taşlar nereye atılır?
++ Cemreye
+- Kâbe'ye
+- Safâ'ya
+- Merve'ye
+- Zemzem'e
+= Mina'da üç cemre taşlanır.
+
+?? fikih
+Arafat'ta öğle ve ikindi namazı nasıl kılınır?
++ Öğle vaktinde birlikte (cem-i takdim)
+- Ayrı ayrı
+- İkindiden sonra
+- Gece yarısı
+- Kılınmaz
+= Hanefîlerde cem sadece hacda caizdir.
+
+?? fikih
+Hacda Müzdelife'de hangi namazlar birleştirilir?
++ Akşam ve yatsı
+- Öğle ve ikindi
+- Sabah ve öğle
+- İkindi ve akşam
+- Sabah ve yatsı
+= Akşam ve yatsı yatsı vaktinde birlikte kılınır.
+
+?? fikih
+Fitre vermenin ve kurban kesmenin zamanı hakkında hangisi doğrudur?
++ Fitre bayramdan önce, kurban bayramda verilir
+- İkisi de ramazanda
+- İkisi de cuma günü
+- İkisi de arife günü
+- İkisi de gece yarısı
+= Fitre bayram namazından önce verilmelidir.
+
+?? fikih
+Cuma günü yapılması müstehap olan davranış hangisidir?
++ Gusül almak ve güzel koku sürmek
+- Oruç tutmak
+- Yolculuk yapmak
+- Alışveriş yapmak
+- Uyumak
+= Cuma günü temizlik ve güzel görünüm tavsiye edilir.
+
+?? fikih
+Kadınların cemaate katılması hakkında Hanefîlerde hüküm nedir?
++ Evde kılmak daha faziletlidir
+- Cami farzdır
+- Yasaktır
+- Mutlaka camidedir
+- Cuma yasaktır
+= Cami kadınlar için yasak değildir, tercih evdir.
+
+?? fikih
+Güzel koku sürünmenin ihramdaki hükmü nedir?
++ Yasaktır
+- Sünnettir
+- Farzdır
+- Mübahtır
+- Müstehaptır
+= İhram öncesi sürülen koku ise sakıncasızdır.
+
+?? fikih
+Oruç tutarken diş fırçalamak hakkında hüküm nedir?
++ Caizdir, boğaza kaçmamasına dikkat edilir
+- Orucu bozar
+- Haramdır
+- Keffâret gerektirir
+- Mekruhtur
+= Misvak ve diş fırçası ağız temizliği içindir.
+
+?? fikih
+Yatsı namazının vakti ne zaman çıkar?
++ Fecirle birlikte
+- Gece yarısı
+- Güneş doğunca
+- Öğle olunca
+- İkindide
+= Vitir ve yatsı vakti fecirden önce biter.
+
+?? fikih
+Namazda "teşehhüd" ne demektir?
++ Tahiyyatta şehâdet getirmek
+- Rükûya gitmek
+- Selâm vermek
+- Kunut okumak
+- Secdeye varmak
+= Teşehhüd tahiyyatın bir bölümünü oluşturur.
+
+?? fikih
+Abdestte ağıza ve buruna su vermek Hanefîlerde nedir?
++ Sünnet
+- Farz
+- Vâcip
+- Mekruh
+- Haram
+= Abdestte ağıza ve buruna su vermek sünnet, guslünde ise farzdır.
+
+?? fikih
+Cünüp olan kişi için hangi ibadet yasaktır?
++ Kur'an okumak
+- Zikretmek
+- Dua etmek
+- Yemek yemek
+- Konuşmak
+= Gusül alınmadan namaz, tavaf ve Kur'an okumak yasaktır.
+
+?? kuran
+Hac 29'da Kâbe için kullanılan isim hangisidir?
++ Beytü'l-Atîk
+- Beytü'l-Makdis
+- Dârülerkam
+- Beytü'l-Hikme
+- Mescid-i Dırâr
+= Atîk "eski, özgür" anlamına gelir.
+
+?? kuran
+Kur'an'ın hangi âyeti "dinin tamamlandığını" bildirir?
++ Mâide 3
+- Fâtiha 1
+- Kevser 1
+- Nâs 1
+- Asr 1
+= Bu âyet Veda Haccı'nda inmiştir.
+
+?? kuran
+Kur'an'da kullar için hangi sûrede "Allah'a yaklaşma" örneği verilir?
++ Alak 19 (secde et ve yaklaş)
+- Fil 1
+- Kevser 1
+- Nâs 1
+- Asr 1
+= Âyet secdenin Allah'a yakınlaştırdığını bildirir.
+
+?? kuran
+Âyet-i Kerîme'de "Allah'ı anmak kalplerin huzur bulmasıdır" ifadesi hangi sûrededir?
++ Ra'd
+- Fil
+- Kevser
+- Kâfirûn
+- Nâs
+= Ra'd 28'de bu mesaj geçer.
+
+?? kuran
+"Hacc" sûresi hangi ibadeti anlatır?
++ Hac
+- Oruç
+- Zekât
+- Namaz
+- Cihad
+= Hac sûresinde Kâbe ve hac anlatılır.
+
+?? kuran
+"Nûr" sûresi hangi konulara değinir?
++ Aile ve toplum ahlâkı
+- Savaşın
+- Zekât nisabına
+- Hac menâsikine
+- Miras taksimine
+= İffetli yaşam ve iftira konuları işlenir.
+
+?? kuran
+"Rahmân" sûresinde tekrarlanan âyet hangisidir?
++ "Rabbinizin hangi nimetini yalanlarsınız?"
+- "Rabbiniz sizi korur"
+- "Allah büyüktür"
+- "Biz yardım ederiz"
+- "Şüphesiz zarar edersiniz"
+= Bu âyet sûrede otuz bir kez tekrarlanır.
+
+?? tefsir
+Kur'an'da "ümmî" kelimesi ne anlama gelir?
++ Okuma yazma bilmeyen veya kitabı olmayan
+- Çok bilgili
+- Zengin
+- Hâkim
+- Şair
+= Hz. Peygamber için "ümmî" sıfatı kullanılmıştır.
+
+?? tefsir
+"Kitâb" kelimesi Kur'an'da hangi anlamlarda kullanılır?
++ Kur'an, önceki kitaplar ve yazılı hüküm
+- Yalnız defter
+- Yalnız mektup
+- Yalnız şiir
+- Yalnız tarih
+= Anlam bağlama göre belirlenir.
+
+?? tefsir
+"Ehl-i kitap" ifadesi Kur'an'da kimleri belirtir?
++ Yahudi ve Hristiyanları
+- Mecûsîleri
+- Budistleri
+- Hindu
+- Putperestleri
+= Kur'an'da ehl-i kitaba özel hükümler bulunur.
+
+?? tefsir
+Âyetlerin "inme sebebi" olmayanlara ne denir?
++ İbtidâî nüzûl
+- Sebebî nüzûl
+- Tahsîs
+- Nesh
+- İcmâl
+= Bazı âyetler soru veya olay olmadan inmiştir.
+
+?? tefsir
+"Nesh" konusunda Kur'an'da geçen âyet hangisidir?
++ Bakara 106
+- Fâtiha 1
+- Kevser 1
+- Fil 1
+- Nâs 1
+= Âyet nesh konusunda temel dayanak sayılır.
+
+?? tefsir
+"Haccın ayları" hakkında hangi âyet bilgi verir?
++ Bakara 197
+- Fâtiha 1
+- Kevser 1
+- Asr 1
+- İhlâs 1
+= Haccın bilinen aylar olduğu bildirilir.
+
+?? tefsir
+Kur'an'da "oruç" hangi âyette farz kılınır?
++ Bakara 183
+- Mâide 90
+- Nisâ 11
+- Kevser 1
+- Nâs 1
+= Bakara 183 "Ey iman edenler, oruç size farz kılındı" mealindedir.
+
+?? kelam
+İman ile İslâm arasındaki ilişki konusunda Ehl-i sünnetin görüşü nedir?
++ Birbirinden ayrı düşünülmez, kavram olarak farklıdır
+- Hiçbir ilişki yoktur
+- İkisi aynı kavramdır
+- İslâm imandan önce gelmelidir
+- Îmân amelle başlar
+= İman kalbin, İslâm amelin teslimiyetidir.
+
+?? kelam
+Ruhların yaratılması konusunda kabul edilen görüş nedir?
++ Ruh yaratılmıştır
+- Ruh ezelîdir
+- Ruh yoktur
+- Ruh Allah'tan ayrılmış parçadır
+- Ruh melektir
+= Ruh Allah'ın emrindendir ve yaratılmıştır.
+
+?? kelam
+Cennet ve cehennem konusunda Ehl-i sünnet ne der?
++ Yaratılmıştır ve ebedîdir
+- Yaratılmamıştır
+- Yalnız semboldür
+- Yalnız ruhidir
+- Yoktur
+= Ehl-i sünnete göre cennet ve cehennem hak ve ebedîdir.
+
+?? kelam
+Dua hakkında doğru olan hangisidir?
++ Kulun Allah'a yönelip istekte bulunmasıdır
+- Yalnız yasaklıdır
+- Yalnız farzdır
+- Gereksizdir
+- Sadece ahiret için yapılır
+= Dua ibadetin özü sayılmıştır.
+
+?? kelam
+Allah'ın isimleri sayısı için yaygın rivayet nedir?
++ Doksan dokuz
+- Yirmi
+- Elli
+- Yüz yirmi
+- Bin
+= Esmâ-i hüsnâ doksan dokuz isim olarak bilinir.
+
+?? kelam
+Peygamberlere iman hakkında hangisi doğrudur?
++ Hepsine ayrım yapmadan iman edilir
+- Yalnız bazılarına
+- Hiçbirine
+- Yalnız sonuncusuna
+- Yalnız ilkine
+= Bakara 285 ayrım yapmamayı bildirir.
+
+?? kelam
+Rüyalar hakkında Ehl-i sünnetin tutumu nedir?
++ Hükümler delil olmaz, müjde olarak görülebilir
+- Hükümler rüyadan alınır
+- Rüya yasaktır
+- Rüya inkâr edilir
+- Rüya vahiy sayılır
+= Peygamber rüyaları vahiydir ama diğerleri delil olmaz.
+
+?? hadis
+"Hz. Peygamber'in sünneti" kaç tür sayılır?
++ Kavlî, fiilî, takrîrî
+- Yalnız kavlî
+- Yalnız fiilî
+- Yalnız takrîrî
+- Dört
+= Sünnet söz, fiil ve onay ile çeşitlenir.
+
+?? hadis
+"Ahbâr-ı âhâd" ne demektir?
++ Mütevâtir sayısına ulaşmayan hadisler
+- Mütevâtir hadisler
+- Uydurma hadisler
+- Kudsî hadisler
+- Mürsel hadisler
+= Âhâd haberler zan ifade eder ve çoğu hadis bu gruptadır.
+
+?? hadis
+Hz. Peygamber'in en çok bilinen hadis toplayıcısı sahâbîsi kimdir?
++ Ebû Hüreyre
+- Ebû Bekir
+- Ömer
+- Hâlid
+- Bilâl
+= Ebû Hüreyre en çok hadis rivayet eden sahâbîdir.
+
+?? hadis
+"Edeb" hadis kitaplarında hangi konuyu kapsar?
++ Güzel ahlâk ve davranış
+- Namaz hükümleri
+- Zekât hükümleri
+- Miras hükümleri
+- Hac hükümleri
+= Buhârî'nin el-Edebü'l-Müfred eseri bu konudadır.
+
+?? hadis
+Hadis ilmi ile ilgili "ilel" ne demektir?
++ Hadisin gizli kusurları
+- Hadisin sayısı
+- Hadisin yazısı
+- Hadisin konusu
+- Hadisin sonu
+= İlel ilmi hadis eleştirisinin zor alanlarındandır.
+
+?? hadis
+Rivayetlerin "zabt" şartı neyi gösterir?
++ Ravinin ezber ve yazı doğruluğunu
+- Ravinin zenginliğini
+- Ravinin yaşını
+- Ravinin şehrini
+- Ravinin mesleğini
+= Zabt, hadisi aynen aktarabilme gücüdür.
+
+?? hadis
+Hz. Peygamber'in hadislerini en çok yazan sahâbîlerden biri hangisidir?
++ Abdullah b. Amr b. Âs
+- Ebû Cehil
+- Ebû Leheb
+- Velîd
+- Utbe
+= Sahîfesine es-Sâdıka adı verilmiştir.
+
+?? siyer
+Hz. Hatice'nin vefatından sonra Hz. Peygamber'in evlendiği ilk hanım kimdir?
++ Sevde bint Zem'a
+- Hatice
+- Âişe
+- Hafsa
+- Zeyneb
+= Hz. Hatice'nin vefatından sonra Sevde ile evlenmiştir.
+
+?? siyer
+Hz. Peygamber'in Medine'de yaptığı ilk savaş hangisidir?
++ Bedir
+- Uhud
+- Hendek
+- Hayber
+- Huneyn
+= Bedir hicretin ikinci yılında olmuştur.
+
+?? siyer
+Uhud Savaşı'nda hangi sahâbî bayrak taşıyıcısıydı?
++ Mus'ab b. Umeyr
+- Ömer
+- Ali
+- Hamza
+- Zeyd
+= Mus'ab savaşta şehit olmuştur.
+
+?? siyer
+Hendek Savaşı'nda müslümanlara karşı birleşen gruplara ne denir?
++ Ahzâb
+- Muhâcirûn
+- Ensâr
+- Hâricîler
+- Mürcie
+= Ahzâb sûresi bu olayı anlatır.
+
+?? siyer
+Hayber'in fethinde ünlü olan sahâbî kimdir?
++ Ali
+- Bilâl
+- Zeyd
+- Hamza
+- Mus'ab
+= Hz. Ali'nin Hayber'deki kahramanlığı bilinir.
+
+?? siyer
+Mekke fethinde Kâbe'nin anahtarını kime teslim etmiştir?
++ Osman b. Talha
+- Ebû Süfyân
+- Ebû Cehil
+- Velîd
+- Utbe
+= Anahtar Osman b. Talha'ya iade edilmiştir.
+
+?? siyer
+Hz. Peygamber'in Veda Haccı'nda yanında kaç kişi olduğu söylenir?
++ Yaklaşık yüz bin
+- Üç yüz
+- Yirmi
+- On
+- Beş
+= Veda Haccı'na çok büyük bir topluluk katılmıştır.
+
+?? mezhep
+Osmanlı Devleti'nin resmî fıkıh mezhebi hangisiydi?
++ Hanefî
+- Şâfiî
+- Mâlikî
+- Hanbelî
+- Caferî
+= Osmanlı'da kadılar Hanefî fıkhına göre hüküm verirdi.
+
+?? mezhep
+Mecelle hangi mezhebe göre hazırlanmıştır?
++ Hanefî
+- Şâfiî
+- Mâlikî
+- Hanbelî
+- Zâhirî
+= Mecelle 1876'da hazırlanan medenî hukuk kanunudur.
+
+?? mezhep
+Hâricîlik hangi şehirde ortaya çıkmıştır?
++ Kûfe çevresinde
+- Medine
+- Kudüs
+- Şam
+- Semerkant
+= Hâricîler Sıffîn sonrası ayrılmıştır.
+
+?? dinler
+Yahudilikte "Talmud" nedir?
++ Şifahî geleneğin yazıya geçirilmiş hâli
+- Kur'an
+- İncil
+- Veda
+- Avesta
+= Talmud Yahudi dinî literatürünün önemli bir parçasıdır.
+
+?? dinler
+Hristiyanlıkta Paskalya neyi anar?
++ Hz. Îsâ'nın dirilişine inanılan günü
+- Doğumunu
+- Vaftizini
+- Hicretini
+- Ölümünü
+= Paskalya Hristiyan dünyasının büyük bayramıdır.
+
+?? fikih
+Abdestte ayakların yıkanması Hanefî mezhebinde nasıl bir hükümdedir?
++ Topuklarla birlikte yıkamak farzdır
+- Mesh etmek farzdır
+- Hiç gerekmez
+- Yalnız parmaklar yıkanır
+- Yalnız tabanlar yıkanır
+= Hanefîlerde topukla birlikte ayakların yıkanması farzdır.
