@@ -1,0 +1,539 @@
+?? fikih
+Yemin kefâretinde oruç tutmak hangi durumda mümkündür?
++ Fakir doyurma veya giydirme gücü yoksa üç gün
+- Her zaman tercihen
+- Hiçbir zaman
+- Yalnız Ramazan'da
+- Yalnız hacda
+= Kefâret önce on fakiri doyurma veya giydirme, bunlara gücü yetmeyen için üç gün oruçtur.
+
+?? fikih
+Yemin kefâretinde kaç fakir doyurulur?
++ On fakir
+- Üç fakir
+- Yedi fakir
+- Otuz fakir
+- Altmış fakir
+= Mâide 89'da yemin kefâreti on yoksulun doyurulması olarak bildirilir.
+
+?? fikih
+Ramazan orucunu bilerek bozmanın kefâretinde sürekli oruç kaç gündür?
++ Ardı ardına iki ay
+- Bir hafta
+- On gün
+- Kırk gün
+- Bir yıl
+= Kefâret orucu iki ay peş peşe tutulur, ara verilirse baştan başlanır.
+
+?? fikih
+İftar etmeden önce yutulan unutulmuş yemek orucu bozar mı?
++ Unutarak yiyip içmek orucu bozmaz
+- Bozar ve kefâret gerekir
+- Bozar, yalnız kaza gerekir
+- Oruç batıl olur
+- Üç gün oruç gerekir
+= Hadiste unutarak yiyip içenin orucunu tamamlaması gerektiği, Allah'ın ona yedirip içirdiği bildirilir.
+
+?? fikih
+İtikâf ne demektir?
++ Niyetle mescitte belli bir süre kalmak
+- Hacda tavaf
+- Kurban kesmek
+- Zekât vermek
+- Namaz kılmak
+= İtikâf, ibadet niyetiyle mescitte durmaktır.
+
+?? fikih
+Ramazan'ın son on günündeki itikâfın hükmü Hanefîlerde nedir?
++ Sünnet-i kifâye
+- Farz
+- Vâcip
+- Haram
+- Mekruh
+= Mahalle halkından birinin yapması diğerlerinden sorumluluğu kaldırır.
+
+?? fikih
+Fıtır sadakasını kim verir?
++ Gücü yeten Müslüman
+- Yalnız zenginler
+- Yalnız çocuklar
+- Yalnız hacılar
+- Yalnız kadınlar
+= Fıtır sadakası, temel ihtiyacından fazla nisap kadar malı olan Müslümana vâciptir.
+
+?? fikih
+Hanefîlerde fıtır sadakası ne zaman vâcip olur?
++ Ramazan bayramının birinci günü fecr doğunca
+- Ramazan'ın ilk günü
+- Kadir gecesi
+- Arefe günü
+- Muharrem'de
+= Vâcip oluş vakti bayram sabahının doğuşudur, bayram namazından önce verilmesi uygundur.
+
+?? fikih
+Helâl kazanç hakkında doğru ifade hangisidir?
++ Meşrû yoldan çalışarak kazanmak ibadet sayılır
+- Kazancın önemi yoktur
+- Çalışmak yasaktır
+- Yalnız ticaret caizdir
+- Dilenmek övülmüştür
+= İslâm helâl kazancı teşvik eder ve alın teriyle çalışmayı över.
+
+?? fikih
+Bey' (alım satım) akdinin rüknü nedir?
++ İcâb ve kabûl
+- Yalnız para
+- Yalnız mal
+- Şahit
+- Noter
+= Satışın temel unsuru, tarafların karşılıklı irade beyanıdır.
+
+?? fikih
+Satış akdinde mebî' ne demektir?
++ Satılan mal
+- Ödenen bedel
+- Satıcı
+- Alıcı
+- Komisyon
+= Mebî' satılan şeydir, karşılığı olan bedele semen denir.
+
+?? fikih
+Semen ne demektir?
++ Satış bedeli
+- Satılan mal
+- Satıcı
+- Komisyon
+- Şahit
+= Semen, malın karşılığı olarak ödenen paradır.
+
+?? fikih
+Hıyâr-ı şart nedir?
++ Akitte taraflardan birinin şartla cayma hakkı saklı tutması
+- Ödeme şekli
+- Teslim yeri
+- Satıcı tanımı
+- Vergi
+= Hıyâr-ı şartta akid sırasında belli süre cayma hakkı kararlaştırılır.
+
+?? fikih
+Hıyâr-ı ayb nedir?
++ Maldaki gizli kusur nedeniyle akdi bozma hakkı
+- Fiyat pazarlığı
+- Taksit
+- Teslimat
+- Gümrük
+= Alıcı sonradan kusur fark ederse malı iade etme hakkına sahiptir.
+
+?? fikih
+Selem akdi nedir?
++ Bedeli peşin, malı sonra teslim edilecek satış
+- Malı peşin, parası vadeli satış
+- Kiralama
+- Hibe
+- Vekâlet
+= Selemde tür, miktar ve vade belli olur; hadis bunu belirli şartlarla caiz kılar.
+
+?? fikih
+İcâre akdi neyi ifade eder?
++ Kira ve hizmet sözleşmesi
+- Satış
+- Hibe
+- Rehin
+- Kefâlet
+= İcâre bir şeyin menfaatinin ücret karşılığı devredilmesidir.
+
+?? fikih
+Rehin nedir?
++ Alacağa karşılık bir malı güvence olarak tutmak
+- Hibe
+- Satış
+- Kefâlet
+- Vekâlet
+= Bakara 283'te rehinden söz edilir, malın borç güvencesi olarak elde tutulmasıdır.
+
+?? fikih
+Şirket akdinde "mudârebe" nedir?
++ Bir tarafın sermaye, diğerinin emek koyduğu ortaklık
+- Yalnız kira
+- Yalnız satış
+- Hibe
+- Vasiyet
+= Kâr oranla paylaşılır, zarar sermaye sahibine aittir.
+
+?? fikih
+Vekâlet akdi nedir?
++ Bir işi başkasına yaptırma yetkisi vermek
+- Mal bağışı
+- Satış
+- Nikâh
+- Boşama
+= Vekil, müvekkil adına belirli işleri yapar.
+
+?? fikih
+Şuf'a hakkı kime tanınır?
++ Satılan gayrimenkulün ortağı veya komşusuna
+- Her isteyene
+- Yalnız kâdıya
+- Yalnız akrabaya
+- Kimseye
+= Şuf'a, satılan taşınmazı aynı bedelle alma önceliğidir.
+
+?? kuran
+Kur'an'da Hz. Îsâ'ya verilen kitap hangisidir?
++ İncîl
+- Tevrât
+- Zebûr
+- Suhuf
+- Furkân
+= Mâide 46'da Îsâ'ya İncîl verildiği bildirilir.
+
+?? kuran
+Hz. Dâvûd'a verilen kitap hangisidir?
++ Zebûr
+- Tevrât
+- İncîl
+- Suhuf
+- Furkân
+= Nisâ 163'te Dâvûd'a Zebûr verildiği haber verilir.
+
+?? kuran
+Hz. Mûsâ'ya verilen kitap hangisidir?
++ Tevrât
+- Zebûr
+- İncîl
+- Suhuf
+- Furkân
+= Mâide 44'te Tevrât'ın hidayet ve nûr olduğu bildirilir.
+
+?? kuran
+Hz. İbrâhîm'e verildiği bildirilen sayfalar neyle anılır?
++ Suhuf
+- Zebûr
+- İncîl
+- Tevrât
+- Furkân
+= A'lâ 18-19'da İbrâhîm ve Mûsâ'nın sahifelerinden söz edilir.
+
+?? kuran
+Kur'an'ın bir adı olarak "Furkân" ne anlama gelir?
++ Hak ile bâtılı ayıran
+- Okunan
+- Yazılan
+- Gelen
+- Giden
+= Furkân sûresinin ilk âyeti Kur'an'ı hak ile bâtılı ayıran olarak niteler.
+
+?? kuran
+Kur'an'ın ilk inen âyetlerinin başladığı emir nedir?
++ İkra'
+- Kul
+- Yâ eyyühe'l-müddessir
+- Elhamdü
+- Bismillâh
+= Alak sûresi "oku" emriyle başlar.
+
+?? kuran
+"Ve mâ erselnâke illâ rahmeten li'l-âlemîn" âyeti neyi belirtir?
++ Peygamber'in âlemlere rahmet olarak gönderildiğini
+- Savaş emrini
+- Hac farzını
+- Zekâtı
+- Faiz yasağını
+= Enbiyâ 107'de Hz. Muhammed'in âlemlere rahmet olduğu bildirilir.
+
+?? tefsir
+Tefsir ilminde "sebeb-i nüzûl" ne demektir?
++ Âyetin iniş sebebi olan olay
+- Âyetin sayısı
+- Âyetin yazılışı
+- Âyetin okunuşu
+- Âyetin hükmü
+= Sebeb-i nüzûl, âyetin inişine yol açan olay veya soruyu anlatır.
+
+?? tefsir
+Tefsirde "mutlak" ve "mukayyed" kavramları neyle ilgilidir?
++ Lafzın kayıtsız veya kayıtlı olması
+- Âyet sayısı
+- Sûre adı
+- Okunuş
+- İniş yeri
+= Mutlak kayıtsız ifade, mukayyed kayıt taşıyan ifadedir.
+
+?? tefsir
+"Âm" ve "hâss" kavramları neyi anlatır?
++ Genel ve özel lafızları
+- Mekkî ve Medenî
+- Nâsih ve mensûh
+- Hakikat ve mecaz
+- Muhkem ve müteşâbih
+= Âm geniş kapsamlı, hâss belirli bir kapsama sahip lafızdır.
+
+?? tefsir
+"Hakîkat" ve "mecâz" ayrımı neye dayanır?
++ Kelimenin asıl veya aktarma anlamda kullanılmasına
+- Sûrenin uzunluğuna
+- Âyetin iniş yerine
+- Râvinin adına
+- Nüshanın tarihine
+= Hakîkat kelimenin vaz' edildiği anlam, mecâz ise alâkalı başka anlamdır.
+
+?? tefsir
+"Müteşâbih" âyetler için Ehl-i sünnet yaklaşımı nedir?
++ Tevil veya tefvîz yoluyla Allah'a yakışmayan anlamlardan uzak tutmak
+- Tamamen reddetmek
+- Sadece harfiyen benzetmek
+- Okumamak
+- Yasaklamak
+= Âl-i İmrân 7 müteşâbihler hakkında dikkatli davranılmasını bildirir.
+
+?? tefsir
+"İsrâiliyyât" ne demektir?
++ Tefsire karışan Yahudi ve Hristiyan kaynaklı rivayetler
+- Mekke âyetleri
+- Medine âyetleri
+- Kıraat farkları
+- Hadis türleri
+= Bu rivayetlerin Kur'an ve sünnete aykırı kısmı alınmaz.
+
+?? tefsir
+Kur'an'ın tefsiri için Arapça bilgisinin önemi nedir?
++ Âyetin lafzını doğru anlamak için gereklidir
+- Gereksizdir
+- Yasaktır
+- Yalnız şiir içindir
+- Yalnız tarih içindir
+= Kur'an Arapça indiği için müfessirin dil bilgisine hâkim olması şarttır.
+
+?? kelam
+Ehl-i sünnette iman esasları kaçtır?
++ Altı
+- Üç
+- Beş
+- Yedi
+- Dokuz
+= Allah, melekler, kitaplar, peygamberler, ahiret ve kadere iman altı esastır.
+
+?? kelam
+Meleklere iman hakkında doğru ifade hangisidir?
++ Allah'ın emrine isyan etmeyen nurdan varlıklar olduklarına inanmak
+- Tanrının ortakları olduklarına inanmak
+- Kadın olduklarına inanmak
+- İnsanların çocuğu olduklarına inanmak
+- Hiçbirine inanmamak
+= Tahrîm 6'da melekler emre isyan etmeyen varlıklar olarak tanıtılır.
+
+?? kelam
+Dört büyük melek hangileridir?
++ Cebrâil, Mîkâil, İsrâfil, Azrâil
+- Hârût, Mârût, Mâlik, Rıdvân
+- Münker, Nekîr, Rakîb, Atîd
+- Cebrâil, Mâlik, Rıdvân, Atîd
+- Mîkâil, Hârût, Rakîb, Atîd
+= Bu dört melek görevleriyle öne çıkarılır: vahiy, rızık, sûr ve ruh kabzı.
+
+?? kelam
+Kabir azabı hakkında Ehl-i sünnet görüşü nedir?
++ Haktır, kabir hayatına inanılır
+- Yoktur
+- Yalnız mecazdır
+- Yalnız kâfirlere özeldir
+- Tartışma konusudur ve inkâr edilir
+= Ehl-i sünnet kabir hayatını ve sorgusunu haber verilen gayb olarak kabul eder.
+
+?? kelam
+Kıyamet alametlerinden küçük alametlere örnek hangisidir?
++ İlmin azalması ve cehaletin artması
+- Güneşin batıdan doğması
+- Dâbbetü'l-arz
+- Ye'cûc ve Me'cûc
+- Sûr'a üfürülmesi
+= Küçük alametler sıradan olaylar, büyük alametler olağanüstü hadiselerdir.
+
+?? kelam
+Sırat nedir?
++ Cehennem üzerinden geçilecek köprü
+- Mizan
+- Havuz
+- Levh
+- Kalem
+= Sırat, ahirette geçilecek yol olarak haber verilir.
+
+?? kelam
+Mizan ne demektir?
++ Amellerin tartılacağı terazi
+- Köprü
+- Havuz
+- Kitap
+- Levh
+= Enbiyâ 47'de kıyamet gününde adalet terazilerinin kurulacağı bildirilir.
+
+?? hadis
+"Ameller niyetlere göredir" hadisi hangi hadis kitaplarının ilk hadisidir?
++ Buhârî
+- Müslim
+- Ebû Dâvûd
+- Tirmizî
+- Nesâî
+= Buhârî'nin Sahîh'i bu hadisle başlar.
+
+?? hadis
+Sünen-i Erbaa içinde yer almayan kitap hangisidir?
++ Muvatta
+- Ebû Dâvûd
+- Tirmizî
+- Nesâî
+- İbn Mâce
+= Sünen-i Erbaa Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce'dir.
+
+?? hadis
+"Ravi" ne demektir?
++ Hadisi nakleden kişi
+- Hadis kitabı
+- Hadis metni
+- Hadis çeşidi
+- Hadis ilmi
+= Râvi, hadisi senet zinciriyle aktaran kişidir.
+
+?? hadis
+"Metin" hadiste neyi ifade eder?
++ Hadisin sözünü
+- Râvi zincirini
+- Kitap adını
+- Râvinin yaşını
+- Kıraat yöntemini
+= Metin, senedin sonunda aktarılan sözün kendisidir.
+
+?? hadis
+"Senet" ne demektir?
++ Hadisi nakleden râviler zinciri
+- Hadisin sözü
+- Hadis kitabı
+- Hadis numarası
+- Hadis çeşidi
+= Senet, hadisin kaynağına ulaşan râvi silsilesidir.
+
+?? hadis
+"Mürsel" hadis nedir?
++ Tâbiînin Peygamber'den doğrudan naklettiği hadis
+- Sahâbînin rivayeti
+- Mütevâtir hadis
+- Uydurma hadis
+- Kudsî hadis
+= Mürselde sahâbî atlanmıştır, bu yüzden senet kopuktur.
+
+?? hadis
+"Mevzû" hadis nedir?
++ Peygamber'e yalan yere isnat edilen uydurma söz
+- Sahih hadis
+- Hasen hadis
+- Mütevâtir hadis
+- Kudsî hadis
+= Mevzû hadis rivayet edilemez, uyarı amacıyla bile bilmeden aktarılması yasaktır.
+
+?? siyer
+Hz. Peygamber'in annesinin adı nedir?
++ Âmine
+- Hatice
+- Âişe
+- Fâtıma
+- Halîme
+= Hz. Peygamber'in annesi Âmine bint Vehb'dir.
+
+?? siyer
+Hz. Peygamber'in dedesi Abdülmuttalib'in asıl adı nedir?
++ Şeybe
+- Hâşim
+- Abdullah
+- Ebû Tâlib
+- Zübeyr
+= Abdülmuttalib'e küçükken Şeybe adı verilmişti.
+
+?? siyer
+Hz. Peygamber'in sütannesi kimdir?
++ Halîme
+- Âmine
+- Hatice
+- Fâtıma
+- Safiyye
+= Halîme es-Sa'diyye onu Beni Sa'd'da emzirmiştir.
+
+?? siyer
+Hz. Peygamber kaç yaşında peygamberlik görevini almıştır?
++ Kırk
+- Otuz
+- Yirmi beş
+- Elli
+- Altmış
+= İlk vahiy Hira Mağarası'nda kırk yaşında geldi.
+
+?? siyer
+İlk vahiy hangi mağarada geldi?
++ Hira
+- Sevr
+- Erkam
+- Tûr
+- Kehf
+= Hz. Peygamber ibadet için Hira'da bulunuyordu.
+
+?? siyer
+Hz. Peygamber'in ilk eşi kimdir?
++ Hatice
+- Âişe
+- Sevde
+- Hafsa
+- Zeynep
+= Hz. Hatice onunla evlenen ve ilk iman eden kadındır.
+
+?? siyer
+Hz. Peygamber'in Mekke'den Medine'ye hicreti hangi yıl gerçekleşmiştir (milâdî)?
++ 622
+- 570
+- 610
+- 632
+- 700
+= Hicret 622 yılında gerçekleşti ve hicrî takvimin başlangıcı oldu.
+
+?? mezhep
+Mâlikî mezhebinin kurucusu kimdir?
++ Mâlik b. Enes
+- Ebû Hanîfe
+- Şâfiî
+- Ahmed b. Hanbel
+- Evzâî
+= Mâlik b. Enes Medine'de yaşamış ve Muvatta'ı yazmıştır.
+
+?? mezhep
+Mâlikî mezhebinde delil olarak öne çıkan özel kaynak hangisidir?
++ Amel-i ehl-i Medîne
+- Kıyas-ı celî
+- Rey
+- İstihsan
+- Zâhirîlik
+= Mâlikîlerde Medine halkının sürekli uygulaması hadis kadar güçlü delil sayılır.
+
+?? mezhep
+Hanefîlerde "istihsan" ne demektir?
++ Kıyası bırakıp daha uygun hükmü seçmek
+- Kıyasa bağlı kalmak
+- Rivayet toplamak
+- Nesh
+- İcmâ
+= İstihsan, ilk bakışta kıyasın gerektirdiğinden daha uygun çözümü tercih etmektir.
+
+?? dinler
+Yahudiliğin kutsal kitabı hangisidir?
++ Tanah
+- Veda
+- Tripitaka
+- Avesta
+- Tao Te Ching
+= Tanah, Tevrât'ı da içeren Yahudi kutsal yazılarının genel adıdır.
+
+?? dinler
+Zerdüştlüğün kutsal kitabı hangisidir?
++ Avesta
+- Tanah
+- Veda
+- Tripitaka
+- Tao Te Ching
+= Avesta, İran kökenli Zerdüşt dininin temel metnidir.
