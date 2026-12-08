@@ -1,0 +1,539 @@
+?? fikih
+Aşağıdakilerden hangisi Hanefî mezhebine göre gusül (boy abdesti) gerektirir?
++ Cünüplük
+- Kan alma
+- Burun kanaması
+- Uyku
+- Yemek yemek
+= Cünüplük, hayız ve nifas bitimi gusül gerektirir. Kan alma ve burun kanaması abdesti bozar fakat gusül gerektirmez.
+
+?? fikih
+Küçük ve büyük abdest sonrası temizlenmeye ne ad verilir?
++ İstincâ
+- İstibrâ
+- İstişmâm
+- İstikbâl
+- İstinşak
+= İstincâ, tuvalet sonrası özel yerleri su veya benzeri şeyle temizlemektir. Hanefîde sünnettir.
+
+?? fikih
+Hanefî mezhebinde beş vakit farz namazlar için ezanın hükmü nedir?
++ Sünnet-i müekkede
+- Farz
+- Vacip
+- Müstehap
+- Mübah
+= Ezan, mukim erkekler için beş vakit ve cuma namazında sünnet-i müekkededir. Terkine yakın bir vacip gibi önem verilir.
+
+?? fikih
+Aşağıdakilerden hangisi nâfile namaz kılmanın mekruh olduğu vakitlerden biridir?
++ Güneşin tam tepede olduğu (istivâ) vakit
+- Sabah ezanından önce
+- Yatsı namazından sonra
+- İkindi namazından önce
+- Öğle namazından önce
+= Güneşin doğuş, istivâ ve batış anlarında nâfile namaz mekruhtur; farzlar ve kaza için ayrı hükümler vardır.
+
+?? fikih
+Hanefî mezhebine göre kazaya kalan namazlarını kılarken sıraya (tertip) uymak ne zaman gerekir?
++ Kaza borcu altı vakitten az olanlara
+- Hiçbir zaman gerekmez
+- Yalnız yolcuya
+- Yalnız cuma günü
+- Yalnız Ramazan'da
+= Tertip, kazası altı vakitten az olan kişi için vaciptir; altı vakit ve daha fazlası olanlar için sıra aranmaz.
+
+?? fikih
+Hanefî mezhebine göre Ramazan orucuna gündüz niyet etmek hangi zamana kadar mümkündür?
++ Öğleye (zevalden önce) kadar
+- Akşam ezanına kadar
+- İkindiye kadar
+- Gün doğmadan önce
+- Niyet gerekmez
+= Hanefîde Ramazan orucu için niyet, gün yarılanmadan (dahve-i kübrâya kadar) yapılabilir.
+
+?? fikih
+Zekât için aranan şartlardan biri hangisidir?
++ Malın nisap miktarına ulaşıp üzerinden bir yıl geçmesi
+- Sahibinin zengin olması
+- Malın taşınmaz olması
+- Malın borçla alınmış olması
+- Sahibinin yolcu olması
+= Zekâtın farz olması için mal nisap miktarına ulaşmalı, temel ihtiyaçları ve borçları aşmalı ve bir kameri yıl geçmelidir.
+
+?? fikih
+Hac ibadeti Hanefî mezhebinde ne zaman farz olur?
++ Maddî ve bedenî güç sahibi olunca, ömürde bir kez
+- Her yıl
+- Yalnız erkeklere her yıl
+- Beş yılda bir
+- Hastalık hâlinde
+= Hac, gücü yeten Müslümana ömürde bir kez farzdır (Âl-i İmrân 97).
+
+?? fikih
+Umrenin Hanefî mezhebindeki hükmü nedir?
++ Sünnet-i müekkede
+- Farz
+- Vacip
+- Müstehap
+- Mekruh
+= Hanefî ve Mâlikîlere göre umre sünnet-i müekkededir; Şâfiî ve Hanbelîde ise farz sayılır.
+
+?? fikih
+Ebû Hanîfe'ye göre süt emmeyle evlenme engelinin oluştuğu süt emme süresi ne kadardır?
++ Otuz ay
+- On iki ay
+- İki yıl
+- Beş yıl
+- Altı ay
+= Ebû Hanîfe süt emme müddetini otuz ay sayar; İmâmeyn ve çoğunluk iki yıl olarak kabul eder.
+
+?? fikih
+Üç talâkla boşanan kadının, eski kocayla yeniden evlenebilmesi hangi şarta bağlıdır?
++ Başka biriyle gerçek bir evlilik yapıp o evliliğin sona ermesi
+- Aradan bir gün geçmesi
+- Mahkeme kararı
+- Mehrin iki katının ödenmesi
+- Hiçbir şart yoktur
+= Bakara 230'a göre üçüncü talâktan sonra, kadın başka bir kocayla gerçek bir evlilik yapıp o evlilik sona ermedikçe ilk kocaya helâl olmaz.
+
+?? fikih
+Çocuğu olmayan kadının ölen kocasından mirasta payı nedir?
++ Dörtte bir
+- Yarı
+- Sekizde bir
+- Üçte bir
+- Altıda bir
+= Ölen kocanın çocuğu yoksa dul kadın mirasın dörtte birini, çocuğu varsa sekizde birini alır (Nisâ 12).
+
+?? fikih
+Sermayenin bir tarafta, emeğin diğer tarafta olduğu ve kârın anlaşmaya göre paylaşıldığı ortaklığa ne denir?
++ Mudârebe
+- Müzâraa
+- Musâkât
+- Selem
+- İcâre
+= Mudârebe, sermaye sahibi ile emek sahibi arasında kâr ortaklığıdır; zarar sermaye sahibine aittir.
+
+?? fikih
+Namuslu bir kişiye zina iftirasında bulunmanın ceza adı nedir?
++ Kazf
+- Sirkat
+- Hırâbe
+- Şürb
+- Ridde
+= Kazf iftira suçudur ve ispat edilemezse seksen celde ile cezalandırılır (Nûr 4).
+
+?? fikih
+Fıkıh usûlüne göre Kur'an'dan sonra ikinci asıl delil hangisidir?
++ Sünnet
+- İcmâ
+- Kıyas
+- İstihsan
+- Örf
+= Hanefî usûlünde edille-i erbaa sırasıyla Kitap, Sünnet, İcmâ ve Kıyastır.
+
+?? fikih
+Fakihlerin, kıyasın sonucunu hakkaniyet gereği başka bir hükme çevirmesine ne denir?
++ İstihsan
+- İstishâb
+- Sedd-i zerâî
+- Mesâlih-i mürsele
+- Tahsis
+= İstihsan, Hanefî fıkhında kıyas yerine daha uygun bulunan başka hükmü tercih etmektir.
+
+?? fikih
+Hanefî terminolojisinde "mekruh-ı tahrîmî"nin anlamı hangisidir?
++ Harama yakın, kaçınılması gereken mekruh
+- Yapılması yasaktır, kesin haram
+- Terki daha iyi olan mekruh
+- Mübah ile aynıdır
+- Yalnız yolcuya yasaktır
+= Mekruh-ı tahrîmî, zannî delille sabit olan ve haram derecesine yakın yasaktır; mekruh-ı tenzîhî ise terki daha iyi olandır.
+
+?? fikih
+Cuma namazının sahih olabilmesi için gerekli şartlardan biri hangisidir?
++ Hutbe okunması
+- Yolcu olmak
+- Namazın dört rekât kılınması
+- Sessiz kılınması
+- Kadınların imam olması
+= Cumanın sıhhat şartları arasında şehir, cemaat, imam, vakit ve hutbe yer alır.
+
+?? fikih
+Bayram günlerinde oruç tutmanın Hanefî mezhebindeki hükmü nedir?
++ Mekruh-ı tahrîmî
+- Sünnet
+- Farz
+- Vacip
+- Müstehap
+= Ramazan ve Kurban Bayramı günlerinde oruç tutmak, yasak olduğundan Hanefîde tahrimen mekruhtur.
+
+?? kuran
+Mekkî sûrelerde sık görülen hitap hangisidir?
++ "Yâ eyyuhe'n-nâs" (Ey insanlar)
+- "Yâ eyyuhellezîne âmenû" (Ey iman edenler)
+- Yalnız hükümler
+- Savaş hükümleri
+- Miras hükümleri
+= Mekkî sûrelerde genellikle "Ey insanlar" hitabı, Medenî sûrelerde "Ey iman edenler" hitabı öne çıkar.
+
+?? kuran
+Kur'an'ın en kısa sûresi hangisidir?
++ Kevser
+- İhlâs
+- Asr
+- Nasr
+- Felak
+= Kevser, üç âyetle Kur'an'ın en kısa sûresidir.
+
+?? kuran
+Âyetü'l-Kürsî hangi sûrede yer alır?
++ Bakara
+- Âl-i İmrân
+- Nisâ
+- Mâide
+- En'âm
+= Âyetü'l-Kürsî Bakara sûresinin 255. âyetidir.
+
+?? kuran
+Kur'an'ın indirildiği geceye ne ad verilir?
++ Kadir Gecesi
+- Berât Gecesi
+- Regâib Gecesi
+- Mîrâc Gecesi
+- Mevlid Gecesi
+= Kadir sûresi ve Duhân 3, Kur'an'ın mübarek bir gecede indirilmeye başlandığını bildirir; bu gece Ramazan ayındadır.
+
+?? kuran
+Aşağıdakilerden hangisinin adı sûre ismi olarak Kur'an'da yer almaz?
++ Hz. Âdem
+- Yûnus
+- Hûd
+- Yûsuf
+- İbrâhîm
+= Yûnus, Hûd, Yûsuf, İbrâhîm, Nûh, Muhammed gibi peygamber adları sûre ismi olarak yer alır; Âdem adlı bir sûre yoktur.
+
+?? kuran
+Bazı sûrelerin başındaki "Elif-Lâm-Mîm" gibi harflere ne ad verilir?
++ Hurûf-ı mukattaa
+- Hurûf-ı hece
+- Esmâ-i hüsnâ
+- Fevâtih-i âyât
+- Hurûf-ı cer
+= Hurûf-ı mukattaa, bazı sûrelerin başındaki ayrı harflerdir; anlamı Allah'a havale edilir.
+
+?? tefsir
+İsrâiliyyât, tefsirde ne anlama gelir?
++ Yahudi ve Hristiyan kaynaklı rivayetler
+- Arap şiirleri
+- Hadis kitapları
+- Fıkıh hükümleri
+- Tasavvuf yorumları
+= İsrâiliyyât, eski ümmetlerden gelen kıssa ve haberlerdir; Kur'an ve sünnete ters olanlar reddedilir.
+
+?? tefsir
+Ebussuûd Efendi'nin tefsiri hangisidir?
++ İrşâdü'l-Akli's-Selîm
+- Medârik
+- Keşşâf
+- Mefâtîhu'l-Gayb
+- Mâtürîdî'nin Te'vîlât'ı
+= Osmanlı şeyhülislâmı Ebussuûd'un bu tefsiri, Osmanlı medreselerinde yaygın okunmuştur.
+
+?? tefsir
+Seyyid Kutub'un tefsiri hangisidir?
++ Fî Zılâli'l-Kur'ân
+- el-Menâr
+- Rûhu'l-Meânî
+- el-Câmi'
+- et-Tahrîr ve't-Tenvîr
+= Seyyid Kutub'un Fî Zılâli'l-Kur'ân adlı eseri, çağdaş Arap dünyasında en bilinen tefsirlerden biridir.
+
+?? tefsir
+Reşîd Rızâ'nın Muhammed Abduh'un derslerinden yararlanarak yazdığı tefsir hangisidir?
++ Tefsîrü'l-Menâr
+- Fî Zılâl
+- Keşşâf
+- Câmiu'l-Beyân
+- Ahkâmü'l-Kur'ân
+= Tefsîrü'l-Menâr, Muhammed Abduh ve Reşîd Rızâ çizgisinde yazılan modern bir tefsirdir.
+
+?? tefsir
+Âlûsî'nin Rûhu'l-Meânî adlı tefsiri hangi yöntemi bir arada kullanır?
++ Rivayet ve dirayet
+- Yalnız rivayet
+- Yalnız felsefe
+- Yalnız tasavvuf
+- Yalnız fıkıh
+= Rûhu'l-Meânî, önceki tefsirleri geniş biçimde toplayan, rivayet ve dirayeti birleştiren geniş bir eserdir.
+
+?? tefsir
+Nesefî'nin Medârikü't-Tenzîl adlı tefsiri hangi mezhep ve kelâm çizgisini yansıtır?
++ Hanefî-Mâtürîdî
+- Hanbelî-Eş'arî
+- Şâfiî-Mu'tezile
+- Mâlikî-Cebriyye
+- Zâhirî-Hâricî
+= Nesefî, Hanefî fakih ve Mâtürîdî kelâmcıdır; tefsiri de bu çizgidedir.
+
+?? tefsir
+Râgıb el-İsfahânî'nin el-Müfredât'ı hangi alana girer?
++ Kur'an kelimelerinin sözlüğü
+- Hadis metodolojisi
+- Siyer
+- Tarih
+- Fıkıh usûlü
+= el-Müfredât fî Garîbi'l-Kur'ân, Kur'an kelimelerinin anlamlarını inceleyen sözlük niteliğindeki bir eserdir.
+
+?? kelam
+Hanefî-Mâtürîdî çizgide imanla ilgili doğru ifade hangisidir?
++ İman artıp eksilmez
+- İman yalnız ameldir
+- İman sadece dil ile söylemektir
+- Büyük günah imanı yok eder
+- İman yalnız bilgiyle olur
+= Mâtürîdî çizgide iman kalple tasdiktir; amel imanın parçası sayılmadığı için iman artıp eksilmez.
+
+?? kelam
+Kur'an'ın mahlûk olduğunu savunan fırka hangisidir?
++ Mu'tezile
+- Ehl-i hadis
+- Eş'ariyye
+- Mâtürîdiyye
+- Selefiyye
+= Mu'tezile, Kur'an'ın mahlûk olduğunu savunmuştur; Ehl-i sünnet Allah'ın kelâmının kadîm olduğunu kabul eder.
+
+?? kelam
+Peygamberlerde bulunması gereken "fetânet" sıfatı ne demektir?
++ Zekâ ve kavrayış
+- Doğruluk
+- Güvenilirlik
+- Günahtan korunma
+- Tebliğ
+= Peygamberlerin sıfatları: sıdk, emânet, fetânet, ismet ve tebliğ. Fetânet çok zeki olmaktır.
+
+?? kelam
+Peygamberlerin gösterdiği olağanüstü olaya ne denir?
++ Mucize
+- Keramet
+- İstidrâc
+- Sihir
+- Hile
+= Mucize, peygamberlik iddiasını doğrulamak için Allah'ın peygamberler eliyle yarattığı olağanüstü olaydır; velilerde görülene ise keramet denir.
+
+?? kelam
+Ölümden sonra tekrar dirilmeye ne ad verilir?
++ Ba's
+- Haşr
+- Mîzân
+- Sırat
+- Kader
+= Ba's, ölümden sonra dirilişi ifade eder; hesap için toplanmaya ise haşr denir.
+
+?? kelam
+Allah'ın güzel isimlerinin toplamına ne denir?
++ Esmâ-i hüsnâ
+- Sıfât-ı zâtiyye
+- Esmâ-i nebî
+- Hurûf-ı mukattaa
+- Fevâtih
+= Esmâ-i hüsnâ, Allah'ın güzel isimleridir (A'râf 180). Meşhur sayı doksan dokuzdur.
+
+?? kelam
+Şefaat konusunda Ehl-i sünnetin görüşü hangisidir?
++ Peygamberlerin ve Allah'ın izin verdiklerinin şefaati haktır
+- Şefaat yoktur
+- Yalnız meleklerin şefaati vardır
+- Herkes birbirine şefaat eder
+- Şefaat yalnız dünyaya mahsustur
+= Ehl-i sünnete göre şefaat, Allah'ın izniyle gerçekleşir; Mu'tezile ise büyük günah işleyenler için şefaati kabul etmez.
+
+?? hadis
+En çok hadis rivayet eden sahabî kimdir?
++ Ebû Hüreyre
+- Hz. Ebû Bekir
+- Hz. Ali
+- Abdullah b. Mes'ûd
+- Hz. Ömer
+= Ebû Hüreyre, beş binden fazla hadis rivayet etmesiyle bilinir.
+
+?? hadis
+Sahîh-i Müslim'in yazarı kimdir?
++ Müslim b. Haccâc
+- Buhârî
+- Ebû Dâvûd
+- Nesâî
+- İbn Mâce
+= Müslim b. Haccâc en-Nîsâbûrî, Buhârî'nin ardından en güvenilir hadis kitabı kabul edilen Sahîh'in yazarıdır.
+
+?? hadis
+Sahabeye ait söze ne ad verilir?
++ Mevkûf
+- Maktû'
+- Mürsel
+- Merfû'
+- Müsned
+= Mevkûf, sahabeye nispet edilen söz veya fiildir; tâbiîne ait olana maktû', Peygamberimize ait olana merfû' denir.
+
+?? hadis
+Hadislerin resmî olarak derlenmesi (tedvin) hangi halife döneminde teşvik edilmiştir?
++ Ömer b. Abdülazîz
+- Hz. Ömer
+- Hz. Osman
+- Muâviye
+- Harun Reşîd
+= Emevî halifesi Ömer b. Abdülazîz, hadislerin yazıya geçirilmesi için resmî emir verdi.
+
+?? hadis
+Hadis ilminin "sened ve metin" kavramlarından sened neyi ifade eder?
++ Hadisi aktaran ravi zincirini
+- Hadisin metnini
+- Hadisin anlamını
+- Hadisin konusunu
+- Hadisin sebebini
+= Sened, hadisi nakleden ravilerin zinciridir; metin ise hadisin söz kısmıdır.
+
+?? hadis
+Bir hadisin hangi olay veya soru üzerine söylendiğini inceleyen ilme ne denir?
++ Esbâb-ı vürûd
+- Esbâb-ı nüzûl
+- Garîbü'l-hadis
+- Muhtelifü'l-hadis
+- Nâsih-mensûh
+= Esbâb-ı vürûd hadislerin söyleniş sebebini araştırır. Esbâb-ı nüzûl ise âyetlerin iniş sebebiyle ilgilidir.
+
+?? hadis
+Merfû' hadis nedir?
++ Doğrudan Peygamberimize nispet edilen hadis
+- Sahabeye nispet edilen söz
+- Tâbiîne nispet edilen söz
+- Uydurma söz
+- Senedi kopuk hadis
+= Merfû', Hz. Peygamber'in söz, fiil veya takririne nispet edilen hadistir.
+
+?? siyer
+Gizli davet yaklaşık kaç yıl sürmüştür?
++ Üç yıl
+- Bir yıl
+- Beş yıl
+- On yıl
+- Yedi yıl
+= Peygamberimiz peygamberliğin ilk üç yılında, yakınlarını gizlice İslâm'a davet etti.
+
+?? siyer
+Uhud Savaşı'nda şehit olan, Peygamberimizin amcası kimdir?
++ Hz. Hamza
+- Ebû Tâlib
+- Hz. Abbas
+- Ebû Leheb
+- Hz. Hâris
+= Hz. Hamza, Uhud'da şehit düştü ve "Seyyidü'ş-şühedâ" olarak anılır.
+
+?? siyer
+Bedir Savaşı'nda Müslümanların sayısı yaklaşık kaçtı?
++ 313
+- 70
+- 700
+- 1000
+- 3000
+= Bedir'de yaklaşık 313 Müslüman savaştı; müşrikler ise yaklaşık bin kişiydi.
+
+?? siyer
+Hz. Peygamber'in katıldığı son sefer hangisidir?
++ Tebük
+- Huneyn
+- Hendek
+- Hayber
+- Mûte
+= Tebük Seferi hicretin 9. yılında yapıldı ve Peygamberimizin katıldığı son seferdir.
+
+?? siyer
+Hz. Peygamber'in Mekke'den sonra davet için gittiği, taşlandığı şehir neresidir?
++ Tâif
+- Medine
+- Yesrib
+- Hayber
+- Mekke
+= Peygamberimiz hüzün yılından sonra Tâif'e gitti, fakat orada taşlanarak kovuldu.
+
+?? siyer
+Akabe biatları hangi şehir halkıyla yapılmıştır?
++ Medine (Yesrib)
+- Tâif
+- Habeşistan
+- Şam
+- Yemen
+= Akabe'de Yesrib heyetleriyle yapılan biatlar hicretin zeminini hazırlamıştır.
+
+?? siyer
+Hz. Peygamber'in dedesi kimdir?
++ Abdülmuttalib
+- Ebû Tâlib
+- Hâşim
+- Abdülmenâf
+- Kusay
+= Hz. Peygamber'in dedesi Abdülmuttalib'dir; babası Abdullah, amcası Ebû Tâlib'dir.
+
+?? mezhep
+Zâhirî mezhebinin önde gelen âlimi kimdir?
++ İbn Hazm
+- İmam Şâfiî
+- İmam Mâlik
+- Ebû Hanîfe
+- Ahmed b. Hanbel
+= İbn Hazm, nasların zâhirine bağlı kalan Zâhirî mezhebinin temsilcisidir.
+
+?? mezhep
+Şîa'nın en büyük kolu hangisidir?
++ İmâmiyye (On iki İmam)
+- Zeydiyye
+- İsmâiliyye
+- Kerrâmiyye
+- Hâricîyye
+= İmâmiyye (Oniki İmam Şîası), Şîa'nın en yaygın koludur.
+
+?? mezhep
+Mâtürîdî'nin kelâm, Ebû Hanîfe'nin fıkıh çizgisinin birleştiği anlayış hangisidir?
++ Hanefî-Mâtürîdî
+- Hanbelî-Eş'arî
+- Şâfiî-Mu'tezile
+- Mâlikî-Şîa
+- Zâhirî-Hâricî
+= Hanefî-Mâtürîdî anlayış, Anadolu ve Orta Asya'da yaygındır.
+
+?? dinler
+Hristiyanların kutsal kitabı hangisidir?
++ İncil (Kitab-ı Mukaddes'in Yeni Ahit bölümü)
+- Tevrat
+- Zebûr
+- Veda
+- Avesta
+= Hristiyanlar İncil'i ve Eski Ahit'i içeren Kitab-ı Mukaddes'i kutsal bilir.
+
+?? dinler
+Yahudilerde haftalık dinlenme ve ibadet günü hangisidir?
++ Şabat (Cumartesi)
+- Pazar
+- Cuma
+- Pazartesi
+- Perşembe
+= Şabat, Cuma akşamı başlar ve Cumartesi akşamı biter; Yahudilikte kutsal dinlenme günüdür.
+
+?? fikih
+Hanefî mezhebine göre abdestte yüzü yıkamanın sınırı hangisidir?
++ Alından çene altına, iki kulak yumuşağı arası
+- Yalnız alın ve yanaklar
+- Boyuna kadar
+- Yalnız göz çevresi
+- Sadece sakal
+= Hanefîde yüzün sınırı, saç bitiminden çene altına dek, iki kulak yumuşağı arasıdır.
+
+?? kuran
+Kur'an'da "Rahmân" sûresinde sık tekrar edilen âyet hangisidir?
++ "Rabbinizin hangi nimetini yalanlıyorsunuz?" anlamındaki âyet
+- Besmele
+- Âyetü'l-Kürsî
+- "Kul hüvallâhü ehad"
+- "Elhamdü lillâhi rabbi'l-âlemîn"
+= Rahmân sûresinde "Fe bi eyyi âlâi Rabbikümâ tükezzibân" âyeti defalarca tekrarlanır.
