@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde namazın vâciplerinden biri hangisidir?
++ Fâtiha okumak
+- Niyet etmek
+- Kıyam
+- Rükû
+- Secde
+= Fâtiha okumak Hanefîlerde vâciptir; kıyam, rükû ve secde ise farzdır.
+
+?? fikih
+Namazda ilk oturuş (ka'de-i ûlâ) Hanefîlerde hangi hükümdedir?
++ Vâcip
+- Farz
+- Sünnet
+- Müstehap
+- Mubah
+= Üç ve dört rekâtlı namazlarda ilk oturuş vâciptir.
+
+?? fikih
+Son oturuş (ka'de-i ahîre) hangi hükümdedir?
++ Farz
+- Vâcip
+- Sünnet
+- Müstehap
+- Mubah
+= Namazın son oturuşu bir rükündür.
+
+?? fikih
+Namazda selâm vermek Hanefîlerde hangi hükümdedir?
++ Vâcip
+- Farz
+- Sünnet
+- Müstehap
+- Mubah
+= Selâm lafzı vâciptir, namazdan çıkmak ise farzdır.
+
+?? fikih
+Vitir namazında kunut duasından önce ne yapılır?
++ Zammı sûreden sonra tekbir alınıp eller kaldırılır
+- Selâm verilir
+- Secde yapılır
+- Oturulur
+- Rükûa gidilir
+= Hanefîlerde üçüncü rekâtta tekbir alınır ve kunut okunur.
+
+?? fikih
+Abdestli iken Kur'an okumak hangi hükümdedir?
++ Müstehaptır
+- Haramdır
+- Mekruhtur
+- Farzdır
+- Vâciptir
+= Kur'an okurken abdestli olmak edeptendir ve müstehap sayılır.
+
+?? fikih
+Hayızlı kadının Kur'an'a dokunması hakkında Hanefî hüküm nedir?
++ Dokunamaz
+- Dokunur
+- Farzdır
+- Sünnettir
+- Müstehaptır
+= Hanefîlerde abdestsiz ve hayızlı dokunması caiz değildir.
+
+?? fikih
+Cenaze namazında "Allâhu ekber" kaç defa söylenir?
++ Dört
+- Üç
+- İki
+- Beş
+- Yedi
+= Cenaze namazı dört tekbirdir.
+
+?? fikih
+Erkek ölünün kefen bezleri hangileridir?
++ İzar, kamis ve lifâfe
+- Sadece gömlek
+- Sadece örtü
+- Sadece bez
+- Hiçbiri
+= Erkek için üç parça kefen sünnettir.
+
+?? fikih
+Ölü yıkamada ilk yıkanan organ hangisidir?
++ Abdest organları
+- Ayaklar
+- Sırt
+- Karın
+- Bacaklar
+= Ölüye önce abdest aldırılır.
+
+?? fikih
+Zekâtın farz olması için şartlardan biri hangisidir?
++ Nisaba sahip olmak
+- Evli olmak
+- Çocuk sahibi olmak
+- Okur yazar olmak
+- Hacca gitmiş olmak
+= Zekât nisap miktarı mala sahip müslümana farzdır.
+
+?? fikih
+Hanefîlerde zekât hangi yaştan sonra farz olur?
++ Bülûğdan sonra
+- Doğumdan
+- Yedi yaşından
+- On yaşından
+- Okula gidince
+= Çocuklar bülûğa ermeden zekâtla yükümlü değildir.
+
+?? fikih
+Hanefîlerde zekâtın verilmesinde "temlik" şartı ne demektir?
++ Zekâtın fakire mülk olarak verilmesi
+- Zekâtın bağışlanması
+- Zekâtın saklanması
+- Zekâtın satılması
+- Zekâtın yakılması
+= Fakirin zekâtı tasarruf edebilmesi gerekir.
+
+?? fikih
+Zekât verilen kişinin zengin çıkması durumunda hüküm nedir?
++ Niyet edip araştırarak verilmişse zekât geçerlidir
+- Zekât geçersizdir
+- İki kat verilir
+- Geri alınır
+- Hiçbir şey yapılmaz
+= Hanefîlerde araştırarak veren sorumlu olmaz.
+
+?? fikih
+Hacda ihrama girilen yere ne denir?
++ Mîkât
+- Safâ
+- Merve
+- Mina
+- Arafat
+= Mîkât ihrama girilecek sınır yerdir.
+
+?? fikih
+Umrenin rükünleri hangileridir?
++ İhram ve tavaf
+- Arafat vakfesi
+- Müzdelife vakfesi
+- Şeytan taşlama
+- Kurban
+= Umrenin rükünleri ihram ve tavaftır; sa'y vâciptir.
+
+?? fikih
+İddet sırasında kadının evden çıkması hakkında hüküm nedir?
++ Zorunlu ihtiyaç dışında çıkmaması gerekir
+- Serbestçe çıkar
+- Hiç çıkmaz
+- Yalnız geceleri çıkar
+- Yalnız bayramda çıkar
+= İddet beklerken kadın evinde kalır.
+
+?? fikih
+Süt anneye verilen ücret hakkında hüküm nedir?
++ Caizdir
+- Haramdır
+- Mekruhtur
+- Farzdır
+- Geçersizdir
+= Talâk 6'da emzirenlere ücret verilmesi bildirilir.
+
+?? fikih
+Nafaka çocuğun kaç yaşına kadar babaya aittir?
++ Çocuk kazanç sağlayana kadar
+- Bir yaşına kadar
+- Beş yaşına kadar
+- On yaşına kadar
+- Hiç
+= Erkek çocukta çalışacak yaşa, kız çocukta evlenene kadar devam eder.
+
+?? kuran
+Kur'an'ın ilk sûresi hangisidir?
++ Fâtiha
+- Bakara
+- Alak
+- Nâs
+- İhlâs
+= Mushaf sıralamasında ilk sûre Fâtiha'dır.
+
+?? kuran
+Kur'an'ın son sûresi hangisidir?
++ Nâs
+- Nasr
+- Fâtiha
+- İhlâs
+- Felak
+= Mushafın son sûresi Nâs'tır.
+
+?? kuran
+"Kâfirûn" sûresi kaç âyettir?
++ Altı
+- Üç
+- Dört
+- Yedi
+- On
+= Kâfirûn sûresi altı âyettir.
+
+?? kuran
+"İhlâs" sûresi kaç âyettir?
++ Dört
+- Üç
+- Beş
+- Altı
+- Yedi
+= İhlâs sûresi dört âyettir.
+
+?? kuran
+"Fâtiha" sûresi kaç âyettir?
++ Yedi
+- Beş
+- Altı
+- Sekiz
+- Dokuz
+= Fâtiha sûresi besmele dahil yedi âyetten oluşan kısa bir sûredir.
+
+?? kuran
+"Nâs" sûresi kaç âyettir?
++ Altı
+- Dört
+- Beş
+- Yedi
+- Sekiz
+= Nâs, mushafın son sûresidir ve altı âyetten oluşur.
+
+?? kuran
+"Felak" sûresi kaç âyettir?
++ Beş
+- Üç
+- Dört
+- Altı
+- Yedi
+= Felak sûresi beş âyettir.
+
+?? tefsir
+Bakara sûresinin ilk âyetleri hangi grubu anlatır?
++ Müttakîler, kâfirler ve münafıklar
+- Peygamberler
+- Melekler
+- Cinler
+- Hayvanlar
+= Bakara 1-20'de üç grup tanıtılır.
+
+?? tefsir
+Âl-i İmrân'da kimler anlatılır?
++ İmrân ailesi, Meryem ve Îsâ
+- Nûh ailesi
+- Yûsuf ailesi
+- Hûd ailesi
+- Lût ailesi
+= Âl-i İmrân'da Meryem ve Îsâ'nın doğumu anlatılır.
+
+?? tefsir
+Nisâ sûresi hangi konuları içerir?
++ Aile, miras ve toplumsal hükümler
+- Hac
+- Nûh
+- Ashâb-ı Kehf
+- Yûsuf kıssası
+= Nisâ 1-176 hukuk ağırlıklı bir sûredir.
+
+?? tefsir
+Mâide sûresinin adı neden verilmiştir?
++ Hz. Îsâ'nın havârilerinin istediği sofradan
+- Bir savaş nedeniyle
+- Bir peygamber nedeniyle
+- Bir şehir nedeniyle
+- Bir hayvan nedeniyle
+= Mâide 112-115'te sofra anlatılır.
+
+?? tefsir
+En'âm sûresinin ana konusu nedir?
++ Tevhid ve şirkin eleştirisi
+- Hac
+- Zekât
+- Miras
+- Evlilik
+= En'âm Mekkî bir sûredir ve tevhidi işler.
+
+?? tefsir
+A'râf sûresinde hangi kıssalar vardır?
++ Âdem, Nûh, Hûd, Sâlih, Lût, Şuayb ve Mûsâ
+- Yalnız Yûsuf
+- Yalnız İbrâhîm
+- Yalnız Süleymân
+- Yalnız Zekeriyyâ
+= A'râf'ta birçok peygamber kıssası anlatılır.
+
+?? tefsir
+Yûnus sûresinde hangi peygamber anılır?
++ Yûnus
+- Yûsuf
+- Hûd
+- Mûsâ
+- Nûh
+= Yûnus 98'de Yûnus kavmi anılır.
+
+?? kelam
+Mutezile'ye göre büyük günah işleyenin durumu nedir?
++ Ne mü'min ne kâfir, iki konum arasında (menzile beyne'l-menzileteyn)
+- Kâfir
+- Mü'min
+- Münafık
+- Müşrik
+= Bu görüş Mutezile'nin temel ilkelerindendir.
+
+?? kelam
+Hâricîlere göre büyük günah işleyenin durumu nedir?
++ Kâfir
+- Mü'min
+- Fâsık
+- Münafık
+- Hiçbiri
+= Hâricîler büyük günahı küfür sayar.
+
+?? kelam
+Mürcie'ye göre büyük günah işleyen kişi hakkında hüküm nedir?
++ Hükmü ahirete bırakılır, imandan çıkmaz
+- Kâfir olur
+- Münafık olur
+- Müşrik olur
+- Hiçbiri
+= Mürcie imanı amelden ayırır.
+
+?? kelam
+Şîa'da imâmet hangi esasa dayanır?
++ Nas ve ismet
+- Seçim
+- Şûrâ
+- Miras
+- Zenginlik
+= Şîa imâmeti nasla belirlenmiş sayar.
+
+?? kelam
+Ehl-i sünnet hilâfet konusunda neyi esas alır?
++ Seçim ve biat
+- Nas
+- Miras
+- Zenginlik
+- Ordu
+= Hulefâ-yi Râşidîn seçimle gelmiştir.
+
+?? kelam
+İlk dört halife içinde fazilet sırası Ehl-i sünnette nasıldır?
++ Ebû Bekir, Ömer, Osman, Ali
+- Ali, Osman, Ömer, Ebû Bekir
+- Ömer, Ebû Bekir, Ali, Osman
+- Osman, Ali, Ebû Bekir, Ömer
+- Ali, Ebû Bekir, Ömer, Osman
+= Ehl-i sünnet hilâfet sırasını fazilet sırası kabul eder.
+
+?? kelam
+"Mâtürîdî"nin ünlü eseri hangisidir?
++ Kitâbü't-Tevhîd
+- el-Muvatta
+- er-Risâle
+- el-Ümm
+- el-Hidâye
+= Kitâbü't-Tevhîd Mâtürîdîliğin temel eseridir.
+
+?? hadis
+"Buhârî"nin vefat yılı hangisidir?
++ 256/870
+- 204/820
+- 241/855
+- 150/767
+- 179/795
+= Buhârî Hartenk'te vefat etmiştir.
+
+?? hadis
+"Müslim"in vefat yılı hangisidir?
++ 261/875
+- 256/870
+- 204/820
+- 150/767
+- 179/795
+= Müslim Nîşâbûr'da vefat etmiştir.
+
+?? hadis
+"Mâlik b. Enes"in vefat yılı hangisidir?
++ 179/795
+- 150/767
+- 204/820
+- 241/855
+- 256/870
+= İmam Mâlik Medine'de vefat etmiştir.
+
+?? hadis
+"Hadis tedvîni" hangi yüzyılda yoğunlaşmıştır?
++ Hicrî ikinci yüzyıl
+- Birinci yüzyıl
+- Beşinci yüzyıl
+- Onuncu yüzyıl
+- Hiçbiri
+= Ömer b. Abdülazîz döneminde başlamış sonra yaygınlaşmıştır.
+
+?? hadis
+"Sünnetin korunmasında" hadis âlimlerinin yaptığı en önemli iş nedir?
++ Senet inceleme ve râvi tenkidi
+- Hadisleri yakma
+- Hadisleri saklama
+- Hadisleri değiştirme
+- Hadisleri satma
+= Sened ve râvi tenkidi hadisin güvenilirliğini sağlar.
+
+?? hadis
+"Hadis uydurma" olgusunda bilinen en eski sebeplerden biri hangisidir?
++ Siyasî ve mezhebî çekişmeler
+- Kur'an eğitimi
+- Hacc
+- Zekât
+- Namaz
+= Fitne döneminde bazı gruplar hadis uydurmuştur.
+
+?? hadis
+Hadis ilminde "zayıf hadis"in amelde kullanımı hangi şartla kabul edilmiştir?
++ Fezâil gibi alanlarda ve çok zayıf olmaması
+- Hükümde
+- Akaidde
+- Helâl-haramda
+- Hudutta
+= Zayıf hadis ahkâmda delil olmaz.
+
+?? siyer
+Hz. Peygamber'in Bedir'de esirlere yaklaşımı nasıl olmuştur?
++ Fidye veya okuma yazma öğretmesi karşılığında salıvermiştir
+- Hepsini öldürmüştür
+- Hepsini köle yapmıştır
+- Hiçbirini salmamıştır
+- Sürmüştür
+= Okuma yazma bilen esirler on müslümana öğretince serbest bırakılmıştır.
+
+?? siyer
+Uhud'da yaralı olarak ayrılan Hz. Peygamber'e kimler koruma yapmıştır?
++ Talha, Sa'd ve Ebû Dücâne gibi sahâbîler
+- Ebû Cehil
+- Ebû Leheb
+- Velîd
+- Utbe
+= Uhud'da Talha b. Ubeydullah önemli koruma sağlamıştır.
+
+?? siyer
+Hz. Hamza Uhud'da kim tarafından şehit edilmiştir?
++ Vahşî
+- Ebû Süfyân
+- Hâlid
+- Ebû Cehil
+- Velîd
+= Vahşî Hz. Hamza'yı şehit etmiş, sonra müslüman olmuştur.
+
+?? siyer
+Mekke'nin fethinde Kâbe anahtarını kime vermiştir?
++ Osman b. Talha
+- Ebû Süfyân
+- Ebû Cehil
+- Hâlid
+- Velîd
+= Kâbe anahtarı Osman b. Talha'ya iade edilmiştir.
+
+?? siyer
+Hz. Peygamber'in Kudüs'te geceleyin yaptığı ibadet nedir?
++ Peygamberlere imam olarak namaz kıldırması
+- Hac
+- Oruç
+- Zekât
+- Kurban
+= Mi'râc anlatımlarında Peygamberlerle namaz geçer.
+
+?? siyer
+Hz. Peygamber'in kızı Zeynep'in eşi kimdir?
++ Ebu'l-Âs b. Rebî'
+- Osman
+- Ali
+- Ömer
+- Ebû Bekir
+= Zeynep Ebu'l-Âs ile evlenmiştir.
+
+?? siyer
+Hz. Peygamber'in kızı Rukiyye'nin eşi kimdir?
++ Osman b. Affân
+- Ali
+- Ömer
+- Ebû Bekir
+- Zübeyr
+= Rukiyye vefat edince Osman Ümmü Gülsüm ile evlenmiştir.
+
+?? mezhep
+Zâhirîlik hangi delili reddeder?
++ Kıyası
+- Kur'an'ı
+- Sünneti
+- İcmâyı
+- Hepsini
+= Zâhirîler nasların zâhirine bağlıdır ve kıyası kabul etmez.
+
+?? mezhep
+Hanefîlerde "istishâb" nedir?
++ Önceki durumun devam ettiğini kabul etmek
+- Yeni hüküm koymak
+- Kıyas
+- Örf
+- Maslahat
+= İstishâb eski hâlin kalıcı kabul edilmesidir.
+
+?? mezhep
+Hanefî usûlünde "sedd-i zerâî" ne demektir?
++ Haramın yolunu kapatmak
+- Mubah yapmak
+- Farz yapmak
+- Mekruh yapmak
+- Müstehap yapmak
+= Sedd-i zerâî Mâlikî ve Hanbelîlerde daha belirgindir.
+
+?? dinler
+Hristiyanlıkta "İncil" kaç kitaptan oluşur (Yeni Ahit)?
++ Yirmi yedi
+- Dört
+- On
+- Elli
+- Kırk
+= Yeni Ahit yirmi yedi kitaptır.
+
+?? dinler
+Hristiyanlıkta Hz. İsa'nın çarmıha gerilişi inancı Kur'an'da nasıl ele alınır?
++ Reddedilir, Îsâ öldürülmedi, asılmadı
+- Kabul edilir
+- Hiç anılmaz
+- Farz sayılır
+- Sünnet sayılır
+= Nisâ 157'de bu inanç reddedilir.
+
+?? fikih
+Namazda başı yere değdirmeden yalnız işaret ederek secde etmek kimlere caizdir?
++ Secde yapamayacak hastalara
+- Sağlıklı herkese
+- Çocuklara
+- Yolculara
+- Kadınlara
+= Hasta rükû ve secdeyi başıyla işaret ederek yapabilir.
