@@ -30,6 +30,6 @@ def main():
             assert dogru and len(yanlis) == 4, f'{n}/{bi+1}: şık sayısı'
             random.Random(n * 100 + bi).shuffle(yanlis)
             opts = yanlis[:pos[bi]] + [dogru] + yanlis[pos[bi]:]
-            out.append(f'?? {alan}\n' + ' '.join(q) + '\n' + '\n'.join(('*' if i == pos[bi] else '') + 'ABCDE'[i] + ') ' + o for i, o in enumerate(opts)) + f'\n= {x}')
+            out.append(f'?? {alan}\n' + '\n'.join(q) + '\n' + '\n'.join(('*' if i == pos[bi] else '') + 'ABCDE'[i] + ') ' + o for i, o in enumerate(opts)) + f'\n= {x}')
         (ROOT / f'content/sinav/s{n:03d}.txt').write_text('\n\n'.join(out) + '\n', encoding='utf-8')
 main()

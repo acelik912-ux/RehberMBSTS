@@ -80,7 +80,7 @@ def parse_questions():
                 q['x'] = l[2:].strip()
             else:
                 text.append(l.strip())
-        q['q'] = ' '.join(text)
+        q['q'] = '\n'.join(text)  # öncüllü sorularda satırlar korunur
         out.append(q)
     return out
 
@@ -122,7 +122,7 @@ def parse_sinavlar(allent, errors):
                     q['x'] = l[2:].strip()
                 else:
                     text.append(l.strip())
-            q['q'] = ' '.join(text)
+            q['q'] = '\n'.join(text)  # öncüllü sorularda satırlar korunur
             where = f'sınav {n} s{len(qs) + 1}'
             if len(q['s']) != 5 or ncorrect != 1:
                 errors.append(f'{where}: 5 şık ve tek doğru olmalı')
