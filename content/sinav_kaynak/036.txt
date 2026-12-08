@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlere göre teyemmüm hangi durumlarda caizdir?
++ Su bulunamadığında veya kullanımı zarar verecekse
+- Her zaman
+- Yalnız bayramda
+- Yalnız cuma günü
+- Yalnız hasta olanlarda
+= Mâide 6'da su bulunamazsa temiz toprakla teyemmüm yapılması bildirilir.
+
+?? fikih
+Teyemmümde kaç darbe vurulur?
++ İki
+- Bir
+- Üç
+- Dört
+- Beş
+= Bir darbe yüz için, ikinci darbe kollar için vurulur.
+
+?? fikih
+Teyemmüm abdestin yerine geçtiğinde ne zaman bozulur?
++ Abdesti bozan şeylerle ve suyu bulunca
+- Yalnız uykuyla
+- Hiçbir zaman
+- Yalnız konuşmayla
+- Yalnız yemekle
+= Su bulununca veya kullanılabilir hale gelince teyemmüm sona erer.
+
+?? fikih
+Mestler üzerine mesh hangi sürelerde yapılır?
++ Mukim için bir gün bir gece, yolcu için üç gün üç gece
+- Mukim için üç gün, yolcu için bir gün
+- Her ikisi için bir hafta
+- Her ikisi için bir ay
+- Süre sınırı yok
+= Hadislerde mesh süreleri bu şekilde belirlenmiştir.
+
+?? fikih
+Mestin üzerine mesh nasıl yapılır?
++ Parmak uçlarından başlayıp bacağa doğru, üç parmak genişliğinde
+- Sadece topuğa
+- Ayak altına
+- Sadece parmaklara
+- Bacağın tamamına
+= Hanefîlerde mesh miktarı ayağın üç parmak genişliğidir.
+
+?? fikih
+Mestle meshi bozan durum hangisidir?
++ Mesti çıkarmak
+- Konuşmak
+- Yemek
+- Yürümek
+- Uyumak
+= Mest çıkarılınca mesh bozulur.
+
+?? fikih
+Sargı üzerine mesh hangi hükümdedir?
++ Caizdir
+- Haramdır
+- Mekruhtur
+- Farzdır
+- Geçersizdir
+= Yara ve kırık sargısı üzerine mesh ruhsattır.
+
+?? fikih
+Namazda secde sırasında erkek ve kadının duruşunda Hanefî görüş nedir?
++ Erkek kollarını yanlarından açar, kadın toplanarak secde eder
+- Aynı şekilde yapılır
+- Kadın kollarını açar
+- Erkek toplanır
+- İkisi de ayakta durur
+= Kadında örtünmeyi gözeten kapalı duruş esastır.
+
+?? fikih
+Namazın vakti çıkmak üzereyken uyanan kişi ne yapar?
++ Hemen kılar
+- Kaza edene kadar bekler
+- Kılmaz
+- Yarına bırakır
+- Orucu bozar
+= Hadiste unutan veya uyuyan kişi hatırlayınca kılmalıdır.
+
+?? fikih
+Seferilik ruhsatları arasında hangisi vardır?
++ Dört rekâtlı farzların kısaltılması
+- Namazı terk
+- Orucun tamamen kalkması
+- Zekâtın kalkması
+- Haccın kalkması
+= Seferde oruç da sonraya bırakılabilir ama zekât kalkmaz.
+
+?? fikih
+İki namazı birleştirmek (cem') Hanefîlerde nasıl ele alınır?
++ Arafat ve Müzdelife dışında genelde caiz görülmez
+- Her zaman serbesttir
+- Farzdır
+- Sünnettir
+- Müstehaptır
+= Hanefîler hac menâsiki dışında cemi vakit birleştirmeyi kabul etmez.
+
+?? fikih
+Hanefîlerde Fâtiha'dan sonra okunan zammı sûre hangi namazlarda okunur?
++ Farzın ilk iki rekâtında
+- Her rekâtta
+- Yalnız son rekâtlarda
+- Yalnız vitirde
+- Hiçbir namazda
+= Üç ve dördüncü rekâtlarda yalnız Fâtiha okunur.
+
+?? fikih
+Namazda yalnız Fâtiha okunan rekâtlar hangileridir?
++ Üç ve dört rekâtlı farzların son rekâtları
+- İlk rekât
+- İkinci rekât
+- Tüm rekâtlar
+- Hiçbiri
+= Hanefî mezhebinde son rekâtlarda Fâtiha okunur, zammı sûre okunmaz.
+
+?? fikih
+Cemaatle namazda imamın arkasında "mesbûk" kimdir?
++ İlk rekâtlara yetişemeyen kişi
+- Namaza hiç gelmeyen
+- İmama ters duran
+- Kadın
+- Çocuk
+= Mesbûk imam selâm verdikten sonra kaçırdığı rekâtları tamamlar.
+
+?? fikih
+"Lâhik" kimdir?
++ İmama uyup sonradan abdesti bozulanlar gibi bir kısmını imamla kılmayan
+- Namaza hiç gelmeyen
+- Namazı bozan
+- Hasta
+- Yolcu
+= Lâhik kaçırdığı rekâtları imam gibi kılar ve sonra imama yetişir.
+
+?? fikih
+Kurban kesiminde "Bismillâhi Allâhu ekber" demek hangi hükümdedir?
++ Vâciptir
+- Mübahtır
+- Haramdır
+- Mekruhtur
+- Farzdır
+= Besmele kasten terk edilirse kesilen hayvan yenmez.
+
+?? fikih
+Kurban için gözü kör, topal veya hasta hayvanlar hakkında hüküm nedir?
++ Kusurlu olanlar kurbanlık için uygun değildir
+- Her zaman uygundur
+- Yalnız bayramda
+- Yalnız arefe günü
+- Yalnız zenginlere
+= Kusurlu hayvan kurban olmaz.
+
+?? fikih
+Adak (nezir) orucu hangi hükümdedir?
++ Vâciptir
+- Sünnettir
+- Mübahtır
+- Mekruhtur
+- Haramdır
+= Adak ibadet olarak yerine getirilmesi gereken vâciptir.
+
+?? fikih
+Yeminin kefareti kaç yoksulun doyurulmasıdır?
++ On
+- Üç
+- Yedi
+- Otuz
+- Altmış
+= Yemin keffâreti on fakire yemek veya elbise ile yerine getirilir.
+
+?? fikih
+Çok yaşlı veya sürekli hasta kişi oruç yerine ne yapar?
++ Fidye verir
+- Keffâret öder
+- Kurban keser
+- Zekât verir
+- Hac yapar
+= Bakara 184'te iftardan sonra fidye bildirilir.
+
+?? kuran
+Âl-i İmrân sûresinde hangi savaş konu edilir?
++ Uhud
+- Hendek
+- Mûte
+- Tebük
+- Huneyn
+= Âl-i İmrân'ın birçok âyeti Uhud Savaşı sonrasında inmiştir.
+
+?? kuran
+Enfâl sûresi hangi savaşla ilgilidir?
++ Bedir
+- Uhud
+- Hendek
+- Huneyn
+- Tebük
+= Enfâl ganimet ve Bedir konularını işler.
+
+?? kuran
+Tevbe sûresi hangi seferle ilgilidir?
++ Tebük
+- Bedir
+- Uhud
+- Hendek
+- Hayber
+= Tevbe'de Tebük seferinden geri kalanlar anlatılır.
+
+?? kuran
+Kehf sûresinde dört kıssa vardır. Bunlardan biri hangisidir?
++ Ashâb-ı Kehf
+- Yûnus
+- Eyyûb
+- Nûh
+- Lût
+= Kehf'te Ashâb-ı Kehf, iki bahçe sahibi, Mûsâ-Hızır ve Zülkarneyn anlatılır.
+
+?? kuran
+Kehf sûresi hangi gün okunması tavsiye edilen sûredir?
++ Cuma
+- Pazartesi
+- Perşembe
+- Cumartesi
+- Pazar
+= Hadiste cuma günü Kehf okumanın fazileti bildirilir.
+
+?? kuran
+Mülk sûresinin faziletiyle ilgili rivayet nedir?
++ Kabir azabından koruduğu
+- Ticareti kolaylaştırdığı
+- Hac sevabı kazandırdığı
+- Savaşta zafer verdiği
+- Hastalığı giderdiği
+= Mülk sûresi her gece okunması tavsiye edilen sûrelerdendir.
+
+?? kuran
+İhlâs sûresinde Allah'ın hangi niteliği vurgulanır?
++ Ahad ve Samed olduğu
+- Savaş yapması
+- Mirasçı bırakması
+- Çocuğunun olması
+- Ortağının bulunması
+= İhlâs 1-4 tevhidin özünü anlatır.
+
+?? tefsir
+"Zâhir" ve "bâtın" tefsir ayrımı neyi ifade eder?
++ Âyetin görünür anlamı ve derin anlamı
+- Âyet sayısı
+- Harf sayısı
+- Sûre sırası
+- Nüzûl yeri
+= Bu ayrım özellikle sûfî tefsirlerde görülür.
+
+?? tefsir
+"Mutlak" ve "mukayyed" nedir?
++ Kayıtsız ve kayıtlı lafız
+- Hukuk ve tarih
+- Kıssa
+- Dua
+- Şiir
+= Usûl-i fıkıhta lafzın kayıtlı ya da kayıtsız olması hükmü etkiler.
+
+?? tefsir
+"Âmm" ve "hâss" nedir?
++ Genel ve özel lafız
+- Uzun ve kısa sûre
+- Mekkî ve Medenî
+- Sahih ve zayıf
+- Muhkem ve müteşâbih
+= Genel lafız tahsis edilebilir.
+
+?? tefsir
+"Nass" nedir?
++ Anlamı açık Kur'an ve sünnet metni
+- Rey
+- Kıyas
+- Örf
+- İstihsan
+= Nass Kur'an ve sünnet metnidir.
+
+?? tefsir
+Kur'an'da "ictihat" ne zaman gündeme gelir?
++ Nass bulunmayan konularda
+- Her zaman
+- Hiç gelmez
+- Yalnız namazda
+- Yalnız oruçta
+= Muaz hadisi bu yöntemin delilidir.
+
+?? tefsir
+"Muaz hadisi"nde Hz. Peygamber Muâz'ı nereye göndermiştir?
++ Yemen
+- Habeşistan
+- Şam
+- Mısır
+- Irak
+= Muâz kadı olarak Yemen'e gönderilmiştir.
+
+?? tefsir
+"Kıyas" nedir?
++ Nass bulunmayan bir meseleyi illet ortaklığıyla benzerine bağlamak
+- Hadis uydurmak
+- Kur'an yorumu yapmamak
+- Örfü yok saymak
+- Ezber
+= Kıyas dört şer'î delilden biridir.
+
+?? kelam
+Dört halifenin ortak adı nedir?
++ Hulefâ-yi Râşidîn
+- Aşere-i Mübeşşere
+- Ehl-i Beyt
+- Ensar
+- Muhacir
+= Ebû Bekir, Ömer, Osman ve Ali Râşid halifelerdir.
+
+?? kelam
+"Ehl-i Beyt" kimleri kapsar?
++ Hz. Peygamber'in ailesini
+- Mekkelileri
+- Medinelileri
+- Bütün sahâbeyi
+- Komşuları
+= Ehl-i Beyt Hz. Peygamber'in âilesidir.
+
+?? kelam
+Hz. Peygamber'in "Şefaat-i kübrâ" sahibi olması neyi ifade eder?
++ Mahşerde ümmeti için yapacağı büyük aracılığı
+- Dünya zenginliğini
+- Savaş zaferini
+- Hac yetkisini
+- Zekât vermeyi
+= Hadislerde Hz. Peygamber'in şefaatinden söz edilir.
+
+?? kelam
+Mi'râc olayının önemli sonuçlarından biri hangisidir?
++ Beş vakit namazın farz kılınması
+- Zekâtın farzı
+- Orucun farzı
+- Haccın farzı
+- Hicretin emri
+= Hadislere göre namaz Mi'râc'ta farz kılınmıştır.
+
+?? kelam
+Mi'râc yolculuğunda ilk durak neresidir?
++ Mescid-i Aksâ
+- Medine
+- Tâif
+- Hayber
+- Uhud
+= İsrâ 1'de Mescid-i Harâm'dan Mescid-i Aksâ'ya yolculuk bildirilir.
+
+?? kelam
+Hz. Peygamber'in vefatından sonra İslâm devletinin yönetimini üstlenenlere ne ad verilir?
++ Halife
+- Emir
+- Kadı
+- Mufti
+- Vâli
+= Halife Peygamber'in halefi demektir.
+
+?? kelam
+Ehl-i sünnet inancında "Allah'ın zâtı hakkında düşünmek" konusunda tavır nedir?
++ Zâtı hakkında düşünülmez, nimetleri üzerinde düşünülür
+- Zâtı hakkında düşünmek farzdır
+- Yasaktır, nimeti de yasaktır
+- Hiç önemsenmez
+- Hayal edilir
+= Hadiste yaratılmışlar üzerinde tefekkür öğütlenir.
+
+?? hadis
+"Ehl-i hadîs" hangi yöntemi benimsemiştir?
++ Nassa dayalı yorumu
+- Yalnız akla dayalı yorumu
+- Rüyaya dayalı yorumu
+- Örfe dayalı yorumu
+- Şiire dayalı yorumu
+= Hadis taraftarları rivayeti öne çıkarmıştır.
+
+?? hadis
+Hadis rivayetinde "sema" ne demektir?
++ Hocadan dinleyerek almak
+- Yazmak
+- Okumak
+- Saklamak
+- Çevirmek
+= Sema hocadan doğrudan dinleme yoluyla hadis alma biçimidir.
+
+?? hadis
+"İcâzet" ne demektir?
++ Hocanın hadis rivayet etme izni vermesi
+- Hadis silme
+- Hadis uydurma
+- Hadis yasaklama
+- Hadis ezberi
+= İcâzet hadis rivayetinde yetki belgesidir.
+
+?? hadis
+Hadis kitaplarında "bâb" ne demektir?
++ Konu başlığı
+- Sayfa
+- Râvi
+- Cilt
+- Sened
+= Hadis eserleri konulara göre bâblara ayrılır.
+
+?? hadis
+"Câmi'" türü hadis kitabı nasıl bir eserdir?
++ Bütün dinî konulardaki hadisleri içerir
+- Yalnız fıkıh hadisleri
+- Yalnız tefsir hadisleri
+- Yalnız sahâbe sözü
+- Yalnız tarih
+= Buhârî ve Tirmizî'nin eserleri câmi' türündendir.
+
+?? hadis
+"Sünen" türü hadis kitabı nasıl bir eserdir?
++ Fıkıh bablarına göre düzenlenmiş hadis kitabı
+- Rastgele hadis
+- Yalnız kıssa
+- Yalnız tefsir
+- Yalnız şiir
+= Sünen ağırlıklı olarak ahkâm hadislerini içerir.
+
+?? hadis
+"Müsned" türü hadis kitabı nasıl düzenlenir?
++ Sahâbîlerin adına göre
+- Konulara göre
+- Yıllara göre
+- Şehirlere göre
+- Sûrelere göre
+= Ahmed b. Hanbel'in Müsned'i bu türün en bilinen örneğidir.
+
+?? siyer
+Hz. Ömer hangi yılda şehit edilmiştir?
++ Hicretin 23. yılı
+- Hicretin 10. yılı
+- Hicretin 40. yılı
+- Hicretin 2. yılı
+- Hicretten önce
+= Hz. Ömer Ebû Lü'lüe tarafından hançerlenmiştir.
+
+?? siyer
+Hz. Osman'ın şehit edilmesi hangi yılda olmuştur?
++ Hicretin 35. yılı
+- Hicretin 10. yılı
+- Hicretin 23. yılı
+- Hicretin 40. yılı
+- Hicretin 60. yılı
+= Hz. Osman kuşatma altında evinde şehit edilmiştir.
+
+?? siyer
+Hz. Ebû Bekir hangi yıl vefat etmiştir?
++ Hicretin 13. yılı
+- Hicretin 5. yılı
+- Hicretin 23. yılı
+- Hicretin 35. yılı
+- Hicretin 40. yılı
+= Hz. Ebû Bekir halife olduktan iki yıl üç ay sonra vefat etmiştir.
+
+?? siyer
+Hz. Ali kimin tarafından şehit edilmiştir?
++ İbn Mülcem
+- Ebû Lü'lüe
+- Vahşî
+- Ebû Cehil
+- Velîd
+= İbn Mülcem Hâricîlerdendir.
+
+?? siyer
+Bedir Savaşı hangi ay ve yıl olmuştur?
++ Hicretin 2. yılı Ramazan ayı
+- Hicretin 3. yılı Şevval
+- Hicretin 5. yılı Zilkade
+- Hicretin 8. yılı Ramazan
+- Hicretin 10. yılı Zilhicce
+= Bedir Ramazan ayında yaşanmıştır.
+
+?? siyer
+Uhud Savaşı hangi yıl olmuştur?
++ Hicretin 3. yılı
+- Hicretin 2. yılı
+- Hicretin 5. yılı
+- Hicretin 8. yılı
+- Hicretin 10. yılı
+= Uhud'da Hz. Hamza şehit edilmiştir.
+
+?? mezhep
+Hanefî fıkhının temel eseri el-Mebsût'un yazarı kimdir?
++ Serahsî
+- Merğînânî
+- Kudûrî
+- İbn Hümâm
+- Mevsılî
+= Serahsî el-Mebsût'u hapiste yazdırmıştır.
+
+?? mezhep
+"Kudûrî'nin Muhtasar'ı" hangi mezheptendir?
++ Hanefî
+- Şâfiî
+- Mâlikî
+- Hanbelî
+- Zâhirî
+= Mukhtasaru'l-Kudûrî Hanefî fıkhında yaygın okutulan eserdir.
+
+?? mezhep
+Şâfiî mezhebinin temel eserlerinden biri hangisidir?
++ el-Mecmû'
+- el-Hidâye
+- el-Mebsût
+- el-Muvatta
+- el-Mecelle
+= Nevevî el-Mecmû' ile Şâfiî fıkhına katkı yapmıştır.
+
+?? dinler
+Zerdüştlükte kutsal ateş neyi simgeler?
++ Saflığı ve ışığı
+- Savaşı
+- Hastalığı
+- Geceyi
+- Soğuğu
+= Ateş ibadette saygı gören bir semboldür.
+
+?? dinler
+Hinduizmde ibadethane adı nedir?
++ Tapınak (mandir)
+- Cami
+- Kilise
+- Havra
+- Pagoda
+= Mandir Hinduların ibadet yeridir.
+
+?? siyer
+Hendek (Ahzâb) Savaşı hangi şehrin savunmasıyla ilgilidir?
++ Medine
+- Mekke
+- Tâif
+- Hayber
+- Kudüs
+= Müşrik ittifakına karşı Medine'nin kuzeyine hendek kazılmıştır.
