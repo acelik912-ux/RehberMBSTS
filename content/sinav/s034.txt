@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde nikâh akdinin geçerli olması için en az kaç şahit gerekir?
+A) Bir şahit
+B) Şahitsiz de olur
+C) Üç erkek
+D) Dört erkek
+*E) İki erkek veya bir erkek iki kadın
+= Şahitler nikâhın sahih olması için gereken şartlardandır.
+
+?? fikih
+Boşama (talâk) yetkisi Hanefîlerde başlıca kime aittir?
+*A) Kocaya
+B) Kadına
+C) Kadıya
+D) Babaya
+E) Şahide
+= Kadın hul' veya mahkeme yoluyla ayrılabilir.
+
+?? fikih
+"Hul'" nedir?
+A) Kocanın tek taraflı ayrılması
+B) Lian
+C) Zıhar
+D) Îlâ
+*E) Kadının bedel vererek boşanması
+= Bakara 229'da hul'a işaret edilir.
+
+?? fikih
+"Zıhar" nedir?
+*A) Kocanın karısını anasına benzetmesi
+B) Nikâh
+C) Hul'
+D) Mehir
+E) Boşama
+= Zıhar cahiliye âdetidir ve keffâret gerektirir.
+
+?? fikih
+"Îlâ" nedir?
+A) Nikâh
+*B) Kocanın karısıyla ilişkiye girmeme yemini
+C) Hul'
+D) Boşama
+E) Mehir
+= Îlâ Bakara 226'da dört ay süre bakımından düzenlenir.
+
+?? fikih
+Nafaka kimin üzerine farzdır?
+A) Hâkimin üzerine
+B) Komşunun üzerine
+C) Kadının üzerine
+D) Devletin üzerine
+*E) Evlilikte kocanın üzerine
+= Koca eşinin ve çocuğunun geçimini sağlamakla yükümlüdür.
+
+?? fikih
+Çocuğun nesebi kime bağlanır?
+*A) Evlilik içinde doğduğu babaya
+B) Dedeye
+C) Devlete
+D) Anneye
+E) Akrabaya
+= "Çocuk yatağın sahibinindir" hadisi bunu belirtir.
+
+?? fikih
+Velâyet-i kasr ne demektir?
+*A) Küçüğün işlerinde veli tarafından temsil edilmesi
+B) Hibe
+C) Vakıf
+D) Vasiyet
+E) Boşanma
+= Küçüğün malı velisi tarafından korunur.
+
+?? fikih
+Bir kişi mirasının en çok kaçta kaçını vasiyet edebilir?
+A) Yarısını
+B) Beşte birini
+C) Dörtte birini
+*D) Üçte birini
+E) Tamamını
+= Hadiste vasiyet üçte bir ile sınırlandırılmıştır.
+
+?? fikih
+Mirasçıya vasiyet hakkında hüküm nedir?
+A) Sünnettir
+*B) Diğer mirasçılar izin vermedikçe geçerli olmaz
+C) Haramdır
+D) Farzdır
+E) Her zaman geçerlidir
+= "Mirasçıya vasiyet yoktur" hadisi bunu ifade eder.
+
+?? fikih
+Hibe (bağış) hangi hükümdedir?
+A) Haramdır
+B) Yalnız yazıyla tamamlanır
+*C) Teslimle tamamlanır
+D) Sözle tamamlanır
+E) Geri alınamaz
+= Hanefîlerde hibe kabz ile tamamlanır.
+
+?? fikih
+Ödünç (ariyet) alınan mal bozulursa ne olur?
+A) İki kat öder
+*B) Kusur yoksa ödünç alan sorumlu olmaz
+C) Yarısını öder
+D) Hiç ödemez
+E) Her durumda öder
+= Ariyet emanet hükmündedir, kusurla zarar verilirse tazmin edilir.
+
+?? fikih
+Emanet kimde kalır?
+*A) Teslim alanın elinde güvenle
+B) Başkasında
+C) Kadıda
+D) Hırsızın elinde
+E) Camide
+= Emanete özen göstermek farzdır.
+
+?? fikih
+Kefalet nedir?
+A) Ortaklık
+B) Hibe
+C) Rehin
+*D) Borçlunun borcunu üstlenme
+E) Vekâlet
+= Kefil borç ödenmezse sorumlu olur.
+
+?? fikih
+Vekâlet nedir?
+A) Kira vermek
+B) Mal bağışlamak
+C) Borç almak
+D) Evlenmek
+*E) Bir işi başkasına yaptırmak üzere yetki vermek
+= Vekil müvekkilin adına işlem yapar.
+
+?? fikih
+Kira (icâre) sözleşmesinde kira bedeli ne zaman ödenir?
+A) Hiçbir zaman
+B) Yalnız başında
+C) Yalnız sonunda
+*D) Sözleşmede belirlenen zamanda
+E) Hemen
+= Şart yoksa menfaat elde edildikçe ödenir.
+
+?? fikih
+Selem akdi nedir?
+A) Ödünç
+B) Rehin
+*C) Bedelin peşin, malın veresiye teslim edildiği satış
+D) Hibe
+E) Peşin satış
+= Selem hadisle caiz kılınmıştır.
+
+?? fikih
+Müzâraa nedir?
+A) Hibe
+B) Ticaret ortaklığı
+C) Kira
+D) Borç
+*E) Tarım ortaklığı
+= Toprak sahibi ile ekim yapan ürün bölüşümü yapar.
+
+?? fikih
+Şüf'a nedir?
+A) Kefalet
+B) Vasiyet
+C) Şefaat
+*D) Komşu veya ortağın satılan gayrimenkulü alma önceliği
+E) Sadaka
+= Şüf'a hakkı satışın zararlarını önlemek içindir.
+
+?? fikih
+Yeminin bozulması durumunda keffâret nedir?
+A) Hac
+*B) On fakiri doyurmak veya giydirmek, olmazsa üç gün oruç
+C) Kurban
+D) Umre
+E) Zekât
+= Mâide 89'da yemin keffâreti bildirilir.
+
+?? kuran
+Kur'an'da "Mü'minûn" sûresinde kurtuluşa eren kimselerin ilk özelliği nedir?
+A) Ticaret yapmaları
+*B) Namazlarında huşû içinde olmaları
+C) Kılıç kuşanmaları
+D) Hacca gitmeleri
+E) Servet biriktirmeleri
+= Mü'minûn 2'de namazda huşû vurgulanır.
+
+?? kuran
+"Furkan" sûresinde "İbâdurrahmân"ın özelliklerinden biri nedir?
+A) Böbürlenmeleri
+B) Savaş istemeleri
+C) Kibirlenmeleri
+*D) Yeryüzünde tevazu ile yürümeleri
+E) Mal biriktirmeleri
+= Furkan 63'te bu özellikler sayılır.
+
+?? kuran
+"İsrâ" sûresinde ana-babaya karşı ne emredilir?
+A) Onları terk etmek
+B) Onlara borç vermek
+C) Onlara karşı gelmek
+*D) "Öf" bile dememek ve iyilik etmek
+E) Onlara emretmek
+= İsrâ 23-24 ana-baba hakkını bildirir.
+
+?? kuran
+Lokmân sûresinde Lokmân oğluna ne öğütler?
+A) Hacca gitmesini
+B) Savaş yapmasını
+*C) Allah'a şirk koşmamasını
+D) Zengin olmasını
+E) Ticareti terk etmesini
+= Lokmân 13'te şirkin büyük zulüm olduğu belirtilir.
+
+?? kuran
+"Yûsuf" sûresi Kur'an'da nasıl nitelenir?
+A) Miras sûresi
+B) En kısa sûre
+C) En uzun sûre
+D) Hukuk sûresi
+*E) En güzel kıssa
+= Yûsuf 3'te "ahsenü'l-kasas" ifadesi geçer.
+
+?? kuran
+"Hucurât" sûresinde yasaklanan davranışlardan biri nedir?
+A) Namaz
+B) Zekât
+*C) Gıybet
+D) Hac
+E) Oruç
+= Hucurât 12'de gıybet kardeşin etini yemeye benzetilir.
+
+?? kuran
+"Hadîd" sûresi neyi anlatır?
+*A) Demirin indirilişi ve adaletin tesisini
+B) Miras bölüşümünü
+C) Savaş sonrası kıssayı
+D) Zekât oranlarını
+E) Hac menâsikini
+= Hadîd 25'te demirin faydaları ve mizan anılır.
+
+?? tefsir
+"Nüzûl" ne demektir?
+A) Okuma
+B) Ezber
+C) Yazma
+*D) İnme
+E) Saklama
+= Kur'an'ın indirilişine nüzûl denir.
+
+?? tefsir
+"Tenzîl" ne demektir?
+A) Ezberletme
+B) Toplu indirme
+*C) Kademeli indirme
+D) Yazdırma
+E) Okutma
+= Kur'an 23 yılda tenzîl edilmiştir.
+
+?? tefsir
+"İnzâl" ne demektir?
+A) Okuma
+B) Yazma
+*C) Toplu halde indirme
+D) Aşamalı indirme
+E) Saklama
+= Kur'an'ın Levh-i Mahfûz'dan dünya semâsına toplu inişi bu şekilde ifade edilir.
+
+?? tefsir
+Kıraat farklılıklarının sebebi nedir?
+A) Harekeler yüzünden uydurma
+B) Sûre farkı
+*C) Rivayet ve okuyuş vecihlerinin Hz. Peygamber'den farklı nakledilmesi
+D) Âyet farkı
+E) Mushaf farklılığı
+= Kıraatler yedi harf kapsamında rivayet edilmiştir.
+
+?? tefsir
+Kur'an'ın harekelenmesinde ve noktalanmasında etkili olan kişilerden biri kimdir?
+A) Hz. Ömer
+B) Şâfiî
+C) Mâlik
+*D) Ebü'l-Esved ed-Düelî
+E) Buhârî
+= Ebü'l-Esved ilk harekelendirme çalışmasıyla bilinir.
+
+?? tefsir
+Kur'an'da "âyet" kelimesinin çoğul biçimi hangisidir?
+*A) Âyât
+B) Kütüb
+C) Ulemâ
+D) Rusül
+E) Hurûf
+= Âyât hem Kur'an âyetlerini hem de kâinat delillerini ifade eder.
+
+?? tefsir
+Kur'an'da "fürkân" kelimesi neyi ifade eder?
+A) Kâğıt
+B) Zekât
+C) Savaş
+D) Yazı
+*E) Hak ile bâtılı ayıran
+= Furkan Kur'an'ın adlarındandır.
+
+?? kelam
+"Hidâyet" kavramı Kur'an'da ne anlama gelir?
+A) Sapkınlık
+*B) Doğru yola iletme
+C) Rızık
+D) Hastalık
+E) Servet
+= Fâtiha 6'da sırat-ı müstakîm için hidâyet istenir.
+
+?? kelam
+Ehl-i sünnete göre "büyük günah işleyen" mü'min hakkında hüküm nedir?
+*A) İmandan çıkmaz, Allah dilerse bağışlar dilerse cezalandırır
+B) Mürted olur
+C) Münafık olur
+D) Müşrik olur
+E) Kâfir olur
+= Nisâ 48 bu görüşün temel delillerindendir.
+
+?? kelam
+"Mürcie" fırkasının temel görüşü nedir?
+A) Büyük günah işleyen kâfir olur
+*B) Amelin imandan sayılmayıp hükmün ahirete bırakılması
+C) İmam masumdur
+D) Amel imanın tek şartıdır
+E) Allah görülemez
+= Mürcie ertelemek anlamındaki irca'dan gelir.
+
+?? kelam
+"Cebriyye" görüşü neyi savunur?
+A) Amelin imandan olduğunu
+B) İnsanın tam özgür olduğunu
+*C) İnsanın fiillerinde hiçbir iradesi olmadığını
+D) Allah'ın görülemeyeceğini
+E) İmamın masum olduğunu
+= Cebriyye insanı rüzgârda bir tüy gibi görür.
+
+?? kelam
+"Kaderiyye" görüşü neyi savunur?
+A) İmamın masum olduğunu
+B) İnsanın hiçbir iradesinin olmadığını
+C) Her şeyin tesadüf olduğunu
+*D) İnsanın fiillerini tamamen kendisinin yarattığını
+E) Allah'ın görülemeyeceğini
+= Kaderiyye kader ilmini inkâr etmeye yönelmiştir.
+
+?? kelam
+Mâtürîdîlere göre insan için "cüz'î irade" ne ifade eder?
+A) İradesizliği
+B) İnsanın mutlak yaratıcı olduğunu
+C) Kaderi inkârı
+D) Cebri
+*E) Fiillerde tercih ve yönelme yetisini
+= Fiilin yaratıcısı Allah, kesbeden insandır.
+
+?? kelam
+Yaratıcı için "Bârî" ismi neyi ifade eder?
+A) Gören
+*B) Hiçlikten var eden
+C) Öldüren
+D) Rızık veren
+E) Bağışlayan
+= Hışr 24'te Hâlık, Bârî ve Musavvir adları birlikte anılır.
+
+?? hadis
+Hadis metinlerinde sözün Hz. Peygamber'e ait olduğunu bildiren kalıp hangisidir?
+*A) "Kâle Resûlullâh"
+B) "Rivâyet olunur ki"
+C) "Kâle'ş-şeyh"
+D) "Zeame"
+E) "Nakledilir ki"
+= "Kâle Resûlullâh" Peygamber'in sözlerini aktarma kalıbıdır.
+
+?? hadis
+"Merfû" hadis nedir?
+A) Kudsî
+B) Sahâbîye nispet edilen
+C) Uydurma
+D) Tâbiîye nispet edilen
+*E) Hz. Peygamber'e nispet edilen söz, fiil veya takrir
+= Merfû hadis Peygamber'e kadar ulaşan hadistir.
+
+?? hadis
+"Mevkûf" hadis nedir?
+A) Peygamber'e ait hadis
+*B) Sahâbîye nispet edilen söz veya fiil
+C) Uydurma söz
+D) Tâbiîye ait söz
+E) Kudsî söz
+= Mevkûf hadis Hz. Peygamber'e değil sahâbîye ait söz veya fiildir.
+
+?? hadis
+"Maktû'" hadis nedir?
+A) Kudsî
+B) Uydurma
+*C) Tâbiîye nispet edilen söz veya fiil
+D) Sahâbîye ait söz
+E) Peygamber'e ait hadis
+= Maktû' tâbiînden gelen rivayettir.
+
+?? hadis
+"Müdelles" hadis ne demektir?
+A) Çok zayıf
+B) Mürsel
+C) Kudsî
+*D) Râvinin hocasını gizleyerek sanki ondan işitmiş gibi nakletmesi
+E) Uydurma
+= Tedlîs senedin kusurlarını gizleyen bir yöntemdir.
+
+?? hadis
+"Şâz" hadis nedir?
+A) Uydurma hadis
+*B) Güvenilir râvinin daha güvenilir râvilere aykırı rivayeti
+C) Kudsî hadis
+D) Mütevâtir hadis
+E) Sahih hadis
+= Şâz hadis sahih hadis şartlarından birini taşımaz.
+
+?? hadis
+"Muallel" hadis nedir?
+A) Kudsî hadis
+B) Mütevâtir hadis
+C) Uydurma hadis
+D) Sağlam hadis
+*E) Gizli bir kusur (illet) taşıyan hadis
+= Muallel hadis görünüşte sahih olsa da gizli kusuru vardır.
+
+?? siyer
+Hz. Peygamber'in dedesi kimdir?
+A) Ebû Tâlib
+B) Ebû Leheb
+C) Abbâs
+D) Hamza
+*E) Abdülmuttalib
+= Abdülmuttalib Hz. Peygamber'e sekiz yaşına kadar bakmıştır.
+
+?? siyer
+Hz. Peygamber'in babası kimdir?
+A) Abbâs
+B) Ebû Tâlib
+*C) Abdullah
+D) Hamza
+E) Abdülmuttalib
+= Abdullah Hz. Peygamber doğmadan önce vefat etmiştir.
+
+?? siyer
+Hz. Peygamber'in Medine'deki ilk mescidi hangi araziye yapılmıştır?
+*A) İki yetime ait araziye
+B) Yahudilere
+C) Devlete
+D) Hıristiyanlara
+E) Zenginlere
+= Bu arazi satın alınarak Mescid-i Nebevî inşa edilmiştir.
+
+?? siyer
+Hz. Peygamber'in muhacir ve ensar arasında kurduğu bağa ne ad verilir?
+A) Savaş
+B) Hicret
+C) Antlaşma
+*D) Muâhât (kardeşlik)
+E) Biat
+= Muhacirler ve Ensar arasında kardeşlik tesis edilmiştir.
+
+?? siyer
+Mûte Savaşı'nda şehit olan komutanlardan biri kimdir?
+A) Ebû Bekir
+*B) Zeyd b. Hârise
+C) Hâlid b. Velîd
+D) Ömer
+E) Ali
+= Mûte'de üç komutan şehit düşmüş, sonra Hâlid komuta etmiştir.
+
+?? siyer
+Hz. Peygamber'in kâtiplerinden biri kimdir?
+A) Utbe
+B) Ebû Cehil
+*C) Zeyd b. Sâbit
+D) Velîd
+E) Ebû Leheb
+= Zeyd vahiy kâtipliğiyle tanınmıştır.
+
+?? siyer
+Hz. Peygamber'in müezzini kimdir?
+A) Abdullah
+*B) Bilâl-i Habeşî
+C) Zeyd
+D) Selmân
+E) Ebû Zer
+= Bilâl Hz. Peygamber'in müezzini olarak bilinir.
+
+?? mezhep
+Hanefî mezhebinde "ra'y" ekolü hangi şehirde gelişmiştir?
+*A) Kûfe
+B) Basra
+C) Kahire
+D) Şam
+E) Medine
+= Kûfe ra'y ehli, Medine hadis ehli olarak anılır.
+
+?? mezhep
+İmam Muhammed eş-Şeybânî kimin talebesidir?
+A) Mâlik
+B) Şâfiî
+C) Ahmed
+D) Evzâî
+*E) Ebû Hanîfe
+= İmam Muhammed ve Ebû Yûsuf Ebû Hanîfe'nin talebelerindendir.
+
+?? mezhep
+"İmâmeyn" ifadesi Hanefîlerde hangi iki âlimi ifade eder?
+A) Ebû Hanîfe ve Mâlik
+B) Şâfiî ve Ahmed
+C) Buhârî ve Müslim
+*D) Ebû Yûsuf ve Muhammed
+E) Mâlik ve Şâfiî
+= Ebû Hanîfe'ye Ebû Yûsuf ve Muhammed ile birlikte "Sâhibeyn" de denir.
+
+?? dinler
+Roş Haşana Yahudilikte neyi ifade eder?
+A) Doğum gününü
+B) Çıkış bayramını
+*C) Yahudi yılbaşısını
+D) Af gününü
+E) Cenaze törenini
+= Roş Haşana Yahudi yılbaşıdır.
+
+?? dinler
+Hristiyanlıkta "Noel" neyi kutlar?
+*A) Hz. İsa'nın doğumunu
+B) Ölümünü
+C) Vaftizini
+D) Göğe çıkışını
+E) Dirilişini
+= Noel Hristiyanlarda Hz. İsa'nın doğumu olarak kutlanır.

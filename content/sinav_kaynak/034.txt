@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde nikâh akdinin geçerli olması için en az kaç şahit gerekir?
++ İki erkek veya bir erkek iki kadın
+- Bir şahit
+- Şahitsiz de olur
+- Üç erkek
+- Dört erkek
+= Şahitler nikâhın sahih olması için gereken şartlardandır.
+
+?? fikih
+Boşama (talâk) yetkisi Hanefîlerde başlıca kime aittir?
++ Kocaya
+- Kadına
+- Babaya
+- Kadıya
+- Şahide
+= Kadın hul' veya mahkeme yoluyla ayrılabilir.
+
+?? fikih
+"Hul'" nedir?
++ Kadının bedel vererek boşanması
+- Kocanın tek taraflı ayrılması
+- Zıhar
+- Îlâ
+- Lian
+= Bakara 229'da hul'a işaret edilir.
+
+?? fikih
+"Zıhar" nedir?
++ Kocanın karısını anasına benzetmesi
+- Boşama
+- Nikâh
+- Mehir
+- Hul'
+= Zıhar cahiliye âdetidir ve keffâret gerektirir.
+
+?? fikih
+"Îlâ" nedir?
++ Kocanın karısıyla ilişkiye girmeme yemini
+- Boşama
+- Hul'
+- Nikâh
+- Mehir
+= Îlâ Bakara 226'da dört ay süre bakımından düzenlenir.
+
+?? fikih
+Nafaka kimin üzerine farzdır?
++ Evlilikte kocanın üzerine
+- Kadının üzerine
+- Devletin üzerine
+- Komşunun üzerine
+- Hâkimin üzerine
+= Koca eşinin ve çocuğunun geçimini sağlamakla yükümlüdür.
+
+?? fikih
+Çocuğun nesebi kime bağlanır?
++ Evlilik içinde doğduğu babaya
+- Anneye
+- Dedeye
+- Akrabaya
+- Devlete
+= "Çocuk yatağın sahibinindir" hadisi bunu belirtir.
+
+?? fikih
+Velâyet-i kasr ne demektir?
++ Küçüğün işlerinde veli tarafından temsil edilmesi
+- Boşanma
+- Vasiyet
+- Hibe
+- Vakıf
+= Küçüğün malı velisi tarafından korunur.
+
+?? fikih
+Bir kişi mirasının en çok kaçta kaçını vasiyet edebilir?
++ Üçte birini
+- Yarısını
+- Tamamını
+- Beşte birini
+- Dörtte birini
+= Hadiste vasiyet üçte bir ile sınırlandırılmıştır.
+
+?? fikih
+Mirasçıya vasiyet hakkında hüküm nedir?
++ Diğer mirasçılar izin vermedikçe geçerli olmaz
+- Her zaman geçerlidir
+- Haramdır
+- Farzdır
+- Sünnettir
+= "Mirasçıya vasiyet yoktur" hadisi bunu ifade eder.
+
+?? fikih
+Hibe (bağış) hangi hükümdedir?
++ Teslimle tamamlanır
+- Sözle tamamlanır
+- Yalnız yazıyla tamamlanır
+- Geri alınamaz
+- Haramdır
+= Hanefîlerde hibe kabz ile tamamlanır.
+
+?? fikih
+Ödünç (ariyet) alınan mal bozulursa ne olur?
++ Kusur yoksa ödünç alan sorumlu olmaz
+- Her durumda öder
+- Hiç ödemez
+- İki kat öder
+- Yarısını öder
+= Ariyet emanet hükmündedir, kusurla zarar verilirse tazmin edilir.
+
+?? fikih
+Emanet kimde kalır?
++ Teslim alanın elinde güvenle
+- Hırsızın elinde
+- Başkasında
+- Kadıda
+- Camide
+= Emanete özen göstermek farzdır.
+
+?? fikih
+Kefalet nedir?
++ Borçlunun borcunu üstlenme
+- Rehin
+- Hibe
+- Vekâlet
+- Ortaklık
+= Kefil borç ödenmezse sorumlu olur.
+
+?? fikih
+Vekâlet nedir?
++ Bir işi başkasına yaptırmak üzere yetki vermek
+- Mal bağışlamak
+- Borç almak
+- Kira vermek
+- Evlenmek
+= Vekil müvekkilin adına işlem yapar.
+
+?? fikih
+Kira (icâre) sözleşmesinde kira bedeli ne zaman ödenir?
++ Sözleşmede belirlenen zamanda
+- Hiçbir zaman
+- Yalnız sonunda
+- Hemen
+- Yalnız başında
+= Şart yoksa menfaat elde edildikçe ödenir.
+
+?? fikih
+Selem akdi nedir?
++ Bedelin peşin, malın veresiye teslim edildiği satış
+- Peşin satış
+- Rehin
+- Hibe
+- Ödünç
+= Selem hadisle caiz kılınmıştır.
+
+?? fikih
+Müzâraa nedir?
++ Tarım ortaklığı
+- Ticaret ortaklığı
+- Kira
+- Borç
+- Hibe
+= Toprak sahibi ile ekim yapan ürün bölüşümü yapar.
+
+?? fikih
+Şüf'a nedir?
++ Komşu veya ortağın satılan gayrimenkulü alma önceliği
+- Şefaat
+- Sadaka
+- Vasiyet
+- Kefalet
+= Şüf'a hakkı satışın zararlarını önlemek içindir.
+
+?? fikih
+Yeminin bozulması durumunda keffâret nedir?
++ On fakiri doyurmak veya giydirmek, olmazsa üç gün oruç
+- Hac
+- Zekât
+- Kurban
+- Umre
+= Mâide 89'da yemin keffâreti bildirilir.
+
+?? kuran
+Kur'an'da "Mü'minûn" sûresinde kurtuluşa eren kimselerin ilk özelliği nedir?
++ Namazlarında huşû içinde olmaları
+- Kılıç kuşanmaları
+- Hacca gitmeleri
+- Ticaret yapmaları
+- Servet biriktirmeleri
+= Mü'minûn 2'de namazda huşû vurgulanır.
+
+?? kuran
+"Furkan" sûresinde "İbâdurrahmân"ın özelliklerinden biri nedir?
++ Yeryüzünde tevazu ile yürümeleri
+- Böbürlenmeleri
+- Kibirlenmeleri
+- Savaş istemeleri
+- Mal biriktirmeleri
+= Furkan 63'te bu özellikler sayılır.
+
+?? kuran
+"İsrâ" sûresinde ana-babaya karşı ne emredilir?
++ "Öf" bile dememek ve iyilik etmek
+- Onlara karşı gelmek
+- Onları terk etmek
+- Onlara emretmek
+- Onlara borç vermek
+= İsrâ 23-24 ana-baba hakkını bildirir.
+
+?? kuran
+Lokmân sûresinde Lokmân oğluna ne öğütler?
++ Allah'a şirk koşmamasını
+- Savaş yapmasını
+- Ticareti terk etmesini
+- Zengin olmasını
+- Hacca gitmesini
+= Lokmân 13'te şirkin büyük zulüm olduğu belirtilir.
+
+?? kuran
+"Yûsuf" sûresi Kur'an'da nasıl nitelenir?
++ En güzel kıssa
+- En uzun sûre
+- En kısa sûre
+- Hukuk sûresi
+- Miras sûresi
+= Yûsuf 3'te "ahsenü'l-kasas" ifadesi geçer.
+
+?? kuran
+"Hucurât" sûresinde yasaklanan davranışlardan biri nedir?
++ Gıybet
+- Namaz
+- Oruç
+- Zekât
+- Hac
+= Hucurât 12'de gıybet kardeşin etini yemeye benzetilir.
+
+?? kuran
+"Hadîd" sûresi neyi anlatır?
++ Demirin indirilişi ve adaletin tesisini
+- Savaş sonrası kıssayı
+- Miras bölüşümünü
+- Hac menâsikini
+- Zekât oranlarını
+= Hadîd 25'te demirin faydaları ve mizan anılır.
+
+?? tefsir
+"Nüzûl" ne demektir?
++ İnme
+- Okuma
+- Yazma
+- Saklama
+- Ezber
+= Kur'an'ın indirilişine nüzûl denir.
+
+?? tefsir
+"Tenzîl" ne demektir?
++ Kademeli indirme
+- Toplu indirme
+- Yazdırma
+- Okutma
+- Ezberletme
+= Kur'an 23 yılda tenzîl edilmiştir.
+
+?? tefsir
+"İnzâl" ne demektir?
++ Toplu halde indirme
+- Aşamalı indirme
+- Yazma
+- Okuma
+- Saklama
+= Kur'an'ın Levh-i Mahfûz'dan dünya semâsına toplu inişi bu şekilde ifade edilir.
+
+?? tefsir
+Kıraat farklılıklarının sebebi nedir?
++ Rivayet ve okuyuş vecihlerinin Hz. Peygamber'den farklı nakledilmesi
+- Mushaf farklılığı
+- Harekeler yüzünden uydurma
+- Âyet farkı
+- Sûre farkı
+= Kıraatler yedi harf kapsamında rivayet edilmiştir.
+
+?? tefsir
+Kur'an'ın harekelenmesinde ve noktalanmasında etkili olan kişilerden biri kimdir?
++ Ebü'l-Esved ed-Düelî
+- Hz. Ömer
+- Buhârî
+- Mâlik
+- Şâfiî
+= Ebü'l-Esved ilk harekelendirme çalışmasıyla bilinir.
+
+?? tefsir
+Kur'an'da "âyet" kelimesinin çoğul biçimi hangisidir?
++ Âyât
+- Hurûf
+- Rusül
+- Ulemâ
+- Kütüb
+= Âyât hem Kur'an âyetlerini hem de kâinat delillerini ifade eder.
+
+?? tefsir
+Kur'an'da "fürkân" kelimesi neyi ifade eder?
++ Hak ile bâtılı ayıran
+- Savaş
+- Zekât
+- Yazı
+- Kâğıt
+= Furkan Kur'an'ın adlarındandır.
+
+?? kelam
+"Hidâyet" kavramı Kur'an'da ne anlama gelir?
++ Doğru yola iletme
+- Sapkınlık
+- Rızık
+- Servet
+- Hastalık
+= Fâtiha 6'da sırat-ı müstakîm için hidâyet istenir.
+
+?? kelam
+Ehl-i sünnete göre "büyük günah işleyen" mü'min hakkında hüküm nedir?
++ İmandan çıkmaz, Allah dilerse bağışlar dilerse cezalandırır
+- Kâfir olur
+- Münafık olur
+- Mürted olur
+- Müşrik olur
+= Nisâ 48 bu görüşün temel delillerindendir.
+
+?? kelam
+"Mürcie" fırkasının temel görüşü nedir?
++ Amelin imandan sayılmayıp hükmün ahirete bırakılması
+- Büyük günah işleyen kâfir olur
+- Amel imanın tek şartıdır
+- Allah görülemez
+- İmam masumdur
+= Mürcie ertelemek anlamındaki irca'dan gelir.
+
+?? kelam
+"Cebriyye" görüşü neyi savunur?
++ İnsanın fiillerinde hiçbir iradesi olmadığını
+- İnsanın tam özgür olduğunu
+- Allah'ın görülemeyeceğini
+- Amelin imandan olduğunu
+- İmamın masum olduğunu
+= Cebriyye insanı rüzgârda bir tüy gibi görür.
+
+?? kelam
+"Kaderiyye" görüşü neyi savunur?
++ İnsanın fiillerini tamamen kendisinin yarattığını
+- İnsanın hiçbir iradesinin olmadığını
+- Allah'ın görülemeyeceğini
+- Her şeyin tesadüf olduğunu
+- İmamın masum olduğunu
+= Kaderiyye kader ilmini inkâr etmeye yönelmiştir.
+
+?? kelam
+Mâtürîdîlere göre insan için "cüz'î irade" ne ifade eder?
++ Fiillerde tercih ve yönelme yetisini
+- İnsanın mutlak yaratıcı olduğunu
+- İradesizliği
+- Cebri
+- Kaderi inkârı
+= Fiilin yaratıcısı Allah, kesbeden insandır.
+
+?? kelam
+Yaratıcı için "Bârî" ismi neyi ifade eder?
++ Hiçlikten var eden
+- Rızık veren
+- Bağışlayan
+- Öldüren
+- Gören
+= Hışr 24'te Hâlık, Bârî ve Musavvir adları birlikte anılır.
+
+?? hadis
+Hadis metinlerinde sözün Hz. Peygamber'e ait olduğunu bildiren kalıp hangisidir?
++ "Kâle Resûlullâh"
+- "Kâle'ş-şeyh"
+- "Zeame"
+- "Rivâyet olunur ki"
+- "Nakledilir ki"
+= "Kâle Resûlullâh" Peygamber'in sözlerini aktarma kalıbıdır.
+
+?? hadis
+"Merfû" hadis nedir?
++ Hz. Peygamber'e nispet edilen söz, fiil veya takrir
+- Sahâbîye nispet edilen
+- Tâbiîye nispet edilen
+- Uydurma
+- Kudsî
+= Merfû hadis Peygamber'e kadar ulaşan hadistir.
+
+?? hadis
+"Mevkûf" hadis nedir?
++ Sahâbîye nispet edilen söz veya fiil
+- Peygamber'e ait hadis
+- Tâbiîye ait söz
+- Uydurma söz
+- Kudsî söz
+= Mevkûf hadis Hz. Peygamber'e değil sahâbîye ait söz veya fiildir.
+
+?? hadis
+"Maktû'" hadis nedir?
++ Tâbiîye nispet edilen söz veya fiil
+- Peygamber'e ait hadis
+- Sahâbîye ait söz
+- Uydurma
+- Kudsî
+= Maktû' tâbiînden gelen rivayettir.
+
+?? hadis
+"Müdelles" hadis ne demektir?
++ Râvinin hocasını gizleyerek sanki ondan işitmiş gibi nakletmesi
+- Uydurma
+- Çok zayıf
+- Mürsel
+- Kudsî
+= Tedlîs senedin kusurlarını gizleyen bir yöntemdir.
+
+?? hadis
+"Şâz" hadis nedir?
++ Güvenilir râvinin daha güvenilir râvilere aykırı rivayeti
+- Mütevâtir hadis
+- Uydurma hadis
+- Kudsî hadis
+- Sahih hadis
+= Şâz hadis sahih hadis şartlarından birini taşımaz.
+
+?? hadis
+"Muallel" hadis nedir?
++ Gizli bir kusur (illet) taşıyan hadis
+- Sağlam hadis
+- Mütevâtir hadis
+- Kudsî hadis
+- Uydurma hadis
+= Muallel hadis görünüşte sahih olsa da gizli kusuru vardır.
+
+?? siyer
+Hz. Peygamber'in dedesi kimdir?
++ Abdülmuttalib
+- Ebû Tâlib
+- Abbâs
+- Hamza
+- Ebû Leheb
+= Abdülmuttalib Hz. Peygamber'e sekiz yaşına kadar bakmıştır.
+
+?? siyer
+Hz. Peygamber'in babası kimdir?
++ Abdullah
+- Ebû Tâlib
+- Abdülmuttalib
+- Abbâs
+- Hamza
+= Abdullah Hz. Peygamber doğmadan önce vefat etmiştir.
+
+?? siyer
+Hz. Peygamber'in Medine'deki ilk mescidi hangi araziye yapılmıştır?
++ İki yetime ait araziye
+- Zenginlere
+- Yahudilere
+- Hıristiyanlara
+- Devlete
+= Bu arazi satın alınarak Mescid-i Nebevî inşa edilmiştir.
+
+?? siyer
+Hz. Peygamber'in muhacir ve ensar arasında kurduğu bağa ne ad verilir?
++ Muâhât (kardeşlik)
+- Biat
+- Hicret
+- Savaş
+- Antlaşma
+= Muhacirler ve Ensar arasında kardeşlik tesis edilmiştir.
+
+?? siyer
+Mûte Savaşı'nda şehit olan komutanlardan biri kimdir?
++ Zeyd b. Hârise
+- Hâlid b. Velîd
+- Ömer
+- Ebû Bekir
+- Ali
+= Mûte'de üç komutan şehit düşmüş, sonra Hâlid komuta etmiştir.
+
+?? siyer
+Hz. Peygamber'in kâtiplerinden biri kimdir?
++ Zeyd b. Sâbit
+- Ebû Cehil
+- Ebû Leheb
+- Velîd
+- Utbe
+= Zeyd vahiy kâtipliğiyle tanınmıştır.
+
+?? siyer
+Hz. Peygamber'in müezzini kimdir?
++ Bilâl-i Habeşî
+- Ebû Zer
+- Selmân
+- Zeyd
+- Abdullah
+= Bilâl Hz. Peygamber'in müezzini olarak bilinir.
+
+?? mezhep
+Hanefî mezhebinde "ra'y" ekolü hangi şehirde gelişmiştir?
++ Kûfe
+- Medine
+- Basra
+- Şam
+- Kahire
+= Kûfe ra'y ehli, Medine hadis ehli olarak anılır.
+
+?? mezhep
+İmam Muhammed eş-Şeybânî kimin talebesidir?
++ Ebû Hanîfe
+- Mâlik
+- Şâfiî
+- Ahmed
+- Evzâî
+= İmam Muhammed ve Ebû Yûsuf Ebû Hanîfe'nin talebelerindendir.
+
+?? mezhep
+"İmâmeyn" ifadesi Hanefîlerde hangi iki âlimi ifade eder?
++ Ebû Yûsuf ve Muhammed
+- Ebû Hanîfe ve Mâlik
+- Şâfiî ve Ahmed
+- Mâlik ve Şâfiî
+- Buhârî ve Müslim
+= Ebû Hanîfe'ye Ebû Yûsuf ve Muhammed ile birlikte "Sâhibeyn" de denir.
+
+?? dinler
+Roş Haşana Yahudilikte neyi ifade eder?
++ Yahudi yılbaşısını
+- Çıkış bayramını
+- Af gününü
+- Doğum gününü
+- Cenaze törenini
+= Roş Haşana Yahudi yılbaşıdır.
+
+?? dinler
+Hristiyanlıkta "Noel" neyi kutlar?
++ Hz. İsa'nın doğumunu
+- Ölümünü
+- Dirilişini
+- Vaftizini
+- Göğe çıkışını
+= Noel Hristiyanlarda Hz. İsa'nın doğumu olarak kutlanır.
