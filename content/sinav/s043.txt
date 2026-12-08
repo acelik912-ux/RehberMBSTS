@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde bir kimse yolculukta konakladığı yerde kaç gün kalmayı niyet ederse mukim sayılır?
+A) Yedi gün
+*B) On beş gün
+C) Bir gün
+D) Üç gün
+E) Otuz gün
+= On beş gün ve daha fazla kalmaya niyet eden yolcu mukim olur.
+
+?? fikih
+Seferî olan kişinin cemaatle muktedî olduğunda hükmü nedir?
+A) Bir rekât kılar
+B) Namazı kılmaz
+C) İki rekât kılar
+D) Üç rekât kılar
+*E) Mukim imama uyarsa dört rekât kılar
+= Seferî mukim imama uyunca imamın rekâtına tâbi olur.
+
+?? fikih
+Seferde sünnet namazların hükmü nedir?
+*A) Sabah sünneti ve vitir dışında terk edilebilir
+B) Hiçbiri kılınmaz
+C) Hepsi haramdır
+D) Hepsi farzdır
+E) Hepsi vâciptir
+= Seferde sabahın sünneti ve vitirde titizlik gösterilir.
+
+?? fikih
+Hastanın ayakta kılamadığı namaz nasıl kılınır?
+A) Kaza edilir
+B) Hiç gerekmez
+C) Kılınmaz
+*D) Oturarak, olmazsa yan yatarak
+E) Ertelenir
+= Hadiste ayakta kılamayan oturarak, oturamayan yan yatarak kılar buyrulur.
+
+?? fikih
+Gemide veya uçakta namaz kılmak hakkında hüküm nedir?
+A) Mekruhtur
+B) Kılınmaz
+C) Kaza edilir
+D) Ertelenir
+*E) Kıbleye yönelip imkân dahilinde kılınır
+= Zorunlu hallerde araçta namaz caizdir.
+
+?? fikih
+Sabah namazını kasten geciktirmenin hükmü nedir?
+*A) Günahtır
+B) Farzdır
+C) Sünnettir
+D) Mübahtır
+E) Müstehaptır
+= Namazı vaktinden erteleme günahtır.
+
+?? fikih
+Uyku sebebiyle kaçırılan namazın hükmü nedir?
+A) Ertesi güne bırakılır
+B) Kaza edilmez
+*C) Hatırlayınca hemen kılınır
+D) Günah olur
+E) Hiç gerekmez
+= Hadiste uyuyan veya unutan hatırlayınca kılar buyrulur.
+
+?? fikih
+Namazda secde edilen yer nasıl olmalıdır?
+A) Islak
+B) Sıcak
+*C) Temiz ve kuru
+D) Soğuk
+E) Kirli
+= Secde yerinin temiz olması şarttır.
+
+?? fikih
+Ayakkabıyla namaz kılmak hükmü nedir?
+A) Geçersizdir
+*B) Temizse caizdir ancak adet mescitte çıkarmaktır
+C) Haramdır
+D) Farzdır
+E) Mekruh değildir
+= Temiz ayakkabıyla namaz mümkündür.
+
+?? fikih
+Kıyam halinde ayakların arası nasıl olmalıdır?
+A) Çapraz
+*B) Dört parmak kadar açık
+C) Geniş
+D) Bitişik
+E) Tek ayak
+= Hanefîlerde ayaklar arası dört parmak civarı bırakılır.
+
+?? fikih
+Kadınlar için avret yerleri hangileridir?
+A) Yalnız baş
+B) Yalnız kol
+C) Yalnız göğüs
+D) Yalnız bacak
+*E) Yüz ve eller hariç bütün beden
+= Hanefîlerde yüz, eller ve ayaklar avret dışıdır.
+
+?? fikih
+Erkeğin avret yeri hangisidir?
+A) Yalnız arka
+B) Yalnız ön
+C) Yalnız omuz
+*D) Göbekten diz kapağı dahil
+E) Yalnız göğüs
+= Erkekte göbek ile diz arası avrettir.
+
+?? fikih
+Çocuğun kaç yaşında namaza alıştırılır?
+A) Yirmi yaşında
+*B) Yedi yaşında
+C) Üç yaşında
+D) Otuz yaşında
+E) Bir yaşında
+= Hadiste yedi yaşında namaza teşvik, on yaşında sorumluluk hatırlatması bildirilir.
+
+?? fikih
+Hanefîlerde bayram namazı hangi vakitte kılınır?
+*A) Güneş bir mızrak boyu yükseldikten sonra öğleye kadar
+B) Yatsı
+C) Gece
+D) Akşam
+E) İkindi
+= Bayram namazı kuşluk vaktinde kılınır.
+
+?? fikih
+Ramazan bayramı gününün sünnetlerinden biri hangisidir?
+A) Susmak
+*B) Namazdan önce bir şey yemek
+C) Namazdan sonra yemek
+D) Sabah ezanından önce kalkmamak
+E) Oruç tutmak
+= Ramazan bayramında namazdan önce hurma gibi bir şey yenir.
+
+?? fikih
+Kurban bayramının sünnetlerinden biri hangisidir?
+*A) Namazdan sonra yemek
+B) Kurban kesmemek
+C) Namaz kılmamak
+D) Namazdan önce yemek
+E) Oruç tutmak
+= Kurban bayramında kesilen kurbandan yemek sünnettir.
+
+?? fikih
+Fıtır sadakasının miktarı ne kadardır (Hanefî)?
+*A) Yarım sa' buğday veya bedeli
+B) Bir deve
+C) Bir koyun
+D) Bir kilo altın
+E) Bir inek
+= Yaklaşık iki kilo buğday veya bedeli ödenir.
+
+?? fikih
+Kurban kesme hükmü Hanefîlere göre nedir?
+A) Farzdır
+*B) Vâciptir
+C) Haramdır
+D) Mübahtır
+E) Sünnettir
+= Zengin müslümana kurban vâciptir.
+
+?? fikih
+Kurbanın hangi günleri kesilir?
+A) Yalnız ilk gün
+*B) Bayramın ilk üç günü
+C) Bayramdan sonraki hafta
+D) Arefe günü
+E) Bütün yıl
+= Kurban bayramın 1, 2 ve 3. günlerinde kesilir.
+
+?? kuran
+Kur'an'da kıyamet günü adları arasında hangisi vardır?
+A) Yevmü'l-işrâk
+*B) Yevmü'd-dîn
+C) Yevmü'l-cuma
+D) Yevmü'l-bayram
+E) Yevmü'z-zîne
+= Fâtiha 4'te Mâliki yevmi'd-dîn ifadesi geçer.
+
+?? kuran
+"Hâkka" kelimesi ne anlama gelir?
+A) Zekât
+*B) Gerçekleşecek olan, kesin olay
+C) Hac
+D) Savaş
+E) Miras
+= Hâkka kıyametin adlarından biridir.
+
+?? kuran
+"Kâria" kelimesi ne anlama gelir?
+A) Miras
+B) Hac
+*C) Çarpıcı, sarsıcı olay
+D) Savaş
+E) Zekât
+= Kâria kıyametin adlarındandır.
+
+?? kuran
+"Gâşiye" kelimesi ne anlama gelir?
+*A) Her şeyi saran olay
+B) Hac
+C) Miras
+D) Savaş
+E) Zekât
+= Gâşiye kıyametin adlarındandır.
+
+?? kuran
+"Tâmme" kelimesi ne anlama gelir?
+A) Zekât
+B) Miras
+C) Hac
+D) Savaş
+*E) Büyük felâket
+= Nâziât 34'te Tâmme-i kübrâ ifadesi geçer.
+
+?? kuran
+"Sâhha" kelimesi ne anlama gelir?
+A) Zekât
+B) Miras
+C) Savaş
+D) Hac
+*E) Kulakları sağır eden çığlık
+= Abese 33'te Sâhha anılır.
+
+?? kuran
+"Vâkıa" kelimesi ne anlama gelir?
+A) Zekât
+B) Miras
+C) Hac
+*D) Mutlaka gerçekleşecek olan
+E) Savaş
+= Vâkıa sûresi kıyameti anlatır.
+
+?? tefsir
+Kur'an'da "âyet" kelimesinin üç anlamı hangileridir?
+A) Dua, namaz, oruç
+*B) Kur'an cümlesi, mûcize, kâinat delili
+C) Kıssa, şiir, destan
+D) Mal, güç, servet
+E) Savaş, hac, zekât
+= Âyet kelimesi Kur'an'da bu anlamlarda kullanılır.
+
+?? tefsir
+"Sûre" kelimesi ne demektir?
+A) Harf
+B) Kelime
+*C) Kur'an'ın bölümü
+D) Harekesi
+E) Cümle
+= Kur'an 114 sûreden oluşur.
+
+?? tefsir
+"Cüz" kelimesi ne demektir?
+A) Âyet
+*B) Parça, bölüm
+C) Sûre
+D) Harf
+E) Dua
+= Kur'an otuz cüze bölünmüştür.
+
+?? tefsir
+"Hizb" kelimesi Kur'an'da neyi ifade eder?
+A) Harf
+B) Dua
+*C) Cüzün yarısının dörtte biri bölümü
+D) Sûre
+E) Âyet
+= Hizb, cüzün alt bölümlerinden biri olarak okumayı kolaylaştırır.
+
+?? tefsir
+"Mukabele" ne demektir?
+A) Savaş
+B) Hac
+C) Zekât
+*D) Kur'an'ı birbirine karşılıklı okuma ve dinleme geleneği
+E) Namaz
+= Ramazan'da cüz okuma geleneği olarak yaşatılır.
+
+?? tefsir
+"Hatim" ne demektir?
+A) Ezberlemek
+B) Yazmak
+*C) Kur'an'ı baştan sona okumayı tamamlamak
+D) Çoğaltmak
+E) Dinlemek
+= Hatim Kur'an'ın tamamını okuma işidir.
+
+?? tefsir
+"Hıfz" ve "tilâvet" arasında ne fark vardır?
+A) Aynıdır
+B) Tilâvet ezberlemektir
+C) Hıfz yazmaktır
+D) Fark yoktur
+*E) Hıfz ezberlemek, tilâvet okumaktır
+= İkisi Kur'an ile ilişkili farklı eylemlerdir.
+
+?? kelam
+Kur'an'a göre insanın hesap günündeki durumu için hangi ifade doğrudur?
+A) Yalnız kadınlar hesaba çekilir
+*B) Herkes amel defterini alır
+C) Yalnız fakirler hesaba çekilir
+D) Yalnız zenginler hesaba çekilir
+E) Hiçbir hesap yoktur
+= İnşikâk 7-12'de amel defterinin sağdan veya arkadan verileceği bildirilir.
+
+?? kelam
+Cehennem'e girenlerden bazılarının sonunda kurtulacağı görüşü hangi gruba dayanır?
+A) Cinler
+B) Müşrikler
+C) Hayvanlar
+*D) Günahkâr mü'minler için şefaat ve bağışlanma
+E) Kâfirler
+= Mü'min günahkârlar cezalandırılsa bile sonunda cennete girer.
+
+?? kelam
+Cennet ve cehennem hakkında Ehl-i sünnet görüşü nedir?
+A) Sonradan yaratılır
+B) Yoktur
+C) Geçicidir
+*D) Şu an vardır ve ebedîdir
+E) Hayaldir
+= Ehl-i sünnet cennet ve cehennemin mevcut olduğunu söyler.
+
+?? kelam
+Hz. Peygamber'in şefaati hangi gruba fayda sağlar?
+A) Müşriklere
+B) Hayvanlara
+C) Kâfirlere
+*D) Günahkâr mü'minlere
+E) Cinlere
+= Hz. Peygamber'in şefaati ümmetinin günahkârları içindir.
+
+?? kelam
+Âhirette Allah'ı görme (rü'yetullah) hangi âyete dayandırılır?
+A) İhlâs 1
+B) Kevser 1
+C) Nâs 1
+*D) Kıyâme 22-23
+E) Bakara 1
+= Yüzler o gün Rabbine bakıcı olacaktır ifadesi geçer.
+
+?? kelam
+Vâcibü'l-vücûd ne demektir?
+*A) Varlığı zorunlu olan, yani Allah
+B) Melek
+C) Yaratılmış
+D) İnsan
+E) Cin
+= Vâcibü'l-vücûd Allah'ın varlığının zâtından olmasıdır.
+
+?? kelam
+Mümkinü'l-vücûd ne demektir?
+*A) Varlığı yaratıcıya bağlı olan, yani yaratılmış varlık
+B) Allah
+C) Zorunlu varlık
+D) Ezelî varlık
+E) Ebedî varlık
+= Kâinat mümkinü'l-vücûddur.
+
+?? hadis
+Hadis rivayetinde "ilmî seyahat" (rıhle) ne demektir?
+A) Savaş
+B) Hac
+C) Ticaret
+*D) Hadis öğrenmek için yapılan yolculuk
+E) Evlenme
+= Hadis âlimleri hadis aramak için uzun yolculuklar yapmıştır.
+
+?? hadis
+Hadis imlâ meclislerine ne ad verilir?
+A) Sünen
+B) Müsned
+*C) Emâlî
+D) Mûcem
+E) Câmi'
+= Hocanın hadisleri yazdırması imlâ geleneğidir.
+
+?? hadis
+"Mustalah" ne demektir?
+A) Fıkıh terimi
+B) Tarih terimi
+*C) Hadis usûlünde kullanılan terimler
+D) Tefsir terimi
+E) Kelâm terimi
+= Mustalahu'l-hadis hadis terimleri ilmidir.
+
+?? hadis
+"Cerh" ne demektir?
+A) Hadisin dinlenmesi
+B) Hadisin yazılması
+*C) Râvinin kusurlu bulunması
+D) Râvinin övülmesi
+E) Hadisin okunması
+= Cerh râvinin kusurunu belirtmektir.
+
+?? hadis
+"Ta'dîl" ne demektir?
+*A) Râvinin güvenilir olduğunu belirtmek
+B) Hadisin dinlenmesi
+C) Hadisin yazılması
+D) Râvinin kusurunu belirtmek
+E) Hadisin okunması
+= Ta'dîl râvinin adalet sıfatını ortaya koymaktır.
+
+?? hadis
+"Mevzûât" kitapları nasıl eserlerdir?
+A) Hasen hadis
+B) Sahih hadis
+*C) Uydurma hadisleri toplayan eserler
+D) Mütevâtir hadis
+E) Kudsî hadis
+= Mevzûât uydurma hadisleri ayırmak için yazılmıştır.
+
+?? hadis
+Hadis ilmi alanında "İmâm-ı Şâfiî" hangi eseriyle ünlüdür?
+A) el-Mebsût
+B) el-Hidâye
+C) el-Mecelle
+D) el-Muvatta
+*E) er-Risâle
+= Risâle usûl-i fıkıh ve hadis hakkında bilgiler içerir.
+
+?? siyer
+Hz. Peygamber'in künyesi nedir?
+A) Ebû Hanîfe
+B) Ebû Bekir
+C) Ebû Zer
+D) Ebû Hüreyre
+*E) Ebu'l-Kâsım
+= Künye, oğlu Kâsım'ın adına nispetle Ebu'l-Kâsım olarak bilinir.
+
+?? siyer
+Hz. Peygamber'in oğulları hangi yaşta vefat etmiştir?
+A) Savaşta
+B) Hicrette
+C) Yetişkinken
+D) Hacda
+*E) Küçük yaşta
+= Hz. Peygamber'in oğulları çocuk yaşta vefat etmiştir.
+
+?? siyer
+Hz. Hatice'nin vefat yılı hangi adla anılır?
+A) Bedir yılı
+B) Fetih yılı
+C) Hicret yılı
+*D) Hüzün yılı
+E) Fil yılı
+= Hz. Hatice ve Ebû Tâlib aynı yıl vefat etmiştir.
+
+?? siyer
+Hz. Peygamber Tâif'te taşlandığında ne yapmıştır?
+A) Beddua etmiştir
+B) Dönüp saldırmıştır
+C) Savaş açmıştır
+*D) Dua edip bedduada bulunmamıştır
+E) Kaçmıştır
+= Hz. Peygamber Tâiflilerin hidayetini ummuştur.
+
+?? siyer
+İsrâ ve Mi'râc olayında Hz. Peygamber hangi şehre götürülmüştür?
+A) Şam
+B) Hayber
+C) Medine
+*D) Kudüs
+E) Tâif
+= Mescid-i Harâm'dan Mescid-i Aksâ'ya götürülmüştür.
+
+?? siyer
+Hz. Peygamber'in en küçük amcası kimdir?
+A) Ebû Leheb
+B) Ebû Tâlib
+C) Hamza
+D) Zübeyr
+*E) Abbâs
+= Abbâs amcalarının en küçüğüdür.
+
+?? siyer
+"Bîat-ı Rıdvân" nerede yapılmıştır?
+A) Hendek
+B) Tebük
+C) Bedir
+D) Uhud
+*E) Hudeybiye
+= Hudeybiye'de ağaç altında sahâbe ant içmiştir.
+
+?? mezhep
+Hanefî mezhebinde Fâtiha'dan sonra yanlış okumada namaz nasıl olur?
+A) Kaza gerekir
+B) Namaz geçerlidir
+C) Hiçbir hüküm yoktur
+D) Sehiv secdesi yeter
+*E) Mânâ bozulursa namaz fâsit olur
+= Okuma hatası anlamı bozarsa namaz bozulur.
+
+?? mezhep
+Şâfiî mezhebinde namazın rükünleri kaçtır (yaygın sayım)?
+A) Yedi
+B) Dokuz
+*C) On üç
+D) Yirmi
+E) Beş
+= Şâfiîlerde farz sayısı Hanefîlerden farklı hesaplanır.
+
+?? mezhep
+Hanbelî mezhebinde namazın rükünleri kaçtır?
+*A) Yaklaşık on dört
+B) Beş
+C) Dokuz
+D) Yedi
+E) Üç
+= Hanbelîlerde sayım biraz farklıdır.
+
+?? dinler
+Hristiyanlıkta başlıca mezhepler hangileridir?
+A) Sünnî, Şiî
+B) Hanefî, Şâfiî
+*C) Katolik, Ortodoks, Protestan
+D) Budist, Hindu
+E) Zerdüşt, Mecûsî
+= Hristiyanlık bu üç ana kola ayrılmıştır.
+
+?? dinler
+Yahudilikte hahamlar ne işle görevlidir?
+*A) Dinî önderlik
+B) Savaş
+C) Ticaret
+D) Tarım
+E) Tıp
+= Haham Yahudi din âlimidir.
+
+?? fikih
+Namazın farzlarından hangisi namaz içindeki farzlardandır?
+*A) Kıraat
+B) Niyet
+C) Setr-i avret
+D) Vakit
+E) İstikbâl-i kıble
+= Kıraat, rükû, secde, kıyam, iftitah tekbiri ve ka'de-i ahîre namaz içi farzlardır.
