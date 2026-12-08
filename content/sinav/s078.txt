@@ -1,0 +1,564 @@
+?? fikih
+Yatsı namazının vakti ne zaman sona erer?
+A) Gece yarısı
+*B) Fecr-i sâdık doğuncaya kadar
+C) Teheccüd vaktinde
+D) Akşam ezanından bir saat sonra
+E) Şafak kaybolunca
+= Yatsının vakti fecre kadar devam eder; ancak gece yarısından sonraya bırakılması mekruhtur.
+
+?? fikih
+Akşam namazının vakti hangi olayla sona erer?
+A) Güneşin batmasıyla
+*B) Şafağın kaybolmasıyla
+C) Yatsı ezanının bitmesiyle
+D) Fecrin doğmasıyla
+E) Gece yarısıyla
+= Ebû Hanîfe'ye göre beyaz şafağın, İmâmeyn'e göre kırmızı şafağın kaybolmasıyla akşamın vakti çıkar.
+
+?? fikih
+Hanefîlere göre sabah namazını kılmak için müstehap olan vakit hangisidir?
+A) Güneş doğduktan bir saat sonra
+B) Fecrin doğduğu ilk an
+C) Gece yarısı
+*D) Ortalığın aydınlandığı vakit (isfâr)
+E) Güneşin doğduğu an
+= Hanefîler cemaatin çoğalması için sabah namazının ortalık aydınlandığında kılınmasını müstehap görür.
+
+?? fikih
+Hanefîlere göre imama uyma (iktidâ) ile ilgili,
+I. Muktedî imamın önüne geçmemelidir.
+II. Muktedî imamın hareketlerinden haberdar olmalıdır.
+III. Farz namazda muktedî ile imamın kıldığı namaz aynı olmalıdır.
+ifadelerinden hangileri doğrudur?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+*E) I, II ve III
+= Bu şartlardan biri bulunmazsa imama uyma sahih olmaz.
+
+?? fikih
+Hanefîlere göre nâfile namaz kılan bir imama farz namaz için uyan kişinin durumu nedir?
+A) Farzı sahih olur
+*B) Uyması sahih olmaz
+C) Farzı nâfileye dönüşür ama sahihtir
+D) İmamın da farz kılmış sayılır
+E) Yalnızca sehiv secdesi gerekir
+= Muktedînin namazı imamınkinden daha kuvvetli olamaz; farz kılan nâfile kılana uyamaz.
+
+?? fikih
+Cuma namazını kaçıran bir kişi Hanefîlere göre ne yapar?
+A) Kefâret öder
+B) Hiçbir namaz kılmaz
+C) Ertesi cuma iki kez kılar
+D) Cumayı tek başına iki rekât kılar
+*E) O günün öğle namazını kılar
+= Cuma kaçırılırsa kaza edilmez; yerine öğle namazı kılınır.
+
+?? fikih
+Cuma namazı için okunan iki ezandan birini (dış ezan) ilk kez uygulatan halife kimdir?
+A) Hz. Ali
+B) Hz. Ömer
+C) Muâviye
+D) Hz. Ebû Bekir
+*E) Hz. Osman
+= Medine'nin büyümesiyle Hz. Osman, insanları cumaya çağırmak için bir ezan daha okutmuştur.
+
+?? fikih
+Ramazan'ın son on gününde itikâfa giren bir kişinin bulunduğu mescitte cuma kılınmamaktadır.
+Hanefîlere göre bu kişi ne yapar?
+A) Cumaya giderse itikâfı bozulur
+B) Cumaya gidemez, öğleyi mescitte kılar
+*C) Cuma namazı için cuma kılınan camiye gidip döner; itikâfı bozulmaz
+D) İtikâfı bırakıp ertesi yıl kaza eder
+E) Cuma yerine sadaka verir
+= Cuma namazı gibi dinî zorunluluklar için mescitten çıkmak itikâfı bozmaz.
+
+?? fikih
+Hanefîlere göre bir babanın fıtır sadakasını kimler adına vermesi gerekir?
+*A) Kendisi ve küçük çocukları adına
+B) Ergin ve zengin çocukları adına
+C) Yalnızca kendisi adına
+D) Bütün akrabaları adına
+E) Komşuları adına
+= Hanefîlere göre baba, kendisi ve velâyeti altındaki fakir küçük çocukları için fitre verir.
+
+?? fikih
+Bir kişi "Şu işim olursa bir kurban keseceğim" diye adakta bulunmuş ve işi olmuştur.
+Bu adak kurbanını ne zaman kesebilir?
+*A) İşi gerçekleştikten sonra herhangi bir zamanda; kurban bayramını beklemesi şart değildir
+B) Yalnızca cuma günü
+C) Yalnızca hac mevsiminde
+D) Yalnızca kurban bayramında
+E) Yalnızca Ramazan'da
+= Vakit belirtilmemiş adak kurbanı, şart gerçekleşince dilediği zaman kesilebilir.
+
+?? fikih
+Hanefîlere göre fakir anne babanın nafakası kime aittir?
+*A) Ergin ve imkânı olan çocuklarına
+B) Komşularına
+C) Yalnızca kızlarına
+D) Kendi kardeşlerine
+E) Devlet hazinesine
+= Anne babaya bakmak, imkânı olan evlada vâciptir.
+
+?? fikih
+Hanefîlere göre küçük bir çocuğun malı üzerindeki velâyet hakkı öncelikle kime aittir?
+A) Amcasına
+B) Annesine
+C) Ağabeyine
+D) Hâkime
+*E) Babasına
+= Hanefîlere göre mal velâyetinde sıra baba, babanın vasisi, dede ve dedenin vasisi şeklindedir.
+
+?? fikih
+Bir ev miras yoluyla birkaç kardeşe geçmiştir.
+Bu kardeşler arasındaki ortaklık fıkıhta hangi adla anılır?
+A) Şirket-i a'mâl
+B) Şirket-i inân
+C) Şirket-i vücûh
+*D) Şirket-i mülk
+E) Mudârebe
+= Şirket-i mülk, bir sözleşme olmadan miras veya satın alma gibi sebeplerle oluşan ortak mülkiyettir.
+
+?? fikih
+Ortakların sermaye, kâr ve tasarruf yetkisinde tamamen eşit olduğu ortaklık türü hangisidir?
+A) Müsâkât
+B) Şirket-i inân
+*C) Şirket-i mufâvada
+D) Şirket-i mülk
+E) Şirket-i vücûh
+= Mufâvada ortaklığında ortaklar birbirinin hem vekili hem kefili sayılır.
+
+?? fikih
+İki delilin birbiriyle çeliştiği durumlarda önce delilleri uzlaştırmaya (cem') çalışmayı esas alan yaklaşım hangi âlimlerde öne çıkar?
+A) Hiçbir mezhepte
+*B) Şâfiî ve cumhur usûlcülerinde
+C) Yalnızca Mutezile'de
+D) Yalnızca Hanefîlerde
+E) Yalnızca Zâhirîlerde
+= Hanefîler ise tarih biliniyorsa önce neshe, sonra tercihe, ardından cem'e başvurur.
+
+?? fikih
+Tilaveti devam ettiği hâlde hükmünün kaldırıldığı kabul edilen âyetlere örnek gösterilen âyet hangisidir?
+A) Bakara 255
+B) İhlâs 1
+C) Fâtiha 1
+*D) Bakara 240
+E) Kevser 1
+= Kocası ölen kadının bir yıl beklemesini bildiren bu âyetin hükmü Bakara 234 ile kaldırılmıştır.
+
+?? fikih
+Satıcının sattığı maldaki kusuru alıcıdan gizlemesi hakkında aşağıdakilerden hangisi doğrudur?
+A) Sünnettir
+B) Mubahtır
+*C) Haramdır; kusuru alıcıya açıklaması gerekir
+D) Yalnızca pahalı mallarda açıklanır
+E) Alıcı sormadıkça söylemesine gerek yoktur
+= Hadiste "Bizi aldatan bizden değildir" buyrulmuştur.
+
+?? fikih
+Mekke dışından gelen hacıların hacdan sonra Mekke'den ayrılırken yaptıkları tavaf ve hükmü nedir?
+A) Umre tavafı; vâciptir
+B) Nâfile tavaf; müstehaptır
+C) Kudüm tavafı; sünnettir
+*D) Veda (sader) tavafı; vâciptir
+E) Ziyaret tavafı; farzdır
+= Veda tavafını özürsüz terk eden dem keser; hayızlı kadından ise düşer.
+
+?? fikih
+Hanefî mezhebinde fetvaya esas olan görüşe göre kabir başında Kur'an okumak hakkında aşağıdakilerden hangisi doğrudur?
+A) Haramdır
+B) Farzdır
+*C) Caizdir
+D) Yalnızca defin günü caizdir
+E) Bid'attır ve yasaktır
+= İmam Muhammed'in görüşüne dayanan fetva, kabir başında Kur'an okumanın caiz olduğu yönündedir.
+
+?? fikih
+Hanefîlere göre ikindi namazını kılmak için müstehap olan vakit hangisidir?
+*A) Güneş sararmadan önce, vaktin ilk kısmından biraz geciktirilerek
+B) Güneş sararırken
+C) Akşam ezanıyla birlikte
+D) Güneş batarken
+E) Vaktin girdiği ilk an
+= Hanefîlere göre ikindiyi güneş sararmadan önce, nâfile kılmaya fırsat bırakacak şekilde biraz geciktirmek müstehaptır.
+
+?? kuran
+Kur'an'ı ezberlemenin hükmüyle ilgili aşağıdakilerden hangisi doğrudur?
+A) Ezberlemek mekruhtur
+B) Ezberlemenin dinî bir değeri yoktur
+*C) Tamamını ezberlemek farz-ı kifâye, namazı kılacak kadarını ezberlemek farz-ı ayndır
+D) Yalnızca hâfızlara farzdır
+E) Tamamını ezberlemek her Müslümana farz-ı ayndır
+= Kur'an'ın korunması için toplumda yeterli sayıda hâfız bulunması gerekir.
+
+?? kuran
+Tecvid kurallarına uyarak Kur'an okumanın hükmüyle ilgili aşağıdakilerden hangisi doğrudur?
+A) Tecvid tamamen isteğe bağlıdır
+B) Tecvid yalnızca namaz dışında uygulanır
+C) Tecvidle okumak mekruhtur
+D) Tecvid yalnızca hâfızlar için gereklidir
+*E) Kur'an okuyan herkes için tecvidle okumak gerekir; tecvidin ayrıntılı ilmini öğrenmek farz-ı kifâyedir
+= Müzzemmil 4'te Kur'an'ın tertîl ile okunması emredilir.
+
+?? kuran
+Kur'an okurken harfleri veya harekeleri değiştirerek anlamı bozan hataya ne denir?
+A) Lahn-i hafî
+*B) Lahn-i celî
+C) İhfâ
+D) Sekte
+E) Vakf-ı hasen
+= Lahn-i celî haramdır ve namazda anlamı fâhiş biçimde bozarsa namazı bozar.
+
+?? kuran
+Tecvidin inceliklerinde yapılan ve anlamı bozmayan okuma hatasına ne denir?
+A) Tahrif
+B) Vakf-ı kabîh
+*C) Lahn-i hafî
+D) Kat'
+E) Lahn-i celî
+= Ğunne ve med miktarındaki eksiklikler lahn-i hafî örnekleridir.
+
+?? kuran
+Namazda secde âyeti okuyan kişi Hanefîlere göre ne yapar?
+*A) Hemen ayrı bir secde yapar; en geç üç âyet içinde rükûya giderse tilâvet secdesi de yerine gelmiş olur
+B) Namazı bozup secde eder
+C) Hiçbir şey yapmaz
+D) Sehiv secdesi yapar
+E) Namazdan sonra secde eder
+= Namazdaki tilâvet secdesi geciktirilmeden yapılır.
+
+?? kuran
+Kur'an'ın otuzuncu cüzü hangi sûreyle başlar?
+A) Kâf
+B) Rahmân
+C) Fâtiha
+*D) Nebe'
+E) Mülk
+= Bu cüz, Nebe' sûresinin ilk kelimesinden dolayı "Amme cüzü" olarak da bilinir.
+
+?? kuran
+Fâtiha'dan sonra söylenen "âmin" kelimesi hakkında aşağıdakilerden hangisi doğrudur?
+A) Fâtiha'nın son âyetidir
+*B) Kur'an'dan değildir; Fâtiha'nın sonunda söylenmesi sünnettir
+C) Söylenmesi farzdır
+D) Yalnızca imam söyler
+E) Mushafa yazılması gerekir
+= "Âmin", "Allah'ım kabul et" anlamında bir duadır.
+
+?? tefsir
+Kevser sûresinde Hz. Peygamber'e karşı kin besleyenler için kullanılan "ebter" kelimesinin anlamı nedir?
+A) Yaşlı olan
+B) Zengin olan
+C) Güçlü olan
+*D) Soyu ve hayrı kesik olan
+E) Çok çocuklu olan
+= Müşrikler oğlunun vefatı üzerine Hz. Peygamber'i "ebter" diye alaya almış, âyet asıl ebterin onlar olduğunu bildirmiştir.
+
+?? tefsir
+Fil sûresinden sonra gelen Kureyş sûresinin konusu bakımından Fil sûresiyle ilişkisi nedir?
+A) Kıblenin değişmesini anlatır
+B) Fil olayını yeniden anlatır
+C) Hac menâsikini açıklar
+D) Miras hükümlerini bildirir
+*E) Fil olayından sonra Kureyş'e verilen güvenlik ve ticaret nimetini hatırlatır
+= Bu ilişki sûreler arası münâsebete örnek gösterilir.
+
+?? tefsir
+Vahyin bir süre gecikmesi üzerine Hz. Peygamber'i teselli eden ve "Rabbin seni terk etmedi" diyen sûre hangisidir?
+*A) Duhâ
+B) Kâfirûn
+C) Kevser
+D) Fil
+E) Asr
+= Duhâ sûresi yetim, yoksul ve isteyene karşı tutumla ilgili öğütler de içerir.
+
+?? tefsir
+Müşriklerin "Bir yıl senin ilahına, bir yıl bizim ilahlarımıza tapalım" şeklindeki uzlaşma teklifine cevap olarak inen sûre hangisidir?
+A) İhlâs
+B) Kureyş
+C) Mâûn
+D) Nasr
+*E) Kâfirûn
+= Sûre "Sizin dininiz size, benim dinim bana" âyetiyle sona erer.
+
+?? tefsir
+Kibirle yürümemek ve sesi alçaltmak öğütlerinin geçtiği sûre hangisidir?
+A) Yûsuf
+B) Hucurât
+C) Nûr
+D) Kehf
+*E) Lokmân
+= Lokmân 18-19. âyetler, Lokmân'ın oğluna verdiği ahlâkî öğütlerdendir.
+
+?? tefsir
+Furkân sûresinin sonunda "Rahmân'ın kulları"nın özellikleriyle ilgili,
+I. Yeryüzünde vakarla yürürler.
+II. Harcamada israf da cimrilik de etmezler.
+III. Yalnızca dünyalık için dua ederler.
+ifadelerinden hangileri doğrudur?
+A) Yalnız I
+B) Yalnız III
+*C) I ve II
+D) II ve III
+E) I, II ve III
+= Furkân 63-77. âyetler bu kulların ibadet, ahlâk ve dua özelliklerini sayar.
+
+?? tefsir
+Âl-i İmrân 7. âyette muhkem âyetler için kullanılan ifade hangisidir?
+A) Seb'u'l-mesânî
+*B) Ümmü'l-kitâb (Kitabın anası)
+C) Ahsenü'l-kasas
+D) Kalbü'l-Kur'ân
+E) Faslü'l-hitâb
+= Muhkemler Kitab'ın temeli sayılır ve müteşâbihler onlara göre anlaşılır.
+
+?? kelam
+Bir öğrenci "Allah her yerdedir" sözünü "Allah mekândan münezzehtir" ilkesiyle nasıl bağdaştıracağını sormuştur.
+En uygun cevap hangisidir?
+A) Allah yalnızca gökyüzündedir
+B) Allah'ın hiçbir yeri bilgisi yoktur
+*C) Allah ilmi ve kudretiyle her şeyi kuşatır, ancak bir mekânda bulunmaktan münezzehtir
+D) Allah evrenle özdeştir
+E) Allah her yerde cisim olarak bulunur
+= Allah yaratılmışlara benzemez; zaman ve mekân yaratılmışların özelliğidir.
+
+?? kelam
+Allah'ın zaman ve mekândan münezzeh olması hangi zâtî sıfatla ilgilidir?
+A) Bekâ
+*B) Muhâlefetün li'l-havâdis
+C) Hayat
+D) Kudret
+E) Kıdem
+= Bu sıfat, Allah'ın sonradan olan hiçbir şeye benzemediğini ifade eder.
+
+?? kelam
+Mü'minûn 115'teki "Sizi boş yere yarattığımızı mı sandınız?" âyeti hangi inancı vurgular?
+A) Evrenin tesadüfen oluştuğunu
+B) Ahiretin olmadığını
+C) Kaderin olmadığını
+D) İnsanın sorumsuz olduğunu
+*E) Allah'ın fiillerinin hikmetli olduğunu ve insanın yaratılışının bir amacı bulunduğunu
+= Allah abes iş yapmaz; insan bir imtihan için yaratılmıştır.
+
+?? kelam
+Meleklerle ilgili,
+I. Mâlik cehennemin bekçisidir.
+II. Münker ve Nekîr kabirde soru soran meleklerdir.
+III. Hârût ve Mârût ölüm melekleridir.
+ifadelerinden hangileri doğrudur?
+A) Yalnız I
+B) Yalnız III
+*C) I ve II
+D) II ve III
+E) I, II ve III
+= Ruhları almakla görevli melek Azrâil'dir; Hârût ve Mârût Bakara 102'de geçer.
+
+?? kelam
+Peygamberlerin sayısıyla ilgili Ehl-i sünnetin tutumu nedir?
+A) Yalnızca Kur'an'da adı geçenlere iman edilir
+B) Peygamberlerin sayısı tam olarak bilinir
+*C) Kesin bir sayı belirtmeden bütün peygamberlere iman edilir
+D) Peygamberlerin sayısı yirmi beştir, fazlası yoktur
+E) Yalnızca ülü'l-azm peygamberlere iman edilir
+= Nesefî Akâidi'nde peygamberlerin sayısının belirlenmesinde ihtiyatlı olunması gerektiği belirtilir.
+
+?? kelam
+Allah'ın isimlerinden "el-Kuddûs" ne anlama gelir?
+A) Rızık veren
+B) Hükmeden
+C) Çok bağışlayan
+*D) Her türlü eksiklikten arınmış
+E) Kahreden
+= el-Kuddûs, Haşr 23'te Allah'ın isimleri arasında geçer.
+
+?? kelam
+Ehl-i sünnet kelâmında Allah'ın kâinattaki her şeyi koruyup ayakta tutması ve her şeyin varlığını O'na borçlu olması hangi isimle ifade edilir?
+A) el-Vedûd
+B) el-Halîm
+C) el-Mütekebbir
+D) el-Muntakım
+*E) el-Kayyûm
+= Âyetü'l-kürsîde Allah'ın "el-Hayyü'l-Kayyûm" olduğu bildirilir.
+
+?? hadis
+Hz. Peygamber'in ibadet kastı taşımayan giyim, yeme ve yürüme gibi günlük âdetlerine Hanefîlerin verdiği ad nedir?
+*A) Sünnet-i zevâid
+B) Sünnet-i müekkede
+C) Farz
+D) Vâcip
+E) Sünnet-i hüdâ
+= Sünnet-i zevâide uymak güzel bir davranış olmakla birlikte terki kerâhet gerektirmez.
+
+?? hadis
+Ezan ve cemaatle namaz gibi dinin şiarı olan ve terki kerâhet gerektiren sünnetlere Hanefîlerin verdiği ad nedir?
+A) Mubah
+B) Mendûb
+C) Âdet
+D) Sünnet-i zevâid
+*E) Sünnet-i hüdâ
+= Sünnet-i hüdâ, dinin tamamlayıcısı olan ibadet niteliğindeki sünnetlerdir.
+
+?? hadis
+Bir öğrenci, sahih olduğu söylenen bir hadisin Kur'an'a aykırı göründüğünü belirtmiştir.
+Hadis usûlcülerinin bu tür durumlardaki genel yaklaşımı hangisidir?
+A) İkisi de terk edilir
+B) Hadis her durumda Kur'an'a tercih edilir
+*C) Önce görünürdeki çelişki giderilmeye çalışılır; kesin aykırılık rivayetin sıhhatine engel sayılır
+D) Konuyla ilgili hiçbir şey söylenmez
+E) Kur'an'dan vazgeçilir
+= Âlimler sahih sünnetin Kur'an'la gerçekte çelişmeyeceğini kabul etmiştir.
+
+?? hadis
+Hz. Peygamber'in Mekke'nin fethinde yaptığı bir konuşmayı yazdırmak isteyen Ebû Şâh için "Ebû Şâh'a yazın" buyurması neye delil gösterilir?
+A) Hadis yazımının yasak olduğuna
+B) Kıraat farklılıklarına
+C) Nesihe
+*D) Hadis yazımına izin verildiğine
+E) Kur'an'ın toplanmasına
+= Bu olay, Hz. Peygamber döneminde hadis yazımına izin verildiğinin delillerindendir.
+
+?? hadis
+Hadis ilminde "rivâyetü'l-hadîs" ile "dirâyetü'l-hadîs" arasındaki fark nedir?
+A) Rivâyet yalnızca Kur'an'ı, dirâyet hadisi inceler
+*B) Rivâyet, hadislerin senet ve metinleriyle aktarılmasıdır; dirâyet ise kabul ve ret kurallarının incelenmesidir
+C) Rivâyet yalnızca uydurma hadisleri inceler
+D) İkisi aynıdır
+E) Dirâyet yalnızca kıraatle ilgilidir
+= Hadis usûlü (mustalahu'l-hadîs) dirâyet ilmi olarak da adlandırılır.
+
+?? hadis
+Bir münekkidin bir râvi hakkında gerekçe göstermeden yaptığı cerhe ne denir?
+A) Ta'dîl
+B) Tedlîs
+C) Cerh-i müfesser
+*D) Cerh-i mübhem
+E) İ'tibâr
+= Gerekçesi açıklanmayan cerh, özellikle râvi hakkında ta'dîl de varsa tek başına yeterli görülmez.
+
+?? hadis
+Zayıf hadisle amel etmenin şartlarıyla ilgili,
+I. Zayıflığın şiddetli olmaması
+II. Dinin genel bir ilkesine dayanması
+III. İnanç esasları ve helal-haram konularında kullanılması
+ifadelerinden hangileri âlimlerin aradığı şartlardandır?
+A) Yalnız I
+B) Yalnız III
+*C) I ve II
+D) II ve III
+E) I, II ve III
+= Zayıf hadis faziletlerde şartlı olarak kullanılabilir; inanç ve helal-haram konularında delil olmaz.
+
+?? siyer
+Bedir'den sonra Müslüman bir kadına yapılan saldırının ardından çıkan olaylar üzerine Medine'den çıkarılan Yahudi kabilesi hangisidir?
+*A) Benî Kaynukâ'
+B) Hayber Yahudileri
+C) Benî Kurayza
+D) Benî Mustalik
+E) Benî Nadîr
+= Benî Kaynukâ', antlaşmayı bozan ilk Yahudi kabilesi olarak bilinir.
+
+?? siyer
+Hz. Peygamber'e suikast girişiminde bulundukları için Medine'den çıkarılan ve Haşr sûresinde anılan Yahudi kabilesi hangisidir?
+A) Benî Sakîf
+B) Benî Kaynukâ'
+*C) Benî Nadîr
+D) Benî Kurayza
+E) Benî Hâşim
+= Benî Nadîr'in çıkarılışı Haşr sûresinin ilk âyetlerinde anlatılır.
+
+?? siyer
+Uhud Savaşı'nda İslâm sancağını taşırken şehit olan ve Medine'ye gönderilen ilk muallim kabul edilen sahâbî kimdir?
+*A) Mus'ab b. Umeyr
+B) Hz. Hamza
+C) Zeyd b. Hârise
+D) Sa'd b. Muâz
+E) Abdullah b. Cahş
+= Mus'ab, Akabe'den sonra Medinelilere İslâm'ı öğretmek için gönderilmişti.
+
+?? siyer
+Hendek Savaşı'nda hendeği aşan müşrik savaşçı Amr b. Abdüvedd ile teke tek çarpışıp onu yenen sahâbî kimdir?
+A) Hâlid b. Velîd
+B) Zübeyr b. Avvâm
+C) Hz. Hamza
+D) Hz. Ömer
+*E) Hz. Ali
+= Bu mübareze, Hendek Savaşı'nın önemli olaylarından biri olarak anılır.
+
+?? siyer
+Mekke'nin fethinde "Evine giren güvendedir" denilen evlerden biri kime aittir?
+A) Ümeyye b. Halef
+*B) Ebû Süfyân
+C) Velîd b. Mugîre
+D) Ebû Leheb
+E) Ebû Cehil
+= Hz. Peygamber, Kâbe'ye ve Ebû Süfyân'ın evine sığınanların güvende olduğunu ilan etmiştir.
+
+?? siyer
+Tebük Seferi'ne özürsüz olarak katılmayan ve tevbeleri Tevbe 118'de kabul edilen üç sahâbîden biri kimdir?
+A) Ömer b. Hattâb
+*B) Ka'b b. Mâlik
+C) Osman b. Affân
+D) Ali b. Ebû Tâlib
+E) Ebû Bekir
+= Ka'b b. Mâlik ve arkadaşları elli gün boyunca toplumdan uzak tutulmuş, sonra tevbeleri kabul edilmiştir.
+
+?? siyer
+Veda Haccı ile ilgili,
+I. Hz. Peygamber'in hicretten sonra yaptığı tek hacdır.
+II. Arafat'ta Veda Hutbesi okunmuştur.
+III. Hicretin sekizinci yılında yapılmıştır.
+ifadelerinden hangileri doğrudur?
+A) Yalnız I
+B) Yalnız III
+*C) I ve II
+D) II ve III
+E) I, II ve III
+= Veda Haccı hicretin onuncu yılında yapılmıştır.
+
+?? mezhep
+Selefiyye'nin kelâm ilmine ve tevile bakışı hakkında aşağıdakilerden hangisi doğrudur?
+A) Bâtınî yorumları benimser
+B) Bütün âyetleri tevil eder
+*C) Kelâmı ve tevili eleştirerek nasların zahirine bağlı kalmayı savunur
+D) Aklı vahyin önüne koyar
+E) Kelâmı en üstün ilim sayar
+= Selefiyye, sahâbe ve tâbiîn dönemindeki anlayışa dönmeyi hedeflediğini ileri sürer.
+
+?? mezhep
+Ehl-i hadis ile Ehl-i re'y arasındaki tartışmada iki yaklaşımı birleştiren bir usûl geliştiren imam kimdir?
+*A) İmam Şâfiî
+B) Ahmed b. Hanbel
+C) Dâvûd ez-Zâhirî
+D) Süfyân es-Sevrî
+E) Ebû Hanîfe
+= Şâfiî, hem Medine'de Mâlik'ten hem Irak'ta İmam Muhammed'den ders almıştır.
+
+?? mezhep
+Kader inkârcılarının görüşünü duyunca onlardan uzak olduğunu bildiren ve Cibrîl hadisini rivayet eden sahâbî kimdir?
+A) Ebû Zer
+B) Ebû Hüreyre
+C) Enes b. Mâlik
+*D) Abdullah b. Ömer
+E) Muâz b. Cebel
+= Müslim'in Sahîh'indeki rivayette İbn Ömer, Kaderiyye'nin görüşlerine tepki göstermiştir.
+
+?? dinler
+Şintoizmde Japon imparatorluk soyunun kendisinden geldiğine inanılan güneş tanrıçasının adı nedir?
+A) Ahura Mazda
+B) Brahma
+C) Vişnu
+D) Kami
+*E) Amaterasu
+= Amaterasu, Şinto inancındaki en önemli kamilerden biridir.
+
+?? dinler
+Hristiyanlıkta Noel neyi kutlar?
+A) Konstantin'in Hristiyan oluşunu
+B) Mûsâ'ya Tevrat'ın verilişini
+*C) Îsâ'nın doğumunu
+D) Îsâ'nın dirildiğine inanılan günü
+E) Havarilere Kutsal Ruh'un inişini
+= Paskalya ise Îsâ'nın dirildiğine inanılan günü anar.
