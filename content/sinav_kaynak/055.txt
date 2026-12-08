@@ -1,0 +1,539 @@
+?? fikih
+Hac hangi şartlar bulunan kişiye farzdır?
++ Müslüman, akıllı, ergin, hür ve istitaat sahibi olana
+- Her Müslümana
+- Yalnız zengine
+- Yalnız yaşlıya
+- Yalnız erkeğe
+= Âl-i İmrân 97'de yola gücü yetenlere hac farz kılınmıştır.
+
+?? fikih
+Hac ibadetinin ömürde kaç kez farz olduğu bildirilir?
++ Bir kez
+- İki kez
+- Her yıl
+- Üç kez
+- Yedi kez
+= Hac ömürde bir defa farz, fazlası nâfile sayılır.
+
+?? fikih
+İhrama girmenin sünnet olan öncesi hazırlığı nedir?
++ Gusül veya abdest almak
+- Oruç tutmak
+- Kurban kesmek
+- Tavaf yapmak
+- Sa'y etmek
+= İhrama girmeden önce temizlik yapmak sünnettir.
+
+?? fikih
+İhramlıyken yasak olan davranış hangisidir?
++ Av hayvanı avlamak
+- Yemek yemek
+- Uyumak
+- Yürümek
+- Dua etmek
+= Mâide 95'te ihramlıyken avlanma yasaklanmıştır.
+
+?? fikih
+Tavaf yedi şavt boyunca nereye doğru yapılır?
++ Kâbe'nin etrafında, sol tarafı Kâbe'ye gelecek biçimde
+- Mescidin dışında
+- Arafat'ta
+- Mina'da
+- Müzdelife'de
+= Tavaf Kâbe etrafında saat yönünün tersine yapılır.
+
+?? fikih
+Sa'y hangi iki tepe arasında yapılır?
++ Safâ ile Merve
+- Arafat ile Mina
+- Uhud ile Hira
+- Sevr ile Nûr
+- Safâ ile Arafat
+= Sa'y Hz. Hacer'in suyu araması anısına yedi defa yapılır.
+
+?? fikih
+Arefe günü vakfe nerede yapılır?
++ Arafat'ta
+- Mina'da
+- Müzdelife'de
+- Mekke'de
+- Medine'de
+= Hac Arafat'tır, vakfe haccın en önemli rüknüdür.
+
+?? fikih
+Cemrelere ne yapılır?
++ Taş atılır
+- Kurban kesilir
+- Tavaf edilir
+- Namaz kılınır
+- Su içilir
+= Mina'da şeytan taşlama temsilî olarak yapılır.
+
+?? fikih
+Umre hakkında Hanefîlerde hüküm nedir?
++ Sünnet-i müekkede
+- Farz
+- Vâcip
+- Haram
+- Mekruh
+= Umre ömürde bir kez yapılması müekked sünnettir.
+
+?? fikih
+Kıran haccı nedir?
++ Hac ve umreyi tek ihramla birleştirmek
+- Yalnız hac
+- Yalnız umre
+- Nâfile hac
+- Vekâletle hac
+= Kıran, hac ve umre için aynı ihramla yapılan hac türüdür.
+
+?? fikih
+Temettü haccı nedir?
++ Önce umre yapıp ihramdan çıkıp sonra hac için ihrama girmek
+- Hac ve umreyi aynı ihramla yapmak
+- Yalnız hac
+- Yalnız umre
+- Tavafsız hac
+= Temettü'de umre ile hac arasında ihramdan çıkılır.
+
+?? fikih
+İfrâd haccı nedir?
++ Sadece hac için ihrama girmek
+- Hac ve umre birlikte
+- Önce umre sonra hac
+- Yalnız umre
+- Vekâletle hac
+= İfrâd'da yalnız hac niyetiyle ihram giyilir.
+
+?? fikih
+Hacda "dem" ne anlama gelir?
++ Kusur karşılığı kesilen kurban
+- Su içmek
+- Tavaf
+- Sa'y
+- Dua
+= Hac vâciplerinden birini terk edenin kesmesi gereken kurbandır.
+
+?? fikih
+Hacda "kurban kesmek" hangi gün başlar?
++ Bayramın birinci günü
+- Arefe günü
+- Müzdelife gecesi
+- Hicretin yıldönümü
+- Ramazan'ın başı
+= Zilhicce'nin onuncu günü Kurban Bayramı'dır.
+
+?? fikih
+Tıraş olmak (halk veya takṣîr) haccın hangi aşamasındadır?
++ İhramdan çıkarken
+- Tavafta
+- Vakfede
+- Sa'yde
+- Arafat'ta
+= Başı kısaltmak veya tıraş etmek ihram yasaklarını sona erdirir.
+
+?? fikih
+Zemzem suyu hakkında hadis ne bildirir?
++ Niyet edilen ne için içilirse onun içindir
+- Yasaktır
+- Kutsal değildir
+- Yalnız hacılara aittir
+- Yalnız hastalar içindir
+= Hadiste zemzemin içildiği niyet için olduğu bildirilir.
+
+?? fikih
+Medine ziyareti hakkında doğru ifade hangisidir?
++ Hac farzlarından değildir ama müstehaptır
+- Hacdan önce farzdır
+- Hac vâcibidir
+- Haram
+- Mekruh
+= Medine ziyareti hacdan ayrı müstehap bir ziyarettir.
+
+?? fikih
+Hanefîlerde cenaze namazında kıyam hangi kısmıdır?
++ Rükündür
+- Sünnet
+- Mekruh
+- Mubah
+- Vâcip
+= Cenaze namazının rükünleri dört tekbir ve kıyamdır.
+
+?? fikih
+Ölü yıkamanın hükmü nedir?
++ Farz-ı kifâye
+- Farz-ı ayn
+- Sünnet
+- Mubah
+- Mekruh
+= Müslüman cenazeyi yıkamak ve defnetmek toplum için farz-ı kifâyedir.
+
+?? fikih
+Kefen kaç kat bezden oluşur (erkekler için sünnet)?
++ Üç
+- İki
+- Dört
+- Beş
+- Yedi
+= Erkek için üç parça kefen sünnet kabul edilir.
+
+?? kuran
+"Kâbe'nin temelini kim yükseltmiştir" sorusunun Kur'an cevabı hangisidir?
++ İbrâhîm ve İsmâil
+- Mûsâ ve Hârûn
+- Nûh ve Hûd
+- Yûsuf ve Yakûb
+- Dâvûd ve Süleymân
+= Bakara 127'de Kâbe'nin direklerini birlikte yükselttikleri bildirilir.
+
+?? kuran
+Kur'an'da kıblenin değiştirilmesi hangi sûrede anlatılır?
++ Bakara
+- Âl-i İmrân
+- Mâide
+- En'âm
+- Yâsîn
+= Bakara 144'te kıblenin Mescid-i Harâm tarafına çevrilmesi emredilir.
+
+?? kuran
+"Lâ ikrâhe fi'd-dîn" ifadesi hangi sûrededir?
++ Bakara
+- Nisâ
+- Mâide
+- En'âm
+- Yûsuf
+= Bakara 256'da dinde zorlama olmadığı bildirilir.
+
+?? kuran
+Âl-i İmrân sûresinin adı kimin ailesine nisbet edilir?
++ İmrân (Meryem'in babası)
+- Yakûb
+- Nûh
+- Mûsâ
+- İbrâhîm
+= Âl-i İmrân, İmrân ailesinden dolayı bu adı alır.
+
+?? kuran
+"Nisâ" sûresi hangi konuları işler?
++ Aile, miras ve kadın hakları
+- Yalnız kıssalar
+- Yalnız ahiret
+- Yalnız sebep
+- Yalnız yemin
+= Nisâ kadınlara ilişkin hükümlerin çoğunu içerir.
+
+?? kuran
+"Mâide" sûresinin adı neyi anlatır?
++ Gökten sofra indirilmesini
+- Kıssayı
+- Yağmuru
+- Zelzeleyi
+- Hacı
+= Mâide 112-115'te Îsâ'nın havârilerinin istediği sofradan söz edilir.
+
+?? kuran
+"En'âm" sûresi hangi hayvanları işler?
++ Evcil hayvanlar
+- Yabani hayvanlar
+- Balıklar
+- Kuşlar
+- Böcekler
+= En'âm 136 ve sonrasında hayvanlarla ilgili cahiliye âdetleri eleştirilir.
+
+?? tefsir
+Kıraat imamlarından Âsım'ın râvilerinden biri kimdir?
++ Hafs
+- Verş
+- Kâlûn
+- Kunbul
+- Dûrî
+= Türkiye'de yaygın okunuş Âsım'dan Hafs rivayetidir.
+
+?? tefsir
+Mushaf yazısında "Resm-i Osmânî" ne demektir?
++ Hz. Osman döneminde çoğaltılan mushafların yazım biçimi
+- Bugünkü yazı
+- Latin yazısı
+- Hat sanatı
+- Tecvid kuralı
+= Osmanlı mushaflarında bu yazım geleneği korunmuştur.
+
+?? tefsir
+Hz. Osman mushafları kaç şehre göndermiştir (yaygın rivayet)?
++ Önemli beş-altı merkeze
+- Yüz şehre
+- Tek şehre
+- Hiç göndermedi
+- Yalnız Medine'ye
+= Çoğaltılan nüshalar Mekke, Şam, Kûfe, Basra gibi merkezlere yollandı.
+
+?? tefsir
+Vahiy kâtiplerinden biri kimdir?
++ Zeyd b. Sâbit
+- Bilâl
+- Ebû Cehil
+- Ebû Leheb
+- Velîd
+= Zeyd b. Sâbit Kur'an'ın yazımında ve toplanmasında görev almıştır.
+
+?? tefsir
+"Kur'an hâfızı" kime denir?
++ Kur'an'ı ezbere bilen kişi
+- Tefsir yazan
+- Hadis râvisi
+- Fakih
+- Kâtip
+= Hâfız, Kur'an'ı baştan sona ezberlemiş olandır.
+
+?? tefsir
+Tecvid ilminin konusu nedir?
++ Kur'an harflerinin doğru okunması
+- Kıssalar
+- Hükümler
+- Hadisler
+- Tarih
+= Tecvid, Kur'an'ı mahreç ve sıfatlara uygun okumayı öğretir.
+
+?? tefsir
+"Medd" ne demektir?
++ Harfi uzatarak okumak
+- Harfi kısaltmak
+- Harfi atlamak
+- Harfi tekrar etmek
+- Harfi susturmak
+= Medd, med harflerinin uzatılarak okunmasıdır.
+
+?? kelam
+"Tenzîh" ne demektir?
++ Allah'ı noksan sıfatlardan uzak tutmak
+- Allah'ı cisimleştirmek
+- Allah'a ortak koşmak
+- Allah'tan korkmak
+- Allah'ı inkâr
+= Tenzîh Allah'ın yaratılmışlara benzemediğini bildirir.
+
+?? kelam
+"Teşbîh" ne demektir?
++ Allah'ı yaratıklara benzetmek
+- Allah'ı noksan sıfatlardan uzak tutmak
+- Allah'a dua etmek
+- Allah'tan korkmak
+- Allah'a şükretmek
+= Teşbîh yanlış bir anlayıştır ve Ehl-i sünnet tarafından reddedilir.
+
+?? kelam
+"Yaratma" sıfatına ne denir?
++ Tekvîn
+- Kudret
+- İrade
+- İlim
+- Hayat
+= Mâtürîdîlere göre fiilî sıfat olan tekvîn Allah'ın yaratma sıfatıdır.
+
+?? kelam
+Ehl-i sünnet kelâmında "Eş'arîlik"in kurucusu kimdir?
++ Ebü'l-Hasen el-Eş'arî
+- Mâtürîdî
+- Ebû Hanîfe
+- Şâfiî
+- Gazzâlî
+= Eş'arî Basra'da Mutezile'den ayrılıp Ehl-i sünnet kelâmını geliştirmiştir.
+
+?? kelam
+Gazzâlî'nin ünlü eseri hangisidir?
++ İhyâu ulûmi'd-dîn
+- Muvatta
+- Hidâye
+- Ümm
+- Müsned
+= İhyâ, İslâmî ilimleri ahlâk ve tasavvuf yönüyle ele alan eserdir.
+
+?? kelam
+"Mü'minin kalbinde zerre kadar iman" hadisinde iman nasıl ele alınır?
++ Az da olsa kurtuluşa vesile olabilir
+- Değersizdir
+- Küfürdür
+- Bid'attır
+- Haramdır
+= Hadiste kalbinde zerre iman bulunanın cehennemden çıkarılacağı bildirilir.
+
+?? kelam
+"Şefaat" ne demektir?
++ Bir kimsenin bağışlanması için aracılık etmek
+- Savaşmak
+- Ticaret
+- Hac
+- Zekât
+= Hz. Peygamber'in ahirette şefaat hakkı olduğu sahih hadislerle bildirilmiştir.
+
+?? hadis
+"Nâsih ve mensûh hadis" ne demektir?
++ Hükmü sonradan kaldırılan hadis ve kaldıran hadis
+- Zayıf hadis
+- Sahih hadis
+- Uydurma hadis
+- Kudsî hadis
+= Hadislerde de nesh söz konusu olabilir.
+
+?? hadis
+"Garîb hadis" nedir?
++ Bir tabakada tek râvi tarafından nakledilen hadis
+- Çok kişi rivayet eden hadis
+- Uydurma hadis
+- Kudsî hadis
+- Mütevâtir hadis
+= Garîb hadiste ravi sayısı bir ile sınırlı kalır.
+
+?? hadis
+"Meşhûr hadis" nedir?
++ Her tabakada en az üç kişi tarafından nakledilen hadis
+- Tek râvili hadis
+- Uydurma hadis
+- Kudsî hadis
+- Sahih olmayan hadis
+= Meşhûr hadis mütevâtire ulaşmayan yaygın hadistir.
+
+?? hadis
+"Mütevâtir hadis" ne demektir?
++ Yalan üzerinde birleşmeleri imkânsız çok kişinin naklettiği hadis
+- Tek râvili hadis
+- Uydurma hadis
+- Zayıf hadis
+- Kudsî hadis
+= Mütevâtir hadis kesin bilgi ifade eder.
+
+?? hadis
+"Mürselü's-sahâbî" ne demektir?
++ Sahâbîin Peygamberden gördüğünü doğrudan değil başka sahâbîden aktarması
+- Tâbiînin rivayeti
+- Uydurma
+- Zayıf
+- Kudsî
+= Sahâbî mürselleri genelde makbul sayılır.
+
+?? hadis
+"Hadis" kelimesinin sözlük anlamı nedir?
++ Haber, söz
+- Namaz
+- Oruç
+- Hac
+- Zekât
+= Hadis terim olarak Hz. Peygamber'in söz, fiil ve onaylarıdır.
+
+?? hadis
+Hadis ilminde "takrîr" ne demektir?
++ Peygamber'in huzurunda yapılan davranışı onaylaması
+- Peygamber'in sözü
+- Peygamber'in fiili
+- Peygamber'in duası
+- Peygamber'in yemini
+= Takrîr, sünnetin üç çeşidinden biridir.
+
+?? siyer
+Hz. Peygamber'in vefat yeri neresidir?
++ Medine, Âişe'nin odası
+- Mekke
+- Tâif
+- Kudüs
+- Şam
+= Hz. Peygamber Medine'de Hz. Âişe'nin odasında vefat etti.
+
+?? siyer
+Hz. Peygamber kaç yıl yaşamıştır (yaklaşık)?
++ Altmış üç
+- Elli
+- Yetmiş
+- Kırk
+- Seksen
+= Hz. Peygamber altmış üç yaşında vefat etmiştir.
+
+?? siyer
+Hz. Peygamber'in Medine'deki ev sahibi (hicret misafirliği) kimdir?
++ Ebû Eyyûb el-Ensârî
+- Ömer
+- Osman
+- Ali
+- Bilâl
+= Hz. Peygamber Medine'de ilk olarak Ebû Eyyûb'un evinde kalmıştır.
+
+?? siyer
+Mekke'nin fethinde Hz. Peygamber Kâbe'yi nasıl temizlemiştir?
++ İçindeki putları kaldırarak
+- Yıkarak
+- Boyayarak
+- Kapatarak
+- Genişleterek
+= Fetihte Kâbe çevresindeki putlar temizlenmiştir.
+
+?? siyer
+Tâif seferi hangi yıl olmuştur?
++ Hicrî sekizinci yıl
+- Hicrî ikinci yıl
+- Hicrî beşinci yıl
+- Hicrî onuncu yıl
+- Hicrî dokuzuncu yıl
+= Mekke'nin fethinden sonra Huneyn ve Tâif olayları gerçekleşti.
+
+?? siyer
+Tebük Seferi neden önemlidir?
++ Peygamber'in katıldığı son büyük seferdir
+- İlk savaşıdır
+- Hicret yoludur
+- Bedir'dir
+- Fetihtir
+= Tebük, hicretin dokuzuncu yılında düzenlenen son sefer olarak anılır.
+
+?? mezhep
+Hanbelî mezhebinin ana eseri hangisidir?
++ Müsned
+- el-Hidâye
+- el-Ümm
+- Muvatta
+- el-Mebsût
+= Ahmed b. Hanbel'in Müsned'i hadis ağırlıklı derlemesidir.
+
+?? mezhep
+Mâlikî mezhebinin ana eseri hangisidir?
++ Muvatta
+- el-Hidâye
+- el-Ümm
+- Müsned
+- el-Mebsût
+= Mâlik b. Enes'in Muvatta'ı hadis ve fıkıh içerir.
+
+?? mezhep
+Hanefî mezhebinin kurucusunun asıl adı nedir?
++ Numan b. Sâbit
+- Mâlik b. Enes
+- Muhammed b. İdrîs
+- Ahmed b. Hanbel
+- Süfyân es-Sevrî
+= Ebû Hanîfe, Numan b. Sâbit'in künyesidir.
+
+?? dinler
+Hristiyanlıkta vaftiz neyi ifade eder?
++ Dine girişi simgeleyen suyla yıkanma
+- Evlilik
+- Cenaze
+- Hac
+- Kurban
+= Vaftiz Hristiyan topluluğuna katılmanın kutsal ayinidir.
+
+?? dinler
+İslâm'ın Yahudilik ve Hristiyanlıktan ayrılan temel yönü nedir?
++ Tevhid inancını Hz. Muhammed'in getirdiği son vahiyle sürdürmesi
+- Yalnız ibadet şekli
+- Yalnız takvim
+- Yalnız giyim
+- Yalnız yemek
+= İslâm önceki peygamberleri tanır ve Hz. Muhammed'i son peygamber kabul eder.
+
+?? siyer
+Hz. Peygamber'in vefatından sonra halifeliğe seçilen ilk kişi kimdir?
++ Hz. Ebû Bekir
+- Hz. Ömer
+- Hz. Osman
+- Hz. Ali
+- Hz. Hasan
+= Sakîfe'de yapılan istişare sonunda Ebû Bekir halife seçildi.
