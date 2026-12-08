@@ -1,0 +1,539 @@
+?? fikih
+Namaza başlarken getirilen ilk tekbire ne ad verilir?
+A) Bayram tekbiri
+B) Cenaze tekbiri
+C) Teşrik tekbiri
+D) Kunut tekbiri
+*E) İftitah (tahrîme) tekbiri
+= İftitah tekbiri namaza girişi sağlayan farzdır.
+
+?? fikih
+Kıbleye doğru namazda hata edildiğini fark edenin hükmü nedir?
+*A) Hemen kıbleye dönüp devam eder
+B) Namazı bırakır
+C) Yeniden başlar
+D) Devam eder
+E) Kaza eder
+= Namaz sırasında kıble hatası fark edilince kıbleye dönülür.
+
+?? fikih
+Namazın vakti girmeden namaz kılan kişinin hükmü nedir?
+*A) Namazı geçersizdir, vakti girince tekrar kılar
+B) Geçerlidir
+C) Kaza sayılır
+D) Nâfile olur
+E) Hiç tekrar gerekmez
+= Vakit namazın sıhhat şartıdır, girmeden kılınan namaz geçersizdir.
+
+?? fikih
+Güneş doğarken namaz kılmak hakkında hüküm nedir?
+A) Müstehaptır
+*B) Kerâhet vaktidir, farz kılınmaz
+C) Farzdır
+D) Vâciptir
+E) Sünnettir
+= Doğuş, istivâ ve batış vakitleri namaz için mekruh vakitlerdir.
+
+?? fikih
+Kerâhet vaktinde yasak olmayan namaz hangisidir?
+A) Cenaze namazı farzdan
+B) Tilâvet secdesi
+C) Nâfile
+D) Sünnet
+*E) O günün ikindi farzının kazası
+= O günün ikindi farzı batıştan hemen önce de kılınabilir.
+
+?? fikih
+İşrak (kuşluk) namazı ne zaman kılınır?
+A) Güneş doğarken
+B) İkindiden sonra
+C) Akşamdan önce
+D) Yatsıdan sonra
+*E) Güneş doğup bir mızrak boyu yükseldikten sonra
+= Kuşluk namazı sünnet nâfile namazlardandır.
+
+?? fikih
+Teheccüd namazı ne zaman kılınır?
+A) İkindi
+*B) Gece uykudan kalkıp
+C) Akşam vakti
+D) Öğle vakti
+E) Cuma
+= Teheccüd gece nâfile namazıdır.
+
+?? fikih
+Tahiyyetü'l-mescid namazı neyin için kılınır?
+*A) Mescide girişte selâmlama olarak
+B) Bayram için
+C) Cenaze için
+D) Yağmur için
+E) Hac için
+= Mescide girince iki rekât kılınması müstehaptır.
+
+?? fikih
+İstiskâ namazı hangi amaçla kılınır?
+A) Bayram
+B) Cenaze
+C) Ay tutulması
+*D) Yağmur duası için
+E) Güneş tutulması
+= İstiskâ yağmur istemek için yapılan namaz ve duadır.
+
+?? fikih
+Küsûf ve husûf namazları hangi olayda kılınır?
+A) Depremde
+*B) Güneş ve ay tutulmasında
+C) Savaşta
+D) Bayramda
+E) Yağmurda
+= Tutulma namazları Hz. Peygamber'in uygulamasıdır.
+
+?? fikih
+İstihâre namazı ne amaçla kılınır?
+A) Hac için
+*B) Bir işte hayırlı olanı Allah'tan dilemek için
+C) Bayram için
+D) Cenaze için
+E) Savaş için
+= İstihâre iki rekât namaz ve duadan oluşur.
+
+?? fikih
+Hacet namazı hangi amaçla kılınır?
+A) Cenaze için
+B) Savaş için
+C) Bayram için
+*D) Bir ihtiyacın giderilmesi için dua amacıyla
+E) Hac için
+= Hacet namazı nâfile ibadettir.
+
+?? fikih
+Evvâbîn namazı hangi vakit namazı olarak bilinir?
+A) İkindi sünneti
+B) Sabah namazı
+C) Öğle sünneti
+D) Yatsı farzı
+*E) Akşamdan sonra kılınan nâfile namaz
+= Evvâbîn akşam farzından sonraki nâfile namazdır.
+
+?? fikih
+Tesbih namazı hangi hükümdedir?
+A) Haram
+B) Vâcip
+C) Farz
+D) Sünnet-i müekkede
+*E) Nâfile
+= Tesbih namazı rivayetlerle tavsiye edilen nâfile namazdır.
+
+?? fikih
+Cenaze namazında imam erkek cenazesinin neresinde durur?
+A) Yanında
+B) Arkasında
+*C) Göğsünün hizasında
+D) Ayağında
+E) Başında
+= Hanefîlerde erkek ve kadın için imam göğüs hizasında durur.
+
+?? fikih
+Kurban kesiminde bıçak keskin olmalı mıdır?
+A) Fark etmez
+B) Hayır
+C) Yalnız zenginlerde
+*D) Evet, hayvana eziyet etmemek için
+E) Yalnız bayramda
+= Hadiste keskin bıçak kullanılması ve hayvana rahat edilmesi öğütlenir.
+
+?? fikih
+Kesilen hayvanda kesilmesi gereken damarlar kaçtır (Hanefî)?
+A) Bir
+B) Beş
+*C) Dört damardan en az üçü
+D) Altı
+E) İki
+= Nefes borusu, yemek borusu ve iki şah damarının çoğunun kesilmesi gerekir.
+
+?? fikih
+Yenmesi helâl olan hayvanların hükmü nedir?
+A) Haramdır
+*B) Şer'î usulle kesilirse helâldir
+C) Hiç kesilmeden de helâldir
+D) Mekruhtur
+E) Farzdır
+= Kasten besmele terk edilirse yenmez.
+
+?? fikih
+Balık yemenin hükmü nedir?
+A) Yalnız kesilirse helâl
+B) Mekruhtur
+C) Haramdır
+D) Yalnız bayramda helâl
+*E) Kesilmeden de helâldir
+= Hadiste denizin suyu temiz, ölüsü helâl buyrulur.
+
+?? kuran
+Kur'an'da Cennet'in adlarından biri hangisidir?
+A) Sakar
+*B) Firdevs
+C) Cahîm
+D) Hâviye
+E) Sa'îr
+= Mü'minûn 11'de Firdevs anılır.
+
+?? kuran
+Kur'an'da Cehennem'in adlarından biri hangisidir?
+A) Me'vâ
+*B) Cahîm
+C) Naîm
+D) Firdevs
+E) Adn
+= Cahîm, Sakar ve Hâviye cehennem adlarındandır.
+
+?? kuran
+Kur'an'da "Kevser" ne anlama gelir?
+A) Su
+B) Gece
+C) Yağmur
+*D) Çokluk, bol hayır
+E) Savaş
+= Kevser sûresi Hz. Peygamber'e verilen bol hayrı bildirir.
+
+?? kuran
+"Asr" sûresinde kurtuluş için hangi dört şart vardır?
+*A) İman, salih amel, hakkı tavsiye, sabrı tavsiye
+B) İlim, mal, güç, şöhret
+C) Hac, zekât, oruç, namaz
+D) Ticaret, evlilik, çocuk, mal
+E) Savaş, hicret, cihad, ganimet
+= Asr sûresi kısa fakat bütün dinî ilkeleri özetler.
+
+?? kuran
+"Tekâsür" sûresi neyi eleştirir?
+A) Zekâtı
+B) Haccı
+C) Namazı
+D) Orucu
+*E) Mal ve çokluk yarışını
+= Tekâsür 1'de çokluk yarışı kınanır.
+
+?? kuran
+"Hümeze" sûresi hangi davranışı kınar?
+A) Hac
+*B) Alay ve gıybet
+C) Namaz
+D) Zekât
+E) Oruç
+= Hümeze 1'de kaş göz işaretiyle alay edene veyl bildirilir.
+
+?? kuran
+"Nasr" sûresi hangi olayı müjdeler?
+A) Zekât
+B) Savaş
+*C) Allah'ın yardımı ve fethi
+D) Miras
+E) Hac emri
+= Nasr sûresi Mekke fethine işaret eder.
+
+?? tefsir
+Kur'an'ın indirildiği dil hangisidir?
+A) Latince
+B) Süryânice
+*C) Arapça
+D) İbranice
+E) Farsça
+= Yûsuf 2'de Kur'an'ın Arapça indirildiği belirtilir.
+
+?? tefsir
+Kur'an'da "tefekkür" ne demektir?
+A) Hac
+B) Zekât
+C) Ticaret
+*D) Düşünme ve akletme
+E) Savaş
+= Kur'an sık sık düşünmeye çağırır.
+
+?? tefsir
+"Hikmet" kelimesi Kur'an'da ne anlamda kullanılır?
+A) Güç
+B) Mal
+*C) Doğru bilgi ve isabetli hüküm
+D) Savaş
+E) Servet
+= Bakara 269'da hikmet verilen kişiye çok hayır verildiği bildirilir.
+
+?? tefsir
+"Takvâ" kelimesi ne demektir?
+A) Şöhret
+B) Savaş
+*C) Allah'a karşı sorumluluk bilinciyle korunmak
+D) Mal
+E) Güç
+= Hucurât 13'te en değerli kişi takvâsı en çok olandır.
+
+?? tefsir
+Kur'an'da "sabır" kavramı ne için övülür?
+A) Tembellik
+B) Zenginlik
+C) Hırs
+*D) Zorluklara dayanma ve doğru yolda devam
+E) Savaşmama
+= Zümer 10'da sabredenlere karşılık hesapsız verilir.
+
+?? tefsir
+"Şükür" kavramı ne anlama gelir?
+*A) Nimeti verene karşı teşekkür ve doğru kullanım
+B) Kibir
+C) İsraf
+D) Hırs
+E) Nankörlük
+= İbrâhîm 7'de şükredene nimetin artırılacağı bildirilir.
+
+?? tefsir
+"İsraf" Kur'an'da nasıl nitelenir?
+A) Övülür
+*B) Yasaklanmıştır, israf edenler sevilmez
+C) Sünnettir
+D) Mübahtır
+E) Farzdır
+= A'râf 31'de yiyin için fakat israf etmeyin buyrulur.
+
+?? kelam
+İslâm'da şükrün karşıtı nedir?
+A) İhsan
+B) Tevbe
+C) Sabır
+D) Tevekkül
+*E) Küfrân-ı nimet
+= Küfrân nimete nankörlüktür.
+
+?? kelam
+Kur'an'a göre insanın yaratılış gayesi nedir?
+A) Şöhret
+*B) Allah'a kulluk
+C) Servet
+D) Eğlence
+E) Savaş
+= Zâriyât 56'da insan ve cin kulluk için yaratılmıştır.
+
+?? kelam
+Peygamberlerin ortak çağrısı nedir?
+A) Servet
+B) Şöhret
+C) Savaş
+D) Ticaret
+*E) Tevhid
+= Her peygamber kavmini Allah'a kulluğa çağırmıştır.
+
+?? kelam
+Hz. Âdem'in yaratılışı Kur'an'da neyle anlatılır?
+A) Nurdan yaratılış
+B) Ateşten yaratılış
+C) Havadan yaratılış
+*D) Topraktan yaratılış ve ruh üfleme
+E) Sudan yaratılış
+= Hicr 28-29'da çamurdan yaratılıp ruh üflendiği bildirilir.
+
+?? kelam
+Şeytanın Âdem'e secde etmeyişinin sebebi nedir?
+*A) Kibir
+B) Yorgunluk
+C) Korku
+D) Unutkanlık
+E) Hastalık
+= A'râf 12'de İblis kendini üstün görmüştür.
+
+?? kelam
+Ehl-i sünnette "şefaat" kimler için umulur?
+*A) Günahkâr mü'minler için
+B) Müşrikler için
+C) Hayvanlar için
+D) Cinler için
+E) Kâfirler için
+= Şefaat Allah'ın izniyle mü'minler içindir.
+
+?? kelam
+Allah'a ortak koşan kişi hakkında hüküm nedir?
+A) Her zaman bağışlanır
+B) Hesaba çekilmez
+*C) Tevbe etmeden ölürse bağışlanmaz
+D) Hiç ceza almaz
+E) Meleğe dönüşür
+= Nisâ 48 şirkin tevbesiz bağışlanmayacağını bildirir.
+
+?? hadis
+"Ehl-i sünnet" hadis anlayışında sahih hadise tutum nedir?
+A) Yalnız tarihî sayar
+B) Yalnız ahlâk sayar
+C) Yok sayar
+D) Reddeder
+*E) Delil olarak kabul eder
+= Sahih hadis dinî hüküm kaynağıdır.
+
+?? hadis
+Hadisi inkâr edenler hakkında hüküm nedir?
+A) Çok faziletlidir
+B) Hiç sorun yoktur
+C) Sünnettir
+*D) Sünneti kaynak kabul etmeyen İslâm'ın temel kaynaklarından birini dışlar
+E) Farzdır
+= Kur'an sünnete uymayı emreder.
+
+?? hadis
+Hadislerin Kur'an karşısındaki işlevi nedir?
+*A) Açıklayıcı ve tamamlayıcıdır
+B) Reddedicidir
+C) Aynıdır
+D) Gereksizdir
+E) Tarihîdir
+= Nahl 44'te Peygamber'in Kur'an'ı açıklaması bildirilir.
+
+?? hadis
+"Ravi sıfatı" olarak "adâlet" ne demektir?
+A) Yaş
+*B) Dinî sorumluluk ve güvenilirlik
+C) Şöhret
+D) Zenginlik
+E) Güç
+= Râvinin adaleti sahih hadis şartlarındandır.
+
+?? hadis
+"Zabt" ne demektir?
+A) Hadisi gizlemesi
+*B) Râvinin hadisi iyi ezberleyip doğru aktarması
+C) Hadisi uydurması
+D) Hadisi çevirmesi
+E) Hadisi yazması
+= Zabt râvinin ikinci temel şartıdır.
+
+?? hadis
+Hadis uyduranları tespitte kullanılan ölçütlerden biri hangisidir?
+A) Okunur olması
+B) Güzel olması
+*C) Akla, Kur'an'a ve ahlâka aykırı olması
+D) Uzun olması
+E) Kısa olması
+= Mevzû hadisler çeşitli işaretlerle ortaya çıkarılır.
+
+?? hadis
+"Hadis hâfızı" unvanı kimlere verilir?
+A) Müezzinlere
+B) Vâizlere
+*C) Çok sayıda hadisi senetleriyle bilen âlimlere
+D) İmamlara
+E) Kur'an hâfızlarına
+= Hâfız hadis ilminde yüksek mertebedir.
+
+?? siyer
+Hz. Peygamber'in annesi Âmine hangi kabileden gelmektedir?
+*A) Zühre
+B) Adî
+C) Hâşim
+D) Mahzûm
+E) Teym
+= Âmine bint Vehb Zühre kabilesindendir.
+
+?? siyer
+Hz. Peygamber'in dedesi Abdülmuttalib hangi kabileden gelir?
+A) Zühre
+B) Adî
+C) Teym
+D) Mahzûm
+*E) Hâşim
+= Hâşim Kureyş'in önde gelen kolu idi.
+
+?? siyer
+Hz. Peygamber'in süt kardeşi kimdir?
+*A) Şeymâ
+B) Zeynep
+C) Fâtıma
+D) Rukiyye
+E) Hafsa
+= Şeymâ Halîme'nin kızıdır.
+
+?? siyer
+Hz. Peygamber'in "Muhammedü'l-Emîn" lakabı neden verilmiştir?
+A) Zengin olduğu için
+B) Tüccar olduğu için
+C) Savaşçı olduğu için
+*D) Güvenilir olduğu için
+E) Şair olduğu için
+= Kureyş ona emanetlerini bırakırdı.
+
+?? siyer
+Hacerü'l-Esved olayında Hz. Peygamber'in yaptığı hakemlik neyle ilgilidir?
+A) Hicret
+B) Ticaret
+C) Savaş ganimeti
+D) Evlilik
+*E) Kâbe'nin yeniden inşasında Hacerü'l-Esved'in yerine konması
+= Hz. Peygamber taşı örtü üzerine koyup kabilelerin birlikte taşımasını sağlamıştır.
+
+?? siyer
+Hz. Peygamber'in Ömer'in İslâm'a girmesi için yaptığı dua nasıldır?
+A) Ömer'e hidayet verme
+B) Ömer'i affetme
+*C) "Allah'ım İslâm'ı Ömer b. Hattâb ile güçlendir"
+D) Ömer'i sürgün et
+E) Ömer'i cezalandır
+= Hz. Ömer'in müslüman oluşu müslümanlara moral olmuştur.
+
+?? siyer
+Bîr-i Maûne olayı neyi ifade eder?
+*A) Müslüman kurrâların şehit edilmesini
+B) Bir evlenmeyi
+C) Bir ticaret anlaşmasını
+D) Bir hicreti
+E) Bir antlaşmayı
+= Hz. Peygamber'in gönderdiği Kur'an öğretmenleri hile ile şehit edilmiştir.
+
+?? mezhep
+Mâlikî fıkhında "amelü ehli'l-Medine" nedir?
+A) Zâhirî görüş
+B) Hanbelî görüş
+*C) Medine halkının sürekli uygulaması
+D) Hanefî görüş
+E) Şâfiî görüş
+= Mâlik bu uygulamayı delil kabul etmiştir.
+
+?? mezhep
+Hanefî mezhebinde "zâhirü'r-rivâye" kitapları kime aittir?
+A) Ahmed
+B) Evzâî
+C) Şâfiî
+*D) İmam Muhammed
+E) Mâlik
+= Zâhirü'r-rivâye İmam Muhammed'in altı kitabıdır.
+
+?? mezhep
+Hanbelî mezhebinin yaygın olduğu ülke hangisidir?
+A) Türkiye
+B) İran
+*C) Suudi Arabistan
+D) Pakistan
+E) Hindistan
+= Hanbelî mezhebi Suudi Arabistan'da egemendir.
+
+?? dinler
+İslâm'dan önceki Mecûsîliğin kutsal sembolü nedir?
+A) Haç
+B) Su
+C) Ay
+*D) Ateş
+E) Güneş
+= Mecûsîler ateşe tapan topluluktur.
+
+?? dinler
+Hristiyanlıkta Paskalya neyin kutlamasıdır?
+*A) Hz. İsa'nın dirilişinin
+B) Doğumunun
+C) Göğe yükselişinin
+D) Ölümünün
+E) Vaftizinin
+= Hristiyanlara göre diriliş bayramıdır.
+
+?? fikih
+Namazda hangi durumda sehiv secdesi gerekir?
+A) Farzın unutulmasında
+B) Her zaman
+C) Hiçbir durumda
+*D) Vâcibin unutularak terk edilmesinde
+E) Sünnetin unutulmasında
+= Vâcipler unutulursa sehiv secdesiyle telafi edilir.
