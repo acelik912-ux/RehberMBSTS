@@ -14,10 +14,10 @@ I. Zaruret bulunması ve başka çare kalmaması
 II. Organın para karşılığında alınıp satılabilmesi
 III. Bağışlayanın veya yakınlarının izninin bulunması
 ifadelerinden hangileri kararda yer alan şartlardandır?
-*A) I ve III
+A) Yalnız I
 B) Yalnız II
-C) Yalnız I
-D) I ve II
+C) I ve II
+*D) I ve III
 E) I, II ve III
 = Kurul; zaruret, ehil hekim kanaati ve bağışçının ya da yakınlarının iznini şart koşmuş, organ alım satımını ise caiz görmemiştir.
 
@@ -139,11 +139,11 @@ I. Hamile kadının iddeti doğumla sona erer.
 II. Kocası vefat eden ve hamile olmayan kadın dört ay on gün iddet bekler.
 III. Zifaftan önce boşanan kadın iddet beklemez.
 ifadelerinden hangileri doğrudur?
-A) Yalnız II
-B) Yalnız I
-*C) I, II ve III
+A) Yalnız I
+B) Yalnız II
+C) I ve II
 D) II ve III
-E) I ve II
+*E) I, II ve III
 = Talâk 4, Bakara 234 ve Ahzâb 49. âyetlerde bu üç hüküm bildirilir.
 
 ?? fikih
@@ -244,11 +244,11 @@ I. Meal, Kur'an'ın kendisi değil, onun anlamının başka dile aktarımıdır.
 II. Hanefî mezhebine göre namazda kıraat yerine meal okunabilir.
 III. Mealler mütercimin anlayışını yansıttığından tefsirle birlikte değerlendirilmelidir.
 ifadelerinden hangileri doğrudur?
-*A) I ve III
-B) I ve II
-C) I, II ve III
-D) Yalnız I
-E) Yalnız II
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+*D) I ve III
+E) I, II ve III
 = Meal Kur'an hükmünde değildir; namazdaki kıraat farzı Arapça Kur'an okunarak yerine getirilir.
 
 ?? kuran
@@ -294,11 +294,11 @@ I. Âyetin doğru anlaşılmasına yardım eder.
 II. Hükmün hikmetini kavramayı kolaylaştırır.
 III. Âyetin hükmünü yalnızca iniş sebebi olan olayla sınırlar.
 ifadelerinden hangileri doğrudur?
-A) I, II ve III
-*B) I ve II
-C) Yalnız III
-D) Yalnız I
-E) II ve III
+A) Yalnız I
+B) Yalnız III
+*C) I ve II
+D) II ve III
+E) I, II ve III
 = "Hüküm sebebin özelliğine değil lafzın genelliğine göredir" ilkesi gereği âyetin hükmü iniş sebebiyle sınırlı kalmaz.
 
 ?? tefsir
@@ -334,11 +334,11 @@ I. Tevrât Hz. Mûsâ'ya indirilmiştir.
 II. Zebûr Hz. Îsâ'ya indirilmiştir.
 III. Kur'an'ın korunmasını Allah üstlenmiştir.
 ifadelerinden hangileri doğrudur?
-A) Yalnız II
-B) I ve II
-C) Yalnız I
-D) I, II ve III
-*E) I ve III
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+*D) I ve III
+E) I, II ve III
 = Zebûr Hz. Dâvûd'a verilmiştir; Hicr 9'da Kur'an'ın Allah tarafından korunacağı bildirilir.
 
 ?? kelam
@@ -411,11 +411,11 @@ I. Sahîh-i Müslim'e şerh yazmıştır.
 II. Kırk hadis derlemesi meşhurdur.
 III. Kütüb-i Sitte'den birinin müellifidir.
 ifadelerinden hangileri doğrudur?
-A) I, II ve III
-*B) I ve II
-C) Yalnız III
+A) Yalnız I
+B) Yalnız III
+*C) I ve II
 D) II ve III
-E) Yalnız I
+E) I, II ve III
 = Nevevî'nin el-Minhâc adlı Müslim şerhi ve el-Erbaûn'u vardır; Kütüb-i Sitte müelliflerinden değildir.
 
 ?? hadis
@@ -507,9 +507,9 @@ II. Nizâmülmülk Nizâmiye medreselerini kurmuştur.
 III. Malazgirt Zaferi Sultan Melikşah döneminde kazanılmıştır.
 ifadelerinden hangileri doğrudur?
 A) Yalnız I
-*B) I ve II
-C) II ve III
-D) Yalnız III
+B) Yalnız III
+*C) I ve II
+D) II ve III
 E) I, II ve III
 = Malazgirt Zaferi 1071'de Sultan Alparslan döneminde kazanılmıştır.
 
@@ -564,10 +564,10 @@ I. Kur'an'da adı geçen inanç gruplarındandır.
 II. Günümüzde Mandeiler olarak bilinen grup Hz. Yahyâ'ya büyük saygı gösterir.
 III. Akan suda yapılan vaftiz ritüeli önemlidir.
 ifadelerinden hangileri doğrudur?
-A) I ve II
-B) I ve III
-C) II ve III
-D) Yalnız I
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
 *E) I, II ve III
 = Sâbiîler Kur'an'da üç yerde anılır; Irak ve İran'da yaşayan Mandeiler suda vaftize büyük önem verir.
 
