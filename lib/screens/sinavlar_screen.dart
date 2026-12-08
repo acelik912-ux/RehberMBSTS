@@ -20,8 +20,9 @@ Future<List<Question>> sinavYukle(int n) async {
   return [for (final q in j) Question.fromJson(q as Map<String, dynamic>)];
 }
 
-/// ÖSYM neti: doğru − yanlış/4.
-double sinavNet(int dogru, int yanlis) => dogru - yanlis / 4;
+/// DİB-MBSTS'de yanlışlar dikkate alınmaz: ham puan = doğru sayısı
+/// (ÖSYM 2025 kılavuzu). Yanlış parametresi bilinçli olarak kullanılmıyor.
+double sinavNet(int dogru, int yanlis) => dogru.toDouble();
 
 (int, int, int) sinavOzet(List<Question> qs, List<int> ans) {
   var d = 0, y = 0, b = 0;
@@ -192,7 +193,7 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
         content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text('Doğru: $d   Yanlış: $y   Boş: $b', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700)),
           const SizedBox(height: 6),
-          Text('Net: ${sinavNet(d, y).toStringAsFixed(2)}  (4 yanlış 1 doğruyu götürür)'),
+          Text('Ham puan: ${sinavNet(d, y).toStringAsFixed(0)} / ${_qs!.length}  (MBSTS\'de yanlış doğruyu götürmez; boş bırakma)'),
           const SizedBox(height: 10),
           for (final a in areas.where((a) => a.questions > 0))
             Builder(builder: (_) {

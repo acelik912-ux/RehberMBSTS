@@ -409,8 +409,8 @@ void main() {
 }
 
 void sinavTestleri() {
-  test('sınav neti: doğru - yanlış/4', () {
-    expect(sinavNet(40, 8), 38);
-    expect(sinavNet(0, 4), -1);
+  test('sınav neti: MBSTS\'de yanlış doğruyu götürmez', () {
+    expect(sinavNet(40, 8), 40);
+    expect(sinavNet(0, 4), 0);
   });
 }
