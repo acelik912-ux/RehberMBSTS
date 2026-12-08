@@ -1,0 +1,539 @@
+?? fikih
+Fıkıh usulünde ittifakla kabul edilen aslî deliller hangileridir?
++ Kitap, sünnet, icmâ, kıyas
+- İstihsan, istislah, istishâb, örf
+- Kitap, sünnet, örf, istihsan
+- İcmâ, kıyas, istishâb, kavl-i sahâbî
+- Kitap, istihsan, sedd-i zerâi', icmâ
+= Kitap, sünnet, icmâ ve kıyas aslî delillerdir; istihsan, istislah, istishâb, örf gibi deliller fer'î ve tartışmalıdır.
+
+?? fikih
+İcmâın kesinleşmesi için müctehidlerin vefat etmiş olması şartına ne denir?
++ İnkırâzü'l-asr
+- Sükût
+- İstishâb
+- Tevâtür
+- İstihsan
+= Bu şartı arayanlara göre o kuşak hayattayken görüşünden dönebilir; şart aranmazsa icmâ hemen bağlayıcı olur.
+
+?? fikih
+Bazı müctehidlerin görüşünü bildirip diğerlerinin susarak onayladığı icmâ türüne ne denir?
++ Sükûtî icmâ
+- Sarih icmâ
+- Mütevâtir icmâ
+- Fer'î icmâ
+- Mutlak icmâ
+= Sükûtî icmâ tartışmalıdır; sarih icmâda ise hepsi görüşünü açıkça bildirir.
+
+?? fikih
+Kıyasın dört rüknü hangileridir?
++ Asl, fer', hüküm, illet
+- Asl, sebep, şart, mâni'
+- Nas, icmâ, örf, illet
+- Fer', istihsan, hüküm, örf
+- Asl, şart, mâni', hüküm
+= Şarap asl, bira fer', haramlık hüküm, sarhoş edicilik illettir.
+
+?? fikih
+Kıyasta illetin şartlarından biri olmayan hangisidir?
++ Tevâtürle sabit olması
+- Zâhir olması
+- Munzabıt olması
+- Münâsip olması
+- Müteaddî olması
+= İllet açık, belirli, hükümle uyumlu ve başka olaylara geçebilir olmalıdır; tevâtürle sabit olması şart değildir.
+
+?? fikih
+Yırtıcı kuşların artığının, gagaları kemik olduğu için temiz sayılması hangi delile örnektir?
++ İstihsan
+- İstishâb
+- İstislah
+- Sedd-i zerâi'
+- Örf
+= Genel kurala göre yırtıcı hayvan artığı necistir; daha güçlü bir gerekçeyle bundan vazgeçmek istihsandır.
+
+?? fikih
+Birbirine benzeyen hükümler arasındaki farkları inceleyen fıkıh dalı hangisidir?
++ Furûk
+- Kavâid
+- Edebü'l-kâdî
+- Harâc
+- Ahkâmu's-sultâniyye
+= Kavâid külli kâideleri, edebü'l-kâdî yargılama usulünü, harâc kamu maliyesini, ahkâmu's-sultâniyye devlet teşkilatını konu alır.
+
+?? fikih
+Kamu maliyesini konu alan Ebû Yûsuf'un eseri hangisidir?
++ Kitâbü'l-Harâc
+- el-Mebsût
+- el-Hidâye
+- er-Risâle
+- el-Muğnî
+= Ebû Yûsuf'un Kitâbü'l-Harâc'ı kamu maliyesine dair temel fıkıh eseridir.
+
+?? fikih
+Cezalar ve hadler fıkhın hangi ana bölümüne girer?
++ Ukûbât
+- İbâdât
+- Muâmelât
+- Ahkâmu's-sultâniyye
+- Kavâid
+= İbâdât namaz, oruç, zekât, hac; muâmelât alım-satım, evlilik, miras, borçlar; ukûbât cezalar ve hadlerdir.
+
+?? fikih
+Hakkullah ile ilgili hangisi doğrudur?
++ Toplum yararını gözetir; kul bundan vazgeçemez
+- Kişi menfaatini gözetir; sahibi bağışlayabilir
+- Yalnız mala ilişkin haklardır
+- Yalnız kısas hakkıdır
+- Her zaman bağışlanabilir
+= Namaz ve had hakkullah örneğidir; kişi menfaati olan hakkul'ibâdı ise sahibi bağışlayabilir.
+
+?? fikih
+Zekâtta "emvâl-i zâhire" (açık mallar) nelerdir?
++ Hayvanlar ve toprak ürünleri
+- Altın ve gümüş
+- Ticaret malları
+- Nakit para
+- Ev ve eşya
+= Açık mallarda borç, öşre engel değildir.
+
+?? fikih
+Zekâtın şartlarından biri olmayan hangisidir?
++ Malın nâmî (artıcı) olmaması
+- Müslüman olmak
+- Malın nisap miktarına ulaşması
+- Temel ihtiyaçtan ve borçtan fazla olması
+- Üzerinden bir yıl geçmesi
+= Zekât için mal artıcı (nâmî) olmalıdır; ayrıca sahibi Müslüman, akıllı, ergen ve hür olmalıdır.
+
+?? fikih
+Hanefîye göre haccın rükünleri hangileridir?
++ Arafat vakfesi ve ziyaret tavafı
+- Sa'y ve Müzdelife vakfesi
+- Telbiye ve cemre
+- Kurban ve tıraş
+- Veda tavafı ve sa'y
+= İhram şarttır; Arafat vakfesi ve ziyaret tavafı rükündür, Müzdelife vakfesi vâciptir.
+
+?? fikih
+Arafat'ta 9 Zilhicce günü öğle ve ikindi namazlarının birleştirilmesine ne denir?
++ Cem-i takdim
+- Cem-i te'hir
+- Kasr
+- Kaza
+- Teşrik
+= Öğle ve ikindi öğle vaktinde birleştirilir; akşam Müzdelife'ye geçilir.
+
+?? fikih
+İbadette vekâletle ilgili hangisi doğrudur?
++ Zekât vekâletle verilebilir; namaz ve oruç vekâletle yapılamaz
+- Namaz vekâletle kılınabilir
+- Oruç vekâletle tutulabilir
+- Zekât vekâletle verilemez
+- Hac hiçbir hâlde vekâletle yapılamaz
+= Malî ibadetlerde vekâlet caizdir; haccın ise sürekli acizlik hâlinde bedel hac olarak yapılması caizdir.
+
+?? fikih
+Kocası ölen ve hamile olmayan kadının iddeti ne kadardır?
++ 4 ay 10 gün
+- 3 ay
+- 3 hayız
+- 6 ay
+- 1 yıl
+= Zifaf veya halvet olmasa da kocası ölen kadın dört ay on gün bekler; iddet nesebi korumak ve eşin hatırasına saygı için tutulur.
+
+?? fikih
+Şâfiîye göre nikâhın rükünleri nelerdir?
++ İcap-kabul, eşler, veli ve iki şahit
+- Yalnız icap ve kabul
+- Yalnız mehir ve şahit
+- Yalnız veli ve mehir
+- Yalnız resmî kayıt
+= Hanefîde rükün yalnız icap ve kabuldur; Şâfiî buna eşleri, veliyi ve iki şahidi de ekler.
+
+?? fikih
+Erkek için sünnet olan kefen hangi üç parçadan oluşur?
++ Kamîs, izâr, lifâfe
+- Kamîs, izâr, başörtüsü
+- İzâr, lifâfe, göğüs bezi
+- Kamîs, lifâfe, başörtüsü
+- İzâr, başörtüsü, göğüs bezi
+= Kadına ek olarak başörtüsü ve göğüs bezi konur, böylece toplam beş parça olur.
+
+?? fikih
+Hâkimin hüküm verirken dayandığı ölçü hakkında hadise göre hangisi doğrudur?
++ Açık delillere göre hükmeder; gizliyi Allah bilir
+- Gizli niyetlere göre hükmeder
+- Yalnız vicdanına göre hükmeder
+- Yalnız yeminle hükmeder
+- Yalnız ikrarla hükmeder
+= İspat vasıtaları ikrar, şehâdet, yemin, nükûl, karîne ve kitâbettir; tapu kitâbet sayılır.
+
+?? fikih
+Parayı parayla değişmeye ve misli malı geri ödenmek üzere borç vermeye sırasıyla ne denir?
++ Sarf ve karz
+- Hibe ve âriyet
+- Bey' ve icâre
+- Karz ve sarf
+- Vedîa ve rehin
+= Sarf akit matrisinde yer almaz; karz misli malı geri ödenmek üzere borç vermektir.
+
+?? kuran
+Sûre başlarındaki harflere (Elif-Lâm-Mîm gibi) ne ad verilir?
++ Hurûf-ı mukattaa
+- Garîbü'l-Kur'ân
+- Müşkilü'l-Kur'ân
+- Mübhemât
+- Münâsebât
+= Hz. Ebû Bekir bu harflere "Kur'an'ın sırrı" demiştir.
+
+?? kuran
+Kur'an'da geçen az bilinen, anlaşılması güç kelimeleri açıklayan ilim hangisidir?
++ Garîbü'l-Kur'ân
+- Müşkilü'l-Kur'ân
+- Esbâb-ı nüzûl
+- Fezâil
+- Münâsebât
+= Müşkilü'l-Kur'ân ise çelişkili görünen âyetleri uzlaştırır.
+
+?? kuran
+Sûre ve âyetlerin faziletlerini konu alan Kur'an ilmi hangisidir?
++ Fezâil
+- Münâsebât
+- Mübhemât
+- Nesh
+- Vücûh
+= Muavvizât okumak fezâil konusuna örnektir.
+
+?? kuran
+Âyetler arasındaki ilişkiyi inceleyen Kur'an ilmi hangisidir?
++ Münâsebât
+- Fezâil
+- Garîbü'l-Kur'ân
+- Müşkilü'l-Kur'ân
+- Hurûf-ı mukattaa
+= Münâsebât sûre içindeki ve sûreler arasındaki bağlantıları inceler.
+
+?? kuran
+Kıraat ilminde bir imamdan kıraati alıp nakleden âlime ne denir?
++ Ravi
+- Tarik
+- Vecih
+- İmam
+- Şâz
+= Ravi imamdan alıp nakleder; tarik raviden alana nispet edilir.
+
+?? kuran
+Âsım kıraatinin ravisi olarak bilinen ve yaygın okuyuşa adını veren kişi kimdir?
++ Hafs
+- Nâfi'
+- Verş
+- Kâlûn
+- Kisâî
+= Hafs, Âsım kıraatinin ravisidir; bugün yaygın okunan kıraat Hafs rivayetidir.
+
+?? kuran
+Kıraatte okuyucunun tercihine bağlı okuyuş farklılığına ne denir?
++ Vecih
+- Tarik
+- Rivayet
+- Ravi
+- İmam
+= Rivayet bir imamın ravilerinin farklı naklettiği okuyuştur.
+
+?? tefsir
+Nesefî'nin Medârikü't-tenzîl'i hangi çizgide bir tefsirdir?
++ Mâtürîdî-Hanefî
+- Mutezilî
+- Eş'arî
+- Hâricî
+- Şiî
+= Râzî'nin Mefâtîhu'l-gayb'ı Eş'arî, Zemahşerî'nin el-Keşşâf'ı Mutezilîdir.
+
+?? tefsir
+İrşâdü'l-akli's-selîm hangi âlime aittir?
++ Ebüssuûd Efendi
+- Taberî
+- Beyzâvî
+- Kuşeyrî
+- Sülemî
+= Ebüssuûd Efendi Osmanlı şeyhülislamıdır; eseri dirayet tefsiri grubuna girer.
+
+?? tefsir
+Tefsîrü'l-Kur'âni'l-azîm hangi âlime aittir ve hangi tefsir türündedir?
++ İbn Kesîr; rivayet tefsiri
+- Zemahşerî; dirayet tefsiri
+- Râzî; işârî tefsir
+- Kuşeyrî; rivayet tefsiri
+- Beyzâvî; ilmî tefsir
+= İbn Kesîr'in eseri rivayet (me'sûr) tefsirleri arasındadır.
+
+?? tefsir
+ed-Dürrü'l-mensûr kime aittir?
++ Suyûtî
+- Taberî
+- İbn Kesîr
+- Beyzâvî
+- Nesefî
+= Suyûtî'nin eseri rivayet tefsirleri arasında sayılır.
+
+?? tefsir
+Letâifü'l-işârât adlı işârî tefsir kime aittir?
++ Kuşeyrî
+- Sülemî
+- Zemahşerî
+- Râzî
+- Cevherî
+= Sülemî'nin işârî tefsiri ise Hakâiku't-tefsîr'dir.
+
+?? tefsir
+İ'râbü'l-Kur'ân, Garîbü'l-Kur'ân ve Meâni'l-Kur'ân başlıklı eserler hangi tefsir türüne girer?
++ Lügavî (filolojik) tefsir
+- İşârî tefsir
+- İlmî tefsir
+- Ahkâm tefsiri
+- Konulu tefsir
+= Lügavî tefsir lafız ve cümlelerin anlamına, dil inceliklerine odaklanır.
+
+?? tefsir
+Sahabe dönemi tefsiriyle ilgili hangisi doğrudur?
++ Tefsir henüz yazıya geçirilmemişti ve ihtilaflar çeşitlilik içindeydi
+- Kur'an'ın tamamı eksiksiz tefsir edilmişti
+- Tefsirler resmî olarak tedvin edilmişti
+- Zıt görüşler çok yaygındı
+- Hiç içtihat yapılmadı
+= Sahabe dönemi tefsirinde ihtilaf çeşitlilik (tenevvu') biçimindedir, zıtlık yoktur.
+
+?? kelam
+Mâtürîdî'nin kelam alanındaki ana eseri hangisidir?
++ Kitâbü't-Tevhîd
+- el-Muğnî
+- İlcâmü'l-avâm
+- Mefâtîhu'l-gayb
+- el-Keşşâf
+= Mâtürîdî Semerkant'ta kurduğu ekolde akıl ile nakli dengeler ve imanı kalple tasdik sayar.
+
+?? kelam
+Gazzâlî'nin ölümünden kısa süre önce yazdığı ve halkı kelam tartışmalarından uzak tutmayı öğütleyen son kelam eseri hangisidir?
++ İlcâmü'l-avâm an ilmi'l-kelâm
+- Kitâbü't-Tevhîd
+- el-Muğnî
+- Şerhu'l-Usûli'l-hamse
+- Müteşâbihü'l-Kur'ân
+= İlcâmü'l-avâm 505/1111'de yazılmış, müteşâbihlerde selefin tavrını anlatan kitaptır.
+
+?? kelam
+Kadı Abdülcebbâr'ın Mutezile kelamının ansiklopedisi sayılan eseri hangisidir?
++ el-Muğnî
+- Kitâbü't-Tevhîd
+- İlcâmü'l-avâm
+- Mefâtîhu'l-gayb
+- el-Keşşâf
+= Kadı Abdülcebbâr Basra Mutezilesinin son büyük temsilcisidir.
+
+?? kelam
+Mihne olayını başlatan halife kimdir ve hangi tarihte?
++ Me'mûn; 218/833
+- Hârûnürreşîd; 170/786
+- Mu'tasım; 227/842
+- Muâviye; 41/661
+- Mütevekkil; 232/847
+= Me'mûn "Kur'an mahlûktur" görüşünü kabul ettirmek için âlim ve kadıları sorguladı.
+
+?? kelam
+Mutezile'nin adını ve kuruluşunu doğuran olay hangisidir?
++ Vâsıl b. Atâ'nın Hasan-ı Basrî'nin meclisinden ayrılması
+- Cemel Vakası
+- Hudeybiye Antlaşması
+- Sıffîn'deki tahkim
+- Kerbelâ olayı
+= Vâsıl, büyük günah işleyenin "iki yer arasında" olduğunu söyleyip ayrıldı; i'tizâl "ayrılmak" demektir.
+
+?? kelam
+Büyük günah işleyen Müslüman hakkında Ehl-i sünnet görüşü hangisidir?
++ Günahkâr mümindir; ebedî cehennemde kalmaz
+- Kâfirdir
+- Ne mümin ne kâfirdir
+- Günahı hiç etkilemez
+- Hemen kâfir olur
+= Haricîler kâfir, Mutezile fâsık sayar; Ehl-i sünnet Allah dilerse affeder, dilerse cezalandırır der.
+
+?? kelam
+Hayatın ve canlıların örneksiz yaratılmasından Allah'ın varlığına ulaşan delil hangisidir?
++ İhtirâ delili
+- Hudûs delili
+- Temânu' delili
+- Kabûl-i âmme delili
+- Fıtrat delili
+= İbn Rüşd, ihtirâyı inâyet delili ile birlikte Kur'an'ın kullandığı iki temel delilden biri sayar.
+
+?? hadis
+Hz. Peygamber'in söz, davranış ve onaylarına göre sünnetin üç türü hangisidir?
++ Kavlî, fiilî, takrîrî
+- Mütevâtir, meşhur, garîb
+- Merfû, mevkuf, maktû
+- Sahih, hasen, zayıf
+- Farz, vâcip, sünnet
+= Takrîrî sünnet, yanında yapılan bir şeye ses çıkarmamasıdır.
+
+?? hadis
+Bir ravinin rivayetinin kabul edilmesi için aranan iki temel şart hangisidir?
++ Adalet ve zabt
+- Şöhret ve nesep
+- Yaş ve mezhep
+- Hafıza ve şöhret
+- Ravi sayısı ve yazılı olma
+= Her ikisini de taşıyan raviye sika denir.
+
+?? hadis
+Tahammül yollarının en üstünü hangisidir?
++ Semâ' (hocanın okuduğunu dinlemek)
+- İcâzet
+- Münâvele
+- Vicâde
+- Mükâtebe
+= Semâ' en üstün yoldur; öğrencinin okuyup hocanın onayladığı yol arz (kırâat) adını alır.
+
+?? hadis
+"Ameller niyetlere göredir" hadisinin Ümmü Kays ile evlenmek için hicret eden kişi üzerine söylendiğini araştıran ilim hangisidir?
++ Esbâbü vürûdi'l-hadis
+- Garîbü'l-hadis
+- Muhtelifü'l-hadis
+- İlelü'l-hadis
+- Ricâlü'l-hadis
+= Esbâbü vürûd hadisin söylenme sebebini inceler; Kur'an'daki karşılığı esbâb-ı nüzûldür.
+
+?? hadis
+Abdullah b. Amr b. Âs'ın Peygamber'in izniyle yazdığı sahife hangisidir?
++ es-Sahîfetü's-sâdıka
+- Sahîfetü Hemmâm
+- Muvatta
+- el-Müsned
+- Sünen
+= Hadislerin ilk kez tedvin döneminde yazıldığı düşüncesi yanlıştır; sahifeler daha öncedir.
+
+?? hadis
+Çelişkili görünen hadislerde izlenen yöntem sırası hangisidir?
++ Önce cem' (uzlaştırma), sonra nesh, sonra tercih
+- Önce tercih, sonra nesh, sonra cem'
+- Önce nesh, sonra tercih, sonra cem'
+- Hemen reddetmek
+- Hepsini birlikte uygulamak
+= Bu işi muhtelifü'l-hadis (müşkilü'l-hadis) yapar.
+
+?? hadis
+Bir eserin şartlarına uyduğu hâlde o eserde bulunmayan hadisleri toplayan eserin adı nedir?
++ Müstedrek
+- Müstahrec
+- Zevâid
+- Etrâf
+- Mu'cem
+= Hâkim en-Nîsâbûrî'nin el-Müstedrek'i Buhârî ve Müslim'in şartlarına uyan ama onlarda olmayan hadisleri toplar.
+
+?? siyer
+Hz. Osman döneminde hangi deniz fethi gerçekleşmiştir?
++ Kıbrıs
+- Sicilya
+- Girit
+- Rodos
+- İstanbul
+= Hz. Osman döneminde mushaf çoğaltılıp şehirlere gönderildi ve Kıbrıs fethedildi.
+
+?? siyer
+Hz. Ali başkenti nereye taşımıştır?
++ Kûfe
+- Şam
+- Basra
+- Bağdat
+- Mekke
+= Hz. Ali 35-40/656-661'de halife olmuş ve bir Haricî tarafından şehit edilmiştir.
+
+?? siyer
+Abbâsîler hangi tarihte kurulmuş ve başkentleri neresidir?
++ 132/750; Bağdat
+- 41/661; Şam
+- 132/750; Şam
+- 64/684; Kûfe
+- 218/833; Semerra
+= Abbâsîler Emevîleri yıkarak kuruldu ve 1258'de Moğollar Bağdat'ı yıkınca Kahire'de sembolik olarak sürdü.
+
+?? siyer
+Abbâsîlerin Hârûnürreşîd'den sonraki, Beytü'l-hikme'yi geliştiren halifesi kimdir?
++ Me'mûn
+- Mu'tasım
+- Muâviye
+- Mansûr
+- Mütevekkil
+= Me'mûn döneminde Grekçe felsefe ve bilim eserlerinin Arapçaya çevirisi hızlanmıştır.
+
+?? siyer
+Endülüs Emevîleri hangi koldandır?
++ Mervânî
+- Süfyânî
+- Abbâsî
+- Fâtımî
+- Murâbıt
+= Süfyânî dönemi II. Muâviye ile kapanmış, halifelik Mervân b. Hakem'in soyunda sürmüştür.
+
+?? siyer
+Hayber'in fethiyle ilgili hangisi doğrudur?
++ İktisadi rahatlık sağlamış ve Hicaz'da Yahudi tehdidini bitirmiştir
+- Hz. Peygamber'in ilk büyük zaferidir
+- Hendek ile aynı yıldadır
+- Mekke'nin fethinden sonra olmuştur
+- Bizans'a karşı yapılmıştır
+= Hayber 7/628'dedir ve Hz. Ali'nin kahramanlığıyla anılır.
+
+?? siyer
+Hz. Ebû Bekir döneminde valiliklerden hangisi bulunmamaktadır?
++ Mısır
+- Yemen
+- Hadramut
+- Bahreyn
+- Umman
+= Mısır Hz. Ömer döneminde fethedilmiştir.
+
+?? mezhep
+Küni ve Kader ilkeleri hangi Bâtınî Şiî kola aittir?
++ İsmâilîlik
+- İmâmiyye
+- Zeydiyye
+- Yezîdîlik
+- Dürzîlik
+= İsmâilîlik imametin İsmail'e geçtiğini kabul eder; Fâtımî devleti buna dayanır.
+
+?? mezhep
+Kadiyânîliğin Kadiyan ve Lahor kollarının ayrılma sebebi nedir?
++ Mirza Gulam Ahmed'in nebi olup olmadığı
+- İmametin kime ait olduğu
+- Kur'an'ın yaratılmış olup olmadığı
+- Hacca gidilip gidilmeyeceği
+- Takiyenin caiz olup olmadığı
+= Kadiyan kolu onu nebi, Lahor kolu yalnızca müceddid sayar; 1914'te ayrılmışlardır.
+
+?? mezhep
+Bâtınî yorum ile işârî tefsir arasındaki fark nedir?
++ İşârî tefsir zâhiri kabul eder; Bâtınîlik zâhiri iptal edebilir
+- İkisi de zâhiri tamamen reddeder
+- İşârî tefsir zâhiri iptal eder
+- Fark yoktur
+- Bâtınîlik yalnız fıkıhla ilgilidir
+= Bâtınîlik İsmâilîlik, Dürzîlik ve Nusayrîlik gibi akımların ortak adıdır.
+
+?? dinler
+Protestanlıkta kaç sakrament vardır ve hangileridir?
++ İki; vaftiz ve evharistiya
+- Yedi
+- Üç; vaftiz, evlilik, evharistiya
+- Bir; vaftiz
+- Hiç yok
+= Katoliklikte sakrament yedidir; Protestanlık papa otoritesini reddeder ve tek otorite olarak Kutsal Kitap'ı alır.
+
+?? dinler
+Mecûsîliğin (Zerdüştlüğün) kutsal kitabı hangisidir?
++ Avesta
+- Ginza
+- Kitâb-ı Akdes
+- Resâilü'l-hikme
+- Kitâbü'l-Beyân
+= Zerdüşt'e dayanan eski İran dinidir; bugün İran'da ve Hindistan'da (Parsîler) yaşar.
