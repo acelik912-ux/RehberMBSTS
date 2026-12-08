@@ -1,0 +1,539 @@
+?? fikih
+Hanefî mezhebine göre abdestin farzlarının sayısı kaçtır?
++ Dört
+- Üç
+- Beş
+- Altı
+- Yedi
+= Yüzü yıkamak, kolları dirseklerle yıkamak, başın dörtte birini mesh etmek ve ayakları topuklarla yıkamak abdestin dört farzıdır.
+
+?? fikih
+Hanefî mezhebine göre hayız (âdet) süresinin en uzunu kaç gündür?
++ On gün
+- Yedi gün
+- Beş gün
+- On beş gün
+- Kırk gün
+= Hanefîde hayzın en az süresi üç, en çok süresi on gündür. Nifasın en uzun süresi kırk gündür.
+
+?? fikih
+Nifas (lohusalık) süresinin en uzunu Hanefî mezhebine göre kaç gündür?
++ Kırk gün
+- On gün
+- Yirmi gün
+- Altmış gün
+- Otuz gün
+= Doğumdan sonraki kanama en fazla kırk gün nifas sayılır; bu süre geçen kanama istihâzadır.
+
+?? fikih
+Aşağıdakilerden hangisi teyemmümün şartlarından biridir?
++ Suyun bulunmaması veya kullanılmasının zarar vermesi
+- Hava sıcak olması
+- Namaz vaktinin geçmesi
+- Cemaatle namaz kılmak
+- Sabah namazı olması
+= Su bulunamadığında ya da hastalık gibi nedenlerle suyun kullanımı zarar verdiğinde teyemmüm yapılır.
+
+?? fikih
+Hanefî mezhebine göre farz namazların her rekâtında Fâtiha okumanın hükmü nedir?
++ Vacip
+- Farz
+- Sünnet
+- Müstehap
+- Mekruh
+= Hanefîde Fâtiha okumak vaciptir; kıraat farzı ise bir âyet okumakla yerine gelir.
+
+?? fikih
+Hanefî mezhebine göre günde kılınan sünnet-i müekkede namazların rekât sayısı toplam kaçtır?
++ On iki
+- Sekiz
+- On
+- Yirmi
+- Beş
+= Sabahın 2, öğlenin ilk 4 ve son 2, akşamın 2, yatsının son 2 rekâtı, toplam on iki rekât sünnet-i müekkededir.
+
+?? fikih
+Hanefî mezhebinde yolcu, gittiği yerde kaç gün kalmaya niyet ederse mukim olur?
++ On beş gün veya daha fazla
+- Üç gün
+- Beş gün
+- Yedi gün
+- Otuz gün
+= Hanefîde bir yerde on beş gün veya daha uzun kalmaya niyet eden kişi mukim sayılır ve namazı kısaltmaz.
+
+?? fikih
+Hanefî mezhebine göre cem' (iki namazı birleştirme) hangi durumda caizdir?
++ Hacda Arafat ve Müzdelife'de
+- Yağmurlu havada
+- Hasta olunca
+- Yolculuk sırasında
+- Her zaman
+= Hanefî mezhebinde namazları birleştirme yalnızca haccın Arafat (öğle-ikindi) ve Müzdelife (akşam-yatsı) vakfelerinde yapılır.
+
+?? fikih
+Sığır cinsi kurbanlıkların en az kaç yaşında olması gerekir?
++ İki yaşını doldurmuş
+- Altı aylık
+- Bir yaşında
+- Üç yaşında
+- Beş yaşında
+= Sığır cinsi hayvan iki, deve beş, koyun ve keçi bir yaşını doldurmuş olmalıdır.
+
+?? fikih
+Yeni doğan çocuk için şükür amacıyla hayvan kesmeye ne ad verilir?
++ Akîka
+- Kurban
+- Adak
+- Fidye
+- Hedy
+= Akîka, çocuğun doğumunun yedinci günü şükür olarak kesilen kurbanlıktır.
+
+?? fikih
+Tavaf kaç şavttır (tur)?
++ Yedi
+- Üç
+- Beş
+- On
+- On iki
+= Tavaf Hacerülesved hizasından başlayıp yedi tur dönülerek tamamlanır.
+
+?? fikih
+Bir şeyi bizzat kendi üzerine yükümlü kılmak amacıyla yapılan adağa ne denir?
++ Nezir
+- Yemin
+- Kefâret
+- Fidye
+- Vasiyet
+= Nezir, kişinin ibadet cinsinden bir şeyi kendi üzerine vacip kılmasıdır.
+
+?? fikih
+Aynı anda nikâh altında bulundurulması haram olan iki kadın hangisidir?
++ İki kız kardeş
+- İki arkadaş
+- İki komşu
+- İki uzak akraba
+- İki yabancı
+= İki kız kardeşi ve hala-yeğen, teyze-yeğen gibi çiftleri aynı anda nikâhta tutmak haramdır (Nisâ 23).
+
+?? fikih
+Aşağıdakilerden hangisi Hanefîde nikâhta kefâet ölçülerinden biri değildir?
++ Güzellik
+- Nesep
+- Din
+- Hürriyet
+- Meslek
+= Hanefî fıkhında denklik ölçüleri nesep, din, hürriyet, mal ve meslek gibi şeylerdir; güzellik ölçü değildir.
+
+?? fikih
+Bir malın karşılıksız kullanıma verilmesine ne ad verilir?
++ Âriyet
+- Vedîa
+- Rehin
+- Kefâlet
+- İcâre
+= Âriyet, malın karşılıksız olarak geçici kullanıma verilmesidir; vedîa ise saklanmak üzere bırakılan emanettir.
+
+?? fikih
+Satın alınan malda sonradan ayıp çıkarsa alıcının akdi bozma yetkisine ne denir?
++ Hıyâr-ı ayıp
+- Hıyâr-ı şart
+- Hıyâr-ı rü'yet
+- Şuf'a
+- Salem
+= Hıyâr-ı ayıp, alıcıya malı ayıplı çıkınca iade etme veya fiyat indirimi hakkı verir.
+
+?? fikih
+Kadının imam olmasıyla ilgili Hanefî hükmü hangisidir?
++ Erkeklerin ona uyduğu namaz sahih olmaz
+- Her zaman caizdir
+- Yalnız bayram namazında caizdir
+- Yalnız Cuma'da caizdir
+- Yalnız teravihte caizdir
+= Kadın yalnız kadınlara imamlık yapabilir; erkeklere imam olması caiz değildir.
+
+?? fikih
+Hanefî mezhebinde şer'î delillerden olan icmâ, nasıl tanımlanır?
++ Bir dönemin müctehidlerinin bir hüküm üzerinde ittifak etmesi
+- Halkın çoğunun görüşü
+- Devlet başkanının kararı
+- Bir kişinin kıyası
+- Örf ve âdet
+= İcmâ, Hz. Peygamber'den sonraki bir devirde müctehidlerin şer'î bir hüküm üzerinde birleşmesidir.
+
+?? fikih
+İlletleri aynı iki durumdan birinin hükmünü diğerine uygulamada, hükmü bilinen duruma ne ad verilir?
++ Asıl
+- Fer'
+- İllet
+- Hüküm
+- Şart
+= Kıyasın dört rüknü: asıl (hükmü bilinen), fer' (hükmü aranan), illet ve hükümdür.
+
+?? fikih
+Cenaze namazında kaç tekbir alınır?
++ Dört
+- İki
+- Üç
+- Beş
+- Yedi
+= Cenaze namazı dört tekbirle kılınır; rükû ve secde yoktur, ayakta kılınır.
+
+?? kuran
+Mushaftaki son sûre hangisidir?
++ Nâs
+- Felak
+- İhlâs
+- Kevser
+- Asr
+= Mushaf tertibinde son sûre Nâs sûresidir.
+
+?? kuran
+Vahyin yazılması için görevlendirilen, Kur'an'ı toplayan vahiy kâtibi kimdir?
++ Zeyd b. Sâbit
+- Muâviye
+- Abdullah b. Ömer
+- Hz. Hamza
+- Bilâl-i Habeşî
+= Zeyd b. Sâbit, vahiy kâtiplerinin başında gelir ve hem Hz. Ebû Bekir hem de Hz. Osman döneminde mushaf çalışmalarında görev aldı.
+
+?? kuran
+Anlamı açık olan ve yoruma gerek bırakmayan âyetlere ne denir?
++ Muhkem
+- Müteşâbih
+- Mücmel
+- Mensûh
+- Hafî
+= Muhkem âyetler anlamı açık olan, müteşâbih âyetler ise çok anlama gelebilenlerdir (Âl-i İmrân 7).
+
+?? kuran
+Kur'an'da "en güzel kıssa" diye nitelenen kıssa hangi sûrededir?
++ Yûsuf
+- Kehf
+- Kasas
+- Hûd
+- Meryem
+= Yûsuf sûresi 3. âyette "ahsenü'l-kasas" (kıssaların en güzeli) ifadesiyle anılır.
+
+?? kuran
+Fil sûresi hangi olayı anlatır?
++ Ebrehe'nin Kâbe'yi yıkmak için gelişi
+- Tufan
+- Hicret
+- Bedir Savaşı
+- Hendek
+= Fil sûresi, Yemen valisi Ebrehe'nin fillerle Kâbe'yi yıkmaya gelişini ve helâk edilmesini anlatır.
+
+?? kuran
+Medine döneminde inen ilk büyük sûre hangisidir?
++ Bakara
+- Alak
+- Müddessir
+- Duhâ
+- Kevser
+= Bakara, hicretten sonra inen ilk büyük sûredir; 286 âyettir.
+
+?? kuran
+İhlâs sûresinin ana konusu nedir?
++ Allah'ın birliği (tevhid)
+- Cihat
+- Miras
+- Namaz
+- Kıssalar
+= İhlâs sûresi Allah'ın bir, eşi ve benzeri olmayan, doğurmayan ve doğurulmayan olduğunu bildirir.
+
+?? tefsir
+Süyûtî'nin Kur'an ilimlerini topladığı eseri hangisidir?
++ el-İtkân fî Ulûmi'l-Kur'ân
+- el-Burhân
+- Mefâtîh
+- el-Müfredât
+- Keşşâf
+= el-İtkân, Kur'an ilimlerini sistematik biçimde derleyen önemli bir eserdir.
+
+?? tefsir
+Zerkeşî'nin Kur'an ilimleri alanında yazdığı eser hangisidir?
++ el-Burhân fî Ulûmi'l-Kur'ân
+- el-İtkân
+- Dürrü'l-Mensûr
+- Tefsîrü'l-Menâr
+- Medârik
+= Zerkeşî'nin el-Burhân'ı, Süyûtî'nin el-İtkân'ına kaynaklık eden Kur'an ilimleri eseridir.
+
+?? tefsir
+Tâbiîn döneminin müfessirlerinden biri olan ve İbn Abbas'ın talebesi olarak bilinen kimdir?
++ Mücâhid b. Cebr
+- Taberî
+- Râzî
+- Beyzâvî
+- Zemahşerî
+= Mücâhid, İbn Abbas'ın talebelerindendir ve tâbiîn döneminin önemli müfessirlerindendir.
+
+?? tefsir
+Kur'an'ı anlama yöntemlerinden "meâl" ile "tefsir" arasındaki temel fark nedir?
++ Meâl kısa anlam verir, tefsir ayrıntılı açıklar
+- İkisi aynıdır
+- Meâl yalnız Arapça yazılır
+- Tefsir yalnız kısa yazılır
+- Meâl hadis kitaplarına denir
+= Meâl âyetin anlamını kısaca aktarır; tefsir ise sebeplerini, bağlamını ve hükümlerini açıklar.
+
+?? tefsir
+Müfessir sahabeler arasında "Kur'an'ın en iyi okuyanlarından" sayılan, Kur'an'ı doğrudan Peygamberimizden öğrenen sahabî hangisidir?
++ Abdullah b. Mes'ûd
+- Ebû Süfyân
+- Ebû Cehil
+- Velîd b. Muğîre
+- Ebû Leheb
+= İbn Mes'ûd, Kur'an'ı doğrudan Peygamberimizden öğrenen, kıraati ve tefsiri bilen sahabîlerdendir.
+
+?? tefsir
+"Tefsir" kelimesinin sözlük anlamı nedir?
++ Açıklamak, ortaya koymak
+- Gizlemek
+- Ezberlemek
+- Yazmak
+- Tercüme etmek
+= Tefsir "fesr" kökünden gelir ve bir şeyi açıklamak, anlamını ortaya çıkarmak demektir.
+
+?? tefsir
+Muhammed Tâhir b. Âşûr'un tefsiri hangisidir?
++ et-Tahrîr ve't-Tenvîr
+- Fî Zılâl
+- Menâr
+- Rûhu'l-Meânî
+- Medârik
+= İbn Âşûr'un et-Tahrîr ve't-Tenvîr'i, dil ve belâgat bakımından önde gelen çağdaş bir tefsirdir.
+
+?? kelam
+Akıl yoluyla iyi ve kötünün bilinebileceğini savunan kelâm anlayışı hangisini öne çıkarır?
++ Mu'tezile ve Mâtürîdiyye
+- Yalnız Eş'ariyye
+- Yalnız Cebriyye
+- Yalnız Haricîler
+- Yalnız Zâhirîler
+= Mu'tezile hüsün-kubhun akılla bilinebileceğini savunur; Mâtürîdî de buna benzer görüştedir. Eş'arî ise bunu vahye bağlar.
+
+?? kelam
+Kulun fiillerinde seçme gücü olduğunu savunan, buna "irade-i cüz'iyye" diyen kelâm okulu hangisidir?
++ Mâtürîdiyye
+- Cebriyye
+- Haricîler
+- Zâhirîler
+- Şîa
+= Mâtürîdî, insana sorumluluk yükleyen irade-i cüz'iyyeyi kabul eder; Allah ise fiilleri yaratır.
+
+?? kelam
+Cebriyye mezhebinin kurucusu kabul edilen kişi kimdir?
++ Cehm b. Safvân
+- Vâsıl b. Atâ
+- Ma'bed el-Cühenî
+- Hasan-ı Basrî
+- Ebû Hanîfe
+= Cehm b. Safvân insanın fiillerinde mecbur olduğunu savunmuştur.
+
+?? kelam
+Mu'tezile mezhebinin kurucusu kabul edilen kişi kimdir?
++ Vâsıl b. Atâ
+- Cehm b. Safvân
+- Ma'bed el-Cühenî
+- Ebû Hanîfe
+- Eş'arî
+= Vâsıl b. Atâ, Hasan-ı Basrî'nin meclisinden ayrılarak Mu'tezile'nin temelini attı.
+
+?? kelam
+Ehl-i sünnete göre imâmet (devlet başkanlığı) konusunda doğru yaklaşım hangisidir?
++ Müslümanların seçimiyle belirlenir, itikadî değil siyasî bir meseledir
+- Allah tarafından tayin edilir ve masumdur
+- Sadece Hz. Ali soyundan gelenlere aittir
+- Dinin temelidir ve inkârı küfürdür
+- Hiç gerekli değildir
+= Ehl-i sünnet imâmeti furû meselelerinden sayar; Şîa ise imameti dinin temeli ve tayinle olan bir konu sayar.
+
+?? kelam
+Aşağıdakilerden hangisi peygamberlerin sıfatlarından biri değildir?
++ Hâlık olmak
+- Sıdk
+- Emânet
+- İsmet
+- Tebliğ
+= Peygamberlerin sıfatları sıdk, emânet, fetânet, ismet ve tebliğdir. Hâlık yalnız Allah'tır.
+
+?? kelam
+Kader konusunda "insan fiillerini tamamen kendisi yaratır" görüşü kime atfedilir?
++ Kaderiyye (Ma'bed el-Cühenî)
+- Cebriyye
+- Mâtürîdiyye
+- Eş'ariyye
+- Selefiyye
+= Kaderiyye, insanın fiillerini kendisinin yarattığını savunur; Ehl-i sünnet ise fiilleri Allah'ın yarattığını, insanın ise kesb (irade-i cüz'iyye) ile sorumlu olduğunu kabul eder.
+
+?? hadis
+Nevevî'nin hazırladığı, ahlâk ve edep ağırlıklı hadis derlemesi hangisidir?
++ Riyâzü's-Sâlihîn
+- Müsned
+- Muvatta
+- Sünen-i Ebû Dâvûd
+- Sahîh-i Buhârî
+= Nevevî'nin Riyâzü's-Sâlihîn'i, ahlâk, edep ve ibadet konularındaki hadisleri konu başlıklarıyla derler.
+
+?? hadis
+Hâkim en-Nîsâbûrî'nin hadis eseri hangisidir?
++ el-Müstedrek
+- el-Muvatta
+- el-Câmiu's-Sahîh
+- Sünen-i Nesâî
+- Müsned
+= Hâkim'in el-Müstedrek'i, Buhârî ve Müslim'in şartlarına uygun olup onlarda bulunmayan hadisleri toplamayı amaçlar.
+
+?? hadis
+Hadisleri ravi şeyhlerin adına göre alfabetik sıralayan eser türü hangisidir?
++ Mu'cem
+- Sünen
+- Müsned
+- Câmi'
+- Muvatta
+= Mu'cem türü eserlerde hadisler şeyhlere, sahabîlere veya şehirlere göre alfabetik dizilir; Taberânî'nin Mu'cemleri bilinir.
+
+?? hadis
+Senedin ortasından ardışık iki veya daha fazla ravinin düşmesiyle oluşan hadis türüne ne denir?
++ Mu'dal
+- Mürsel
+- Muallak
+- Müdrec
+- Maklûb
+= Mu'dal, senedin herhangi bir yerinden ardışık iki veya daha fazla ravinin düşmüş olduğu hadistir.
+
+?? hadis
+Güvenilir bir ravinin daha güvenilir ravilere ters düşen rivayetine ne denir?
++ Şâz
+- Mütevâtir
+- Sahîh
+- Meşhur
+- Hasen
+= Şâz, güvenilir bir ravinin, kendisinden daha güvenilir ravilere aykırı rivayet etmesidir.
+
+?? hadis
+Aşağıdakilerden hangisi senede ait bir kusur değildir?
++ Metnin açık olması
+- Senedin kopuk olması
+- Ravinin yalancı olması
+- Ravinin hafızasının zayıf olması
+- Ravinin tanınmaması
+= Senedin kopuk olması, ravinin güvenilmez olması veya tanınmaması gibi durumlar zayıflık sebebidir; metnin açık olması kusur değildir.
+
+?? hadis
+Hz. Peygamber'in vasıflarını ve ahlâkını anlatan, Tirmizî'ye ait eser hangisidir?
++ eş-Şemâilü'l-Muhammediyye
+- Riyâzü's-Sâlihîn
+- el-Muvatta
+- el-Mu'cemü'l-Kebîr
+- Müsned
+= Tirmizî'nin eş-Şemâil'i Peygamberimizin ahlâkını ve görünüşünü anlatır.
+
+?? siyer
+Hz. Ömer'in Müslüman olduğu dönemde Müslümanların toplandığı ev hangisidir?
++ Dârü'l-Erkam
+- Dârü'n-Nedve
+- Kâbe
+- Mescid-i Nebevî
+- Kubâ
+= Dârü'l-Erkam, Mekke'de ilk Müslümanların toplanıp eğitildiği yerdir.
+
+?? siyer
+Müşriklerin Müslümanlara uyguladığı ve yaklaşık üç yıl süren boykotun yaşandığı yere ne ad verilir?
++ Şi'b-i Ebî Tâlib
+- Dârü'n-Nedve
+- Eshâb-ı Suffe
+- Kubâ
+- Uhud
+= Şi'b-i Ebî Tâlib'de Müslümanlar ve Hâşimoğulları üç yıl boykot altında kaldı.
+
+?? siyer
+Hz. Hatice ve Ebû Tâlib'in vefat ettiği yıla ne ad verilir?
++ Hüzün yılı
+- Fetih yılı
+- Hicret yılı
+- Fil yılı
+- Af yılı
+= Peygamberliğin 10. yılında bu iki büyük destekçinin vefatı nedeniyle "Senetü'l-Hüzn" (hüzün yılı) denmiştir.
+
+?? siyer
+İsrâ ve Mi'râc olayında Hz. Peygamber'in Mekke'den götürüldüğü mescit hangisidir?
++ Mescid-i Aksâ
+- Mescid-i Nebevî
+- Kubâ
+- Mescid-i Dırâr
+- Mescid-i Kıbleteyn
+= İsrâ, Mescid-i Harâm'dan Mescid-i Aksâ'ya, Mi'râc ise oradan göklere yükselişi ifade eder.
+
+?? siyer
+Kıblenin Mescid-i Aksâ'dan Kâbe'ye çevrilmesi hangi yıl gerçekleşmiştir?
++ Hicretin ikinci yılı
+- Hicretin birinci yılı
+- Hicretin onuncu yılı
+- Mekke dönemi
+- Hicretin altıncı yılı
+= Kıble değişimi hicretin 2. yılında olmuş, namaz kılınırken kıble değiştiği mescide Mescid-i Kıbleteyn denmiştir.
+
+?? siyer
+Hz. Peygamber'in en yakın arkadaşı olan, hicrette ona eşlik eden sahabî kimdir?
++ Hz. Ebû Bekir
+- Hz. Ömer
+- Hz. Ali
+- Hz. Osman
+- Hz. Hamza
+= Hz. Ebû Bekir hicrette Peygamberimizle birlikte yolculuk etmiş ve Sevr Mağarası'na sığınmıştır.
+
+?? siyer
+Hz. Peygamber'in vefat ettiği yıl Miladî takvimle kaçtır?
++ 632
+- 622
+- 630
+- 610
+- 571
+= Hz. Peygamber Hicrî 11 (632) yılında vefat etti.
+
+?? mezhep
+Ebû Hanîfe'nin öğrencisi olan, "Kitâbü'l-Harâc" adlı eseri yazan Hanefî kadısı kimdir?
++ Ebû Yûsuf
+- Muhammed eş-Şeybânî
+- Züfer
+- Şâfiî
+- Evzâî
+= Ebû Yûsuf, Ebû Hanîfe'nin talebesi ve Abbâsî başkadısıdır; Kitâbü'l-Harâc'ı yazmıştır.
+
+?? mezhep
+Hanefî mezhebinin kurucu fakihleri arasında İmâmeyn adıyla anılanlar kimlerdir?
++ Ebû Yûsuf ve Muhammed eş-Şeybânî
+- Şâfiî ve Mâlik
+- Züfer ve Evzâî
+- Ahmed ve Mâlik
+- Ebû Yûsuf ve Şâfiî
+= Ebû Hanîfe'nin iki önemli talebesi Ebû Yûsuf ve Muhammed eş-Şeybânî'ye "İmâmeyn" denir.
+
+?? mezhep
+Hanbelî mezhebinin kurucusu hangi alanda öne çıkar?
++ Hadis ve nassa bağlılık
+- Felsefe
+- Kıyas
+- Örf
+- İstihsan
+= Ahmed b. Hanbel hadis ve nassa bağlılığıyla bilinir; Müsned'i hadis literatüründe önemlidir.
+
+?? dinler
+Budizm'in kutsal metinlerinin genel adı nedir?
++ Tripitaka
+- Veda
+- Tanah
+- Avesta
+- Zebur
+= Tripitaka "Üç Sepet" anlamına gelir; Budizm'in temel kutsal metin derlemesidir.
+
+?? dinler
+Zerdüştlüğün kutsal kitabı hangisidir?
++ Avesta
+- Veda
+- Tripitaka
+- İncil
+- Tevrat
+= Avesta, Zerdüştlüğün kutsal metinleridir.
