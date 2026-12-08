@@ -1,0 +1,539 @@
+?? fikih
+Ezan kaç vakit namaz için okunur?
+A) Yalnız cuma için
+*B) Beş vakit farz namaz için
+C) Cenaze için
+D) Teravih için
+E) Yalnız bayram için
+= Ezan beş vakit farz namazın vaktinin girdiğini bildirir.
+
+?? fikih
+Kamet ne zaman getirilir?
+A) İkindi ezanından sonra
+B) Vakit girince
+C) Namaz bitince
+*D) Farz namaza durulmadan hemen önce
+E) Secdede
+= Kamet cemaate namazın başladığını duyurur.
+
+?? fikih
+Hanefîlerde ezanın cümleleri nasıl okunur?
+A) Sadece bir kez
+B) Sessizce
+*C) Her cümle ayrı, tekrarlı ve sakin
+D) Yalnız Arapça harfler
+E) Hızlıca tek nefeste
+= Ezan ağır ağır, kamet ise hızlı okunur.
+
+?? fikih
+Sabah ezanında ilâve edilen ifade nedir?
+A) Lâ ilâhe illallâh
+B) Allâhu ekber
+C) Hayye ale'l-felâh
+D) Kad kâmeti's-salâh
+*E) Es-salâtü hayrun mine'n-nevm
+= Sabah ezanında "namaz uykudan hayırlıdır" cümlesi eklenir.
+
+?? fikih
+Kıbleye yönelmek namazın neyidir?
+A) Mekruhudur
+B) Rüknüdür
+C) Sünnetidir
+*D) Şartıdır
+E) Müstehabıdır
+= Kıbleye yönelmek namaza başlamadan önce yerine getirilmesi gereken şarttır.
+
+?? fikih
+Kıblenin yönünü bilemeyen kişi ne yapar?
+A) Namaz kılmaz
+B) Başkasına sorma zorunluluğu yoktur
+C) Her yöne bir kere kılar
+*D) Araştırır, tahmin ettiği yöne kılar
+E) Kazaya bırakır
+= Kıbleyi bulmak için gayret eden kişinin yöneldiği yön geçerli olur.
+
+?? fikih
+Sehiv secdesi nedir?
+A) Namaz bozan hareket
+B) Tilâvet secdesi
+C) Şükür secdesi
+*D) Namazda yanılma sonucu yapılan telâfi secdesi
+E) Cenaze secdesi
+= Vâciplerden biri unutulduğunda sehiv secdesi yapılır.
+
+?? fikih
+Sehiv secdesi ne zaman yapılır?
+*A) Son oturuşta tahiyyattan sonra selâm verip
+B) Her rükûda
+C) İkinci rekâtta
+D) Namaza başlamadan
+E) Namazdan sonra konuşarak
+= Sehiv secdesi yapıldıktan sonra tahiyyat, salavat ve dua okunarak namaz bitirilir.
+
+?? fikih
+Namazda unutularak fâtiha okunmazsa durum nedir?
+*A) Sehiv secdesi gerekir
+B) Kefâret gerekir
+C) Abdest yenilenir
+D) Namaz geçersizdir
+E) Hiçbir şey gerekmez
+= Fâtiha vâcip olduğu için unutulursa sehiv secdesi yapılır.
+
+?? fikih
+Cemaatle namazda imama uyan kişiye ne denir?
+A) İmam
+B) Müezzin
+C) Mesbûk
+*D) Muktedî
+E) Lâhik
+= Muktedî imama uyup namazını onun arkasında kılandır.
+
+?? fikih
+Cemaatle kılınan farz namaz Hanefîlerde hangi hükümdedir?
+A) Haram
+*B) Vâcip
+C) Farz-ı ayn
+D) Mubah
+E) Mekruh
+= Hanefîlere göre cemaatle namaz, erkekler için özürsüz terk edilmemesi gereken vâcip hükmündedir.
+
+?? fikih
+Namazda imama yetişmek için koşmak hakkında hüküm nedir?
+A) Hiç yürünmez
+B) Her halde koşulur
+C) Koşmak sünnettir
+*D) Vakarla yürümek gerekir
+E) Koşmak farzdır
+= Hadiste namaza vakar ve sükûnetle gitmek öğütlenir.
+
+?? fikih
+Camiye girerken hangi ayakla girilir?
+A) Fark etmez
+B) Koşarak
+*C) Sağ ayakla
+D) Sol ayakla
+E) İki ayakla
+= Güzel ve onurlu işlerde sağ taraftan başlamak sünnettir.
+
+?? fikih
+Tahiyyetü'l-mescid nedir?
+A) Cuma sünneti
+B) Teravih
+*C) Camiye girince kılınan iki rekât selâm namazı
+D) Bayram namazı
+E) Vitir
+= Mescide girince oturmadan önce iki rekât kılmak müstehaptır.
+
+?? fikih
+İmamın arkasında Fâtiha okumak Hanefîlerde nasıl karşılanır?
+A) Farzdır
+B) Her zaman okunur
+*C) Okunmaz, imamın kıraati yeter
+D) Sünnettir
+E) Vâciptir
+= Hanefîler "imamın kıraati ona kıraattir" ilkesini benimser.
+
+?? fikih
+Namazda secde edilen yedi organ hangileridir?
+*A) Alın, burun, eller, dizler, ayaklar
+B) Yalnız eller
+C) Baş ve omuz
+D) Sırt ve karın
+E) Yalnız alın
+= Hadiste secdede yedi uzuv sayılır.
+
+?? fikih
+Kadın erkek farkı namazda hangi hususta görülür?
+A) Kıble tayininde
+B) Namaz rekâtlarında
+C) Ezanda
+D) Abdestte
+*E) Kadın daha kapalı bir duruş alır
+= Kadınların rükû ve secdede sıkışık, erkeklerin açık durması Hanefî kabulüdür.
+
+?? fikih
+Namaz kılmak isteyen kişi için güneşin doğuş vakti nasıl değerlendirilir?
+A) En uygun vakittir
+B) Farz kılınır
+C) Sünnet farzdır
+*D) Doğarken farz kılınmaz, vakit kerâhet vaktidir
+E) Bayram vaktidir
+= Güneşin doğuşu, zevâl ve batışı kerâhet vakitleridir.
+
+?? fikih
+Vakit namazının kazaya kalması hâlinde ne yapılır?
+A) Hiç kılınmaz
+B) Ertesi yıl kılınır
+C) Kurban kesilir
+D) Sadakayla geçilir
+*E) En kısa sürede kaza edilir
+= Kaza namaz, ilk fırsatta kılınır.
+
+?? kuran
+Kur'an'da isimleri geçen peygamber sayısı kaçtır?
+A) On iki
+B) Yüz
+*C) Yirmi beş
+D) Kırk
+E) Üç yüz
+= Kur'an'da yirmi beş peygamberin adı anılır.
+
+?? kuran
+Kur'an'da ismi en çok geçen peygamber kimdir?
+A) Yûsuf
+B) İbrâhîm
+C) Nûh
+*D) Mûsâ
+E) Îsâ
+= Mûsâ'nın adı Kur'an'da yüzlerce kez anılır.
+
+?? kuran
+"Ulü'l-azm" peygamberlerden biri olmayan hangisidir?
+*A) Yûnus
+B) İbrâhîm
+C) Îsâ
+D) Mûsâ
+E) Nûh
+= Ulü'l-azm, Nûh, İbrâhîm, Mûsâ, Îsâ ve Muhammed'dir.
+
+?? kuran
+Hz. Süleymân hangi peygamberin oğludur?
+A) Zekeriyyâ
+B) Yakûb
+C) İbrâhîm
+*D) Dâvûd
+E) Mûsâ
+= Enbiyâ 78-79'da Dâvûd ve Süleymân birlikte anılır.
+
+?? kuran
+Hz. Yahyâ'nın babası kimdir?
+A) Nûh
+B) Lût
+*C) Zekeriyyâ
+D) İmrân
+E) Yakûb
+= Meryem 7'de Zekeriyyâ'ya Yahyâ müjdelenir.
+
+?? kuran
+Hz. Hârûn hangi peygamberin kardeşidir?
+A) İbrâhîm
+B) Îsâ
+*C) Mûsâ
+D) Lût
+E) Yûsuf
+= Tâhâ 29-30'da Mûsâ kardeşi Hârûn'u yardımcı diler.
+
+?? kuran
+Kur'an'da "Ehl-i Kitap" ifadesi kimleri kapsar?
+*A) Yahudi ve Hristiyanları
+B) Münafıkları
+C) Yalnız Araplar'ı
+D) Putperestleri
+E) Mecûsîleri
+= Ehl-i Kitap, daha önce ilâhî kitap verilen toplulukları anlatır.
+
+?? tefsir
+Sahâbe müfessirlerinden "Terceműnü'l-Kur'ân" lakabıyla bilinen kimdir?
+A) Bilâl
+*B) Abdullah b. Abbas
+C) Selmân
+D) Ebû Hüreyre
+E) Enes b. Mâlik
+= İbn Abbâs, Peygamber'in amcasının oğludur ve tefsirde ün kazanmıştır.
+
+?? tefsir
+Taberî'nin tefsirinin adı nedir?
+A) Keşşâf
+B) Tefsîru'l-Menâr
+*C) Câmiu'l-beyân
+D) Envâru't-tenzîl
+E) Rûhu'l-meânî
+= Taberî'nin eseri rivayet tefsirinin en eski büyük örneğidir.
+
+?? tefsir
+Zemahşerî'nin tefsiri hangisidir?
+A) Tefsîru'l-Menâr
+*B) el-Keşşâf
+C) Câmiu'l-beyân
+D) Envâru't-tenzîl
+E) Mefâtîhu'l-gayb
+= Keşşâf, Mutezile görüşünü yansıtan dil ve belâgat ağırlıklı tefsirdir.
+
+?? tefsir
+Beydâvî'nin tefsiri hangisidir?
+A) Rûhu'l-meânî
+B) Câmiu'l-beyân
+C) el-Keşşâf
+D) Tefsîru'l-Menâr
+*E) Envârü't-tenzîl ve esrârü't-te'vîl
+= Beydâvî, Keşşâf'ın özetini kendi görüşleriyle birleştirmiştir.
+
+?? tefsir
+Elmalılı Hamdi Yazır'ın tefsiri hangisidir?
+A) Envâru't-tenzîl
+*B) Hak Dîni Kur'an Dili
+C) Fî Zılâli'l-Kur'ân
+D) Tefsîru'l-Menâr
+E) Tefhîmü'l-Kur'ân
+= Hak Dîni Kur'an Dili, Türkçe yazılmış önemli bir tefsirdir.
+
+?? tefsir
+Seyyid Kutub'un tefsiri hangisidir?
+A) Mefâtîhu'l-gayb
+B) Tefhîmü'l-Kur'ân
+*C) Fî Zılâli'l-Kur'ân
+D) Hak Dîni Kur'an Dili
+E) Rûhu'l-meânî
+= Seyyid Kutub'un eseri, Kur'an'ın gölgesinde yazılmış çağdaş bir tefsirdir.
+
+?? tefsir
+Tefsîru'l-Menâr'ın müellifleri kimlerdir?
+A) Zemahşerî ve Beydâvî
+B) Taberî ve Râzî
+C) Ömer Nesefî ve Şâtıbî
+*D) Muhammed Abduh ve Reşîd Rızâ
+E) Kurtubî ve İbn Kesîr
+= Tefsîru'l-Menâr modern dönemde yazılmış ıslahçı tefsirlerdendir.
+
+?? kelam
+Allah'ın sıfatlarından "Kıdem" ne demektir?
+A) Sonunun olmaması
+B) Görmesi
+C) İşitmesi
+D) Gücü
+*E) Varlığının başlangıcı olmaması
+= Kıdem, Allah'ın varlığının ezelî olması demektir.
+
+?? kelam
+"Bekâ" sıfatı ne ifade eder?
+A) Kudret
+B) Başlangıçsızlık
+C) İrade
+*D) Varlığının sonu olmaması
+E) Birlik
+= Bekâ, Allah'ın ebedî olduğunu bildirir.
+
+?? kelam
+"Vahdâniyet" ne demektir?
+A) Konuşması
+B) İşitmesi
+C) Yaratması
+D) Bilmesi
+*E) Allah'ın zat, sıfat ve fiilde bir olması
+= Vahdâniyet, Allah'a ortak koşulmayacağını belirtir.
+
+?? kelam
+"Muhâlefetün li'l-havâdis" ne demektir?
+*A) Yaratılmışlara benzememesi
+B) Zamanda var olması
+C) Cisimlenmesi
+D) Mekânda olması
+E) Yok olması
+= Şûrâ 11'de Allah'a hiçbir şeyin benzemediği bildirilir.
+
+?? kelam
+"Kıyâm bi-nefsihî" ne demektir?
+A) Konuşması
+*B) Varlığı için başkasına muhtaç olmaması
+C) Mekânda olması
+D) Zamanda olması
+E) Cisim olması
+= Allah kendi zatıyla kâimdir ve hiçbir şeye muhtaç değildir.
+
+?? kelam
+"Kelâm sıfatı" neyi anlatır?
+A) İradesi
+B) Hayatı
+C) Gücü
+D) Görmesi
+*E) Allah'ın söz sahibi olması
+= Nisâ 164'te Allah'ın Mûsâ ile konuştuğu bildirilir.
+
+?? kelam
+Mâtürîdîliğin kurucusu kimdir?
+A) Râzî
+*B) Ebû Mansûr el-Mâtürîdî
+C) Nesefî
+D) Ebü'l-Hasen el-Eş'arî
+E) Gazzâlî
+= Mâtürîdî Semerkant'ta yaşamıştır.
+
+?? hadis
+Kütüb-i Sitte'de yer almayan kitap hangisidir?
+A) Tirmizî
+B) Müslim
+*C) Müsned-i Ahmed
+D) Ebû Dâvûd
+E) Buhârî
+= Kütüb-i Sitte Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce'den oluşur.
+
+?? hadis
+Ahmed b. Hanbel'in hadis eserinin adı nedir?
+A) Sahîh
+B) Muvatta
+C) Câmi
+D) Sünen
+*E) Müsned
+= Müsned, hadislerin sahâbîlere göre sıralandığı geniş bir derlemedir.
+
+?? hadis
+Buhârî'nin eserinin tam adı nedir?
+A) el-Müsned
+B) el-Mu'cem
+C) el-Muvatta
+D) es-Sünen
+*E) el-Câmiu's-sahîh
+= Buhârî'nin eseri sahîh hadisleri toplayan câmi türünde bir kitaptır.
+
+?? hadis
+Hadiste "muhaddis" kime denir?
+*A) Hadis ilmiyle uğraşan âlim
+B) Kâtip
+C) Fıkıh âlimi
+D) Kur'an hâfızı
+E) Müezzin
+= Muhaddis hadisleri toplar, rivayet eder ve inceler.
+
+?? hadis
+"Sahâbî" ne demektir?
+A) Tâbiîn
+*B) Hz. Peygamber'i iman ederek gören ve Müslüman ölen kişi
+C) Hadis kâtibi
+D) Fıkıh âlimi
+E) Hâfız
+= Sahâbî, Peygamber'in zamanında onunla karşılaşıp iman etmiş kişidir.
+
+?? hadis
+"Tâbiî" ne demektir?
+A) Peygamberi gören
+B) Şair
+C) Hadis uyduran
+D) Fakih
+*E) Sahâbîyi gören ve Müslüman ölen kişi
+= Tâbiîn, sahâbîlerden sonra gelen nesildir.
+
+?? hadis
+"Hadis-i kudsî"nin özelliği nedir?
+A) Uydurmadır
+B) Lafzı Allah'tandır
+*C) Anlamı Allah'tan, lafzı Peygamber'dendir
+D) Mütevâtirdir
+E) Kur'an'dır
+= Hadis-i kudsî, Peygamber'in Allah'tan naklen aktardığı sözlerdir.
+
+?? siyer
+Mekke döneminde Müslümanlara eziyet eden müşrik liderlerinden biri kimdir?
+A) Ebû Tâlib
+B) Ebû Bekir
+*C) Ebû Cehil
+D) Ömer b. Hattâb
+E) Mus'ab
+= Ebû Cehil, Müslümanlara karşı en sert tavır alanlardandır.
+
+?? siyer
+Habeşistan'a ilk hicret ne zaman olmuştur?
+A) Birinci yıl
+B) Yirminci yıl
+C) Hicretten sonra
+D) Onuncu yıl
+*E) Peygamberliğin beşinci yılı
+= İlk Habeşistan hicreti müşriklerin baskısı üzerine gerçekleşti.
+
+?? siyer
+Habeşistan'da Müslümanları koruyan hükümdarın unvanı nedir?
+A) Kayser
+*B) Necâşî
+C) Kisrâ
+D) Mukavkıs
+E) Hakan
+= Necâşî Müslümanları himaye etmiştir.
+
+?? siyer
+Üç yıl süren boykot hangi mahallede gerçekleşmiştir?
+A) Arafat
+*B) Şi'bü Ebî Tâlib
+C) Mina
+D) Kubâ
+E) Uhud
+= Hâşimoğulları boykota karşı bu vadide yaşadılar.
+
+?? siyer
+Hüzün Yılı (Âmü'l-Hüzn) hangi iki kişinin vefatıyla anılır?
+*A) Hatice ve Ebû Tâlib
+B) Ebû Bekir ve Bilâl
+C) Hamza ve Mus'ab
+D) Ömer ve Osman
+E) Ali ve Fâtıma
+= Bu iki kayıp Peygamber'i derinden etkilemiştir.
+
+?? siyer
+Mi'râc olayı Kur'an'da hangi sûrenin başında anılır?
+*A) İsrâ
+B) Nâs
+C) Asr
+D) Fâtiha
+E) Kevser
+= İsrâ sûresi Mescid-i Harâm'dan Mescid-i Aksâ'ya yolculuğu bildirir.
+
+?? siyer
+Akabe biatlarının önemi nedir?
+A) Bedir'in başlangıcıdır
+*B) Medine'ye hicretin zeminini hazırlamıştır
+C) Uhud'un nedenidir
+D) Hendek'in başarısıdır
+E) Fetihtir
+= Medineli Müslümanlar Akabe'de Hz. Peygamber'e biat etmiştir.
+
+?? mezhep
+Şâfiî mezhebinde "istishâb" neyi ifade eder?
+*A) Önceki durumun delil bulunmadıkça devamı
+B) Kıyas
+C) Rey
+D) İcmâ
+E) Tevil
+= İstishâb, mevcut hâlin aksi ispatlanıncaya kadar sürmesidir.
+
+?? mezhep
+Hanbelî mezhebinin özelliği nedir?
+*A) Nass ve eser rivayetine yaslanmak
+B) Kıyasın önceliği
+C) Aşırı akılcılık
+D) Rey ağırlığı
+E) İstihsan
+= Hanbelîlerde hadis ve sahâbe sözü önemli yer tutar.
+
+?? mezhep
+"Mezhep" kelimesi sözlükte ne demektir?
+A) İlim
+B) Ezan
+C) Kitap
+*D) Gidilen yol
+E) Namaz
+= Mezhep, izlenen yol ve görüş demektir.
+
+?? dinler
+Hristiyanlıkta kutsal kitap hangisidir?
+*A) İncîl'i de içeren Kitâb-ı Mukaddes
+B) Tripitaka
+C) Veda
+D) Tanah
+E) Avesta
+= Kitâb-ı Mukaddes Eski ve Yeni Ahit'ten oluşur.
+
+?? dinler
+Hristiyanlıkta teslis inancı neyi ifade eder?
+A) Üç peygamber
+*B) Baba, Oğul ve Kutsal Ruh
+C) Üç kitap
+D) Tek tanrı
+E) Üç melek
+= Teslis, Hristiyanların üç unsurlu tanrı anlayışıdır.
+
+?? fikih
+Namaz vakitlerinden "ikindi" Hanefîlerde ne zaman girer?
+A) Öğle ezanından hemen sonra
+B) Şafak sökünce
+C) Güneş doğunca
+D) Güneş batınca
+*E) Cismin gölgesi bir misli (İmâmeyn'e göre) veya iki misli (İmam-ı A'zam'a göre) olunca
+= İkindi vaktinin başlangıcında Hanefî imamlar gölge ölçüsünde farklı görüş bildirmiştir.
