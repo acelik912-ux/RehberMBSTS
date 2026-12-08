@@ -1,0 +1,539 @@
+?? fikih
+Abdestli olan Ahmet, oturduğu yerde yere kalçası değerek uyuklarsa abdesti ne olur?
++ Bozulmaz
+- Bozulur
+- Gusül gerekir
+- Teyemmüm gerekir
+- Namaz kılamaz
+= Abdest, yan yatarak, yaslanarak veya uzanarak uyumakla bozulur; kalçası yerde uyuklamak bozmaz.
+
+?? fikih
+Dört rekâtlı farz namazın ikinci rekâtında oturmayı (ka'de-i ûlâ) unutup kalkan kişi tam doğrulduktan sonra ne yapar?
++ Geri dönmez, namazın sonunda sehiv secdesi yapar
+- Namazı baştan kılar
+- Hemen geri döner
+- Hiçbir şey yapmaz
+- Namazı bozar
+= İlk oturuş vâciptir; terki sehiv secdesini gerektirir.
+
+?? fikih
+Altının zekât nisabı yaklaşık kaç gramdır?
++ 80 gram
+- 8 gram
+- 20 gram
+- 200 gram
+- 800 gram
+= Altında nisap yirmi miskaldir, yaklaşık 80 gramdır.
+
+?? fikih
+Gümüşün zekât nisabı yaklaşık kaç gramdır?
++ 561 gram
+- 56 gram
+- 100 gram
+- 1000 gram
+- 5000 gram
+= Gümüşte nisap iki yüz dirhem, yani yaklaşık 561 gramdır.
+
+?? fikih
+Deve zekâtında zekât ilk olarak kaç devede gerekir?
++ Beş
+- Üç
+- Yedi
+- On
+- Yirmi
+= Beş devede bir koyun verilir.
+
+?? fikih
+Sığırlarda zekât kaç sığırdan itibaren gerekir?
++ Otuz
+- On
+- Yirmi
+- Elli
+- Yüz
+= Otuz sığırda bir yaşını bitirmiş buzağı verilir.
+
+?? fikih
+Altın, gümüş ve ticaret mallarında zekâtın farz olması için üzerinden ne kadar süre geçmelidir?
++ Bir kameri yıl
+- Bir ay
+- Altı ay
+- Üç yıl
+- Süre aranmaz
+= Hevelân-ı havl (yılın dolması) şartı ürünlerde aranmaz.
+
+?? fikih
+Oruç tutamayacak durumdaki yaşlı için ne gerekir?
++ Her gün için bir fakiri doyuracak kadar fidye
+- Kurban
+- Oruç keffâreti
+- Hac
+- Hiçbir şey
+= Fidye günlük bir fitre miktarıdır.
+
+?? fikih
+Ramazan'da gündüz eşiyle ilişkiye giren kişi için hüküm nedir?
++ Kaza ve keffâret gerekir
+- Yalnız kaza
+- Yalnız keffâret
+- Hiçbir şey
+- Yalnız fidye
+= Keffâret sıralıdır ve iki ay ard arda oruçtur.
+
+?? fikih
+Kurban kesmekle yükümlü olmak için gereken zenginlik ölçüsü nedir?
++ İhtiyaç fazlası malın fitre nisabı (80 gram altın değeri) kadar olması
+- Hiç malı olmaması
+- Yüz gram altın
+- On gram altın
+- Bin gram altın
+= Kurban Hanefîlerde mukim ve zengin olanlara vâciptir.
+
+?? fikih
+Teşrik günleri hangi günlerdir?
++ Zilhicce'nin 11, 12 ve 13. günleri
+- Muharrem'in ilk üç günü
+- Ramazan'ın son üç günü
+- Şevval'in ilk üç günü
+- Recep'in 27'si
+= Bu günlerde tekbir getirilir ve oruç tutmak mekruhtur.
+
+?? fikih
+Umrenin aslî rükünleri hangileridir?
++ İhram, tavaf, sa'y ve tıraş
+- Arafat, Müzdelife, Mina
+- Cemre taşlama
+- Yalnız tavaf
+- Hedy kesmek
+= Umrede vakfe ve taşlama yoktur.
+
+?? fikih
+İhrama girerken okunan dua hangisidir?
++ Telbiye
+- Tekbir
+- Tesbih
+- Tahmid
+- Salavat
+= Telbiye "Lebbeyk Allâhümme lebbeyk…" ile başlar.
+
+?? fikih
+Hanefîlerde tavafın abdestsiz yapılması hakkında hüküm nedir?
++ Abdestsiz tavaf mekruhtur, abdest tavafın vâciplerindendir
+- Gerekmez
+- Haramdır ama geçerlidir
+- Hiç sayılmaz
+- Gusül şarttır
+= Cünüp için gusül gerekir.
+
+?? fikih
+Cenazenin gözlerini kapatan ve dua eden yakınlarla ilgili adap nedir?
++ Hayırlı sözler söylenir, bağırıp çağırmak yasaktır
+- Hiçbir şey söylenmez
+- Ağlamak haramdır
+- Ağıt yakılır
+- Dansedilir
+= Cenazede sabır ve hayırlı söz esastır.
+
+?? fikih
+Hayızlı kadının Kâbe'yi tavaf etmesi hakkında hüküm nedir?
++ Yasaktır
+- Serbesttir
+- Mübahtır
+- Farzdır
+- Sünnettir
+= Hayız hâlindeki kadın tavaf edemez, diğer hac menâsikini yapabilir.
+
+?? fikih
+Ekmek ve su gibi gıdalarda yaygın olarak yapılan ticaretin ribâ olması hangi şartta olur?
++ Aynı cinsten malın fazlalıkla değiştirilmesinde
+- Farklı cinsten malın satılmasında
+- Peşin satışta
+- Kira akdinde
+- Bağışta
+= Ribâ-ül-fazl aynı cinste fazlalıkla satışta olur.
+
+?? fikih
+Bir malı satın almadan önce satmak hakkında genel hüküm nedir?
++ Henüz kabzedilmemiş malın satılması sakıncalıdır
+- Tamamen serbesttir
+- Farzdır
+- Sünnettir
+- Mübahtır
+= Hadiste kabzedilmemiş malın satışı yasaklanmıştır.
+
+?? fikih
+Ramazan ayında oruçlu olarak yemek yiyen unutkan birinin durumu için doğrusu hangisidir?
++ Hatırlayınca bırakır, orucu bozulmaz
+- Orucu bozulur
+- Keffâret gerekir
+- Fidye gerekir
+- Ceza verilir
+= Unutarak yiyip içen kişinin orucunun bozulmadığı hadisle bildirilmiştir.
+
+?? fikih
+Cuma namazı kılacak kişilerde aranan şartlardan biri hangisidir?
++ Mukim olmak
+- Yolcu olmak
+- Hasta olmak
+- Kadın olmak
+- Köle olmak
+= Cuma yolcu, hasta ve kadınlara farz değildir.
+
+?? kuran
+Fâtiha sûresi kaç âyettir?
++ 7
+- 3
+- 5
+- 10
+- 29
+= Fâtiha yedi âyettir ve namazın her rekâtında okunur.
+
+?? kuran
+Âl-i İmrân sûresi kaç âyettir?
++ 200
+- 120
+- 176
+- 286
+- 83
+= Bakara 286, Nisâ 176, Mâide 120 âyettir.
+
+?? kuran
+Nisâ sûresi kaç âyettir?
++ 176
+- 200
+- 286
+- 120
+- 83
+= Nisâ aile ve miras hükümleriyle bilinen Medenî bir sûredir.
+
+?? kuran
+Mâide sûresi kaç âyettir?
++ 120
+- 176
+- 200
+- 286
+- 83
+= Mâide'de ahitler ve helâl-haram hükümleri vardır.
+
+?? kuran
+Yâsîn sûresi kaç âyettir?
++ 83
+- 78
+- 30
+- 120
+- 176
+= Yâsîn, 83 âyetten oluşan Mekkî bir sûredir.
+
+?? kuran
+Mülk sûresi kaç âyettir?
++ 30
+- 20
+- 40
+- 78
+- 83
+= Mülk hadislerde kabir azabından koruyucu olarak anılır.
+
+?? kuran
+Rahmân sûresi kaç âyettir?
++ 78
+- 30
+- 83
+- 120
+- 176
+= Rahmân'da nimetlerin sayılması ve tekrar eden hitap vardır.
+
+?? tefsir
+Faizin haramlığı hangi sûrede ele alınır?
++ Bakara
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Bakara 275 faizin haram, alım satımın helâl olduğunu bildirir.
+
+?? tefsir
+Hırsızlık cezası hangi sûrede bildirilir?
++ Mâide
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Mâide 38'de hırsızın elinin kesilmesi bildirilir.
+
+?? tefsir
+Zina cezası hangi sûrede ele alınır?
++ Nûr
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Nûr 2'de bekâr zâni için yüz celde bildirilir.
+
+?? tefsir
+Çok evlilik şartı hangi sûrede ele alınır?
++ Nisâ
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Nisâ 3'te adalet şartı bildirilir.
+
+?? tefsir
+Miras âyetleri hangi sûrede bulunur?
++ Nisâ
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Nisâ 11, 12 ve 176 miras âyetleridir.
+
+?? tefsir
+Kur'an'da yazılı borç senedi hangi âyette bildirilir?
++ Bakara 282
+- Fil 1
+- Kevser 1
+- Asr 1
+- Nâs 1
+= En uzun âyet borçlanma âdabını anlatır.
+
+?? tefsir
+Oruç âyetleri hangi sûrede yer alır?
++ Bakara
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Bakara 183-187 oruç hükümlerini içerir.
+
+?? kelam
+Eş'arî'nin kulun fiiliyle ilgili öne sürdüğü kavram nedir?
++ Kesb
+- Cebr
+- Tefvîz
+- Aslah
+- Adl
+= Allah yaratır, kul kesb eder.
+
+?? kelam
+Mâtürîdî'ye göre insan iyi ve kötüyü ayırmada neye başvurur?
++ Akıl bunu bilebilir, yükümlülük vahiyle gerçekleşir
+- Yalnız rüya
+- Yalnız duygu
+- Yalnız gelenek
+- Hiçbir şey
+= Mutezile aklı yükümlülük için yeterli sayar.
+
+?? kelam
+Mutezile'nin hüsün-kubuh anlayışı nasıldır?
++ Akılla bilinebilir
+- Yalnız vahiyle bilinir
+- Hiç bilinemez
+- Yalnız rüya ile
+- Yalnız hadisle
+= Eş'arîler bunun vahiyle bilineceğini söyler.
+
+?? kelam
+Mucize ile sihir arasındaki fark nedir?
++ Mucize peygamberin doğruluğuna Allah tarafından verilen delildir
+- İkisi aynıdır
+- Sihir peygambere verilir
+- Mucize öğrenilir
+- Sihir vahiydir
+= Mucize meydan okumayla birlikte gelir ve taklit edilemez.
+
+?? kelam
+Ölümden sonra dirilmenin ilk safhası hangi kavramla ifade edilir?
++ Ba's
+- Haşr
+- Mizan
+- Sırat
+- Berzah
+= Ba's diriliş, haşr toplanma anlamındadır.
+
+?? kelam
+İmanın artıp eksilmesi konusunda Hanefî-Mâtürîdî görüş nedir?
++ Tasdik artıp eksilmez, ancak ameller imanın nurunu artırır
+- İman amelle tamamen değişir
+- İman hiç değişmez
+- İman yalnız kadınlarda artar
+- İman yalnız erkeklerde artar
+= Eş'arîlerde iman artıp eksilebilir.
+
+?? kelam
+"İlâhiyât" kelâmın hangi bölümüdür?
++ Allah'ın varlığı ve sıfatlarını konu eden bölüm
+- Peygamberleri anlatan bölüm
+- Ahiret konularını anlatan bölüm
+- Hac konularını anlatan bölüm
+- Zekât konularını anlatan bölüm
+= Kelâm ilâhiyât, nübüvvât ve sem'iyyât bölümlerinden oluşur.
+
+?? hadis
+Buhârî'nin tam adı nedir?
++ Muhammed b. İsmâil
+- Muhammed b. Yezîd
+- Ahmed b. Şuayb
+- Ebû Dâvûd Süleyman
+- Muslim b. Haccâc
+= Buhârî Buhara doğumludur.
+
+?? hadis
+Müslim hangi şehirde yaşamıştır?
++ Nîsâbûr
+- Medine
+- Şam
+- Mısır
+- Bağdat
+= Müslim'in tam adı Müslim b. el-Haccâc'tır.
+
+?? hadis
+Ebû Dâvûd hangi bölgeye nispet edilir?
++ Sicistan
+- Kazvin
+- Nesâ
+- Tirmiz
+- Buhara
+= Sünen-i Ebû Dâvûd ahkâm hadislerini içerir.
+
+?? hadis
+Nesâî hangi şehre nispet edilir?
++ Nesâ
+- Kazvin
+- Tirmiz
+- Sicistan
+- Buhara
+= Nesâî'nin Sünen'i sahih hadislere yakın seçici bir eserdir.
+
+?? hadis
+İbn Mâce hangi şehre nispet edilir?
++ Kazvin
+- Nesâ
+- Tirmiz
+- Sicistan
+- Buhara
+= İbn Mâce'nin Sünen'i Kütüb-i Sitte'ye dahil edilmiştir.
+
+?? hadis
+Tirmizî hangi bölgeye nispet edilir?
++ Tirmiz
+- Kazvin
+- Nesâ
+- Sicistan
+- Buhara
+= Tirmizî'nin Câmi'i hadis derecelerini belirtmesiyle bilinir.
+
+?? hadis
+Ahmed b. Hanbel'in hadis eseri hangisidir?
++ Müsned
+- Muvatta
+- Sahîh
+- Sünen
+- Câmi'
+= Müsned sahâbîlere göre düzenlenmiştir.
+
+?? siyer
+Hicret hangi miladî yılda gerçekleşmiştir?
++ 622
+- 610
+- 632
+- 570
+- 700
+= Hicrî takvim başlangıcı bu olaydır.
+
+?? siyer
+Bedir Savaşı hangi miladî yıldadır?
++ 624
+- 622
+- 625
+- 627
+- 630
+= Bedir hicretin ikinci yılındadır.
+
+?? siyer
+Uhud Savaşı hangi miladî yıldadır?
++ 625
+- 624
+- 627
+- 628
+- 630
+= Uhud hicretin üçüncü yılındadır.
+
+?? siyer
+Hendek Savaşı hangi miladî yıldadır?
++ 627
+- 622
+- 625
+- 628
+- 632
+= Hendek hicretin beşinci yılındadır.
+
+?? siyer
+Hudeybiye Antlaşması hangi miladî yıldadır?
++ 628
+- 627
+- 630
+- 632
+- 622
+= Hudeybiye hicretin altıncı yılındadır.
+
+?? siyer
+Mekke'nin fethi hangi miladî yıldadır?
++ 630
+- 628
+- 632
+- 622
+- 625
+= Fetih hicretin sekizinci yılındadır.
+
+?? siyer
+Hz. Peygamber'in vefatı hangi miladî yıldadır?
++ 632
+- 622
+- 630
+- 628
+- 640
+= Vefat hicretin on birinci yılındadır.
+
+?? mezhep
+Ebû Hanîfe hangi yıl vefat etmiştir?
++ 150/767
+- 100/718
+- 179/795
+- 204/820
+- 241/855
+= Ebû Hanîfe Kûfe'de doğmuş ve Bağdat'ta vefat etmiştir.
+
+?? mezhep
+Şâfiî hangi yıl vefat etmiştir?
++ 204/820
+- 150/767
+- 179/795
+- 241/855
+- 300/912
+= Şâfiî Mısır'da vefat etmiştir.
+
+?? mezhep
+Ahmed b. Hanbel hangi yıl vefat etmiştir?
++ 241/855
+- 150/767
+- 179/795
+- 204/820
+- 300/912
+= Ahmed b. Hanbel Bağdat'ta vefat etmiştir.
+
+?? dinler
+Hinduizmde toplumu sınıflara ayıran sisteme ne denir?
++ Kast
+- Karma
+- Nirvana
+- Dharma
+- Veda
+= Kast sistemi Brahman, Kşatriya, Vaişya ve Şudra'yı içerir.
+
+?? dinler
+Budizmde "Dört Asil Gerçek" neyi anlatır?
++ Acı, acının nedeni, acının sonu ve sona götüren yol
+- Dört tanrıyı
+- Dört peygamberi
+- Dört kitabı
+- Dört mevsimi
+= Bu öğreti Buda'nın temel teşhisidir.
