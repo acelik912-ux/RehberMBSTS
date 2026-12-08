@@ -1,0 +1,539 @@
+?? fikih
+Fıkıh terimi olarak "mubâh" ne demektir?
++ Yapılması da terk edilmesi de eşit olan fiil
+- Yapılması istenen fiil
+- Terk edilmesi gereken fiil
+- Kesin yasak fiil
+- Kesin emredilen fiil
+= Mubâh, ne sevap ne günah gerektiren serbest davranıştır.
+
+?? fikih
+"Mendûb" terimi hangi hükmü ifade eder?
++ Yapılması tavsiye edilen fiil
+- Yapılması kesin emredilen fiil
+- Kesin yasak fiil
+- Serbest fiil
+- Kerâhetli fiil
+= Mendûb müstehap ile aynı anlamda olup yapana sevap, terk edene ceza yoktur.
+
+?? fikih
+"Azîmet" ne demektir?
++ Asıl ve genel hüküm
+- Zorluk sebebiyle getirilen kolaylık
+- Yasak
+- Sünnet
+- Tavsiye
+= Azîmet, özür olmadığında uygulanan asıl hükümdür.
+
+?? fikih
+"Ruhsat" ne demektir?
++ Zorluk veya özür sebebiyle getirilen kolaylık
+- Kesin yasak
+- Asıl hüküm
+- Sünnet
+- Vâcip
+= Yolcunun namazı kısaltması ruhsata örnektir.
+
+?? fikih
+"Edâ" terimi nedir?
++ İbadeti vaktinde yapmak
+- Vakti geçmiş ibadeti yapmak
+- İbadeti bozmak
+- İbadeti terk etmek
+- İbadeti yenilemek
+= Edâ vakti içinde yerine getirilen ibadettir.
+
+?? fikih
+"Kaza" terimi fıkıhta ne demektir?
++ Vakti geçen ibadeti sonradan yapmak
+- İbadeti vaktinde yapmak
+- İbadeti terk etmek
+- Hükmü iptal etmek
+- İbadeti kısaltmak
+= Kaza, vaktinde yapılamayan vâcibin sonradan yerine getirilmesidir.
+
+?? fikih
+"İâde" ne demektir?
++ Eksik yapılan ibadeti vakit içinde yeniden yapmak
+- İbadeti terk etmek
+- İbadeti kaza etmek
+- İbadeti bozmak
+- İbadeti kısaltmak
+= İâde, bir ibadetin kusurlu kılınması sonucu tekrarıdır.
+
+?? fikih
+"Sebep" terimi ne anlama gelir?
++ Hükmün varlığına işaret eden unsur
+- Hükmün şartı
+- Hükmün engeli
+- Hükmün cezası
+- Hükmün kaynağı
+= Namazın sebebi vaktin girmesidir.
+
+?? fikih
+"Şart" fıkıh terimi olarak nedir?
++ Hükmün varlığı kendisine bağlı ama hükmün parçası olmayan unsur
+- Hükmün parçası
+- Hükmün engeli
+- Hükmün kaynağı
+- Hükmün cezası
+= Abdest namazın şartıdır, kendisi namazın parçası değildir.
+
+?? fikih
+"Mâni" terimi ne demektir?
++ Hükmün doğmasını engelleyen durum
+- Hükmün sebebi
+- Hükmün şartı
+- Hükmün kaynağı
+- Hükmün cezası
+= Hayız hâli namaz kılmaya engeldir.
+
+?? fikih
+Fıkıhta "sıhhat" ne demektir?
++ Bir fiilin şartlarına uygun yapılıp hükmünü doğurması
+- Hastalık
+- Zorluk
+- Cezâ
+- Sünnet
+= Sahih akid hukuki sonuçlarını doğurur.
+
+?? fikih
+"Butlân" (bâtıl) ne demektir?
++ Akdin asıl veya vasfında bozukluk sebebiyle hükümsüz olması
+- Akdin geçerli olması
+- Akdin sünnet olması
+- Akdin kısa sürmesi
+- Akdin mubah olması
+= Bâtıl akid hiçbir hukuki sonuç doğurmaz.
+
+?? fikih
+Hanefîlerde "fâsid" akid ne demektir?
++ Aslı meşrû ama vasfında bozukluk bulunan akid
+- Hiç geçerli olmayan akid
+- Tam geçerli akid
+- Sünnet akid
+- Mekruh akid
+= Fâsid akid bazı şartlarda düzeltilebilir.
+
+?? fikih
+"İctihad" ne demektir?
++ Hüküm çıkarmak için bütün gücü harcamak
+- Hükmü taklit etmek
+- Hükmü reddetmek
+- Hükmü yazmak
+- Hükmü okumak
+= İctihad, naslardan hüküm elde etme çabasıdır.
+
+?? fikih
+"Taklid" terimi nedir?
++ Delilini bilmeden bir müctehidin görüşüne uymak
+- Müctehid olmak
+- Kur'an okumak
+- Hadis ezberlemek
+- Fetva yazmak
+= Taklid, âlim olmayanın bir müctehide uymasıdır.
+
+?? fikih
+"Mükellef" kime denir?
++ Dinî sorumluluğu bulunan akıllı ve ergin kişi
+- Çocuk
+- Deli
+- Uyuyan
+- Bayılmış
+= Mükellef, akıl ve bülûğ şartlarını taşır.
+
+?? fikih
+"Ehliyet" terimi neyi anlatır?
++ Hak ve sorumluluk taşıma veya kullanma yeterliliğini
+- Zenginlik
+- Yaş
+- Soy
+- Meslek
+= Ehliyet vücûb ve edâ ehliyeti olarak ikiye ayrılır.
+
+?? fikih
+"Zimmet" fıkıhta neyi ifade eder?
++ Kişinin borç ve hak taşıma kapasitesini
+- Hırsızlık
+- Kısas
+- Kefâret
+- İhtikâr
+= Borç kişinin zimmetinde yer alır.
+
+?? fikih
+"Hak Allah" ve "hak kul" ayrımı nedir?
++ Kamu yararını ve kişisel menfaati koruyan haklar
+- Aynı şeydir
+- Yalnız ibadet
+- Yalnız ticaret
+- Yalnız ceza
+= Hak Allah toplumun, hak kul bireyin yararını esas alır.
+
+?? fikih
+"Mekruh tahrîmen" ne demektir?
++ Harama yakın kerâhet
+- Hafif kerâhet
+- Mubah
+- Sünnet
+- Farz
+= Mekruh-ı tahrîmî vâcibin zıddı olup yasaklığı kesine yakın bildirilir.
+
+?? kuran
+"Âyet" kelimesi sözlükte ne demektir?
++ Alâmet, delil
+- Kitap
+- Okuma
+- Sûre
+- Sözcük
+= Âyet Kur'an'ın en küçük bölümüdür ve Allah'ın delilidir.
+
+?? kuran
+"Sûre" kelimesi ne anlama gelir?
++ Belli bir bölüm, surla çevrili alan
+- Tek âyet
+- Cüz
+- Hizb
+- Kıssa
+= Sûre Kur'an'ın belirli bölümüdür.
+
+?? kuran
+"Hizb" Kur'an terimi olarak nedir?
++ Cüzün dörtte biri
+- Cüzün tamamı
+- Sûrenin adı
+- Âyet sayısı
+- Kıssa
+= Her cüz dört hizbe bölünür.
+
+?? kuran
+"Vakıf" tecvit terimi olarak ne demektir?
++ Okumada durmak
+- Okumada devam
+- Uzatma
+- Birleştirme
+- Okumayı bırakma
+= Vakıf, okuyucunun nefes alarak durmasıdır.
+
+?? kuran
+"Secde-i tilâvet" ne demektir?
++ Belli âyetler okununca yapılan secde
+- Namaz secdesi
+- Şükür secdesi
+- Cenaze secdesi
+- Sehiv secdesi
+= Tilâvet secdesi Kur'an'da on dört âyet için bildirilmiştir.
+
+?? kuran
+"Mushaf" ne demektir?
++ Kur'an'ın yazılı sahifelerin toplandığı kitap hâli
+- Sûre
+- Cüz
+- Hizb
+- Kıssa
+= Mushaf, iki kapak arasında toplanmış Kur'an'dır.
+
+?? tefsir
+"Nüzûl" terimi ne anlatır?
++ Âyetlerin inmesi
+- Okunması
+- Yazılması
+- Ezberlenmesi
+- Tefsiri
+= Sebeb-i nüzûl, iniş sebebi demektir.
+
+?? tefsir
+"Nesh" ne demektir?
++ Bir hükmü sonraki hükümle kaldırmak
+- Hükmü yazmak
+- Hükmü tekrar etmek
+- Hükmü doğrulamak
+- Hükmü açıklamak
+= Nesh sözlükte silmek ve nakletmek anlamına gelir.
+
+?? tefsir
+"Mücmel" ne demektir?
++ Anlamı kapalı, açıklamaya muhtaç ifade
+- Anlamı açık ifade
+- Özel ifade
+- Uzun ifade
+- Kısa ifade
+= Mücmel lafız beyan edilmeden kesin anlaşılamaz.
+
+?? tefsir
+"Müfesser" ne demektir?
++ Anlamı açıklanmış ifade
+- Kapalı ifade
+- Özel ifade
+- Uzun ifade
+- Yasak ifade
+= Müfesser açıklamayla anlamı belli olmuş lafızdır.
+
+?? tefsir
+"Zâhir" ne demektir?
++ Anlamı kendi lafzından anlaşılan ifade
+- Anlamı gizli ifade
+- Mecaz ifade
+- Kapalı ifade
+- Özel ifade
+= Zâhir, dinleyenin hemen anladığı anlamı ifade eder.
+
+?? tefsir
+"Nass" tefsir ve usûl terimi olarak nedir?
++ Anlamı açık ve te'vile az ihtimal veren ifade
+- Kapalı ifade
+- Mecaz ifade
+- Uzun ifade
+- Kısa ifade
+= Nass, Kur'an ve sünnet metinleri için kullanılır.
+
+?? tefsir
+"Mantûk" ve "mefhûm" ne demektir?
++ Lafzın açık söylediği ve ima ettiği anlam
+- Sûre adları
+- Kıssalar
+- Mekkî-Medenî
+- Nâsih-mensûh
+= Mantûk lafızda söylenen, mefhûm lafzın ima ettiği anlamdır.
+
+?? kelam
+"Vâcibü'l-vücûd" terimi ne anlama gelir?
++ Varlığı zorunlu olan, Allah
+- Yaratılmış varlık
+- Mümkün varlık
+- İmkânsız varlık
+- Cisim
+= Vâcibü'l-vücûd yalnız Allah'tır.
+
+?? kelam
+"Mümkinü'l-vücûd" ne demektir?
++ Var da olabilen yok da olabilen varlık
+- Zorunlu varlık
+- İmkânsız varlık
+- Ezelî varlık
+- Ebedî varlık
+= Âlem ve içindekiler mümkinü'l-vücûd olup varlıkları Allah'a bağlıdır.
+
+?? kelam
+"Hudûs" ne anlama gelir?
++ Sonradan var olma
+- Ezelî olma
+- Ebedî olma
+- Yok olma
+- Değişmeme
+= Âlemin hâdis olması Allah'ın varlığına delil gösterilir.
+
+?? kelam
+"Ma'âd" terimi neyi ifade eder?
++ Ahirette dirilme ve dönüş
+- Dünya hayatı
+- Doğum
+- Dünya sonu
+- Rızık
+= Ma'âd, ölümden sonra dirilişi anlatır.
+
+?? kelam
+"Ba's" kelimesi ne demektir?
++ Ölümden sonra diriltmek
+- Ölmek
+- Yaratmak
+- Rızık vermek
+- Savaşmak
+= Ba's kıyamet gününde dirilişi bildirir.
+
+?? kelam
+"Hesâb" kıyamette ne anlama gelir?
++ Amellerin sorgulanması
+- Ücret
+- Zekât
+- Vergi
+- Ticaret
+= Hesap günü kişiler amellerinden sorgulanır.
+
+?? hadis
+"Hadis usûlü"nde "isnâd" ne demektir?
++ Hadisi kaynağına dayandırma ve senedini verme
+- Hadis uydurma
+- Hadis yazma
+- Hadis tefsiri
+- Hadis kitabı
+= İsnâd hadisin râvi zincirini kapsar.
+
+?? hadis
+"Tahammül" hadis terimi olarak nedir?
++ Hadisi bir şeyhten alma
+- Hadisi başkasına aktarma
+- Hadisi uydurma
+- Hadisi inkâr etme
+- Hadisi yazma
+= Tahammül öğrenme, edâ ise aktarma aşamasıdır.
+
+?? hadis
+"Edâ" hadis terimi olarak nedir?
++ Aldığı hadisi başkasına aktarma
+- Hadisi öğrenme
+- Hadisi uydurma
+- Hadisi inkâr etme
+- Hadisi yazma
+= Edâ râvinin tahammül ettiği rivayeti nakletmesidir.
+
+?? hadis
+"Zabt" râvi için ne demektir?
++ Hadisi doğru hıfzetme ve aktarma gücü
+- Adalet
+- Dindarlık
+- Zenginlik
+- Çok yaşama
+= Zabt ve adalet sahih hadisin râvi şartlarındandır.
+
+?? hadis
+"Adâlet" râvi için ne demektir?
++ Dinî ve ahlâkî güvenilirlik
+- Hıfz gücü
+- Yaş
+- Zenginlik
+- Şöhret
+= Adil râvi büyük günahlardan kaçınan kişidir.
+
+?? hadis
+"Şâz hadis" nedir?
++ Güvenilir râvinin daha güvenilir râvilere aykırı rivayeti
+- Sahih hadis
+- Mütevâtir hadis
+- Kudsî hadis
+- Uydurma hadis
+= Şâz rivayet sahihliğe engeldir.
+
+?? hadis
+"Muallel hadis" nedir?
++ Gizli kusur taşıyan hadis
+- Sahih hadis
+- Mütevâtir hadis
+- Kudsî hadis
+- Uydurma hadis
+= İlletin tespiti hadis âlimlerinin uzmanlık alanıdır.
+
+?? siyer
+"Muhâcir" kime denir?
++ Mekke'den Medine'ye hicret eden Müslüman
+- Medineli Müslüman
+- Gayrimüslim
+- Münafık
+- Köle
+= Muhâcirler dinleri için yurdunu terk edenlerdir.
+
+?? siyer
+"Ensâr" kime denir?
++ Muhâcirlere yardım eden Medineli Müslümanlar
+- Mekkeli Müslümanlar
+- Gayrimüslimler
+- Münafıklar
+- Köleler
+= Ensâr yardımcılar demektir.
+
+?? siyer
+"Gazve" ne demektir?
++ Hz. Peygamber'in bizzat katıldığı savaş
+- Katılmadığı savaş
+- Hac
+- Ticaret
+- Hicret
+= Katılmadığı askerî harekâta seriyye denir.
+
+?? siyer
+"Seriyye" ne demektir?
++ Hz. Peygamber'in katılmadığı askerî sefer
+- Katıldığı savaş
+- Hac
+- Ticaret
+- Hicret
+= Seriyyeler komutanlar yönetiminde gerçekleşir.
+
+?? siyer
+"Bîat" ne demektir?
++ Biat edene bağlılık sözü
+- Savaş ilanı
+- Ticaret
+- Hac
+- Hicret
+= Akabe ve Rıdvan biatları bu amaçla yapılmıştır.
+
+?? siyer
+"Ashâb-ı Suffe" kimlerdir?
++ Mescid-i Nebevî'de ilimle meşgul olan fakir sahâbîler
+- Zengin tüccarlar
+- Münafıklar
+- Müşrikler
+- Savaşçılar
+= Suffe ehli Medine'de eğitim gören sahâbîlerdir.
+
+?? siyer
+"Mevlâ" kelimesinin ana anlamlarından biri nedir?
++ Dost, yardımcı veya azatlı
+- Düşman
+- Köle sahibi
+- Tüccar
+- Ressam
+= Mevlâ çok anlamlı bir kelimedir.
+
+?? mezhep
+"Müctehid" kime denir?
++ İctihad yeteneğine sahip fakih
+- Taklit eden
+- Hadis ezberleyen
+- Kâtip
+- Müezzin
+= Müctehid, naslardan hüküm çıkarabilen âlimdir.
+
+?? mezhep
+"Mukallid" kime denir?
++ Bir müctehidin görüşüne uyan kişi
+- Müctehid
+- Kâdî
+- Müftî
+- Müderris
+= Mukallid delil aramadan mezhebe bağlanır.
+
+?? mezhep
+"Fetva" ne demektir?
++ Dinî bir soruya verilen bağlayıcı olmayan cevap
+- Mahkeme kararı
+- Kanun
+- Vasiyet
+- Antlaşma
+= Fetva müftî tarafından verilir.
+
+?? dinler
+"Monoteizm" ne demektir?
++ Tek tanrı inancı
+- Çok tanrı inancı
+- Tanrı inkârı
+- Doğaya tapma
+- Atalara tapma
+= Tek tanrılı dinler Yahudilik, Hristiyanlık ve İslâm'dır.
+
+?? dinler
+"Politeizm" ne demektir?
++ Çok tanrı inancı
+- Tek tanrı inancı
+- Tanrı inkârı
+- Doğaya tapma
+- Tanrıyı bilinemez sayma
+= Politeizm birden fazla tanrıya inanmaktır.
+
+?? kuran
+"Sebeb-i nüzûl"ün sözlüğe uygun kısa tanımı hangisidir?
++ Âyetin inmesine yol açan olay veya soru
+- Âyetin yazılma tarihi
+- Âyetin okunuş şekli
+- Âyetin sayısı
+- Âyetin tefsiri
+= Âyetin hangi olay veya soru üzerine indiğini bildiren rivayetlere sebeb-i nüzûl denir.
+
+?? kelam
+"Gayb" kavramı ne anlama gelir?
++ Duyu organlarıyla algılanamayan, gizli âlem
+- Görünen âlem
+- İnsan eseri
+- Tabiat olayı
+- Tarihî olay
+= Allah'ın ve ahiretin bilgisi gayb konularındandır.
