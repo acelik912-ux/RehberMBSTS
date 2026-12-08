@@ -1,0 +1,563 @@
+?? fikih
+"Hırsızlık yapan erkek ve kadının ellerini kesin" âyetindeki "hırsızlık yapan" ifadesinin, bu fiili işleyen herkesi sınırlama olmaksızın kapsaması fıkıh usûlünde hangi lafız türüne örnektir?
++ Âmm
+- Hâs
+- Müşterek
+- Mücmel
+- Müevvel
+= Âmm lafız, kapsamına giren fertlerin tamamını içine alır; sünnetle bazı şartlarla sınırlandırılmıştır.
+
+?? fikih
+Yemin kefâretinde "bir köle azat etmek", öldürme kefâretinde ise "mümin bir köle azat etmek" ifadesinin geçmesi fıkıh usûlünde hangi konuyla ilgilidir?
++ Mutlak ve mukayyed
+- Nâsih ve mensûh
+- Hakikat ve mecaz
+- Sarih ve kinâye
+- Muhkem ve müteşâbih
+= Mutlak lafız bir kayıtla sınırlanmamış, mukayyed lafız ise bir vasıfla sınırlanmıştır.
+
+?? fikih
+Fıkıh usûlünde öne çıkan deliller ve bu delillere en çok başvurmalarıyla bilinen mezhepler eşleştirmesiyle ilgili,
+I. İstihsân - Hanefîler
+II. Mesâlih-i mürsele - Mâlikîler
+III. Medine halkının ameli - Mâlikîler
+ifadelerinden hangileri doğrudur?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= İmam Şâfiî istihsânı eleştirmiş, kıyası ise sistemli hâle getirmiştir.
+
+?? fikih
+Hanefîlere göre haram olduğu zannî bir delille sabit olan ve harama yakın sayılan hüküm hangisidir?
++ Tahrîmen mekruh
+- Tenzîhen mekruh
+- Mubah
+- Müstehap
+- Vâcip
+= Tenzîhen mekruh ise helale daha yakındır; terki daha iyidir.
+
+?? fikih
+Ayakta durmaya gücü yetmeyen bir hastanın farz namazı oturarak kılması fıkıh usûlünde hangi kavramla açıklanır?
++ Ruhsat
+- Azîmet
+- Fesâd
+- Butlân
+- Kaza
+= Ruhsat, bir özür sebebiyle asıl hükümde tanınan kolaylıktır.
+
+?? fikih
+Mirasçısını kasten öldüren kişinin ondan mirasçı olamaması fıkıh usûlünde hangi kavramla ifade edilir?
++ Mâni
+- Sebep
+- Şart
+- Rükün
+- Ruhsat
+= Mâni, sebep bulunduğu hâlde hükmün doğmasına engel olan durumdur.
+
+?? fikih
+Ayşe Hanım satın aldığı bir buzdolabının eve geldikten sonra satış öncesinden kalma bir arızası olduğunu fark etmiştir. Satıcı bu kusurdan söz etmemişti.
+Ayşe Hanım'ın bu durumda kullanabileceği hak hangisidir?
++ Hıyâr-ı ayb
+- Hıyâr-ı şart
+- Hıyâr-ı rü'yet
+- Hıyâr-ı tayin
+- Şuf'a
+= Ayıp muhayyerliğinde alıcı malı iade edebilir veya kabul edebilir.
+
+?? fikih
+Bir kişi bir arabayı "Üç gün düşüneyim, beğenmezsem geri veririm" kaydıyla satın almıştır.
+Bu kayıt fıkıhta hangi kavramla ifade edilir?
++ Hıyâr-ı şart
+- Hıyâr-ı ayb
+- Hıyâr-ı rü'yet
+- Selem
+- İkâle
+= Bu süre içinde alıcı akdi bozma ya da onaylama hakkına sahiptir.
+
+?? fikih
+İnternetten görmeden bir halı satın alan kişiye, halıyı gördüğünde akdi bozma veya devam ettirme hakkı tanıyan muhayyerlik hangisidir?
++ Hıyâr-ı rü'yet
+- Hıyâr-ı ayb
+- Hıyâr-ı şart
+- Hıyâr-ı meclis
+- Hıyâr-ı tayin
+= Hanefîlere göre görmeden satın alan kişinin malı gördüğünde bu hakkı vardır.
+
+?? fikih
+Bir pazarda, malı satın alma niyeti olmayan bir kişinin fiyatı yükseltmek için müşterilerin yanında yüksek fiyat vermesine ne denir?
++ Necş
+- İhtikâr
+- Telakki'r-rükbân
+- Garar
+- Murâbaha
+= Necş, alıcıları aldatmaya yönelik olduğu için yasaklanmıştır.
+
+?? fikih
+Ahmet sermaye vermiş, Mehmet de bu sermayeyle ticaret yapmıştır. Kâr aralarında anlaşılan oranda paylaşılacaktır. Mehmet kusur işlemediği hâlde ticarette zarar edilmiştir.
+Bu zarar kime aittir?
++ Sermaye sahibi Ahmet'e
+- Çalışan Mehmet'e
+- Yarı yarıya ikisine
+- Devlete
+- Müşterilere
+= Mudârebede çalışan taraf emeğinin karşılığını alamamış olur; sermayedeki zarar sermaye sahibine aittir.
+
+?? fikih
+Komşusundan karşılıksız olarak bir matkap ödünç alan kişinin elinde, hiçbir kusuru olmadan matkap bozulmuştur.
+Bu kişinin sorumluluğu nedir?
++ Kusuru olmadığı için tazmin etmez
+- Matkabın bedelini öder
+- Matkabın yarı bedelini öder
+- Yeni bir matkap almak zorundadır
+- Kira bedeli öder
+= Âriyet olarak verilen mal emanettir; ancak kusur ve ihmal varsa tazmin gerekir.
+
+?? fikih
+Bir kişiye saklaması için bırakılan bir mal (vedîa), onun ihmali sonucu çalınmıştır.
+Bu kişinin sorumluluğu hakkında hangisi doğrudur?
++ İhmal ettiği için malı tazmin eder
+- Emanet olduğu için hiçbir durumda tazmin etmez
+- Yalnızca özür diler
+- Malın sahibiyle birlikte yarı yarıya öder
+- Hırsız bulunmadıkça sorumlu tutulamaz
+= Emanetçi, malı korumada kusur veya ihmal göstermedikçe tazmin etmez.
+
+?? fikih
+Hanefîlere göre boşanmış ve iddet bekleyen bir kadının iddet süresindeki nafakası kime aittir?
++ Boşayan kocaya
+- Kadının babasına
+- Kadının kendisine
+- Devlete
+- Kadının kardeşlerine
+= Hanefîlere göre ric'î ve bâin talakla boşanan kadın iddet süresince nafaka ve mesken hakkına sahiptir.
+
+?? fikih
+Boşanma sonrasında küçük yaştaki çocuğun bakım ve gözetimi (hidâne) hakkı öncelikle kime aittir?
++ Anneye
+- Babaya
+- Dedeye
+- Amcaya
+- Hâkime
+= Annenin bu hakkı, çocuğun yararına aykırı durumlarda düşebilir.
+
+?? fikih
+Bakara 178'e göre kasten öldürme suçunda maktulün yakınlarının hakları ile ilgili hangisi doğrudur?
++ Kısas isteyebilir ya da affedip diyete razı olabilirler
+- Hiçbir hak talep edemezler
+- Yalnızca kısas isteyebilirler
+- Yalnızca kefâret isteyebilirler
+- Katilin ailesinden birini cezalandırabilirler
+= Âyet, affın bir hafifletme ve rahmet olduğunu bildirir.
+
+?? fikih
+Miktarı ve türü naslarla belirlenmemiş olup kamu otoritesince belirlenen cezalara ne denir?
++ Ta'zîr
+- Hadd
+- Kısas
+- Diyet
+- Kefâret
+= Hadd cezaları ise miktarı naslarla belirlenmiş cezalardır.
+
+?? fikih
+Bir sürücü, dikkatsizlik sonucu istemeden bir yayaya çarparak ölümüne sebep olmuştur.
+Nisâ 92'ye göre bu durumda gereken nedir?
++ Diyet ve kefâret
+- Kısas
+- Yalnızca tevbe
+- Yalnızca sadaka
+- Hiçbir şey gerekmez
+= Hata ile öldürmede kefâret olarak mümin bir köle azat etmek, bulunamazsa iki ay peş peşe oruç tutmak gerekir.
+
+?? fikih
+İnsanların ihtiyaç duyduğu temel gıda maddelerini fiyatı artsın diye stoklayıp piyasaya sürmemeye ne denir ve hükmü nedir?
++ İhtikâr; haramdır
+- Necş; mubahtır
+- Selem; caizdir
+- İstisnâ'; caizdir
+- Murâbaha; sünnettir
+= Hadiste ihtikâr yapanın günahkâr olduğu bildirilmiştir.
+
+?? fikih
+Aşağıdakilerden hangisi fıkıh usûlünde "şer'î delil" olarak kabul edilen kaynaklardan biri değildir?
++ Rüya
+- Kitap
+- Sünnet
+- İcmâ
+- Kıyas
+= Rüya, peygamberler dışında hüküm kaynağı değildir.
+
+?? kuran
+Kur'an'ın inkârcılara "Onun benzeri bir sûre getirin" diye meydan okumasına ne denir?
++ Tehaddî
+- Tilâvet
+- Tefsir
+- İstiâze
+- Tecvid
+= Bakara 23 ve Yûnus 38 gibi âyetler tehaddî âyetlerindendir.
+
+?? kuran
+Aşağıdakilerden hangisi Medenî sûrelerden biri değildir?
++ Yâsîn
+- Bakara
+- Âl-i İmrân
+- Nisâ
+- Enfâl
+= Yâsîn sûresi Mekke döneminde inmiştir.
+
+?? kuran
+Boğazdan çıkan ve kendilerinden önce sakin nûn veya tenvin geldiğinde izhar yapılan harfler hangileridir?
++ Hemze, he, ayn, ha, gayn, hı
+- Be, mim, vav, fe
+- Ra, lam, mim, nun
+- Kâf, tı, be, cim, dal
+- Sad, dad, tı, zı
+= Bu harfler halk (boğaz) harfleri olarak da adlandırılır.
+
+?? kuran
+Her durumda kalın okunan isti'lâ harfleri hangi ifadeyle akılda tutulur?
++ "Hussa dağtın kız"
+- "Kutbu ced"
+- "Yermelûn"
+- "Vây"
+- "Yenmû"
+= Bu harfler hı, sad, dad, ğayn, tı, kâf ve zı'dır.
+
+?? kuran
+Kıraat ilminde kıraat, rivayet ve tarîk kavramlarıyla ilgili hangisi doğrudur?
++ Kıraat imama, rivayet imamın râvisine, tarîk ise râviden sonra gelenlere nispet edilir
+- Üçü de aynı anlamdadır
+- Kıraat râviye, rivayet imama nispet edilir
+- Tarîk yalnızca vakıf kurallarını ifade eder
+- Rivayet yalnızca tefsir ilminde kullanılır
+= Örneğin "Âsım kıraati, Hafs rivayeti" şeklinde ifade edilir.
+
+?? kuran
+Aşağıdakilerden hangisi Kur'an'da adı bir sûreye verilmiş peygamberlerden biri değildir?
++ Hz. Mûsâ
+- Hz. Yûnus
+- Hz. Hûd
+- Hz. Yûsuf
+- Hz. İbrâhîm
+= Nûh ve Muhammed sûreleri de peygamber adını taşır; Hz. Mûsâ'nın adı Kur'an'da en çok geçen peygamber adıdır.
+
+?? kuran
+Âlimlerin çoğunluğuna göre âyetlerin sûreler içindeki sıralanması nasıl belirlenmiştir?
++ Tevkîfîdir; Hz. Peygamber'in bildirmesiyle belirlenmiştir
+- Sahâbenin içtihadıyla belirlenmiştir
+- İniş sırasına göre belirlenmiştir
+- Uzunluklarına göre belirlenmiştir
+- Hz. Osman döneminde kurayla belirlenmiştir
+= Hz. Peygamber, inen âyetlerin hangi sûrede nereye yazılacağını vahiy kâtiplerine bildirirdi.
+
+?? tefsir
+Bir kişinin, sahibinden izin almadan ve selâm vermeden başkasının evine girmemesi gerektiğini bildiren âyet hangi sûrededir?
++ Nûr
+- Bakara
+- Kehf
+- Yûsuf
+- Hûd
+= Nûr 27'de izin almadan başkalarının evlerine girilmemesi emredilir.
+
+?? tefsir
+Bir kişinin, haksız bir kazanç elde etmek için yetkililere para vermesini yasaklayan âyet hangisidir?
++ "Mallarınızı aranızda haksız yere yemeyin ve onları hâkimlere aktarmayın" (Bakara 188)
+- "Namazı kılın, zekâtı verin" (Bakara 43)
+- "Allah alışverişi helal kıldı" (Bakara 275)
+- "Oku" (Alak 1)
+- "Size oruç farz kılındı" (Bakara 183)
+= Âyet rüşvetin yasaklığına delil olarak gösterilir.
+
+?? tefsir
+Ölçü ve tartıda hile yapmasıyla bilinen ve kendilerine Hz. Şuayb'ın gönderildiği kavim hangisidir?
++ Medyen halkı
+- Âd kavmi
+- Semûd kavmi
+- Lût kavmi
+- Sebe' halkı
+= Hûd 84-85'te Hz. Şuayb'ın kavmine ölçü ve tartıyı tam yapmalarını emrettiği bildirilir.
+
+?? tefsir
+Lokmân'ın oğluna "Allah'a ortak koşma; şüphesiz şirk büyük bir zulümdür" öğüdünü verdiği âyet hangisidir?
++ Lokmân 13
+- Lokmân 34
+- Fâtiha 5
+- İhlâs 4
+- Bakara 255
+= Şirk, Allah'ın hakkını başkasına vermek olduğundan en büyük zulüm sayılmıştır.
+
+?? tefsir
+"Demiri de indirdik; onda büyük bir güç ve insanlar için faydalar vardır" âyeti hangi sûrededir?
++ Hadîd
+- Sebe'
+- Kehf
+- Enbiyâ
+- Nahl
+= Sûre adını bu âyette geçen "hadîd" (demir) kelimesinden alır.
+
+?? tefsir
+"İnkâr edenler, göklerle yer bitişik iken onları ayırdığımızı ve her canlıyı sudan yarattığımızı görmediler mi?" âyeti hangisidir?
++ Enbiyâ 30
+- Bakara 30
+- Mülk 3
+- Fussilet 11
+- Yâsîn 38
+= Âyet, yaratılıştaki ilahî kudrete dikkat çeker.
+
+?? tefsir
+Bir okul müdürü, önemli kararları öğretmenlerle görüşerek almayı ilke edinmiştir.
+Bu tutum en çok hangi âyetle örtüşür?
++ "İş hakkında onlarla istişare et" (Âl-i İmrân 159)
+- "Dinde zorlama yoktur" (Bakara 256)
+- "Rabbinin adıyla oku" (Alak 1)
+- "Kâfirler size savaş açarsa" (Bakara 191)
+- "Biz sana Kevser'i verdik" (Kevser 1)
+= Şûrâ 38'de de müminlerin işlerinin aralarında danışma ile olduğu bildirilir.
+
+?? kelam
+Allah'ın "el" (yed), "yüz" (vech) gibi haberî sıfatlarıyla ilgili Selef âlimlerinin genel tutumu hangisidir?
++ Mahiyetini Allah'a bırakarak benzetme yapmadan inanmak (tefvîz)
+- Bu sıfatları insanınkine benzetmek
+- Bu sıfatları tamamen inkâr etmek
+- Bu sıfatları yalnızca mecazla açıklamak zorunluluğu
+- Bu sıfatları cismanî organlar olarak kabul etmek
+= Halef âlimleri ise bu sıfatları Allah'a yakışır anlamlarla te'vil etmiştir.
+
+?? kelam
+Bazı kelâmcıların "Allah'ın eli onların ellerinin üstündedir" âyetindeki "el" kelimesini "kudret" olarak yorumlaması hangi yönteme örnektir?
++ Te'vil
+- Teşbih
+- Tefvîz
+- Tahrif
+- Tecsîm
+= Te'vil, lafzı delile dayanarak muhtemel anlamlarından birine yöneltmektir.
+
+?? kelam
+"Âlem değişkendir; değişen her şey sonradan olmuştur; sonradan olan her şeyin bir yaratıcısı vardır" şeklindeki akıl yürütme hangi delildir?
++ Hudûs delili
+- Gaye ve nizam delili
+- İmkân delili
+- Ahlâk delili
+- Fıtrat delili
+= Hudûs delili kelâmcıların en çok kullandığı delillerdendir.
+
+?? kelam
+Kıyametin büyük alametleriyle ilgili,
+I. Güneşin batıdan doğması
+II. Deccâl'in çıkması
+III. Ye'cûc ve Me'cûc'ün çıkması
+ifadelerinden hangileri hadislerde sayılan alametlerdendir?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= Kıyametin ne zaman kopacağını yalnızca Allah bilir (A'râf 187).
+
+?? kelam
+Ebû Hanîfe ve Mâtürîdîlere göre iman ile İslâm arasındaki ilişki nedir?
++ İkisi aynı hakikatin iki yönüdür; İslâm'ı olmayanın imanı, imanı olmayanın İslâm'ı olmaz
+- İman ve İslâm tamamen farklıdır
+- İslâm yalnızca devlet düzeni demektir
+- İman olmadan da İslâm geçerlidir
+- İman yalnızca dil ile ikrardır
+= Bu yaklaşıma göre iman kalbî tasdik, İslâm ise bu tasdike bağlı teslimiyettir.
+
+?? kelam
+Ebû Hanîfe'nin "Kıbleye yönelenlerden hiçbirini bir günah sebebiyle tekfir etmeyiz" ilkesi neyi ifade eder?
++ Günah işleyen Müslümanın, günahı helal saymadıkça dinden çıkmayacağını
+- Kıbleye yönelmenin yeterli olmadığını
+- Günahların önemsiz olduğunu
+- Her günahkârın kâfir olduğunu
+- Namaz kılmayanın kâfir olduğunu
+= Bu ilke, Ehl-i sünnetin tekfir konusundaki ihtiyatlı tutumunu yansıtır.
+
+?? kelam
+Evrendeki düzen, uyum ve amaçlılığın bilinçli bir yaratıcıyı gösterdiği akıl yürütmesine ne denir?
++ Gaye ve nizam delili
+- Hudûs delili
+- İmkân delili
+- Ahlâk delili
+- Tarih delili
+= Kur'an da insanı yer ve göklerdeki düzeni düşünmeye çağırır.
+
+?? hadis
+"Allah'a ve ahiret gününe iman eden ya hayır söylesin ya da sussun" hadisi hangi davranışı öğütler?
++ Dili kontrol edip faydasız ve zararlı sözden kaçınmayı
+- Hiç konuşmamayı
+- Yalnızca dua etmeyi
+- Her düşündüğünü söylemeyi
+- Tartışmalarda galip gelmeyi
+= Hadisin devamında komşuya ve misafire ikram etmek de öğütlenir.
+
+?? hadis
+"İnsanlara teşekkür etmeyen Allah'a da şükretmez" hadisi hangi davranışı öğütler?
++ İyilik yapanlara teşekkür etmeyi
+- İnsanlardan uzak durmayı
+- Yalnızca dua etmeyi
+- Hediye almamayı
+- Yardım istememeyi
+= Hadis, insanlara karşı vefa ile Allah'a şükür arasındaki bağı gösterir.
+
+?? hadis
+"Hayâ imandandır" hadisinde hayâ nasıl bir duygu olarak değerlendirilir?
++ İnsanı kötülükten alıkoyan ve imanın bir parçası olan güzel bir duygu
+- İnsanı her işten alıkoyan zararlı bir duygu
+- Yalnızca kadınlara özgü bir duygu
+- İmanla ilgisi olmayan bir âdet
+- Yalnızca ibadetlerde gerekli bir duygu
+= Hayâ, hem Allah'a hem insanlara karşı utanma ve edep duygusunu kapsar.
+
+?? hadis
+Hadislerin konularına göre bablara ayrılarak sistemli kitaplarda toplanmasına ne ad verilir?
++ Tasnîf
+- Tedvîn
+- Kitâbet
+- Rivayet
+- Rıhle
+= Tedvîn hadislerin yazıyla bir araya getirilmesi, tasnîf ise konulara göre düzenlenmesidir.
+
+?? hadis
+Hadis tasnifinin "altın çağı" kabul edilen ve Kütüb-i sitte'nin yazıldığı dönem hangisidir?
++ Hicrî üçüncü asır
+- Hicrî birinci asrın ilk yarısı
+- Hicrî beşinci asır
+- Hicrî yedinci asır
+- Hicrî onuncu asır
+= Buhârî, Müslim ve diğer sünen müellifleri bu dönemde yaşamıştır.
+
+?? hadis
+Kütüb-i sitte'nin altıncı kitabı olarak İbn Mâce'nin Sünen'ini ilk kez bu gruba dahil eden âlim kimdir?
++ İbn Tâhir el-Makdisî
+- Nevevî
+- Buhârî
+- Hâkim en-Nîsâbûrî
+- İbnü's-Salâh
+= Bazı âlimler altıncı kitap olarak İmam Mâlik'in Muvatta'ını kabul etmiştir.
+
+?? hadis
+Bir öğrenci, hadis ezberlemenin ve rivayet etmenin faziletini anlatan bir hadis aramaktadır.
+Bu konuya en uygun hadis hangisidir?
++ "Sözümü işitip ezberleyen ve onu duyduğu gibi başkasına ulaştıran kişinin yüzünü Allah ağartsın"
+- "Utanmıyorsan dilediğini yap"
+- "Hac Arafat'tır"
+- "Oruç bir kalkandır"
+- "Cennet annelerin ayakları altındadır"
+= Bu hadis, hadislerin doğru şekilde aktarılmasının önemine işaret eder.
+
+?? siyer
+Ebû Hüreyre'nin de aralarında bulunduğu, Mescid-i Nebevî'nin bir bölümünde kalarak ilim öğrenen sahâbîlere ne denir?
++ Ashâb-ı Suffe
+- Ashâb-ı Bedir
+- Ensar
+- Muhâcirûn
+- Ashâb-ı Kehf
+= Suffe, İslâm tarihinde ilk yatılı eğitim kurumu olarak değerlendirilir.
+
+?? siyer
+Hicretten sonra muhâcirlerle ensar arasında kurulan kardeşliğe örnek olarak Abdurrahman b. Avf ile kardeş ilan edilen ensar kimdir?
++ Sa'd b. Rebî'
+- Sa'd b. Muâz
+- Ebû Eyyûb el-Ensârî
+- Üseyd b. Hudayr
+- Muâz b. Cebel
+= Sa'd, malının yarısını teklif etmiş; Abdurrahman ise ona dua edip çarşının yolunu sormuştur.
+
+?? siyer
+Hz. Peygamber'in vahiy kâtipleri arasında en çok öne çıkan ve daha sonra Kur'an'ın toplanmasında görev alan sahâbî kimdir?
++ Zeyd b. Sâbit
+- Ebû Hüreyre
+- Enes b. Mâlik
+- Bilâl-i Habeşî
+- Abdullah b. Abbas
+= Zeyd b. Sâbit hem Hz. Ebû Bekir hem de Hz. Osman döneminde mushaf çalışmalarında görev almıştır.
+
+?? siyer
+Hudeybiye Antlaşması'nın maddeleriyle ilgili,
+I. Taraflar arasında on yıl savaş yapılmayacaktır.
+II. Müslümanlar o yıl umre yapmadan dönecektir.
+III. Mekke'den Medine'ye sığınan iade edilecek, Medine'den Mekke'ye sığınan iade edilmeyecektir.
+ifadelerinden hangileri doğrudur?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= Antlaşma başta aleyhte görünse de Fetih sûresinde "apaçık bir fetih" olarak nitelenmiştir.
+
+?? siyer
+Hicretin yedinci yılında gerçekleşen ve Yahudilerin Arap Yarımadası'ndaki en güçlü merkezinin alındığı sefer hangisidir?
++ Hayber
+- Bedir
+- Uhud
+- Hendek
+- Tebük
+= Hayber halkı, toprağı işleyip ürünün yarısını vermek üzere anlaşma yapmıştır.
+
+?? siyer
+Mûte Savaşı'nda sırasıyla komutanlık yapıp şehit olan sahâbîler hangi seçenekte doğru verilmiştir?
++ Zeyd b. Hârise - Ca'fer b. Ebû Tâlib - Abdullah b. Revâha
+- Ca'fer b. Ebû Tâlib - Zeyd b. Hârise - Hâlid b. Velîd
+- Abdullah b. Revâha - Hamza - Ca'fer b. Ebû Tâlib
+- Zeyd b. Hârise - Hâlid b. Velîd - Ebû Ubeyde
+- Hamza - Mus'ab b. Umeyr - Zeyd b. Hârise
+= Üç komutanın şehit olmasından sonra Hâlid b. Velîd orduyu geri çekmeyi başarmıştır.
+
+?? siyer
+Arap kabilelerinin Medine'ye heyetler göndererek İslâm'ı kabul ettiklerini bildirdikleri hicretin dokuzuncu yılına ne ad verilir?
++ Âmü'l-vüfûd (Heyetler yılı)
+- Senetü'l-hüzn
+- Âmü'l-fîl
+- Âmü'r-ramâde
+- Âmü'l-cemâa
+= Bu yoğunluk Mekke'nin fethinden sonra ortaya çıkmıştır.
+
+?? mezhep
+Tasavvuf yolları ve kurucuları kabul edilen kişilerle ilgili,
+I. Kādiriyye - Abdülkādir Geylânî
+II. Nakşibendiyye - Bahâeddin Nakşbend
+III. Yeseviyye - Ahmed Yesevî
+eşleştirmelerinden hangileri doğrudur?
++ I, II ve III
+- Yalnız I
+- I ve II
+- I ve III
+- II ve III
+= Yeseviyye, Türkler arasında yayılan ilk tasavvuf yolu olarak bilinir.
+
+?? mezhep
+Aşağıdakilerden hangisi Mutezile'nin beş temel esasından biri değildir?
++ İmamet
+- Tevhid
+- Adl
+- el-Va'd ve'l-vaîd
+- el-Menzile beyne'l-menzileteyn
+= Beşinci esas emr-i bi'l-ma'rûf nehy-i ani'l-münkerdir; imamet Şîa'nın temel esasıdır.
+
+?? mezhep
+Hanbelî mezhebinin fıkıh usûlüyle ilgili öne çıkan özelliği hangisidir?
++ Zayıf hadisi kıyasa tercih etmesi
+- Hadisi tamamen reddetmesi
+- Yalnızca akla dayanması
+- Medine amelini Kur'an'a tercih etmesi
+- Kıyası en güçlü delil sayması
+= Ahmed b. Hanbel, sahâbe görüşlerine de büyük önem vermiştir.
+
+?? dinler
+Budizmin kutsal metinlerinin toplandığı ve "Üç Sepet" anlamına gelen külliyat hangisidir?
++ Tripitaka
+- Vedalar
+- Avesta
+- Talmud
+- Granth Sahib
+= Tripitaka; disiplin kuralları, Buda'nın vaazları ve öğretinin açıklamalarından oluşur.
+
+?? dinler
+Hinduizmdeki Trimurti anlayışında yaratıcı, koruyucu ve yok edici olarak kabul edilen tanrılar sırasıyla hangileridir?
++ Brahma - Vişnu - Şiva
+- Vişnu - Brahma - Şiva
+- Şiva - Vişnu - Brahma
+- Krişna - Rama - Brahma
+- Ganeşa - Şiva - Vişnu
+= Hinduizmde Vişnu'nun farklı bedenlerde (avatar) yeryüzüne indiğine inanılır.
