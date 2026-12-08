@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde abdestte kaç farz vardır?
++ Dört
+- İki
+- Üç
+- Beş
+- Yedi
+= Yüzü yıkamak, kolları dirseklerle yıkamak, başın dörtte birini mesh etmek ve ayakları topuklarla yıkamak dört farzdır.
+
+?? fikih
+Abdestte başın ne kadarını mesh etmek farzdır (Hanefî)?
++ Dörtte birini
+- Tamamını
+- Yarısını
+- Üçte birini
+- Hiçbirini
+= Hanefîlerde başın dörtte biri mesh edilir.
+
+?? fikih
+Abdestte ayaklar nereye kadar yıkanır?
++ Topuklarla birlikte
+- Dizlere kadar
+- Parmak uçlarına
+- Bileğe
+- Yalnız tabana
+= Mâide 6'da ayakların topuklara kadar yıkanması bildirilir.
+
+?? fikih
+Gusülde ağıza su vermek Hanefîlerde nedir?
++ Farz
+- Sünnet
+- Mekruh
+- Mubah
+- Haram
+= Hanefîlerde gusülde ağız ve burun yıkanması farzdır.
+
+?? fikih
+Cünüplükte hangi ibadet yapılamaz?
++ Namaz ve Kur'an'a dokunmak
+- Konuşmak
+- Yürümek
+- Yemek
+- Uyumak
+= Cünüp gusül almadan namaz kılamaz ve mushafa dokunamaz.
+
+?? fikih
+Cünüp kişinin camiye girmesi hakkında hüküm nedir?
++ Yasaktır
+- Serbesttir
+- Sünnettir
+- Farzdır
+- Müstehaptır
+= Nisâ 43'te cünüpken gusülsüz mescitten geçmek dışında durmak yasaklanır.
+
+?? fikih
+Hayızlı kadının hangi ibadeti yapması yasaktır?
++ Namaz ve oruç
+- Zikir
+- Dua
+- Sadaka
+- Yürüyüş
+= Hayız halinde namaz kılınmaz, oruç tutulmaz ve Ramazan orucu sonradan kaza edilir.
+
+?? fikih
+Hayızlı kadın tutamadığı namazları kaza eder mi?
++ Hayır
+- Evet
+- Yalnız farzları
+- Yalnız sünnetleri
+- Hepsini
+= Hayız ve nifas döneminin namazları kaza edilmez.
+
+?? fikih
+Hayızlı kadın tutamadığı oruçları kaza eder mi?
++ Evet
+- Hayır
+- Yalnız yarısını
+- Yalnız bir günü
+- Kefâret öder
+= Oruç sonradan kaza edilir, namaz için bu hüküm yoktur.
+
+?? fikih
+Nifas süresinin en uzun hâli Hanefîlerde kaç gündür?
++ Kırk
+- Yirmi
+- On
+- Yetmiş
+- Doksan
+= Doğum sonrası kanama en çok kırk gün nifas sayılır.
+
+?? fikih
+Hanefîlerde hayız süresi en az ve en çok kaç gündür?
++ En az üç, en çok on gün
+- En az bir, en çok beş
+- En az iki, en çok yedi
+- En az beş, en çok on beş
+- En az on, en çok yirmi
+= Hanefî fıkhında hayız üç ile on gün arasındadır.
+
+?? fikih
+Temizlenen kadın hangi yolla ibadete başlar?
++ Gusül alarak
+- Abdest alarak
+- Hiçbir şey yapmadan
+- Dua ederek
+- Sadaka vererek
+= Hayız ve nifastan sonra gusül farzdır.
+
+?? fikih
+Müstehâze ne demektir?
++ Hayız ve nifas dışında kanaması devam eden kadın
+- Hamile kadın
+- Süt veren kadın
+- Yaşlı kadın
+- Hasta kadın
+= Müstehâze her vakit için abdest alarak namazını kılar.
+
+?? fikih
+Mesh süresi mukim için kaç gündür?
++ Bir gün bir gece
+- Üç gün
+- Beş gün
+- Yedi gün
+- Sınırsız
+= Hadiste mukim için bir gün, yolcu için üç gün mest meshi bildirilir.
+
+?? fikih
+Mesh süresi yolcu için kaç gündür?
++ Üç gün üç gece
+- Bir gün
+- İki gün
+- Beş gün
+- Sınırsız
+= Seferî yolcular mestleri üç gün üç gece meshedebilir.
+
+?? fikih
+Teyemmümün abdeste kıyasla özelliği nedir?
++ Su bulunmadığında veya kullanılamadığında yapılan bedel temizliktir
+- Suya tercih edilir
+- Yalnız yolculukta yapılır
+- Sadece gusül içindir
+- Namaz içindir
+= Teyemmüm su yokluğunda toprağa el sürerek yapılır.
+
+?? fikih
+Teyemmümde kaç vuruş yapılır?
++ İki
+- Bir
+- Üç
+- Dört
+- Beş
+= Biri yüz için, diğeri kollar için olmak üzere iki kez toprağa vurulur.
+
+?? fikih
+Abdest alırken niyetin Hanefîlerde hükmü nedir?
++ Sünnettir
+- Farzdır
+- Vâciptir
+- Mekruhtur
+- Haramdır
+= Hanefîlerde niyet abdestin sıhhat şartı değil sünnetidir.
+
+?? fikih
+Abdest aldıktan sonra uyumak abdesti bozar mı?
++ Yan yatarak derin uyku bozar
+- Hiç bozmaz
+- Daima bozar
+- Yürürken bozar
+- Namazda bozar
+= Uzanarak veya yaslanarak uyumak abdesti bozar.
+
+?? fikih
+Abdest organlarının yıkanış sırası hakkında Hanefîlerde hüküm nedir?
++ Sıralamak sünnettir
+- Farzdır
+- Vâciptir
+- Haramdır
+- Mekruhtur
+= Hanefîlerde tertip sünnet kabul edilir.
+
+?? kuran
+Kur'an'da kaç cüz vardır?
++ Otuz
+- Yirmi
+- Kırk
+- Elli
+- Altmış
+= Kur'an tilâvet kolaylığı için otuz cüze ayrılmıştır.
+
+?? kuran
+Hz. Peygamber'e inen ilk sûre grubu hangisidir (ilk beş âyet)?
++ Alak sûresinin ilk âyetleri
+- Fâtiha
+- Müddessir
+- Kevser
+- Nâs
+= Hira Mağarası'nda Alak sûresinin ilk beş âyeti indi.
+
+?? kuran
+Kur'an'da "Fâtiha" sûresinin âyet sayısı kaçtır?
++ Yedi
+- Altı
+- Sekiz
+- Dokuz
+- On
+= Fâtiha yedi âyetlik sûredir.
+
+?? kuran
+Kur'an'ın son inen âyetlerinden biri kabul edilen hangisidir?
++ Bakara 281
+- Fâtiha 1
+- Kevser 1
+- Alak 1
+- Nâs 1
+= Bazı rivayetlere göre son inen âyet Bakara 281'dir.
+
+?? kuran
+"Nâs" sûresi kaç âyettir?
++ Altı
+- Beş
+- Yedi
+- Dört
+- On
+= Nâs sûresi altı âyetle sona erer.
+
+?? kuran
+"Felak" sûresi kaç âyettir?
++ Beş
+- Dört
+- Altı
+- Yedi
+- Sekiz
+= Felak sûresi beş âyettir.
+
+?? kuran
+Muavvizeteyn hangi iki sûrenin ortak adıdır?
++ Felak ve Nâs
+- Fâtiha ve İhlâs
+- Kevser ve Asr
+- Fil ve Kureyş
+- Yâsîn ve Rahmân
+= Felak ve Nâs sığınma sûreleridir.
+
+?? tefsir
+Tefsirde "garîb" ne demektir?
++ Nadir ve anlaşılması güç kelime
+- Açık kelime
+- Tekrarlı kelime
+- Sûre adı
+- Fiil çekimi
+= Garîbü'l-Kur'ân Kur'an'daki zor kelimeleri açıklayan eserlerin adıdır.
+
+?? tefsir
+Kur'an'da "muhatap" kavramı neyi ifade eder?
++ Hitap edilen kişi veya topluluk
+- Sûre adı
+- Âyet sayısı
+- Kâtip
+- Hâfız
+= Tefsirde âyetin kime seslendiğine bakmak anlama yardımcı olur.
+
+?? tefsir
+Kur'an'da "mevize" ne demektir?
++ Öğüt
+- Hüküm
+- Kıssa
+- Dua
+- Yemin
+= Mevize âyetleri insanlara nasihat verir.
+
+?? tefsir
+Kur'an'da "emsâl" ne anlatır?
++ Örnek ve benzetmeler
+- Savaşlar
+- Miras
+- Yemin
+- Ceza
+= Kur'an hakikatleri yakınlaştırmak için temsiller kullanır.
+
+?? tefsir
+Kur'an'da "kasem" (yemin) âyetlerinin amacı nedir?
++ Anlatılan konuyu pekiştirmek
+- Eğlence
+- Tarih
+- Süs
+- Hukuk
+= Allah bazı varlıklara yemin ederek verdiği haberi vurgular.
+
+?? tefsir
+Kur'an'ın "mu'cize" yönlerinden biri hangisidir?
++ Belâgat ve nazmının benzersizliği
+- Kısalığı
+- Uzunluğu
+- Yazı tipi
+- Cilt kalitesi
+= Kur'an'ın üslûbu eşsizdir ve meydan okumaya konu olmuştur.
+
+?? tefsir
+Kur'an'ın "tahaddî" (meydan okuma) ne demektir?
++ Benzerini getirmeleri için inkârcılara yapılan çağrı
+- Savaş ilanı
+- Ticaret teklifi
+- Dua
+- Yemin
+= Bakara 23'te Kur'an'a benzer bir sûre getirmeleri istenir.
+
+?? kelam
+"Cebir" anlayışı neyi savunur?
++ İnsanın fiillerinde hür olmadığını
+- İnsanın tam hür olduğunu
+- Allah'ın bilmediğini
+- Kaderin olmadığını
+- Meleklerin sorumlu olduğunu
+= Cebriyye insanı rüzgârdaki yaprak gibi görür.
+
+?? kelam
+"Kader" ve "kaza" Mâtürîdîlerde nasıl açıklanır?
++ Kader Allah'ın ezelî bilgisi, kaza ise fiilen yaratılmasıdır
+- Aynı şeydir
+- Kader insana aittir
+- Kaza yoktur
+- Kader yalnız ölümdür
+= Kader plân ve ölçü, kaza hükmün gerçekleşmesidir.
+
+?? kelam
+"Cüz'î irade" ne demektir?
++ İnsana verilen sınırlı seçme gücü
+- Allah'ın iradesi
+- Meleğin iradesi
+- Hayvanın iradesi
+- Tabiatın iradesi
+= İnsan seçimlerinden sorumludur çünkü ona sınırlı irade verilmiştir.
+
+?? kelam
+"Külli irade" kime aittir?
++ Allah'a
+- İnsana
+- Meleğe
+- Cine
+- Hayvana
+= Külli irade mutlak ve sınırsız olan Allah iradesidir.
+
+?? kelam
+"Hidayet" ne demektir?
++ Doğru yolu göstermek ve doğru yola erdirmek
+- Yoldan çıkarmak
+- Savaş
+- Ticaret
+- Hac
+= Hidayet Allah'ın lütfudur, insana da doğru yolu seçme sorumluluğu verilmiştir.
+
+?? kelam
+"Dalâlet" ne demektir?
++ Doğru yoldan sapmak
+- Hidayet
+- Tevbe
+- Sabır
+- Şükür
+= Dalâlet, hak yoldan ayrılmaktır.
+
+?? kelam
+"Ruh" konusunda Kur'an ne bildirir?
++ Ruhun hakikati Allah'ın bilgisindedir
+- Ruh insan yapımıdır
+- Ruh yoktur
+- Ruh bedenle ölür
+- Ruh cisimdir
+= İsrâ 85'te ruh Rabbimin emrindendir buyrulur.
+
+?? hadis
+"İslâm beş şey üzerine kurulmuştur" hadisinde birinci şart nedir?
++ Şehâdet
+- Namaz
+- Zekât
+- Oruç
+- Hac
+= Hadiste ilk esas Allah'tan başka ilâh olmadığına ve Muhammed'in Resûlü olduğuna şahitliktir.
+
+?? hadis
+İslâm'ın beş şartı içinde sırada ikinci hangisidir?
++ Namaz
+- Zekât
+- Oruç
+- Hac
+- Şehâdet
+= Sıralama şehâdet, namaz, zekât, oruç ve hac şeklindedir.
+
+?? hadis
+"Namaz dinin direğidir" ifadesi neyi vurgular?
++ Namazın dindeki önemini
+- Yalnız kadınların görevini
+- Savaşı
+- Ticareti
+- Zekâtı
+= Namaz dinin taşıyıcı ibadeti olarak görülür.
+
+?? hadis
+Hadislerin ilk resmî tedvini hangi halife döneminde emredilmiştir?
++ Ömer b. Abdülazîz
+- Ebû Bekir
+- Ömer b. Hattâb
+- Osman
+- Ali
+= Emevî halifesi Ömer b. Abdülazîz hadislerin derlenmesini emretmiştir.
+
+?? hadis
+"Zayıf hadis" hakkında âlimlerin genel tutumu nedir?
++ Fazilet konularında bazı şartlarla kullanılabilir
+- Hüküm için kesin delildir
+- Hiç okunmaz
+- Kur'an yerine geçer
+- Farzdır
+= Zayıf hadis akîde ve helâl-haram için tek başına delil olmaz.
+
+?? hadis
+"Cerh" ne demektir?
++ Râvinin eksiklerini belirtmek
+- Râviyi övmek
+- Hadis yazmak
+- Hadis ezberlemek
+- Hadisi öğretmek
+= Cerh râvi güvenilirliğini zedeleyen kusurları bildirir.
+
+?? hadis
+"Ta'dîl" ne demektir?
++ Râviyi güvenilir saymak
+- Râviyi kusurlu saymak
+- Hadis yazmak
+- Hadis ezberlemek
+- Hadisi öğretmek
+= Ta'dîl râvinin adaletini ve zabtını onaylamaktır.
+
+?? siyer
+Hz. Peygamber'in Medine'de ilk yaptırdığı mescit hangisidir?
++ Kubâ Mescidi
+- Mescid-i Aksâ
+- Mescid-i Harâm
+- Mescid-i Kıbleteyn
+- Mescid-i Dırâr
+= Kubâ, hicretten sonra ilk inşa edilen mescittir.
+
+?? siyer
+Kıblenin Kudüs'ten Kâbe'ye çevrilmesi hangi mescitte olmuştur?
++ Kıbleteyn
+- Kubâ
+- Nebevî
+- Aksâ
+- Harâm
+= Namaz sırasında kıble değişikliği haberi gelen mescit Kıbleteyn adını almıştır.
+
+?? siyer
+Bedir Savaşı kaç yılında olmuştur?
++ Hicretin ikinci yılı
+- Birinci yılı
+- Üçüncü yılı
+- Beşinci yılı
+- Sekizinci yılı
+= Bedir hicretin ikinci yılında Ramazan ayında yapıldı.
+
+?? siyer
+Uhud Savaşı kaç yılında olmuştur?
++ Hicretin üçüncü yılı
+- İkinci yılı
+- Birinci yılı
+- Beşinci yılı
+- Sekizinci yılı
+= Uhud, Bedir'in ertesi yılında yaşandı.
+
+?? siyer
+Hendek Savaşı kaç yılında olmuştur?
++ Hicretin beşinci yılı
+- Üçüncü yılı
+- Dördüncü yılı
+- Altıncı yılı
+- Sekizinci yılı
+= Hendek savaşı Medine'nin savunması için hendek kazılmasıyla anılır.
+
+?? siyer
+Mekke'nin fethi kaç yılında olmuştur?
++ Hicretin sekizinci yılı
+- Beşinci yılı
+- Altıncı yılı
+- Yedinci yılı
+- Onuncu yılı
+= Fetih sırasında Kâbe putlardan temizlenmiştir.
+
+?? siyer
+Veda haccı kaç yılında olmuştur?
++ Hicretin onuncu yılı
+- Sekizinci yılı
+- Dokuzuncu yılı
+- Beşinci yılı
+- On birinci yılı
+= Hz. Peygamber Veda haccından kısa süre sonra vefat etmiştir.
+
+?? mezhep
+Hanefî mezhebinin Anadolu ve Balkanlar'da yaygın olmasının sebebi nedir?
++ Selçuklu ve Osmanlı'nın resmî mezhebi olması
+- Nüfusun azlığı
+- Savaşların etkisi
+- Ticaret
+- Coğrafya
+= Hanefîlik Türk devletleri döneminde yaygınlaşmıştır.
+
+?? mezhep
+Hanefî fıkhının önemli kaynak eserlerinden biri hangisidir?
++ el-Hidâye
+- Muvatta
+- el-Ümm
+- Müsned
+- Sahîh
+= Merginânî'nin el-Hidâye adlı eseri Hanefî fıkhının temel metinlerindendir.
+
+?? mezhep
+Şâfiî mezhebinin ana eseri hangisidir?
++ el-Ümm
+- el-Hidâye
+- Muvatta
+- el-Müsned
+- Sahîh
+= İmam Şâfiî'nin el-Ümm adlı eseri mezhebin temel kitabıdır.
+
+?? dinler
+Yahudilikte Tanah'ın üç bölümü hangileridir?
++ Tevrât, Neviîm, Ketuvim
+- Tevrât, Zebûr, İncîl
+- Veda, Upanişad, Gita
+- Avesta, Gatha, Yasna
+- Tripitaka, Sutra, Vinaya
+= Tanah Torah, Nevi'im ve Ketuvim kısımlarından oluşur.
+
+?? dinler
+Yahudilerde haftalık dinî gün hangisidir?
++ Şabat (Cumartesi)
+- Pazar
+- Cuma
+- Pazartesi
+- Perşembe
+= Şabat, Yahudilerde dinlenme ve ibadet günüdür.
