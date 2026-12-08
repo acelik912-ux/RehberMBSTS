@@ -1,0 +1,539 @@
+?? fikih
+Kesin bir delille sabit olan ve inkâr edenin kâfir olduğu hüküm hangisidir?
++ Farz
+- Vâcip
+- Sünnet-i müekkede
+- Müstehap
+- Tenzîhen mekruh
+= Farz kesin delille sabittir; inkâr eden kâfir olur, terk eden büyük günah işler. Vâcibi inkâr eden kâfir olmaz.
+
+?? fikih
+Hanefîlerde zannî delille sabit olan ve yapılması kesin istenen hükme ne denir?
++ Vâcip
+- Farz
+- Sünnet
+- Mübah
+- Müstehap
+= Vâcip zannî delille sabittir; vitir namazı, bayram namazı, fıtır sadakası ve kurban örnekleridir.
+
+?? fikih
+Sabah namazının sünneti hangi hükme girer?
++ Sünnet-i müekkede
+- Gayr-i müekkede sünnet
+- Mübah
+- Vâcip
+- Müstehap
+= Hz. Peygamber'in devamlı yaptığı sünnetlere müekkede denir; ikindinin sünneti ise gayr-i müekkededir.
+
+?? fikih
+Yapılıp yapılmamasında serbest bırakılan, sevap da günah da gerektirmeyen hükme ne denir?
++ Mübah
+- Mekruh
+- Müstehap
+- Vâcip
+- Sünnet
+= Mübahta kişi serbesttir; "eşyada asıl olan ibâhadır" külli kâidesi buna dayanır.
+
+?? fikih
+Güneş doğarken namaz kılmak hangi hükme girer?
++ Tahrîmen mekruh
+- Tenzîhen mekruh
+- Haram
+- Müstehap
+- Mübah
+= Tahrîmen mekruh harama yakın, zannî delille yasaklanmış davranıştır; tenzîhen mekruh ise helale yakındır.
+
+?? fikih
+"Ey iman edenler! Kat kat artmış olarak faiz yemeyin." (Âl-i İmrân 130) âyeti hangi hükmü bildirir?
++ Haram (teklîfî hüküm)
+- Mâni' (vaz'î hüküm)
+- Sebep (vaz'î hüküm)
+- Müstehap
+- Mübah
+= Doğrudan yasak içeren âyet teklîfî hüküm olarak haramı bildirir.
+
+?? fikih
+"Katil mirasçı olamaz" ilkesi vaz'î hükümlerden hangisine örnektir?
++ Mâni' (engel)
+- Sebep
+- Şart
+- Rükün
+- Azîmet
+= Katil, miras sebebi bulunsa da mirasa engel (mâni') olduğundan mirasçı olamaz; bu bir yasak değildir.
+
+?? fikih
+Hakkında nas bulunmayan konuda toplumun yararını esas almaya ne denir ve hangi mezhebin ayırt edici delilidir?
++ İstislah (mesâlih-i mürsele); Mâlikî
+- İstishâb; Şâfiî
+- İstihsan; Hanbelî
+- Örf; Hanefî
+- Kıyas; Zâhirî
+= İstislah maslahat esaslı delildir ve Mâlikî mezhebiyle özdeşleşmiştir; örneği Hz. Ömer'in divan teşkilatıdır.
+
+?? fikih
+"Yakîn şekle zâil olmaz" kâidesi hangi delile dayanır?
++ İstishâb
+- İstihsan
+- İstislah
+- Sedd-i zerâi'
+- Örf
+= İstishâb, önceden sabit olan durumun delil olmadıkça devam ettiğini kabul etmektir; abdestli olan kişi bozulduğundan şüphe ederse abdestli sayılır.
+
+?? fikih
+"Onların Allah'ı bırakıp taptıklarına sövmeyin" (En'âm 108) âyeti hangi fıkıh delilinin örneğidir?
++ Sedd-i zerâi'
+- İstishâb
+- Kıyas
+- İstihsan
+- Şer'u men kablenâ
+= Kendisi mubah olsa da harama götüren yolu kapatmak sedd-i zerâi'dir; Mâlikî ve Hanbelîler geniş kullanır.
+
+?? fikih
+İmam Mâlik'in, tek kişinin rivayet ettiği habere tercih edebildiği delil hangisidir?
++ Amel-i ehl-i Medîne
+- Kavl-i sahâbî
+- İstihsan
+- Örf
+- Kıyas
+= Medinelilerin nesilden nesile süren uygulaması İmam Mâlik'e göre ahâd habere tercih edilebilir.
+
+?? fikih
+Şer'u men kablenâ içinde mezhepler arasında en çok tartışılan kısım hangisidir?
++ Kabul veya red delili bulunmayan önceki şeriat hükümleri
+- İslam'ın kabul ettiği hükümler
+- İslam'ın kaldırdığı hükümler
+- Yalnız kısas hükümleri
+- Yalnız cumartesi yasağı
+= İslam'ın kabul ettiği (kısas gibi) bağlayıcıdır, kaldırdığı (cumartesi yasağı) değildir; hakkında delil bulunmayanlar ihtilaflıdır.
+
+?? fikih
+Abdestin farzlarında Hanefî ile Şâfiî arasındaki fark hangisidir?
++ Hanefîde yalnız Mâide 6'daki dört farz vardır; Şâfiî buna niyet ve tertibi ekler
+- Hanefîde niyet ve tertip de farzdır
+- Şâfiîde yalnız üç farz vardır
+- İkisi de tamamen aynıdır
+- Şâfiîde mazmaza farzdır
+= Hanefî yüz, kollar, baş mesh ve ayakları farz sayar; Şâfiî niyet ve tertibi, Mâlikî niyet ve muvâlâtı ekler.
+
+?? fikih
+Aşağıdakilerden hangisi namazın içindeki farzlardandır?
++ Kıyam
+- Vakit
+- Setr-i avret
+- İstikbâl-i kıble
+- Necasetten taharet
+= İçerideki altı farz tahrîme, kıyam, kıraat, rükû, secde ve son oturuştur; vakit, setr-i avret, kıble ve taharet dışarıdaki şartlardır.
+
+?? fikih
+Cemaatle namazın hükmü Hanefîde, Şâfiîde ve Hanbelîde sırasıyla nedir?
++ Sünnet-i müekkede; farz-ı kifâye; farz-ı ayn
+- Farz-ı ayn; sünnet; farz-ı kifâye
+- Farz-ı kifâye; farz-ı ayn; sünnet
+- Vâcip; mübah; farz
+- Sünnet; sünnet; sünnet
+= Hanefî cemaati sünnet-i müekkede, Şâfiî farz-ı kifâye, Hanbelî farz-ı ayn sayar.
+
+?? fikih
+Aşağıdaki günlerden hangisinde oruç tutmak haramdır?
++ Kurban Bayramı'nın birinci günü
+- Arefe günü
+- Pazartesi
+- Her ayın on üçüncü günü
+- Muharrem'in dokuzuncu günü
+= İki bayramın birinci günleri ve Kurban'ın teşrik günleri oruç için haram günlerdir; Arefe, pazartesi ve perşembe ile ayın ortası sünnettir.
+
+?? fikih
+Yağmurla sulanan ziraî üründe, emekle sulanan ürüne göre zekât oranı nedir?
++ Yağmurda onda bir; emekle sulanmada yirmide bir
+- Yağmurda yirmide bir; emekle sulanmada onda bir
+- İkisinde de kırkta bir
+- İkisinde de onda bir
+- Yağmurda beşte bir; emekte onda bir
+= Yağmurla sulanan üründe öşür (onda bir), emekle sulananda yarım öşür (yirmide bir) verilir.
+
+?? fikih
+Temizlik döneminde tek talâk verip iddeti beklemeye ne denir?
++ Ahsen talâk
+- Hasen talâk
+- Bid'î talâk
+- Hul'
+- Zıhâr
+= Ahsen talâkta eşler iddet içinde barışırsa yeni nikâh gerekmez; barışmaya fırsat bırakması yüzünden en güzel talâktır.
+
+?? fikih
+Terekenin paylaşılmasında doğru sıralama hangisidir?
++ Teçhiz-tekfin, borçlar, vasiyet, mirasçılar
+- Borçlar, vasiyet, teçhiz-tekfin, mirasçılar
+- Vasiyet, borçlar, mirasçılar, teçhiz-tekfin
+- Mirasçılar, borçlar, vasiyet, teçhiz-tekfin
+- Borçlar, teçhiz-tekfin, mirasçılar, vasiyet
+= Önce cenaze masrafları, sonra borçlar, sonra üçte biri geçmemek üzere vasiyet, en sonra mirasçılara pay verilir.
+
+?? fikih
+Aşağıdaki ibadetlerden hangisi için abdest şart değildir?
++ Ezan
+- Cenaze namazı
+- Tilâvet secdesi
+- Mushaf'a dokunmak
+- Tavaf (Hanefîde vâcip)
+= Namaz, cenaze namazı, tilâvet secdesi, Mushaf'a dokunmak ve tavaf için abdest aranır; ezan için şart değildir.
+
+?? kuran
+Kur'an'da içki ve faiz yasaklarının adım adım gelmesi hangi kavramın örneğidir?
++ Tedrîc
+- Nesh
+- Tencîm
+- Vücûh
+- Tevâtür
+= Tedrîc hükümlerin aşama aşama gelmesidir; tencîm Kur'an'ın 23 yılda parça parça inmesidir.
+
+?? kuran
+Sakin nun veya tenvinden sonra kaç harf gelirse ihfâ yapılır?
++ Onbeş
+- Altı
+- Dört
+- İki
+- Bir
+= İzhâr altı, idgam meal-gunne dört, bilâ-gunne iki, iklâb bir harftir; geriye kalan onbeş harfte ihfâ yapılır.
+
+?? kuran
+İdgam meal-gunne harfleri hangileridir?
++ Ye, nun, mim, vav
+- Lâm ve râ
+- Be
+- Hemze ve he
+- Ayn ve ha
+= İdgam meal-gunne harfleri "ye-nmu" koduyla ye, nun, mim ve vavdır.
+
+?? kuran
+Mahreci aynı, sıfatı farklı iki harfin idgamına ne denir?
++ Mütecâniseyn
+- Misleyn
+- Mütekâribeyn
+- Şemsiyye
+- Kamerîyye
+= Misleyn aynı iki harf, mütecâniseyn mahreci aynı sıfatı farklı, mütekâribeyn mahreç ve sıfatı yakın harflerdir.
+
+?? kuran
+Mahreç ve sıfatları yakın iki harfin idgamına ne denir?
++ Mütekâribeyn
+- Misleyn
+- Mütecâniseyn
+- İklâb
+- İhfâ
+= Örnek olarak kaf'ın kef'e, lâm'ın râ'ya idgamı mütekâribeyndir.
+
+?? kuran
+Aşağıdakilerden hangisi Mekkî sûrelerin özelliklerindendir?
++ "Yâ eyyühe'n-nâs" hitabı ve tevhid-ahiret vurgusu
+- Miras ve had hükümleri
+- Münâfıklarla ilgili âyetler
+- "Yâ eyyühellezîne âmenû" hitabı
+- Ehl-i kitapla ilişkiler
+= Mekkî sûrelerde tevhid, ahiret, kıssalar ve kısa ahenkli âyetler öne çıkar; hükümler ve münâfıklar Medenî özelliktir.
+
+?? kuran
+Aşağıdakilerden hangisi Medenî sûrelerin özelliklerindendir?
++ "Yâ eyyühellezîne âmenû" hitabı ve ibadet-muamelat hükümleri
+- "Kellâ" kelimesinin çokça geçmesi
+- Kısa ve ahenkli âyetler
+- Âdem-İblis kıssası
+- Yalnız tevhid vurgusu
+= Medenî sûrelerde ibadet ve muamelat hükümleri, cihat, hadler, miras, münâfıklar ve Ehl-i kitap konuları işlenir.
+
+?? tefsir
+Medine tefsir ekolünün kurucusu kabul edilen sahabî kimdir?
++ Übey b. Ka'b
+- Abdullah b. Abbâs
+- Abdullah b. Mes'ûd
+- Zeyd b. Sâbit
+- Enes b. Mâlik
+= Mekke ekolü İbn Abbas'a, Medine ekolü Übey b. Ka'b'a, Kûfe ekolü İbn Mes'ûd'a dayanır.
+
+?? tefsir
+Kûfe tefsir ekolünün temsilcisi olan ve re'y ağırlıklı çizgiyi taşıyan sahabî kimdir?
++ Abdullah b. Mes'ûd
+- Abdullah b. Abbâs
+- Übey b. Ka'b
+- Hz. Âişe
+- Ebû Hüreyre
+= Kûfe ekolü İbn Mes'ûd'dan Alkame, Mesrûk ve Esved'e uzanır.
+
+?? tefsir
+Rivayet tefsirinin ilk büyük örneği olan Câmiu'l-beyân kime aittir?
++ Taberî
+- İbn Kesîr
+- Suyûtî
+- Zemahşerî
+- Râzî
+= Taberî'nin eseri rivayet tefsirinin ilk büyük örneğidir ve İsrâiliyattan uzak değildir.
+
+?? tefsir
+Dil ve belâgat ağırlıklı, Mutezilî bir tefsir olan el-Keşşâf kime aittir?
++ Zemahşerî
+- Beyzâvî
+- Nesefî
+- Taberî
+- Râzî
+= Zemahşerî Mutezilîdir; Beyzâvî onun eserinden çokça yararlanmıştır.
+
+?? tefsir
+Fazlurrahman'ın tefsir yöntemi hangisidir?
++ Çift hareket yöntemi
+- İşârî yöntem
+- Lügavî yöntem
+- Mezhebî yöntem
+- Rivayet yöntemi
+= Önce âyetin nüzûl ortamına gidilip genel ilke çıkarılır, sonra bu ilke bugüne uygulanır.
+
+?? tefsir
+Işârî tefsirin kabul şartlarından biri hangisidir?
++ Âyetin zâhirî anlamıyla uyumlu olması
+- Vecd hâlinde yapılması
+- Bütün sûfîlerin aynı yoruma ulaşması
+- Zâhirî anlamı iptal etmesi
+- Yalnız akılla yapılması
+= İşârî tefsir zâhiri kabul eder, destekleyen şer'î delil arar; zâhiri iptal eden Bâtınî yorum işârî tefsir sayılmaz.
+
+?? tefsir
+Çağdaş ilmî tefsirin temsilcisi el-Cevâhir'in yazarı kimdir?
++ Tantâvî Cevherî
+- Reşîd Rızâ
+- Muhammed Abduh
+- Fazlurrahman
+- Kuşeyrî
+= Tantâvî Cevherî ilmî tefsirin temsilcisidir; el-Menâr ise Abduh ve Reşîd Rızâ'nın içtimaî-edebî tefsiridir.
+
+?? kelam
+Âlemin sonradan olduğunu ve bu yüzden bir muhdisi bulunması gerektiğini söyleyen delil hangisidir?
++ Hudûs delili
+- İmkân delili
+- Gaye-nizam delili
+- Fıtrat delili
+- Ahlak delili
+= Hudûs delili kelamcıların en çok kullandığı delildir ve cevher-araz teorisine dayanır.
+
+?? kelam
+İmkân delilinde varlıklar hangi üç kısma ayrılır?
++ Vâcib, mümkin, mümteni'
+- Zâtî, subûtî, fiilî
+- Kadîm, hâdis, ezelî
+- Cevher, araz, cisim
+- Hayır, şer, mübah
+= Vâcibü'l-vücûd Allah, mümkin âlem, mümteni' ise olması imkânsız olandır; delili Fârâbî ve İbn Sînâ geliştirmiştir.
+
+?? kelam
+İsrâ 42'ye dayanan ve Allah'ın birliğini kanıtlayan delil hangisidir?
++ Temânu'
+- Hudûs
+- İhtirâ
+- Kabûl-i âmme
+- Fıtrat
+= Birden çok ilah olsaydı iradeleri çatışıp düzen bozulurdu; dayanağı Enbiyâ 22 ve İsrâ 42'dir.
+
+?? kelam
+"Ben sizin Rabbiniz değil miyim?" "Evet" (A'râf 172) âyeti hangi delile dayanak olur?
++ Fıtrat delili
+- Temânu' delili
+- Hudûs delili
+- Ahlak delili
+- İmkân delili
+= Fıtrat delili insanın yaratılışında inanma eğilimi bulunduğunu söyler; dayanakları Rûm 30 ve A'râf 172'dir.
+
+?? kelam
+Ahlak delilini Batı düşüncesinde en çok hangi filozofla özdeşleşmiştir?
++ Kant
+- Descartes
+- Hume
+- Aristo
+- Platon
+= Kant'a göre teorik akıl ispatlayamaz ama pratik akıl (ahlak) Allah'ın varlığını ve ruhun ölümsüzlüğünü zorunlu kılar.
+
+?? kelam
+Allah'a yakışmayanları nefyeden zâtî (selbî) sıfatların sayısı kaçtır?
++ Altı
+- Yedi
+- Sekiz
+- Beş
+- Dokuz
+= Vücûd, kıdem, bekâ, vahdâniyet, muhâlefetün li'l-havâdis ve kıyâm bi-nefsihî altı zâtî sıfattır.
+
+?? kelam
+Mutezile'nin beş esası (usûl-i hamse) hangisidir?
++ Tevhid, adl, va'd-vaîd, menzile beyne'l-menzileteyn, emr bi'l-ma'rûf
+- Tevhid, nübüvvet, ahiret, kader, kaza
+- İman, İslam, ihsan, adl, tevhid
+- Adl, tevhid, imamet, ismet, bedâ
+- Tevhid, adl, ric'at, takiye, imamet
+= Beş esas Mutezilî sayılmak için kabul edilmesi gereken ilkelerdir.
+
+?? hadis
+Sahabeye ait söz ve fiillere hadis usulünde ne denir?
++ Mevkûf
+- Merfû
+- Maktû
+- Mürsel
+- Kudsî
+= Mevkûf rivayetin sahabede durmasıdır; Peygamber'e ait olan merfûdur.
+
+?? hadis
+Tâbiûna ait söz ve fiillere ne denir?
++ Maktû
+- Mevkûf
+- Merfû
+- Munkatı'
+- Mu'dal
+= Maktû bir kaynak sınıflamasıdır; senetten ravi düşmesini anlatan munkatı' ile karıştırılmamalıdır.
+
+?? hadis
+Kudsî hadisle ilgili hangisi doğrudur?
++ Manası Allah'a, lafzı Hz. Peygamber'e aittir ve Kur'an değildir
+- Lafzı da manası da Allah'a aittir
+- Namazda okunur
+- Tevâtür şartı aranır
+- Mucize özelliği vardır
+= Kudsî hadis namazda okunmaz, i'câz özelliği yoktur ve sahih, hasen veya zayıf olabilir.
+
+?? hadis
+Âhâd haber hangi bilgiyi ifade eder ve fıkhî hükümlerde kullanılabilir mi?
++ Zan ifade eder; sahihse amelde delil olur
+- Kesin bilgi ifade eder; delil olmaz
+- Kesin bilgi ifade eder; delil olur
+- Zan ifade eder; hiçbir hâlde delil olmaz
+- Yalnız tarihî bilgi verir
+= Âhâd haber kuvvetli ihtimal bildirir; sahihse amelde delil kabul edilir. Mütevâtir ise kesin bilgi verir.
+
+?? hadis
+Garîb hadisle ilgili hangisi doğrudur?
++ Garîb olmak zayıf olmak demek değildir
+- Garîb hadis her zaman zayıftır
+- Garîb hadis mütevâtirdir
+- Garîb hadis uydurmadır
+- Garîb hadiste en az iki ravi vardır
+= "Ameller niyetlere göredir" hadisi Hz. Ömer'den yalnızca Alkame ile geldiği hâlde sahihtir.
+
+?? hadis
+Hadislerin resmî tedvinini başlatan halife kimdir?
++ Ömer b. Abdülaziz
+- Muâviye
+- Hârûnürreşîd
+- Me'mûn
+- Abdülmelik
+= II. Ömer (h. 99-101) Medine valisi Ebû Bekir b. Hazm ve İbn Şihâb ez-Zührî'yi görevlendirdi; ilk tedvin bölgesi Medine'dir.
+
+?? hadis
+Hadisleri rivayet eden sahabilerin isimlerine göre sıralayan eser türüne ne denir?
++ Müsned
+- Musannef
+- Sünen
+- Câmi'
+- Mu'cem
+= Müsned sahabe adlarına göre dizilir; en büyük örneği Ahmed b. Hanbel'in el-Müsned'idir.
+
+?? siyer
+Kusay döneminde Mekke'de Kâbe'nin anahtarını ve perdedarlığını ifade eden görev hangisidir?
++ Hicâbe
+- Sikâye
+- Rifâde
+- Livâ
+- Nedve
+= Hicâbe Kâbe'nin anahtarı ve perdedarlığıdır; elçilik daha sonra Adiyyoğullarına verilmiştir.
+
+?? siyer
+Mekke'de hacılara su dağıtma görevi hangisidir?
++ Sikâye
+- Hicâbe
+- Rifâde
+- Kıyâde
+- Livâ
+= Sikâye su dağıtmak, rifâde fakir hacılara yemek vermek, kıyâde ordu komutanlığıdır.
+
+?? siyer
+Medine Vesikası öncelikle kimler arasında düzenlenmiştir?
++ Müslümanlar (muhacir-ensar) ile Yahudiler
+- Müslümanlar ile Mekkeliler
+- Müslümanlar ile Bizans
+- Muhacirler ile Habeşliler
+- Ensar ile münafıklar
+= Hicretten sonra Medine'yi ortak savunulacak şehir ilan eden bu antlaşmada anlaşmazlıkta son merci Hz. Peygamber'dir.
+
+?? siyer
+Mescid-i Nebevî yanındaki gölgelikte barınıp ilimle uğraşan fakir sahabelere ne denir?
++ Ashâb-ı Suffe
+- Ashâb-ı Kehf
+- Müellefe-i kulûb
+- Ensar
+- Aşere-i mübeşşere
+= Suffe ilk İslam eğitim kurumu sayılır; Ebû Hüreyre de Suffe ehlindendir.
+
+?? siyer
+Hz. Hatice ve Ebû Tâlib'in vefat ettiği, "Hüzün Yılı" denen sene hangisidir?
++ 619
+- 610
+- 615
+- 622
+- 624
+= İlk vahiy 610, Habeşistan hicreti 615, Hüzün yılı 619, hicret 622'dir.
+
+?? siyer
+Hendek Savaşı'nda hendek kazılması kimin önerisiyledir?
++ Selmân-ı Fârisî
+- Hz. Ali
+- Hz. Ömer
+- Hâlid b. Velîd
+- Bilâl-i Habeşî
+= Hendek Savaşı 5/627'de yaşanmıştır; Selmân-ı Fârisî'nin önerisiyle şehrin etrafına hendek kazılmıştır.
+
+?? siyer
+Hudeybiye Antlaşması hangi tarihte yapılmıştır ve hemen ardından hangi sûre iner?
++ 6/628; Mümtehine
+- 2/624; Enfâl
+- 8/629; Mûte
+- 9/630; Tevbe
+- 3/625; Âl-i İmrân
+= Hudeybiye antlaşmasından sonra iman edip Medine'ye gelen kadın muhacirler üzerine Mümtehine sûresi inmiştir.
+
+?? mezhep
+İtikatta Mutezile'ye, fıkıhta Hanefîlere yakın olan ve bugün Yemen'de yaşayan Şiî kol hangisidir?
++ Zeydiyye
+- İmâmiyye
+- İsmâiliyye
+- Nusayrîlik
+- Dürzîlik
+= Zeydiyye imamların masum olmadığını söyler ve Hz. Ebû Bekir ile Ömer'in hilafetini kabul eder.
+
+?? mezhep
+Kutsal metni Resâilü'l-hikme olan topluluk hangisidir?
++ Dürzîlik
+- Yezîdîlik
+- Nusayrîlik
+- Bâbîlik
+- Zeydiyye
+= Dürzîlik, Fâtımî halifesi Hâkim Biemrillah'ın ilahlığına inanan İsmâilîlik kökenli topluluktur.
+
+?? mezhep
+Kitâbü'l-Cilve ve Mushaf-ı Reş hangi topluluğa aittir?
++ Yezîdîlik
+- Dürzîlik
+- Bâbîlik
+- Kadiyânîlik
+- Nusayrîlik
+= Yezîdîlik Kuzey Irak merkezlidir ve Melek Tâvûs inancı taşır.
+
+?? dinler
+Yahudilikte "kefaret günü" olarak oruçla geçirilen gün hangisidir?
++ Yom Kippur
+- Roş Haşana
+- Pesah
+- Purim
+- Hanuka
+= Kippur "kefaret" demektir; Roş Haşana yılbaşıdır.
+
+?? dinler
+Yahudilikte Tevrat'ın verilişinin kutlandığı bayram hangisidir?
++ Şavuot
+- Sukkot
+- Pesah
+- Purim
+- Hanuka
+= Pesah Mısır'dan çıkış, Sukkot çardak, Hanuka ışıklar, Purim Ester kıssasıdır.
