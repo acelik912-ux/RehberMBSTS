@@ -1,0 +1,539 @@
+?? fikih
+İslâm ceza hukukunda "hadd" ne demektir?
++ Kur'an ve sünnette miktarı belirlenmiş ceza
+- Hâkimin takdir ettiği ceza
+- Para cezası
+- Uyarı
+- Af
+= Hadler Allah hakkı sayılan, miktarı nasla bildirilmiş cezalardır.
+
+?? fikih
+"Ta'zîr" ne demektir?
++ Hâkimin takdirine bırakılan ceza
+- Kur'an'da belli ceza
+- Kısas
+- Diyet
+- Kefâret
+= Hadd ve kısas dışındaki suçlarda hâkim uygun cezayı belirler.
+
+?? fikih
+Kısas hangi suçlarda söz konusudur?
++ Kasten adam öldürme ve yaralama
+- Borç ödememe
+- Namazı terk
+- Yalan söyleme
+- Gıybet
+= Bakara 178'de kasten öldürmede kısas hükmü bildirilir.
+
+?? fikih
+Diyet nedir?
++ Öldürme veya yaralama karşılığı ödenen tazminat
+- Satış bedeli
+- Vergi
+- Zekât
+- Kira
+= Hatâen öldürmede diyet ve kefâret gerekir.
+
+?? fikih
+Hırsızlık haddi için gerekli şartlardan biri nedir?
++ Malın korunmuş yerden alınması ve nisaba ulaşması
+- Malın değersiz olması
+- Hırsızın çocuk olması
+- Malın kendi malı olması
+- Açlık nedeniyle yapılması
+= Hırsızlıkta korunmuş yerden belli değerde mal alınması şart aranır.
+
+?? fikih
+Hırsızlık haddini Kur'an'da bildiren sûre hangisidir?
++ Mâide
+- Fâtiha
+- Kevser
+- Asr
+- Nâs
+= Mâide 38'de hırsızlık yapanın elinin kesilmesi hükmü geçer.
+
+?? fikih
+Kazf ne demektir?
++ İffetli birine zina iftirası atmak
+- Hırsızlık
+- Kumar
+- Rüşvet
+- İçki
+= Nûr 4'te dört şahit getirmeden iftira atanlara ceza öngörülür.
+
+?? fikih
+İçki içmenin hükmü nedir?
++ Haramdır
+- Mubahtır
+- Mekruhtur
+- Müstehaptır
+- Farzdır
+= Mâide 90'da içki ve kumar şeytan işi pislik sayılır.
+
+?? fikih
+Kumarın Kur'an'daki karşılığı nedir?
++ Meysir
+- Ensâb
+- Ezlâm
+- Hamr
+- Zenâ
+= Mâide 90'da meysir ve ensâb birlikte yasaklanır.
+
+?? fikih
+Rüşvet hakkında hadis ne bildirir?
++ Alan ve veren lânetlenmiştir
+- Mubahtır
+- Sünnettir
+- Müstehaptır
+- Sadakadır
+= Hadiste rüşvet veren ve alana lânet edildiği bildirilir.
+
+?? fikih
+Ğasp (zorla mal almak) halinde ne gerekir?
++ Malın veya bedelinin iade edilmesi
+- Hiçbir şey
+- Yalnız dua
+- Yalnız tevbe
+- Sadaka
+= Gasp edilen mal sahibine geri verilir.
+
+?? fikih
+Emânet hakkında dinî hüküm nedir?
++ Ehline geri vermek gerekir
+- Saklamak caizdir
+- Harcamak mubahtır
+- Satmak sünnettir
+- Bağışlamak farzdır
+= Nisâ 58'de emanetlerin sahiplerine verilmesi emredilir.
+
+?? fikih
+Ariyet nedir?
++ Karşılıksız ödünç verme
+- Kira
+- Satış
+- Rehin
+- Hibe
+= Ariyet, bir malın faydalanmak üzere ücretsiz verilmesidir.
+
+?? fikih
+Vakıf nedir?
++ Malı sürekli hayır için ayırmak
+- Satış
+- Kira
+- Borç
+- Faiz
+= Vakıf, malın aslını koruyarak faydasını hayra tahsis etmektir.
+
+?? fikih
+Hibe nedir?
++ Karşılıksız mal bağışı
+- Satış
+- Kira
+- Rehin
+- Borç
+= Hibede mal bir bedel alınmadan temlik edilir.
+
+?? fikih
+Şehit olanın cenaze durumu nedir (Hanefîlerde)?
++ Yıkanmaz, kanıyla ve elbisesiyle gömülür
+- Her zaman yıkanır
+- Yakılır
+- Denize atılır
+- Namaz kılınmaz ve gömülmez
+= Muharebe şehidi yıkanmaz.
+
+?? fikih
+Cuma namazı kaç rekâttır (farz)?
++ İki
+- Dört
+- Üç
+- Bir
+- Altı
+= Cuma farzı iki rekât olup öncesinde hutbe vardır.
+
+?? fikih
+Cuma hutbesi hakkında doğru ifade hangisidir?
++ Cuma namazının şartlarındandır
+- Sünnettir, olmasa da olur
+- Mubahtır
+- Mekruhtur
+- Namazdan sonra okunur
+= Hutbe namazdan önce okunur ve cumanın sıhhat şartıdır.
+
+?? fikih
+Hutbe okunurken konuşmak hakkında hüküm nedir?
++ Susup dinlemek gerekir
+- Konuşmak serbesttir
+- Zikretmek farzdır
+- Konuşmak sünnettir
+- Her zaman uyunur
+= Hadiste hutbe sırasında "sus" diyene bile lağv yaptı denir.
+
+?? fikih
+Namaz kılarken önünden geçmek hakkında hadis ne bildirir?
++ Geçen kişi günahkâr olur
+- Önemli değildir
+- Sevaptır
+- Mubahtır
+- Farzdır
+= Hadiste kılan kişinin önünden geçmenin vebali bildirilir.
+
+?? kuran
+Kur'an'da "Ashâb-ı Kehf" kıssası hangi sûrede geçer?
++ Kehf
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Kehf sûresi mağara arkadaşlarının hikâyesini anlatır.
+
+?? kuran
+Kur'an'da "Zülkarneyn" hangi sûrede anılır?
++ Kehf
+- Yûsuf
+- Hûd
+- Nûr
+- Duhâ
+= Kehf 83-98 arasında Zülkarneyn'in yolculukları bildirilir.
+
+?? kuran
+Hz. Mûsâ ile Hızır kıssası hangi sûrede geçer?
++ Kehf
+- Tâhâ
+- Kasas
+- Yûsuf
+- Hûd
+= Kehf 60-82 arasında Mûsâ'nın Hızır ile yolculuğu anlatılır.
+
+?? kuran
+"Lokmân" hangi özelliğiyle anılır?
++ Hikmet sahibi oluşuyla
+- Kral oluşuyla
+- Savaşçılığıyla
+- Zenginliğiyle
+- Kâhinliğiyle
+= Lokmân 12'de Lokmân'a hikmet verildiği bildirilir.
+
+?? kuran
+Kur'an'da "Kârûn" neyle anılır?
++ Servetiyle
+- Hikmetiyle
+- Gücüyle
+- Sabrıyla
+- Ticaretiyle
+= Kasas 76-82'de Kârûn'un hazineleri ve helâk edilişi anlatılır.
+
+?? kuran
+Kur'an'da "Fir'avn" hangi sûrelerde ayrıntılı anılır?
++ Kasas ve Tâhâ gibi sûrelerde
+- Fil
+- Kevser
+- Asr
+- Nâs
+= Fir'avn Mûsâ kıssasının baş figürüdür.
+
+?? kuran
+Kur'an'da "Hârût ve Mârût" hangi sûrede geçer?
++ Bakara
+- Âl-i İmrân
+- Nisâ
+- Mâide
+- En'âm
+= Bakara 102'de iki meleğin adı geçer.
+
+?? tefsir
+Tefsirde "Muhkem" âyet ne demektir?
++ Anlamı açık olan âyet
+- Anlamı kapalı âyet
+- Mensûh âyet
+- Mekkî âyet
+- Kısa âyet
+= Âl-i İmrân 7'ye göre muhkemler Kitab'ın temelidir.
+
+?? tefsir
+Kur'an'da "Mesânî" ifadesi neyi anlatır?
++ Tekrarlanan âyetler, özellikle Fâtiha
+- Kısa sûreler
+- Uzun sûreler
+- Nesh olunanlar
+- Kıssalar
+= Hicr 87'de yedi mesânî'den söz edilir ve çoğunlukla Fâtiha kastedilir.
+
+?? tefsir
+"Müfessir" kime denir?
++ Kur'an'ı tefsir eden âlim
+- Kur'an hâfızı
+- Hadis râvisi
+- Müezzin
+- Kıraat imamı
+= Müfessir tefsir ilmi uzmanıdır.
+
+?? tefsir
+"Te'vil" ile "tefsir" arasındaki fark genellikle nedir?
++ Tevil âyetin muhtemel anlamlarından birini tercih etmedir
+- Tefsir yazmaktır
+- Tefsir yasaktır
+- Tevil kıssadır
+- Aynı şeydir
+= Tefsir daha çok açıklama, te'vil ise yoruma yöneliktir.
+
+?? tefsir
+Kur'an'ın "i'câz"ı ne demektir?
++ Benzerinin getirilememesi
+- Okunuşu
+- Yazımı
+- Uzunluğu
+- Hâfızası
+= İsrâ 88'de insanlar ve cinler toplansa benzerini getiremez buyrulur.
+
+?? tefsir
+"Hurûf-ı mukattaa" ne demektir?
++ Sûre başlarındaki ayrı okunan harfler
+- Kısa sûreler
+- Uzun sûreler
+- Besmele
+- Âyet sonları
+= Bazı sûreler Elif-Lâm-Mîm gibi harflerle başlar.
+
+?? tefsir
+Kur'an'da kaç sûre vardır?
++ 114
+- 99
+- 100
+- 120
+- 124
+= Mushafta toplam yüz on dört sûre bulunur.
+
+?? kelam
+İslâm'da "tevekkül" ne demektir?
++ Gerekli tedbiri alıp sonucu Allah'a bırakmak
+- Çalışmamak
+- Hiçbir şey yapmamak
+- Kadere küsmek
+- Rızık aramamak
+= Hadiste "deveni bağla, sonra tevekkül et" öğüdü verilir.
+
+?? kelam
+"Takva" ne demektir?
++ Allah'a karşı sorumluluk bilinciyle günahtan sakınmak
+- Yalnız namaz
+- Yalnız oruç
+- Yalnız hac
+- Yalnız zekât
+= Takva, Allah'ın emir ve yasaklarına duyarlı olmaktır.
+
+?? kelam
+"İhlâs" ne demektir?
++ İbadeti yalnız Allah rızası için yapmak
+- Gösteriş
+- Yalan
+- Riya
+- Bid'at
+= Beyyine 5'te dini yalnız Allah'a has kılarak ibadet emredilir.
+
+?? kelam
+"Riya" ne demektir?
++ İbadeti gösteriş için yapmak
+- Allah rızası için yapmak
+- Tevbe
+- Sabır
+- Şükür
+= Riya küçük şirk olarak nitelenir.
+
+?? kelam
+"Sabır" hakkında Kur'an'da hangi ifade geçer?
++ Allah sabredenlerle beraberdir
+- Sabır faydasızdır
+- Sabır yasaktır
+- Sabır mubahtır
+- Sabır mekruhtur
+= Bakara 153'te sabredenlerle Allah'ın birlikte olduğu bildirilir.
+
+?? kelam
+"Şükür" ne demektir?
++ Nimete karşı Allah'a teşekkür ve nimeti yerinde kullanmak
+- Nimeti saklamak
+- Nimete itiraz
+- Sabır
+- Tevbe
+= İbrâhîm 7'de şükredenlere nimetin artırılacağı bildirilir.
+
+?? kelam
+"Tevbe" ne demektir?
++ Günahtan pişmanlık duyup bir daha yapmamaya karar vermek
+- Günahı tekrarlamak
+- Günahı gizlemek
+- Mazeret bulmak
+- Öfkelenmek
+= Tahrîm 8'de "nasuh tevbe" emredilir.
+
+?? hadis
+"Dua ibadetin özüdür" hadisini hangi kaynak naklediyor?
++ Tirmizî
+- Buhârî
+- Müslim
+- Mâlik
+- Ahmed
+= Tirmizî'de dua ibadetin iliğidir ifadesiyle geçer.
+
+?? hadis
+"Hadis-i erbaîn" ne demektir?
++ Kırk hadislik derleme
+- Yüz hadislik derleme
+- Kudsî hadis
+- Mevzû hadis
+- Zayıf hadis
+= Kırk hadis derlemek geleneği İslâm âlimleri arasında yaygındır.
+
+?? hadis
+İmam Nevevî'nin kırk hadis derlemesi hangi adla bilinir?
++ el-Erbaûn en-Nevevîyye
+- Muvatta
+- Câmi
+- Sünen
+- Müsned
+= Nevevî'nin derlemesi İslâm'ın temel konularını içeren kırk iki hadistir.
+
+?? hadis
+"Temizlik imandandır" hadisi neyi vurgular?
++ Temizliğin dindeki önemini
+- Savaşı
+- Hacı
+- Zekâtı
+- Orucu
+= Hadis maddi ve manevî temizliğe işaret eder.
+
+?? hadis
+"Komşu hakkı" hadisinde ne vurgulanır?
++ Komşuya iyilik yapmanın önemi
+- Komşudan uzak durmak
+- Komşuyla yarışmak
+- Komşuyu görmezden gelmek
+- Komşuyla ticaret
+= Hadiste Cebrâil'in komşu hakkında sürekli tavsiye ettiği bildirilir.
+
+?? hadis
+"Selâm vermek" hadiste nasıl bir davranıştır?
++ Sevgiyi artıran bir sünnettir
+- Yasaktır
+- Mekruhtur
+- Farzdır
+- Haramdır
+= Hadiste selâmı yaymak sevgiyi artıran eylem olarak tavsiye edilir.
+
+?? hadis
+"Misafir ağırlama" hadiste nasıl ifade edilir?
++ Allah'a ve ahiret gününe inanan misafirine ikram etsin
+- Misafir istenmez
+- Misafir geri çevrilir
+- Önemsizdir
+- Yasaktır
+= Misafire ikram imanın gereklerindendir.
+
+?? siyer
+Hz. Peygamber'in en küçük kızı kimdir?
++ Fâtıma
+- Zeynep
+- Rukiyye
+- Ümmü Gülsüm
+- Zübeyde
+= Fâtıma Hz. Ali ile evlenen ve Peygamber soyunu sürdüren kızıdır.
+
+?? siyer
+Hz. Peygamber'in torunları Hasan ve Hüseyin kimin çocuklarıdır?
++ Fâtıma ve Ali
+- Zeynep ve Ebu'l-Âs
+- Rukiyye ve Osman
+- Hatice ve Zeyd
+- Âişe ve Ebû Bekir
+= Hasan ve Hüseyin Peygamber'in en sevdiği torunlardandır.
+
+?? siyer
+Hz. Peygamber'in oğlu İbrâhîm'in annesi kimdir?
++ Mâriye
+- Hatice
+- Âişe
+- Hafsa
+- Zeynep
+= İbrâhîm, Mâriye'den doğmuş ve küçük yaşta vefat etmiştir.
+
+?? siyer
+Hz. Peygamber'in müezzini kimdir?
++ Bilâl-i Habeşî
+- Ebû Zer
+- Selmân
+- Hubeyb
+- Mus'ab
+= Bilâl, ilk müezzin olarak bilinir.
+
+?? siyer
+Bedir'de Müslümanların sayısı yaklaşık kaçtır?
++ Üç yüz on üç
+- Yedi yüz
+- Bin
+- Üç bin
+- On bin
+= Bedir'de üç yüz on üç kişilik ordu yer almıştır.
+
+?? siyer
+Medine'de Yahudilerle yapılan antlaşma hangi adla bilinir?
++ Medine Vesikası
+- Hudeybiye
+- Akabe
+- Veda
+- Ridde
+= Medine Vesikası farklı toplulukların haklarını belirleyen anlaşmadır.
+
+?? siyer
+Hudeybiye Antlaşması kaç yılında yapılmıştır?
++ Hicrî altıncı yıl
+- Hicrî birinci yıl
+- Hicrî onuncu yıl
+- Hicrî sekizinci yıl
+- Hicrî on ikinci yıl
+= Hudeybiye barışı Mekke'nin fethine giden yolu açmıştır.
+
+?? mezhep
+Mu'tezile'nin beş temel ilkesinden biri hangisidir?
++ Adl
+- Zekât
+- Hac
+- Oruç
+- Tevbe
+= Mutezile tevhid, adl, va'd ve vaîd, menzile beyne'l-menzileteyn, emr-i bi'l-ma'rûf ilkelerini benimser.
+
+?? mezhep
+Hâricîlerin imâmet anlayışı hangisidir?
++ Halife seçimle olur, soy şartı yoktur
+- Halife soydan gelir
+- Halife atanır
+- Halife yoktur
+- Halife melektir
+= Hâricîler imâmetin ehliyetle belirleneceğini savunmuştur.
+
+?? mezhep
+Şîa'nın temel iddiası nedir?
++ İmâmet Ali ve soyuna aittir
+- Halife seçimle olur
+- Hilâfet kaldırılır
+- Hadis kabul edilmez
+- Namaz farz değildir
+= Şîa imâmeti Ehl-i Beyt'e bağlar.
+
+?? dinler
+Budizm'in kurucusu kimdir?
++ Siddhartha Gautama
+- Konfüçyüs
+- Lao Tzu
+- Zerdüşt
+- Mahavira
+= Buda "aydınlanmış" anlamında bir unvandır.
+
+?? dinler
+Cayinizm'in temel ilkesi hangisidir?
++ Ahimsa, yani zarar vermemek
+- Savaş
+- Ticaret
+- Hac
+- Kurban
+= Cayinizm şiddetsizliği öğretir.
