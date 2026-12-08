@@ -1,0 +1,539 @@
+?? fikih
+Kasten adam öldürmede kısasın dayandığı âyet hangisidir?
++ Bakara 178
+- Fâtiha 1
+- Kevser 1
+- Nâs 1
+- İhlâs 1
+= Kısas eşitlik ilkesine dayanır; mağdur yakınları affederse diyete dönüşebilir.
+
+?? fikih
+Kısas hakkı sahibi katili affederse hangi sonuç doğar?
++ Diyet veya tamamen af söz konusu olur
+- Katil yeniden cezalandırılır
+- Kısas zorunlu olur
+- Devlet katili öldürmek zorundadır
+- Hâkim hükmü iptal eder
+= Affın hakkı mağdurun yakınlarına aittir.
+
+?? fikih
+Şerî cezalarından "hadler" aşağıdakilerden hangisini kapsamaz?
++ Gıybet
+- Zina
+- Hırsızlık
+- İçki içmek
+- Kazf
+= Hadler Kur'an ve sünnetle miktarı belirlenmiş cezalardır; ta'zir ise hâkimin takdirine bırakılan cezadır.
+
+?? fikih
+Hâkimin miktarını kendi takdiriyle belirlediği cezaya ne denir?
++ Ta'zir
+- Kısas
+- Hadd
+- Diyet
+- Keffâret
+= Ta'zir hadd ve kısas gerektirmeyen suçlarda uygulanır.
+
+?? fikih
+Zina suçunun ispatı için gereken şahit sayısı nedir?
++ Dört
+- İki
+- Bir
+- On
+- Hiç gerekmez
+= Nûr 4 ve 13 buna işaret eder; iftira edenin cezası kazf haddidir.
+
+?? fikih
+Hâkim içtihat edip doğru hükme ulaşırsa hadise göre ne olur?
++ İki sevap alır
+- Hiç sevap alamaz
+- Günah işler
+- Hükmü geçersiz olur
+- Tek günah alır
+= Hata ederse bir sevap alacağı bildirilmiştir.
+
+?? fikih
+Evlatlık edinmenin hukuki sonucu hakkında hangisi doğrudur?
++ Nesep kurmaz, miras hakkı doğurmaz
+- Gerçek çocuk gibi miras alır
+- Evlilik engeli doğurur
+- Nafaka gerekmez
+- Gerçek nesep kurar
+= Ahzâb 4-5 evlatlığın öz evlat sayılmayacağını bildirir.
+
+?? fikih
+Çocuğun nafakası Hanefîlere göre kimin üzerine düşer?
++ Babanın
+- Annenin
+- Devletin
+- Komşunun
+- Akrabaların hepsinin
+= Baba gücü yetmezse yakın akrabalar sorumlu olur.
+
+?? fikih
+Cuma ezanı ile ilgili hangisi doğrudur?
++ Hz. Osman döneminde ikinci ezan eklenmiştir
+- Hz. Peygamber döneminde üç ezan vardı
+- Cuma ezanı yoktur
+- Yalnız kamet okunur
+- Hz. Ömer kaldırmıştır
+= Cuma günü minber önündeki ezan Hz. Peygamber dönemindeki ezandır.
+
+?? fikih
+Bayram namazı kaç rekâttır?
++ İki
+- Bir
+- Üç
+- Dört
+- Altı
+= Hanefîde ilk rekâtta üç, ikincide üç ek tekbir getirilir.
+
+?? fikih
+Güneş tutulması sırasında kılınan namaza ne denir?
++ Küsûf namazı
+- Teravih
+- Vitir
+- Teheccüd
+- Duha
+= Ay tutulması namazına husûf denir.
+
+?? fikih
+Yağmur duası için toplu çıkılıp yapılan ibadete ne denir?
++ İstiskâ
+- İstihâre
+- İstibrâ
+- İstinca
+- İtikâf
+= İstiskâ'da iki rekât namaz, dua ve istiğfar yer alır.
+
+?? fikih
+Kabri ziyaret etmek hakkında hüküm nedir?
++ Ölümü hatırlatması bakımından müstehaptır
+- Haramdır
+- Farzdır
+- Vâciptir
+- Küfürdür
+= Ziyarette dua ve Yâsîn gibi zikirler okunması yaygındır.
+
+?? fikih
+Cenazeye katılmanın hükmü nedir?
++ Cenaze namazı farz-ı kifâyedir
+- Her ferde farz-ı ayındır
+- Sadece kadınlara farzdır
+- Yasaktır
+- Mübahtır
+= Cenaze namazı gerekli sayıda kişi kıldığında diğerlerinden düşer.
+
+?? fikih
+Taziye süresi hakkında yaygın görüş nedir?
++ Cenazeden sonra üç gün sürer, başsağlığı dilemek sünnettir
+- Bir yıl sürer
+- Yasaktır
+- Sadece kadınlar yapar
+- Yedi yıl sürer
+= Taziye ölenin yakınlarını teselli etmek ve dua etmek içindir.
+
+?? fikih
+Hibenin (bağışın) geçerli olması için gerekli şart nedir?
++ Teslim ve kabul
+- Yalnız yazılı sözleşme
+- Yalnız şahit
+- Hâkim kararı
+- Noter onayı
+= Hanefîlerde hibe teslimle tamamlanır.
+
+?? fikih
+Vekâlet nedir?
++ Bir işin başkasına yaptırılması için yetki vermek
+- Mal bağışı
+- Yeminin bozulması
+- Borcun silinmesi
+- Zekât vermek
+= Vekil müvekkil adına hareket eder.
+
+?? fikih
+Havâle nedir?
++ Borcun başka bir kişiye devredilmesi
+- Malın bağışlanması
+- Satışın feshi
+- Kefâlet
+- Rehin
+= Havâlede alacaklı kabul ederse borçlu borçtan kurtulur.
+
+?? fikih
+Sulh (uzlaşma) ile ilgili hüküm nedir?
++ Tarafların anlaşmasıyla uyuşmazlığı çözmektir ve teşvik edilmiştir
+- Haramdır
+- Mekruhtur
+- Yalnız kadılar yapar
+- Bağlayıcı değildir
+= Nisâ 128'de "sulh daha hayırlıdır" buyrulur.
+
+?? fikih
+İkrar (kişinin kendi aleyhine yaptığı beyan) hukuken nasıl değerlendirilir?
++ En güçlü delillerdendir
+- Hiç delil sayılmaz
+- Şahitten zayıftır
+- Yalnız ahiret için geçerlidir
+- Her zaman geri alınabilir
+= İkrar eden kişi beyanı ile bağlıdır.
+
+?? kuran
+Hz. Peygamber zamanında Kur'an hangi araçlara yazılırdı?
++ Hurma dalı, kemik ve deri parçalarına
+- Kâğıda matbaayla
+- Taş tabletlere
+- Yalnız ezber
+- Metal levhalara
+= Kâtipler vahyi hemen yazıya geçirmiştir.
+
+?? kuran
+Hz. Ebû Bekir döneminde Kur'an'ın toplanmasına neden olan olay hangisidir?
++ Yemâme Savaşı'nda çok sayıda kurrânın şehit olması
+- Bedir
+- Uhud
+- Hendek
+- Mûte
+= Hz. Ömer'in önerisiyle Zeyd b. Sâbit görevlendirilmiştir.
+
+?? kuran
+Hz. Osman'ın çoğalttırdığı mushaflar hangi amaçla gönderilmiştir?
++ Okuyuş birliğini sağlamak
+- Yeni sûreler eklemek
+- Sûreleri çıkarmak
+- Tefsir yazmak
+- Hadis toplamak
+= Mushaflar büyük şehirlere gönderilmiştir.
+
+?? kuran
+"Yedi harf" (el-ahruf es-seb'a) hakkında ana düşünce nedir?
++ Kur'an'ın farklı lehçelerde okunmasına tanınan kolaylık
+- Yedi ayrı Kur'an
+- Yedi farklı sûre
+- Yedi cüz
+- Yedi dilde indirilmesi
+= Hadislerde Kur'an'ın yedi harf üzere indirildiği bildirilir.
+
+?? kuran
+"Mushaf-ı İmâm" adıyla anılan nüsha hangi halifenin döneminde hazırlanmıştır?
++ Hz. Osman
+- Hz. Ebû Bekir
+- Hz. Ömer
+- Hz. Ali
+- Hz. Muâviye
+= İmâm mushafı Hz. Osman'ın kendi nüshası sayılır.
+
+?? kuran
+Cüz ve hizb bölümlemesi ne amaçla yapılmıştır?
++ Okumayı kolaylaştırmak ve ezberi düzenlemek
+- Yeni sûre eklemek
+- Âyetleri değiştirmek
+- Kur'an'ı gizlemek
+- Tefsir yazmak
+= Bölümlemeler vahiyle değil, sonradan okuma kolaylığı için yapılmıştır.
+
+?? kuran
+Kur'an'ın ilk tercümelerinden biri hangi sûrenin Farsçaya çevrilmesiyle anılır?
++ Fâtiha
+- Bakara
+- Yâsîn
+- Kevser
+- Tevbe
+= Selmân-ı Fârisî'nin Fâtiha'yı Farsçaya çevirdiği rivayet edilir.
+
+?? tefsir
+Tefsirde "sahih rivayet" kaynakları arasında hangisi sayılmaz?
++ Uydurma rivayetler
+- Hz. Peygamber'in açıklamaları
+- Sahâbe açıklamaları
+- Tâbiîn açıklamaları
+- Kur'an âyetleri
+= Uydurma rivayetler tefsirde kaynak olamaz.
+
+?? tefsir
+Fâtiha sûresine "el-Hamd" adının verilmesinin sebebi nedir?
++ Sûrenin hamd ifadesiyle başlaması
+- Sûrede savaş anlatılması
+- Sûrenin Medine'de inmesi
+- Sûrenin miras hükümleri içermesi
+- Sûrenin kıssalarla dolu olması
+= Fâtiha'nın birçok adı vardır; "el-Hamd" sûrenin ilk kelimesinden gelir.
+
+?? tefsir
+Kıssa tefsirinde doğru yaklaşım hangisidir?
++ Kur'an kıssalarını ibret için ele almak
+- Kıssaları tarih kitabı gibi okumak
+- Kıssaları inkâr etmek
+- Kıssaları uydurmak
+- Kıssaları silmek
+= Kıssalar Kur'an'da öğüt ve ibret amacıyla anlatılır.
+
+?? tefsir
+"Kur'an'ı tefsir eden kişi görüşünü yalnız kendi aklına dayandırırsa" ne denir?
++ Tefsir bi'r-re'y (mezmum)
+- Tefsir bi'r-rivâye
+- Kur'an'ın Kur'an'la tefsiri
+- Tefsir-i işârî
+- Tefsir-i sünnet
+= Dayanaksız re'y ile tefsir yasaklanmıştır, dirâyet ise ilmî yöntemlerle yapılan yorumdur.
+
+?? tefsir
+Kur'an'da "âyetü'l-ahkâm" ne anlama gelir?
++ Hukuk hükümleri içeren âyetler
+- Ahlâk âyetleri
+- Kıssa âyetleri
+- Dua âyetleri
+- Secde âyetleri
+= Yaklaşık beş yüz âyetin hüküm içerdiği söylenir.
+
+?? tefsir
+Kur'an'daki "mesel" (örnek) âyetleri hangi amaçla kullanılır?
++ Anlamı somutlaştırmak
+- Hükümleri kaldırmak
+- Tarih vermek
+- Sûreleri sıralamak
+- Kıraat farkı göstermek
+= Mesel Kur'an'da açıklama aracıdır.
+
+?? tefsir
+"Mutlak" ve "mukayyed" lafız nedir?
++ Kayıtsız ve kayıtlı ifade
+- Âm ve hâss
+- Nâsih ve mensûh
+- Muhkem ve müteşâbih
+- Mücmel ve müfesser
+= Usûl-i fıkıh ve tefsirde kullanılan ayrım terimlerdir.
+
+?? kelam
+Gazzâlî hangi mezhebi benimsemiş bir âlimdir?
++ Şâfiî fıkhı ve Eş'arî kelâmı
+- Hanefî fıkhı ve Mâtürîdî kelâmı
+- Mâlikî fıkhı ve Mutezile
+- Hanbelî fıkhı ve Selefiyye
+- Zâhirî fıkhı ve Mutezile
+= Gazzâlî "el-Munkız" adlı eserinde şüphe geçirdiği dönemi anlatır.
+
+?? kelam
+İmâmü'l-Harameyn lakabıyla anılan Eş'arî kelâmcısı kimdir?
++ Cüveynî
+- Bâkıllânî
+- Râzî
+- İcî
+- Taftazânî
+= Cüveynî Gazzâlî'nin hocasıdır.
+
+?? kelam
+Fahreddin Râzî hangi alanda ünlüdür?
++ Kelâm, felsefe ve tefsir
+- Yalnız hadis
+- Yalnız fıkıh
+- Yalnız tasavvuf
+- Yalnız tarih
+= Mefâtîhu'l-Gayb adlı tefsiri kelâmî tartışmalarla bilinir.
+
+?? kelam
+Taftazânî'nin akâid üzerine yazdığı ünlü eser hangisidir?
++ Şerhu'l-Akâid
+- el-İbâne
+- Kitâbü't-Tevhîd
+- Ihyâ
+- Mesnevî
+= Şerhu'l-Akâid Nesefî'nin akâid metnini şerheder.
+
+?? kelam
+İbn Rüşd hangi alanlarda ünlü bir Endülüslü âlimdir?
++ Felsefe ve fıkıh
+- Yalnız hadis
+- Yalnız tefsir
+- Yalnız kıraat
+- Yalnız siyer
+= İbn Rüşd Aristoteles şerhleriyle bilinir.
+
+?? kelam
+Müslüman filozoflardan "el-Muallim es-Sânî" olarak anılan kimdir?
++ Fârâbî
+- İbn Sînâ
+- Kindî
+- Gazzâlî
+- İbn Rüşd
+= "Birinci öğretmen" Aristoteles'tir.
+
+?? kelam
+İbn Teymiyye hangi çizgiyle anılır?
++ Selefî ve Hanbelî çizgi
+- Mutezile
+- Mâtürîdî
+- Eş'arî
+- Şîa
+= İbn Teymiyye kelâm ve felsefe eleştirileriyle bilinir.
+
+?? hadis
+Beyhakî'nin hadis eseri hangisidir?
++ es-Sünenü'l-Kübrâ
+- Muvatta
+- Müsned
+- Sahîh
+- Riyâzü's-Sâlihîn
+= Beyhakî Şâfiî mezhebine yakın bir muhaddistir.
+
+?? hadis
+"el-Müstedrek" adlı hadis derlemesi kimin eseridir?
++ Hâkim en-Nîsâbûrî
+- Buhârî
+- Müslim
+- Tirmizî
+- Nevevî
+= Hâkim, Buhârî ve Müslim şartlarına uygun olup onlarda bulunmayan hadisleri toplamayı hedeflemiştir.
+
+?? hadis
+"Fethu'l-Bârî" hangi eserin şerhidir?
++ Buhârî'nin Sahîh'i
+- Müslim'in Sahîh'i
+- Tirmizî'nin Sünen'i
+- Muvatta
+- Müsned
+= Fethu'l-Bârî İbn Hacer el-Askalânî'nin eseridir.
+
+?? hadis
+"Mukaddime" olarak anılan hadis usûlü eseri kimindir?
++ İbnü's-Salâh
+- Buhârî
+- Müslim
+- Tirmizî
+- Nesâî
+= Eser hadis ilimleri alanında klasik kabul edilir.
+
+?? hadis
+Tabakat kitaplarında ne bulunur?
++ Âlimlerin ve ravilerin hayat hikâyeleri
+- Fıkıh hükümleri
+- Tefsir yorumları
+- Hac menâsiki
+- Kıraat vecihleri
+= Tabakat ravi ve âlimleri dönemlerine göre sıralar.
+
+?? hadis
+Ravinin hıfzında zayıflık olması hangi terimle ifade edilir?
++ Zabt eksikliği
+- Adalet
+- Sika
+- Sened
+- Tahrîc
+= Adalet ve zabt güvenilirliğin iki temel unsurudur.
+
+?? hadis
+Sahâbenin tamamının adil sayılması ilkesine ne denir?
++ Sahâbe adâleti
+- Hadis ilmi
+- Sünnet
+- İcmâ
+- Kıyas
+= Ehl-i sünnet sahâbeyi adil kabul eder.
+
+?? siyer
+Hz. Ömer'in lakabı nedir?
++ Fârûk
+- Sıddîk
+- Zinnureyn
+- Esedullah
+- Seyfullah
+= Fârûk hakla batılı ayıran anlamındadır.
+
+?? siyer
+Hz. Osman'ın lakabı nedir?
++ Zinnureyn
+- Fârûk
+- Sıddîk
+- Seyfullah
+- Esedullah
+= Hz. Peygamber'in iki kızıyla evlendiği için bu lakabı almıştır.
+
+?? siyer
+Hâlid b. Velîd'in lakabı nedir?
++ Seyfullah
+- Fârûk
+- Sıddîk
+- Zinnureyn
+- Eminü'l-ümme
+= Allah'ın kılıcı anlamına gelir.
+
+?? siyer
+Hz. Peygamber'in torunları kimlerdir?
++ Hasan ve Hüseyin
+- Ömer ve Osman
+- Ali ve Fâtıma
+- Hamza ve Ca'fer
+- Abbas ve Ebû Tâlib
+= Hasan ve Hüseyin Hz. Fâtıma ile Hz. Ali'nin oğullarıdır.
+
+?? siyer
+Hz. Peygamber'in en küçük kızı kimdir?
++ Fâtıma
+- Zeyneb
+- Rukiyye
+- Ümmü Gülsüm
+- Hatice
+= Fâtıma Hz. Ali ile evlenmiştir.
+
+?? siyer
+Hz. Peygamber'in vefatında hangi sahabe halife seçilmesinde önde gelmiştir?
++ Ebû Bekir
+- Ömer
+- Hâlid
+- Hamza
+- Zeyd
+= Sakîfe-i Benî Sâide'de halife olarak seçilmiştir.
+
+?? siyer
+Peygamber Efendimiz'in "Eminü'l-ümme" (ümmetin güvenilir kişisi) diye andığı sahâbî kimdir?
++ Ebû Ubeyde b. Cerrâh
+- Ebû Bekir
+- Ömer
+- Hâlid
+- Zeyd
+= Ebû Ubeyde Aşere-i mübeşşere'dendir.
+
+?? mezhep
+Mısır'da yayılan ve er-Risâle sahibi imamın mezhebi hangisidir?
++ Şâfiî
+- Hanefî
+- Mâlikî
+- Hanbelî
+- Caferî
+= Şâfiî son yıllarını Mısır'da geçirmiştir.
+
+?? mezhep
+Hanefî mezhebinin kurumsallaşmasında rol oynayan "Şeybânî" kimdir?
++ İmam Muhammed
+- Ebû Yûsuf
+- Züfer
+- Evzâî
+- Süfyân es-Sevrî
+= İmam Muhammed Ebû Hanîfe'nin öğrencisidir ve eserleriyle mezhebi sistemleştirmiştir.
+
+?? mezhep
+Mâtürîdiyye hangi şehirde doğmuştur?
++ Semerkant
+- Basra
+- Bağdat
+- Kûfe
+- Medine
+= Mâtürîdî Semerkant yakınlarındaki Mâtürîd köyündendir.
+
+?? dinler
+Katolik Kilisesi'nin merkezi neresidir?
++ Vatikan
+- Atina
+- İstanbul
+- Kudüs
+- Moskova
+= Vatikan'da Papa bulunur ve Katolik dünyasının yönetim merkezidir.
+
+?? dinler
+Hinduizmde Brahma, Vişnu ve Şiva'dan oluşan üçlüye ne denir?
++ Trimurti
+- Teslis
+- Nirvana
+- Karma
+- Dharma
+= Brahma yaratıcı, Vişnu koruyucu, Şiva yok edici olarak anılır.
