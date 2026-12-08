@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlere göre namazda secdeye giderken önce hangi organlar yere konur?
++ Önce dizler, sonra eller, sonra yüz
+- Önce yüz
+- Önce eller
+- Önce ayaklar
+- Önce sırt
+= Secdeye inerken önce dizler, sonra eller, sonra alın ve burun yere konur.
+
+?? fikih
+Secdeden kalkarken hangi sıra izlenir?
++ Önce yüz, sonra eller, sonra dizler
+- Önce dizler
+- Önce eller
+- Önce ayaklar
+- Önce sırt
+= Kalkış inişin tersi sırayla yapılır.
+
+?? fikih
+Namazda "tadîl-i erkân" ne demektir?
++ Rükünleri sükûnetle, acele etmeden yapmak
+- Hızlı kılmak
+- Yüksek sesle okumak
+- Kısa kılmak
+- Ayrı kılmak
+= Hanefîlerde tadîl-i erkân vâciptir.
+
+?? fikih
+Namazda "kıraat" miktarında farz olan nedir?
++ Bir uzun veya üç kısa âyet
+- Bir sûre
+- İki sûre
+- Yarım cüz
+- Bir cüz
+= Fâtiha okumak ise vâciptir.
+
+?? fikih
+Cuma namazının kılınabilmesi için Hanefîlerde imamdan başka en az kaç kişi gerekir?
++ Üç
+- Bir
+- Yedi
+- On
+- Kırk
+= Hanefîlerde imamdan başka üç erkek yeterlidir.
+
+?? fikih
+Bayram namazının ezanı ve kameti var mıdır?
++ Yoktur
+- Ezan vardır
+- Kamet vardır
+- Her ikisi vardır
+- Yalnız kamet vardır
+= Bayram namazı ezansız ve kametsiz kılınır.
+
+?? fikih
+Cenaze namazında ayakta durulmasının hükmü nedir?
++ Farzdır
+- Sünnettir
+- Mübahtır
+- Mekruhtur
+- Vâciptir
+= Cenaze namazında rükû ve secde olmadığı için kıyam rükündür.
+
+?? fikih
+Şehit olanın cenazesi hakkında hüküm nedir?
++ Yıkanmaz, kefenlenmeden kanlı elbisesiyle defnedilir ama namazı kılınır (Hanefî)
+- Kılınmaz
+- Hiçbir şey yapılmaz
+- Yıkanır
+- Yakılır
+= Hanefîlere göre şehit yıkanmaz fakat cenaze namazı kılınır.
+
+?? fikih
+Ölünün gömülmesi hangi yönde yapılır?
++ Sağ yanı üstüne kıbleye dönük
+- Sırtüstü yukarı
+- Yüzüstü
+- Ayakta
+- Sol yanına
+= Cenaze kıbleye yönelik yatırılır.
+
+?? fikih
+Taziye ne zaman verilir?
++ Defin öncesi ve sonrası, üç gün civarında
+- Yalnız bir yıl sonra
+- Hiç verilmez
+- Yalnız bayramda
+- Yalnız cumada
+= Taziye üç gün süreyle sürdürülür.
+
+?? fikih
+Ramazan orucunda niyetin vakti nedir?
++ Geceden imsaktan önce veya gündüz zevalden önce
+- Yalnız imsaktan sonra
+- Yalnız akşam
+- Yalnız öğle
+- Yalnız ikindi
+= Ramazan orucuna zevale kadar niyet edilebilir.
+
+?? fikih
+Hanefîlere göre Ramazan'da bir gün oruç tutmadığı için fidye vermesi gereken kimdir?
++ İyileşme ümidi olmayan çok yaşlı veya hasta kişi
+- Sağlıklı kişi
+- Yolcu
+- Hayızlı kadın
+- Çocuk
+= Bakara 184 çok yaşlı için fidyeyi bildirir.
+
+?? fikih
+Sahurda yemek yemenin hükmü nedir?
++ Sünnettir
+- Farzdır
+- Haramdır
+- Mekruhtur
+- Vâciptir
+= Hadiste sahurda bereket olduğu bildirilir.
+
+?? fikih
+İftarı acele etmek hakkında hüküm nedir?
++ Müstehaptır
+- Haramdır
+- Mekruhtur
+- Farzdır
+- Vâciptir
+= Hadiste insanlar iftarı acele ettiği sürece hayır üzere olurlar buyrulur.
+
+?? fikih
+Oruçluyken yapılması mekruh olan davranış hangisidir?
++ Sebepsiz yere bir şeyi çiğneyip tatmak
+- Su içmek unutarak
+- Yürümek
+- Okumak
+- Uyumak
+= Gereksiz tatma veya çiğneme mekruhtur.
+
+?? fikih
+Ramazan'ın son on gününde aranan gece hangisidir?
++ Kadir Gecesi
+- Berâat Gecesi
+- Regâib Gecesi
+- Mi'râc Gecesi
+- Mevlid Gecesi
+= Kadir sûresi bu gecenin bin aydan hayırlı olduğunu bildirir.
+
+?? fikih
+Zekât malı hangi tarihte nisaba ulaşmışsa yıl dönümünde ne yapılır?
++ Zekât hesaplanıp verilir
+- Hiçbir şey yapılmaz
+- Mal satılır
+- Mal saklanır
+- Mal bağışlanır
+= Yıl dönümü zekâtın vâcip olduğu zamandır.
+
+?? fikih
+Altının zekât nisabı yaklaşık kaç gramdır (Hanefî görüşü)?
++ 80,18 gram
+- 20 gram
+- 100 gram
+- 500 gram
+- 1 kilogram
+= Yirmi miskal altın nisap kabul edilir.
+
+?? fikih
+Gümüşün zekât nisabı yaklaşık kaç gramdır?
++ 561,6 gram
+- 80 gram
+- 100 gram
+- 1000 gram
+- 2000 gram
+= İki yüz dirhem gümüş nisap kabul edilir.
+
+?? fikih
+Zekâtta "hevl" ne demektir?
++ Nisap malının üzerinden bir yıl geçmesi
+- Bir günlük süre
+- Bir aylık süre
+- On yıllık süre
+- İki hafta
+= Hevl zekâtın farz olması için gerekli bir şarttır.
+
+?? kuran
+Kur'an'da bir sûre adı olarak "Rahmân" hangi yönü ifade eder?
++ Allah'ın nimetlerini hatırlatan sûre
+- Savaş kıssaları
+- Miras
+- Hac
+- Zekât
+= Rahmân sûresinde "Rabbinizin hangi nimetini yalanlarsınız" ayeti tekrarlanır.
+
+?? kuran
+Vâkıa sûresinde insanlar kaç gruba ayrılır?
++ Üç
+- İki
+- Dört
+- Beş
+- Yedi
+= Ashâb-ı yemîn, ashâb-ı şimâl ve sâbikûn.
+
+?? kuran
+"Mülk" sûresi neyle başlar?
++ Mülkün elinde olanın yücelmesi
+- Savaşla
+- Hac ile
+- Zekâtla
+- Mirasla
+= Mülk sûresinin ilk âyeti "Mülk elinde olan Allah ne yücedir" anlamındadır.
+
+?? kuran
+"Kâf" harfiyle başlayan sûre hangisidir?
++ Kâf
+- Kamer
+- Kalem
+- Kevser
+- Kehf
+= Kâf sûresi Kur'an'da bu harfle başlar.
+
+?? kuran
+"Cin" sûresinde Hz. Peygamber'i dinleyen varlıklar kimlerdir?
++ Cinler
+- İnsanlar
+- Melekler
+- Hayvanlar
+- Kuşlar
+= Cin 1'de bir grup cinin Kur'an'ı dinlediği bildirilir.
+
+?? kuran
+Nâziât sûresi hangi konuya değinir?
++ Kıyamet ve ahiret
+- Hac
+- Zekât
+- Miras
+- Evlenme
+= Nâziât ahiretin gerçekliğini anlatan Mekkî bir sûredir.
+
+?? kuran
+"İnşirâh" sûresinde hangi söz geçer?
++ Zorlukla beraber bir kolaylık vardır
+- Savaşta zafer müjdesi
+- Hac emri
+- Zekât oranı
+- Miras payı
+= İnşirâh 5-6 zorlukla beraber kolaylığın bulunduğunu bildirir.
+
+?? tefsir
+"Basmala" ne demektir?
++ Besmele çekmek, "Bismillâh" demek
+- Hamdele
+- Salavat
+- Tekbir
+- Tehlil
+= Bismillâhirrahmânirrahîm ifadesine besmele denir.
+
+?? tefsir
+"Hamdele" ne demektir?
++ "Elhamdülillâh" demek
+- "Bismillâh" demek
+- "Allâhu ekber" demek
+- "Lâ ilâhe illallâh" demek
+- "Sübhânallâh" demek
+= Hamd Allah'a mahsustur anlamına gelir.
+
+?? tefsir
+"Tehlil" ne demektir?
++ "Lâ ilâhe illallâh" demek
+- "Allâhu ekber" demek
+- "Elhamdülillâh" demek
+- "Sübhânallâh" demek
+- "Estağfirullâh" demek
+= Tevhid kelimesini söylemeye tehlil denir.
+
+?? tefsir
+"Tesbih" ne demektir?
++ "Sübhânallâh" demek
+- "Elhamdülillâh" demek
+- "Allâhu ekber" demek
+- "Lâ ilâhe illallâh" demek
+- "Estağfirullâh" demek
+= Allah'ı noksan sıfatlardan tenzih etmek anlamındadır.
+
+?? tefsir
+"Tekbir" ne demektir?
++ "Allâhu ekber" demek
+- "Sübhânallâh" demek
+- "Elhamdülillâh" demek
+- "Lâ ilâhe illallâh" demek
+- "Estağfirullâh" demek
+= Allah'ın en büyük olduğunu ifade eder.
+
+?? tefsir
+"İstiğfar" ne demektir?
++ Allah'tan bağışlanma dilemek
+- Hamd etmek
+- Zikretmek
+- Tekbir getirmek
+- Kurban kesmek
+= "Estağfirullâh" demek istiğfardır.
+
+?? tefsir
+"İstiâze" ne demektir?
++ "Eûzü billâh" diyerek şeytandan Allah'a sığınmak
+- Besmele çekmek
+- Hamdetmek
+- Tekbir getirmek
+- Selâm vermek
+= Nahl 98'de Kur'an okurken şeytandan Allah'a sığınılması emredilir.
+
+?? kelam
+Ehl-i sünnette "kaza ve kader" arasındaki fark nedir?
++ Kader ezelî takdir, kaza bunun zamanı gelince gerçekleşmesidir
+- Aynıdır
+- Kaza günahtır
+- Kader tesadüftür
+- Kaza yoktur
+= Kader Allah'ın ilmidir, kaza ise fiilî tecellisidir.
+
+?? kelam
+Allah'ın sıfatları kaça ayrılır?
++ Zâtî ve subûtî
+- Zâtî ve fiilî sadece
+- Üç
+- Dört
+- Beş
+= Sıfatlar zâtî, subûtî ve selbî gibi sınıflandırmalarla ele alınır.
+
+?? kelam
+"Vücûd" sıfatı Allah'ın neyini ifade eder?
++ Var olduğunu
+- Bir olduğunu
+- Bilen olduğunu
+- Gören olduğunu
+- Diri olduğunu
+= Vücûd Allah'ın varlığının zorunlu oluşudur.
+
+?? kelam
+"Kıdem" sıfatı neyi ifade eder?
++ Varlığının başlangıcı olmadığını
+- Sonunun olmadığını
+- Bir olduğunu
+- Bilen olduğunu
+- Diri olduğunu
+= Kıdem Allah'ın ezelî olduğunu ifade eder.
+
+?? kelam
+"Bekâ" sıfatı neyi ifade eder?
++ Varlığının sonu olmadığını
+- Başlangıcı olmadığını
+- Bir olduğunu
+- Bilen olduğunu
+- Gören olduğunu
+= Bekâ Allah'ın ebedî olduğunu ifade eder.
+
+?? kelam
+"Vahdâniyet" sıfatı neyi ifade eder?
++ Allah'ın zâtında, sıfatlarında ve fiillerinde bir olduğunu
+- Çok olduğunu
+- Ezelî olduğunu
+- Ebedî olduğunu
+- Yaratılmış olduğunu
+= İhlâs sûresi vahdâniyeti özetler.
+
+?? kelam
+"Muhâlefetün li'l-havâdis" sıfatı neyi ifade eder?
++ Allah'ın yaratılmışlara benzemediğini
+- Bir olduğunu
+- Bilen olduğunu
+- Gören olduğunu
+- Ezelî olduğunu
+= Şûrâ 11'de "O'nun benzeri hiçbir şey yoktur" buyrulur.
+
+?? hadis
+"Sünnet-i hüdâ" nedir?
++ İbadet türünden olup terk edilince kınanan sünnet
+- Yasak olan fiil
+- Haram fiil
+- Mekruh fiil
+- Mübah fiil
+= Sünnet-i hüdâ ibadet niteliği taşıyan sünnettir.
+
+?? hadis
+"Sünnet-i zevâid" nedir?
++ Adet ve günlük hayat ile ilgili sünnet
+- İbadet sünneti
+- Farz
+- Vâcip
+- Haram
+= Zevâid sünnetleri terk edilmesi kınanmayan sünnetlerdir.
+
+?? hadis
+Sahâbe kimlere denir?
++ Hz. Peygamber'i iman ederek gören ve iman üzere ölen müslümana
+- Hz. Peygamber'i hiç görmeyen
+- Tâbiîne
+- Meleklere
+- Peygamberlere
+= Sahâbî Peygamber'le imanla karşılaşan kişidir.
+
+?? hadis
+Tâbiûn kimdir?
++ Sahâbîyi gören ve iman üzere ölen müslüman
+- Hz. Peygamber'i gören
+- Meleklere
+- Peygamberlere
+- Müşrik
+= Tâbiî sahâbîden sonraki nesildir.
+
+?? hadis
+"Tebe-i tâbiîn" kimlerdir?
++ Tâbiîni gören müslümanlar
+- Sahâbîyi gören
+- Peygamberi gören
+- Melekler
+- Cinler
+= Üç hayırlı nesil sahâbe, tâbiûn ve tebe-i tâbiîndir.
+
+?? hadis
+"Hayrü'l-kurûn" ne demektir?
++ İlk üç hayırlı nesil
+- Son nesil
+- Cahiliye dönemi
+- Cin nesli
+- Melek nesli
+= Hadiste en hayırlı nesil Hz. Peygamber'in asrıdır, sonra ikisi gelir.
+
+?? hadis
+Sahâbenin sayısı hakkında yaygın bilgi nedir?
++ Binlerce sahâbî vardır, kesin sayı bilinmez
+- Tam yüz kişi
+- Tam bin kişi
+- Tam on kişi
+- Tam yedi kişi
+= Veda Haccı'nda yüz binden fazla müslüman bulunduğu rivayet edilir.
+
+?? siyer
+Hz. Peygamber'in en çok yaşamını sürdürdüğü şehir neresidir?
++ Mekke
+- Medine
+- Tâif
+- Şam
+- Kudüs
+= Hz. Peygamber hayatının ilk elli üç yılını Mekke'de geçirmiştir.
+
+?? siyer
+Hz. Peygamber Medine'de kaç yıl yaşamıştır?
++ On yıl
+- Üç yıl
+- Yirmi yıl
+- Otuz yıl
+- Bir yıl
+= Hz. Peygamber hicretten vefatına kadar Medine'de yaklaşık on yıl yaşamıştır.
+
+?? siyer
+Hz. Peygamber'in Mekke'de peygamberlik görevinde kaç yıl geçirmiştir?
++ On üç yıl
+- Üç yıl
+- Yirmi yıl
+- Beş yıl
+- Bir yıl
+= Mekke dönemi nübüvvetin on üç yılını kapsar.
+
+?? siyer
+Hz. Peygamber'in Habeşistan'a gönderdiği heyetin başındaki kişi kimdir?
++ Câfer b. Ebî Tâlib
+- Ömer
+- Ali
+- Hamza
+- Zeyd
+= Câfer Necâşî'ye Meryem sûresini okumuştur.
+
+?? siyer
+Mûte Savaşı'nda şehit olan Câfer'in lakabı nedir?
++ Câfer-i Tayyâr
+- Seyfullah
+- Fârûk
+- Zinnûreyn
+- Sıddîk
+= Câfer şehit olduktan sonra cennette uçtuğu rivayet edildiği için bu lakapla anılır.
+
+?? siyer
+Hâlid b. Velîd'in lakabı nedir?
++ Seyfullah
+- Fârûk
+- Zinnûreyn
+- Sıddîk
+- Tayyâr
+= Seyfullah Allah'ın kılıcı anlamındadır.
+
+?? siyer
+Hz. Ömer'in lakabı nedir?
++ Fârûk
+- Sıddîk
+- Zinnûreyn
+- Seyfullah
+- Tayyâr
+= Fârûk hak ile bâtılı ayıran anlamındadır.
+
+?? mezhep
+Mâlikî mezhebinde "Muvatta" hangi bilgileri içerir?
++ Hadis ve Medine ehlinin ameli
+- Yalnız kıssalar
+- Yalnız şiir
+- Yalnız tefsir
+- Yalnız tarih
+= Muvatta hadis ve fıkıh görüşlerini derler.
+
+?? mezhep
+Hanefî mezhebinin ana görüşü "istihsan" nedir?
++ Kıyası bırakıp daha uygun hükme yönelmek
+- Hadisi reddetmek
+- Kur'an'a uymamak
+- Örfü reddetmek
+- İcmâyı reddetmek
+= İstihsan Hanefî usûlünün önemli delillerindendir.
+
+?? mezhep
+"Mesâlih-i mürsele" hangi mezhebin özel delillerindendir?
++ Mâlikî
+- Hanefî
+- Şâfiî
+- Zâhirî
+- Caferî
+= Maslahata dayalı hüküm Mâlikîlerde belirgindir.
+
+?? dinler
+Yahudilerin ibadethanesine ne ad verilir?
++ Sinagog (havra)
+- Kilise
+- Cami
+- Pagoda
+- Mandir
+= Yahudiler ibadetlerini sinagoglarda yapar.
+
+?? dinler
+Hristiyanların kutsal kitabı hangisidir?
++ İncil
+- Tevrat
+- Zebur
+- Kur'an
+- Veda
+= Hristiyanlar İncil'i kutsal sayar.
