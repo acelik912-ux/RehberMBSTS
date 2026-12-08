@@ -1,0 +1,539 @@
+?? fikih
+İslâm hukukunda "mubah" ne demektir?
++ Yapılması veya terk edilmesi serbest olan fiil
+- Yapılması farz olan fiil
+- Terki farz olan fiil
+- Yapılması haram olan fiil
+- Yapılması sünnet olan fiil
+= Mubah için ne sevap ne günah vardır.
+
+?? fikih
+"Müstehap" ne demektir?
++ Yapılması sevap, terki günah olmayan fiil
+- Terki günah olan fiil
+- Yapılması haram
+- Yapılması mekruh
+- Yapılması farz
+= Müstehap nâfile ve edeb türündendir.
+
+?? fikih
+"Ruhsat" ne demektir?
++ Zorluk sebebiyle tanınan kolaylık
+- Yasak
+- Farz
+- Cezâ
+- Şart
+= Seferde namazın kısaltılması ruhsattır.
+
+?? fikih
+"Azîmet" ne demektir?
++ Asıl hüküm
+- Kolaylık
+- Ceza
+- Müstehap
+- Mubah
+= Azîmet ruhsatın zıddı olan asıl hükümdür.
+
+?? fikih
+"Edâ" ve "kaza" arasındaki fark nedir?
++ Edâ vaktinde, kaza vakit geçtikten sonra yapılır
+- Aynıdır
+- Kaza vaktinde yapılır
+- Edâ sonra yapılır
+- Fark yoktur
+= Edâ ibadetin vaktinde yerine getirilmesidir.
+
+?? fikih
+"Mükellef" kime denir?
++ Akıllı ve bülûğa ermiş kimseye
+- Çocuğa
+- Deliye
+- Uyuyana
+- Hayvana
+= Dinî sorumluluk için akıl ve bülûğ şarttır.
+
+?? fikih
+"Ehliyet" ne demektir?
++ Hak edinme ve borçlanma ile ilgili kabiliyet
+- Zenginlik
+- Güç
+- Şöhret
+- Yaş
+= Fıkıhta ehliyet edâ ve vücûb olarak ikiye ayrılır.
+
+?? fikih
+"Sebep" fıkıhta ne demektir?
++ Hükmün varlığına delâlet eden
+- Hükmün şartı
+- Hükmün engeli
+- Hükmün sonucu
+- Hükmün istisnası
+= Vakit namazın vâcip olmasının sebebidir.
+
+?? fikih
+"Şart" fıkıhta ne demektir?
++ Hükmün varlığı kendisine bağlı olan dış unsur
+- Hükmün içi
+- Hükmün engeli
+- Hükmün sonucu
+- Hükmün istisnası
+= Abdest namazın dışındaki şartlardandır; şart, hükmün varlığı ona bağlı dış unsurdur.
+
+?? fikih
+"Rükün" fıkıhta ne demektir?
++ Bir ibadetin ayrılmaz iç parçası
+- Dış şart
+- Engel
+- Sonuç
+- İstisna
+= Rükû ve secde namazın rükünleridir.
+
+?? fikih
+"Mâni" fıkıhta ne demektir?
++ Hükmün doğmasına engel olan
+- Hükmün sebebi
+- Hükmün şartı
+- Hükmün sonucu
+- Hükmün rüknü
+= Hayız halindeki kadına namaz farz olmaz, bu yüzden hayız namaz için bir mânidir.
+
+?? fikih
+"İcmâ" nedir?
++ Bir dönemde müctehidlerin bir hüküm üzerinde birleşmesi
+- Tek kişinin görüşü
+- Kıyas
+- Örf
+- İstihsan
+= İcmâ dört şer'î delilden biridir.
+
+?? fikih
+"Örf" fıkıhta ne demektir?
++ Toplumun yaygın ve kabul gören âdeti
+- Kıyas
+- Hadis
+- Âyet
+- Dua
+= Örf bazı hükümlerde delil olabilir.
+
+?? fikih
+"Zaruret" kuralı nasıl ifade edilir?
++ Zaruretler haram olanı mubah kılar
+- Zaruret yasak getirir
+- Zaruret farz getirir
+- Zaruret sünnet getirir
+- Zaruret mekruh getirir
+= Aşırı açlıkta leş yemek zaruret halinde caizdir.
+
+?? fikih
+"Zarar izâle olunur" kuralı hangi eserin maddelerindendir?
++ Mecelle
+- Muvatta
+- Risâle
+- Hidâye
+- Mebsût
+= Mecelle külliyat kuralları içerir.
+
+?? fikih
+"Meşakkat kolaylığı getirir" kuralı neyi ifade eder?
++ Zorluk durumunda hükümde kolaylık sağlanır
+- Zorluk yasak getirir
+- Zorluk farz getirir
+- Zorluk ceza getirir
+- Zorluk şart getirir
+= Bu kural fıkhın temel külli kuralıdır.
+
+?? fikih
+"Ameller niyetlere göredir" kuralı hangi alanla ilgilidir?
++ Fiillerin hükümlerinde niyetin etkisiyle
+- Yalnız ticaret
+- Yalnız savaş
+- Yalnız hac
+- Yalnız miras
+= Mecelle'nin kurallarındandır.
+
+?? fikih
+"Yakîn şek ile zâil olmaz" kuralı nedir?
++ Kesin bilgi şüpheyle ortadan kalkmaz
+- Şüphe kesin bilgiyi kaldırır
+- Kesin bilgi yoktur
+- Şüphe farzdır
+- Şüphe haramdır
+= Abdestli olduğundan emin kişi şüpheyle abdesti bozulmuş sayılmaz.
+
+?? fikih
+"Adet muhakkemdir" kuralı ne ifade eder?
++ Âdet ve örf hüküm verirken dikkate alınır
+- Âdet yasaktır
+- Âdet farzdır
+- Âdet haramdır
+- Âdet hiç önemsizdir
+= Mecelle bu ilkeyi kabul eder.
+
+?? kuran
+Kur'an'da kaç sûre "Mekkî" olarak kabul edilir?
++ 86
+- 28
+- 114
+- 30
+- 50
+= Medenî sûreler 28 olarak kabul edilir.
+
+?? kuran
+Nimetleri yalanlamayı sorgulayan âyetin çok kez tekrarlandığı sûre hangisidir?
++ Rahmân
+- İhlâs
+- Nâs
+- Fil
+- Kevser
+= Rahmân sûresinde "Rabbinizin hangi nimetini yalanlarsınız" âyeti tekrarlanır.
+
+?? kuran
+Kur'an'da "Ahzâb" sûresinde hangi konu vardır?
++ Hendek Savaşı ve Peygamber'in aile hayatı
+- Nûh kıssası
+- Hac
+- Zekât
+- Miras
+= Ahzâb Medenî bir sûredir; Hendek Savaşı ve Peygamber ailesi konularını işler.
+
+?? kuran
+Kur'an'da "Muhammed" sûresi hangi konuyu ağırlıklı işler?
++ Savaş ve savaş ahlâkı
+- Hac
+- Zekât
+- Miras
+- Evlilik
+= Muhammed sûresinin diğer adı Kıtâl'dır.
+
+?? kuran
+"Saff" sûresi neyi vurgular?
++ Söz ve eylem birliği ve Allah yolunda saf bağlamak
+- Hac
+- Zekât
+- Miras
+- Evlilik
+= Saff 2-4 sözle amel arasındaki uyumu vurgular.
+
+?? kuran
+"Cum'a" sûresi hangi ibadetle ilgilidir?
++ Cuma namazı
+- Hac
+- Zekât
+- Oruç
+- Umre
+= Cum'a 9-10 cuma namazını anlatır.
+
+?? kuran
+"Münâfikûn" sûresi hangi gruba işaret eder?
++ Medine'deki münafıklara
+- Mekkeli müşriklere
+- Yahudilere
+- Hristiyanlara
+- Cinlere
+= Münâfikûn sûresi Medine'de inmiştir.
+
+?? tefsir
+Kıraat ilminde "vakıf" ne demektir?
++ Okurken durmak
+- Okumaya başlamak
+- Sesi yükseltmek
+- Hızlı okumak
+- Yavaş okumak
+= Vakıf işaretleri durma yerlerini gösterir.
+
+?? tefsir
+"Medd" nedir?
++ Harfin sesini uzatmak
+- Harfi kısaltmak
+- Harfi yutmak
+- Harfi atlamak
+- Harfi bölmek
+= Medd, tecvid ilminde harfin sesini uzatma kuralıdır.
+
+?? tefsir
+"İdğâm" nedir?
++ Bir harfi diğerine katarak okumak
+- Harfi ayırmak
+- Harfi yutmak
+- Harfi atlamak
+- Harfi bölmek
+= İdğâm tecvidde harf kaynaştırmadır.
+
+?? tefsir
+"İzhâr" nedir?
++ Harfi açık ve belirgin okumak
+- Harfi gizlemek
+- Harfi kaynaştırmak
+- Harfi atlamak
+- Harfi uzatmak
+= İzhâr tecvidde harfi açıkça okumaktır.
+
+?? tefsir
+"İhfâ" nedir?
++ Harfi gizleyerek okumak
+- Harfi açık okumak
+- Harfi uzatmak
+- Harfi atlamak
+- Harfi kaynaştırmak
+= İhfâ tecvidde harfi gizleme anlamına gelir.
+
+?? tefsir
+"Kalkale" hangi harflerde olur?
++ Kaf, tı, be, cim, dal harflerinde (kutbu cedin)
+- Elif, lam, mim
+- Sin, şın, sad
+- Ha, hı, ayn
+- Ra, ze, sin
+= Sükûnlü bu harflerde ses sıçrar.
+
+?? tefsir
+"Gunne" nedir?
++ Genizden çıkan ses
+- Boğazdan çıkan ses
+- Dilden çıkan ses
+- Dudaktan çıkan ses
+- Dişten çıkan ses
+= Nun ve mimde gunne bulunur.
+
+?? kelam
+"Sıfât-ı subûtiyye" kaç tanedir (Mâtürîdî)?
++ Sekiz
+- Beş
+- Yedi
+- Dokuz
+- On
+= Hayat, ilim, sem', basar, kudret, irâde, kelâm ve tekvîn.
+
+?? kelam
+Mâtürîdîlerde "tekvîn" sıfatı neyi ifade eder?
++ Yaratma
+- Bilme
+- Görme
+- İşitme
+- Diri olma
+= Tekvîn Allah'ın yaratma sıfatıdır.
+
+?? kelam
+"Kelâm" sıfatı Allah'ın neyini ifade eder?
++ Konuşması
+- Görmesi
+- Bilmesi
+- İşitmesi
+- Gücü
+= Allah kelâmıyla vahyi gönderir.
+
+?? kelam
+"İrâde" sıfatı Allah'ın neyini ifade eder?
++ Dilemesi
+- Görmesi
+- Bilmesi
+- İşitmesi
+- Konuşması
+= İrâde, Allah'ın dilediğini yapması anlamında subûtî sıfatlardandır.
+
+?? kelam
+"Kudret" sıfatı Allah'ın neyini ifade eder?
++ Her şeye gücü yetmesi
+- Görmesi
+- Bilmesi
+- İşitmesi
+- Konuşması
+= Kudret, Allah'ın her şeye gücünün yetmesi anlamındaki sıfattır.
+
+?? kelam
+"İlim" sıfatı Allah'ın neyini ifade eder?
++ Her şeyi bilmesi
+- Görmesi
+- İşitmesi
+- Konuşması
+- Gücü
+= Allah gizliyi ve açığı bilir.
+
+?? kelam
+"Hayat" sıfatı Allah'ın neyini ifade eder?
++ Ezelî ve ebedî diriliği
+- Görmesi
+- Bilmesi
+- İşitmesi
+- Konuşması
+= Hayat, Allah'ın ezelî ve ebedî diri olması anlamındaki sıfattır.
+
+?? hadis
+"Kütüb-i Sitte" hangi eserleri içerir?
++ Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce
+- Yalnız Buhârî ve Müslim
+- Yalnız tefsirler
+- Yalnız fıkıh kitapları
+- Yalnız tarih kitapları
+= Kütüb-i Sitte altı temel hadis kitabıdır.
+
+?? hadis
+"Sünen-i Erbaa" hangi kitaplardır?
++ Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce
+- Buhârî, Müslim
+- Mâlik, Şâfiî
+- Ahmed, Dârimî
+- Taberânî, Beyhakî
+= Sünen-i Erbaa Kütüb-i Sitte'den Buhârî ve Müslim hariç dört kitaptır.
+
+?? hadis
+Beyhakî hangi alanda önemlidir?
++ Hadis ve sünen derlemeleri
+- Tefsir
+- Kelâm
+- Tasavvuf
+- Tarih
+= Beyhakî es-Sünenü'l-Kübrâ'nın yazarıdır.
+
+?? hadis
+"Hâkim en-Nîsâbûrî"nin eseri hangisidir?
++ el-Müstedrek
+- el-Muvatta
+- el-Müsned
+- es-Sünen
+- el-Mu'cem
+= Müstedrek Buhârî ve Müslim'in şartlarına göre sahih hadisleri tamamlar.
+
+?? hadis
+"Riyâzü's-Sâlihîn" kimin eseridir?
++ Nevevî
+- Buhârî
+- Müslim
+- Tirmizî
+- Nesâî
+= Nevevî'nin bu eseri ahlâk ve edeb hadislerini içerir.
+
+?? hadis
+"Kırk Hadis" derlemesi ile ünlü âlim kimdir?
++ Nevevî
+- Buhârî
+- Müslim
+- Tirmizî
+- Nesâî
+= Nevevî'nin Kırk Hadis'i çok bilinir.
+
+?? hadis
+Buhârî'nin Sahîh'ini en geniş şerheden âlim kimdir?
++ İbn Hacer el-Askalânî
+- Nevevî
+- Aynî
+- Kastallânî
+- Kirmânî
+= Fethu'l-Bârî en meşhur şerhtir.
+
+?? siyer
+Hz. Peygamber'in vefat ettiği gün hangisidir (yaygın görüş)?
++ Pazartesi
+- Cuma
+- Cumartesi
+- Pazar
+- Salı
+= Hz. Peygamber Pazartesi günü vefat etmiştir.
+
+?? siyer
+Hz. Peygamber'in cenaze namazı nasıl kılınmıştır?
++ Sahâbe fertler halinde kılmıştır
+- İmam eşliğinde toplu
+- Kılınmamıştır
+- Mescit dışında
+- Tek kişiyle
+= Sahâbe gruplar halinde ayrı ayrı kılmıştır.
+
+?? siyer
+Hz. Peygamber hangi mevsimde vefat etmiştir?
++ Hicretin 11. yılı Rebîülevvel
+- Muharrem
+- Ramazan
+- Zilhicce
+- Recep
+= Vefat tarihi 12 Rebîülevvel olarak bilinir.
+
+?? siyer
+Hz. Peygamber'in vasiyetlerinden biri hangisidir?
++ Namaz ve elinizin altındakiler
+- Mal biriktirin
+- Savaşın
+- Ticarete çıkın
+- Evlenin
+= Son nasihatlerinde namaz ve himaye altındakilerin hakları vurgulanmıştır.
+
+?? siyer
+Medine'de Yahudi kabilelerinden biri hangisidir?
++ Benî Kaynukā
+- Kureyş
+- Gatafan
+- Sakîf
+- Hevâzin
+= Benî Kaynukā, Benî Nadîr ve Benî Kurayza Medine'deki Yahudi kabilelerindendir.
+
+?? siyer
+Benî Nadîr hangi nedenle Medine'den çıkarılmıştır?
++ Antlaşmayı bozarak suikast girişiminde bulunmaları
+- Ticaret
+- Hac
+- Zekât
+- Savaş ganimeti
+= Haşr sûresi bu olaya işaret eder.
+
+?? siyer
+Benî Kurayza hangi savaş sonrasında cezalandırılmıştır?
++ Hendek
+- Bedir
+- Uhud
+- Hudeybiye
+- Tebük
+= Benî Kurayza Hendek'te ihanet etmiştir.
+
+?? mezhep
+İmam-ı Âzam'ın talebelerinden hangisi "Sâhibeyn"in biridir?
++ Ebû Yûsuf
+- Mâlik
+- Şâfiî
+- Ahmed
+- Evzâî
+= Ebû Yûsuf ve Muhammed Sâhibeyn'dir.
+
+?? mezhep
+Hanefî mezhebi hangi Türk devletlerinde resmî mezhep olmuştur?
++ Selçuklu ve Osmanlı
+- Fâtımî
+- Safevî
+- Murâbıt
+- Muvahhid
+= Türk devletleri Hanefî mezhebini benimsemiştir.
+
+?? mezhep
+Alevîlik hangi geleneğe bağlıdır?
++ Hz. Ali ve Ehl-i Beyt sevgisi
+- Hâricilik
+- Mutezile
+- Cebriyye
+- Mürcie
+= Alevîlik Anadolu'da Ehl-i Beyt sevgisiyle şekillenmiştir.
+
+?? dinler
+Hristiyanlıkta Katolik kilisesinin merkezi neresidir?
++ Vatikan
+- Kudüs
+- İstanbul
+- Moskova
+- Cenevre
+= Vatikan Roma'da bağımsız şehir devletidir.
+
+?? dinler
+Ortodoks kilisesinin geleneksel merkezi neresidir?
++ İstanbul (Fener Rum Patrikhanesi)
+- Roma
+- Kudüs
+- Moskova
+- Cenevre
+= Ekümenik Patrik İstanbul'da bulunur.
+
+?? fikih
+Şüpheli şeylerden sakınmak hadiste hangi kavramla anılır?
++ Vera' (takvâ)
+- İsraf
+- Tebzîr
+- Hırs
+- İhtikâr
+= Vera' şüpheli olandan sakınmaktır ve dinî hassasiyetin göstergesidir.
