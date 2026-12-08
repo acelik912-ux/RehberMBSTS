@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlerde yolcu bir yerde en az kaç gün kalmaya niyet ederse mukim olur?
++ 15 gün
+- 1 gün
+- 3 gün
+- 7 gün
+- 40 gün
+= Bu süreden az kalmaya niyet eden yolcu namazı kısaltmaya devam eder.
+
+?? fikih
+Hayızlı kadına aşağıdakilerden hangisi yasaktır?
++ Namaz kılmak ve oruç tutmak
+- Zikir yapmak
+- Dua etmek
+- Yemek yemek
+- Konuşmak
+= Oruç sonradan kaza edilir, namaz kaza edilmez.
+
+?? fikih
+İstihâze (özür) kanaması olan kadın namaz için ne yapar?
++ Her vakit için yeniden abdest alır
+- Namaz kılmaz
+- Gusül alır
+- Oruç tutmaz
+- Sadece teyemmüm eder
+= İstihâze hayız veya nifas dışında devam eden kanamadır.
+
+?? fikih
+Nifas kanamasının en uzun süresi Hanefîlerde kaç gündür?
++ 40
+- 10
+- 7
+- 15
+- 60
+= Doğumdan sonra gelen kana nifas, bu süreye ise lohusalık denir.
+
+?? fikih
+Aşağıdaki hayvanlardan hangisinin eti haramdır?
++ Domuz
+- Koyun
+- Sığır
+- Deve
+- Keçi
+= Domuz etinin haramlığı Bakara 173'te bildirilmiştir.
+
+?? fikih
+Şarabın haramlığı hangi sûrede kesin biçimde bildirilmiştir?
++ Mâide 90
+- Fâtiha 1
+- Kevser 1
+- Fil 1
+- Asr 1
+= Mâide 90'da içki ve kumar şeytan işi olarak anılır.
+
+?? fikih
+Geçmişe ilişkin bile bile yalan söylemek için edilen yemine ne denir?
++ Gamûs yemini
+- Lağv yemini
+- Münakid yemin
+- Nezir
+- Zıhâr
+= Gamûsun keffâreti yoktur, tevbe gerekir (Hanefî).
+
+?? fikih
+Kurban olacak hayvanda hangisi kusur sayılır?
++ Açıkça kör olması
+- Boynuzunun az olması
+- Beyaz olması
+- Süt vermesi
+- Genç olması
+= Belirgin kör, topal ve çok zayıf hayvanlar kurbanlık olmaz.
+
+?? fikih
+Kurban etinin paylaşımında müstehap olan nedir?
++ Üçe bölüp bir kısmını yoksullara vermek
+- Hepsini satmak
+- Yalnız kendine ayırmak
+- Gömmek
+- Hepsini yakmak
+= Üçte biri kişinin kendine, üçte biri akraba ve komşuya, üçte biri yoksullara verilir.
+
+?? fikih
+Haccın ziyaret tavafı hangi günlerde yapılır?
++ Bayramın ilk üç günü
+- Arafat günü
+- Ramazan'da
+- Muharrem'de
+- Sadece gece
+= Ziyaret tavafı vakfeden sonra yapılan farz tavaftır.
+
+?? fikih
+Hacda Müzdelife'de ne yapılır?
++ Vakfe (gecelemek) ve taş toplamak
+- Sa'y
+- Kurban kesmek
+- Ziyaret tavafı
+- Ihram giymek
+= Müzdelife vakfesi Hanefîde vâciptir.
+
+?? fikih
+Nikâhta belirlenen mehre ne ad verilir?
++ Mehr-i müsemmâ
+- Mehr-i misil
+- Mehr-i müeccel
+- Mehr-i fâhiş
+- Mehr-i nâfile
+= Belirlenmemişse emsallerine göre mehr-i misil gerekir.
+
+?? fikih
+Ric'î talâk hakkında hangisi doğrudur?
++ İddet içinde yeni akit gerekmeden dönülebilir
+- Hemen yeni nikâh gerekir
+- Dönüş mümkün değildir
+- Üçüncü talâktır
+- İddetsizdir
+= Bu hak birinci ve ikinci talâkta vardır.
+
+?? fikih
+İddet süresince boşanan kadının nafakası kimin üzerindedir?
++ Eski kocanın
+- Kadının babasının
+- Devletin
+- Komşunun
+- Hiç kimsenin
+= Ric'î talâkta nafaka ve mesken eş olarak devam eder.
+
+?? fikih
+Satıcının malı depolayıp fiyat artırmak için satmaması hangi hükümdedir?
++ İhtikâr, haramdır
+- Mübahtır
+- Sünnettir
+- Farzdır
+- Vâciptir
+= İhtikâr halkı zarara sokar, bu yüzden yasaklanmıştır.
+
+?? fikih
+Fahiş aldatma ile yapılan alışverişte doğan hakka ne ad verilir?
++ Gabn
+- Şuf'a
+- Mudârebe
+- Kefâlet
+- Rehin
+= Gabn-ı fâhiş akdin geri alınmasına yol açabilir.
+
+?? fikih
+Zekâtın verilebileceği gruplar hangi âyette sayılmıştır?
++ Tevbe 60
+- Fâtiha 1
+- Kevser 1
+- Fil 1
+- Mâûn 1
+= Fakir, miskin, âmil, müellefe-i kulûb, azat, borçlu, Allah yolunda ve yolcu sayılır.
+
+?? fikih
+Altın ve gümüş ziynet eşyası zekât bakımından nasıl değerlendirilir?
++ Nisaba ulaşıyorsa zekâta tâbidir
+- Hiç zekâta tâbi değildir
+- Yalnız kadınlar öder
+- Yalnız bir kez öder
+- Her zaman zekât verilemez
+= Hanefîlerde süs eşyası olsa bile altın ve gümüşten zekât gerekir.
+
+?? fikih
+Adağın geçerli olması için şartlardan biri hangisidir?
++ Adanan şeyin cinsinden farz bir ibadet bulunması
+- Adanan şeyin haram olması
+- Adanan şeyin günah olması
+- Adanan şeyin imkânsız olması
+- Adağın gizli tutulması
+= Mubah veya günah olan şey adanamaz, ibadet türünden olmalıdır.
+
+?? kuran
+Kehf sûresinde anlatılan kıssalardan biri hangisidir?
++ Ashâb-ı Kehf
+- Hz. Yûsuf
+- Hz. Nûh
+- Fil
+- Hz. Lût
+= Kehf'te ayrıca iki bağ sahibi, Mûsâ-Hızır ve Zülkarneyn kıssaları vardır.
+
+?? kuran
+"Ahsenü'l-kasas" (kıssaların en güzeli) olarak anılan kıssa hangisidir?
++ Yûsuf kıssası
+- Nûh kıssası
+- Mûsâ kıssası
+- Meryem kıssası
+- Lût kıssası
+= Yûsuf 3'te bu ifade yer alır.
+
+?? kuran
+İhlâs sûresinin hadislerde Kur'an'ın kaçta birine denk sayıldığı bildirilir?
++ Üçte bir
+- Yarısı
+- Dörtte biri
+- Tamamı
+- Onda biri
+= Tevhid içeriği bakımından bu fazilet nakledilmiştir.
+
+?? kuran
+Felâk ve Nâs sûrelerine ne denir?
++ Muavvizeteyn
+- Mukattaa
+- Mufassal
+- Zehrâvân
+- Hâmimât
+= Her iki sûre sığınma duası şeklindedir.
+
+?? kuran
+Bakara ile Âl-i İmrân'a birlikte ne denir?
++ Zehrâvân
+- Muavvizeteyn
+- Hâmimât
+- Mufassal
+- Mesânî
+= Hadislerde bu iki sûre "Zehrâvân" diye anılır.
+
+?? kuran
+Kur'an'ın Mekke döneminde inen en uzun sûresi hangisidir?
++ A'râf
+- Bakara
+- Nisâ
+- Mâide
+- Âl-i İmrân
+= Bakara, Âl-i İmrân, Nisâ, Mâide Medenîdir.
+
+?? kuran
+Kâfirûn sûresinde hangi ilke vurgulanır?
++ İbadette ayrılık, inançta özgürlük
+- Zekât hükmü
+- Hac hükmü
+- Miras hükmü
+- Evlilik hükmü
+= Sûrenin son âyeti "sizin dininiz size, benim dinim banadır" anlamındadır.
+
+?? tefsir
+"Ahkâmü'l-Kur'ân" adlı eseriyle bilinen Hanefî âlim kimdir?
++ Cassâs
+- Kurtubî
+- İbnü'l-Arabî
+- Taberî
+- Râzî
+= Cassâs Hanefî fıkhı çizgisinde âyetlerden hüküm çıkarmıştır.
+
+?? tefsir
+"Esbâbü'n-Nüzûl" adlı eseriyle bilinen âlim kimdir?
++ Vâhidî
+- Taberî
+- Kurtubî
+- İbn Kesîr
+- Zemahşerî
+= Vâhidî âyetlerin iniş sebeplerini rivayetlerle toplamıştır.
+
+?? tefsir
+"Fî Zılâli'l-Kur'ân" adlı tefsirin yazarı kimdir?
++ Seyyid Kutub
+- Reşid Rıza
+- Elmalılı
+- Fahreddin Râzî
+- İbn Kesîr
+= Eser edebî, toplumsal ve hareket odaklı bir yorum sunar.
+
+?? tefsir
+"Tefsîrü'l-Menâr" Muhammed Abduh ve hangi öğrencisinin eseridir?
++ Reşid Rıza
+- Seyyid Kutub
+- Taberî
+- Kurtubî
+- Suyûtî
+= Menâr ictimâî tefsir çizgisinin ilk örneklerindendir.
+
+?? tefsir
+Bir âyetin iniş sebebine bakmak neye yardım eder?
++ Âyetin bağlamını ve anlamını kavramaya
+- Âyeti silmeye
+- Âyeti değiştirmeye
+- Sureleri sıralamaya
+- Kıraati bırakmaya
+= İniş sebebi âyetin hükmünü anlamak için önemli bir ipucudur.
+
+?? tefsir
+Âyet belirli bir olay üzerine inmiş olsa da hüküm hakkında cumhurun görüşü nedir?
++ İtibar lafzın umumudur, sebebin hususuna değil
+- İtibar sebebin hususunadır
+- Âyet iptal edilir
+- Hükmü sınırlandırılır
+- Hiçbir fikir yoktur
+= Bu kural usûl-i fıkıhta "el-ibre bi umûmi'l-lafz" diye bilinir.
+
+?? tefsir
+"Mekke döneminde inen âyetlerin ağırlıklı konusu" hangisidir?
++ Tevhid, nübüvvet ve ahiret
+- Miras taksimi
+- Savaş hükümleri
+- Faiz yasağı
+- Evlilik düzeni
+= Hükümler daha çok Medine döneminde bildirilmiştir.
+
+?? kelam
+İlim kaynakları (esbâbü'l-ilm) arasında sayılan hangisidir?
++ Haber-i sâdık
+- Tahmin
+- Hayal
+- Şüphe
+- Rüya
+= Ehl-i sünnet kaynakları duyular, akıl ve haber-i sâdık olarak sayar.
+
+?? kelam
+Allah'ı cisme benzetenler için kullanılan terim hangisidir?
++ Müşebbihe (Mücessime)
+- Muattıla
+- Mutezile
+- Mürcie
+- Haricîler
+= Ehl-i sünnet Allah'ın hiçbir şeye benzemediğini kabul eder (Şûrâ 11).
+
+?? kelam
+Dinde sonradan çıkarılmış, aslı olmayan uygulamaya ne denir?
++ Bid'at
+- Sünnet
+- İcmâ
+- Kıyas
+- İstihsan
+= Bid'at ibadet alanında dinden sayılan yeni uygulamalar için kullanılır.
+
+?? kelam
+Hayır ve şerrin yaratılması konusunda Ehl-i sünnet ne der?
++ Allah yaratır, kul sorumludur
+- Allah yalnız hayrı yaratır
+- Kul yaratır
+- Şeytan yaratır
+- Hiçbiri yaratılmaz
+= İrade ve yaratma ayrımı yapılır.
+
+?? kelam
+Tenzih ne demektir?
++ Allah'ı eksiklik ve benzerlikten arındırmak
+- Allah'ı cisme benzetmek
+- Allah'ı inkâr etmek
+- Allah'ın sıfatsız olduğunu savunmak
+- Allah'ı mekâna yerleştirmek
+= Tenzih Allah'ı yaratılmışlara benzemekten uzak tutmaktır.
+
+?? kelam
+Âlemin sonradan olduğunu savunan delile ne denir?
++ Hudûs delili
+- İmkân delili
+- Yaratılış sebebi
+- Cevher delili
+- İhtiyaç delili
+= Hudûs delili eşyada değişimin sonradan olduğunu gösterir.
+
+?? kelam
+Kâinatın düzenine dayanan delile ne denir?
++ İnâyet ve nizâm delili
+- Mucize delili
+- Hudûs delili
+- Ahlâk delili
+- Rivayet delili
+= Gözlemlenen düzen bir yaratıcının varlığına işaret sayılır.
+
+?? hadis
+Güvenilir ve ezberi kuvvetli ravi için kullanılan terim hangisidir?
++ Sika
+- Metrûk
+- Matrûh
+- Mechûl
+- Kezzâb
+= Sikalık adalet ve zabt şartlarını içerir.
+
+?? hadis
+Hadis ilminde "mechûl" ravi ne demektir?
++ Kimliği bilinmeyen ravi
+- Çok ezberleyen ravi
+- Hadis uyduran ravi
+- Sahâbî ravi
+- Kadın ravi
+= Mechûl ravinin rivayetinde hadis zayıf sayılabilir.
+
+?? hadis
+"Ameller niyetlere göredir" hadisi hangi eserin başında yer alır?
++ Buhârî'nin Sahîh'i
+- Muvatta
+- Müsned
+- Şemâil
+- Sünen-i Kübrâ
+= Buhârî bu hadisi eserinin ilk hadisi yapmıştır.
+
+?? hadis
+Zayıf hadisle amel konusunda yaygın görüş nedir?
++ Fezâil konusunda şartlarla kullanılabilir
+- Hiçbir konuda kullanılmaz
+- Akaid konusunda kullanılır
+- Helâl haram konusunda kullanılır
+- Her konuda kullanılır
+= Âlimlerin çoğu zayıf hadisi akâid ve hükümlerde delil saymaz.
+
+?? hadis
+Garîb hadis ne demektir?
++ Bir tabakada tek ravisi olan hadis
+- Çok ravisi olan hadis
+- Mevzû hadis
+- Kudsî hadis
+- Mevkûf hadis
+= Her tabakada tek ravi olması "ferd-i mutlak"tır.
+
+?? hadis
+Hadis ilminde "tahammül" ne demektir?
++ Hadisi almak (öğrenmek)
+- Hadisi uydurmak
+- Hadisi silmek
+- Hadisi değiştirmek
+- Hadisi yok saymak
+= Hadisi başkasına aktarmaya ise edâ denir.
+
+?? hadis
+Hadis ilminde "isnâd" ne demektir?
++ Hadisin ravilerinden oluşan zincir
+- Hadisin metni
+- Hadisin konusu
+- Hadisin mânâsı
+- Hadisin sonucu
+= İsnâd "hadisi haberdarlara dayandırma" anlamına gelir.
+
+?? siyer
+Abdülmuttalib'in asıl adı nedir?
++ Şeybe
+- Hâşim
+- Abdullah
+- Ebû Tâlib
+- Hamza
+= Hz. Peygamber'in dedesi olan Abdülmuttalib Kureyş'in önde gelenlerindendir.
+
+?? siyer
+Hz. Peygamber'in Medine'ye gönderdiği ilk elçi kimdir?
++ Mus'ab b. Umeyr
+- Ömer
+- Ali
+- Hamza
+- Zeyd
+= Mus'ab Medine'de İslam'ı öğretmiş ve halkı müslüman etmeye yardımcı olmuştur.
+
+?? siyer
+Medine'nin İslam'dan önceki adı nedir?
++ Yesrib
+- Tâif
+- Bekke
+- Hayber
+- Kubâ
+= Hicretten sonra "Medînetü'n-Nebî" adı yaygınlaşmıştır.
+
+?? siyer
+Cennetle müjdelenen "Aşere-i Mübeşşere" kaç kişiden oluşur?
++ On
+- Beş
+- Yedi
+- Yirmi
+- Kırk
+= Bu kişiler Hz. Peygamber'in cennetle müjdelediği on sahâbîdir.
+
+?? siyer
+Uhud'da şehit olan ve "Seyyidü'ş-şühedâ" lakabıyla anılan sahâbî kimdir?
++ Hamza
+- Mus'ab
+- Zeyd
+- Ömer
+- Abdullah b. Revâha
+= Hz. Hamza Hz. Peygamber'in amcasıdır.
+
+?? siyer
+Hz. Peygamber'in Medine'de müslüman ve gayrimüslim toplulukları kapsayan düzenlemesine ne denir?
++ Medine Vesikası
+- Hudeybiye
+- Akabe
+- Vedâ
+- Şi'b
+= Vesika toplumsal barış ve ortak savunma esasına dayanır.
+
+?? siyer
+Hz. Peygamber'in annesi Âmine hangi kabileden gelir?
++ Zühre
+- Hâşim
+- Teym
+- Adî
+- Esed
+= Âmine, Zühre oğullarından Vehb'in kızıdır; Hz. Peygamber'in annesidir.
+
+?? mezhep
+Mevlânâ'nın ünlü eseri hangisidir?
++ Mesnevî
+- Divan-ı Hikmet
+- Makâlât
+- Gülistan
+- Hadîka
+= Mesnevî tasavvufî hikâyelerle dolu bir eserdir.
+
+?? mezhep
+Divân-ı Hikmet kimin eseridir?
++ Ahmed Yesevî
+- Mevlânâ
+- Yunus Emre
+- Hacı Bektaş
+- Gazzâlî
+= Ahmed Yesevî Türk dünyasında tasavvuf geleneğinin öncülerindendir.
+
+?? mezhep
+"İhyâ-u Ulûmi'd-Dîn" adlı eserin yazarı kimdir?
++ Gazzâlî
+- Mevlânâ
+- Râzî
+- Şâfiî
+- Mâtürîdî
+= Gazzâlî fıkıh, kelâm ve tasavvufu birleştiren büyük bir âlimdir.
+
+?? dinler
+Yahudilikte haftalık kutsal gün hangisidir?
++ Şabat (Cumartesi)
+- Pazar
+- Cuma
+- Pazartesi
+- Perşembe
+= Şabat cuma akşamı başlar ve cumartesi akşamı biter.
+
+?? dinler
+Hristiyanlıkta kutsal kitap hangisidir?
++ Kitab-ı Mukaddes (Eski ve Yeni Ahit)
+- Veda
+- Avesta
+- Tripitaka
+- Kur'an
+= Yeni Ahit İncilleri ve diğer metinleri içerir.
+
+?? fikih
+Hanefîlerde ikindi namazının vakti Ebû Hanîfe'ye göre ne zaman girer?
++ Gölge, kendi boyunun iki misline ulaşınca
+- Gölge boyuna eşit olunca
+- Güneş batınca
+- Güneş doğunca
+- Öğle vakti bitince hemen
+= İmâmeyn'e ve diğer mezheplere göre ikindi, gölge bir misli olunca başlar.
