@@ -1,0 +1,539 @@
+?? fikih
+Hanefîlere göre abdesti bozan durumlardan biri hangisidir?
++ Ağız dolusu kusmak
+- Burun kanamasının damlamaması
+- Tırnak kesmek
+- Saç kesmek
+- Su içmek
+= Ağız dolusu kusmak Hanefîlerde abdesti bozar.
+
+?? fikih
+Aşağıdakilerden hangisi abdesti bozmaz?
++ Kendiliğinden çıkan az miktarda terleme
+- Uyumak (yatarak)
+- Küçük abdest
+- Büyük abdest
+- Yellenme
+= Ter ve tükürük gibi sıvılar abdesti bozmaz.
+
+?? fikih
+Abdestli iken şüpheye düşen kişi ne yapar?
++ Abdestli olduğunu esas alır
+- Hemen abdest alır
+- Namaz kılmaz
+- Teyemmüm eder
+- Gusül alır
+= Yakîn şek ile zâil olmaz kuralı gereği önceki hâl korunur.
+
+?? fikih
+Namazda Fâtiha sûresi Hanefîlere göre hangi hükümdedir?
++ Vâcip
+- Farz değil, mübah
+- Haram
+- Sünnet-i gayr-i müekkede
+- Mekruh
+= Hanefîlerde Fâtiha okumak vâcip, Şâfiîlerde rükündür.
+
+?? fikih
+Namazda kıraat Hanefîlere göre en az kaç âyet olmalıdır?
++ Uzun bir âyet veya üç kısa âyet
+- Bir kelime
+- Beş âyet
+- On âyet
+- Bir sûre
+= Hanefîlerde farz olan kıraat miktarı budur.
+
+?? fikih
+Kunut duası hangi namazda okunur?
++ Vitir namazında
+- Sabah namazında farzında
+- Cuma hutbesinde
+- Cenaze namazında
+- Bayram namazında
+= Hanefîlerde vitirin üçüncü rekâtında okunur.
+
+?? fikih
+Bayram namazı Hanefîlere göre hangi hükümdedir?
++ Vâcip
+- Farz
+- Sünnet-i gayr-i müekkede
+- Mübah
+- Mekruh
+= Bayram namazı şehir halkına vâciptir.
+
+?? fikih
+Bayram namazında fazladan kaç tekbir getirilir (Hanefî)?
++ Altı
+- Üç
+- Dokuz
+- On iki
+- İki
+= Hanefîlerde üç ilk rekâtta, üç ikinci rekâtta olmak üzere altı zâid tekbir vardır.
+
+?? fikih
+Kurban kesim vakti ne zaman başlar?
++ Bayram namazından sonra
+- Sabah ezanında
+- Arefe günü
+- Gece yarısı
+- Öğleden sonra
+= Namazdan önce kesilen kurban nâfile sayılmaz.
+
+?? fikih
+Kurbanlık koyun en az kaç yaşında olmalıdır (Hanefî)?
++ Bir yaş (veya altı aylık besili)
+- Üç ay
+- Altı yıl
+- İki yıl
+- Beş yıl
+= Koyunda bir yaş şartı vardır; kuzu altı aydan sonra yeterince gelişmişse olur.
+
+?? fikih
+Kurbanlık sığır en az kaç yaşında olmalıdır?
++ İki yaş
+- Bir yaş
+- Altı ay
+- Beş yaş
+- Üç ay
+= Sığır ve manda iki yaşını doldurmuş olmalıdır.
+
+?? fikih
+Büyükbaş kurbana en fazla kaç kişi ortak olabilir?
++ Yedi
+- İki
+- Üç
+- On
+- On dört
+= Hadiste deve ve sığırda yedi kişiye kadar ortaklık bildirilmiştir.
+
+?? fikih
+Kurban etinin paylaşımında müstehap olan nedir?
++ Üçe bölüp bir parçasını yoksullara vermek
+- Hepsini satmak
+- Hepsini saklamak
+- Hepsini atmak
+- Hiç dağıtmamak
+= Aile, yakın-komşu ve yoksul olmak üzere üçe bölmek tavsiye edilir.
+
+?? fikih
+Zekâtın kimlere verilemeyeceği hangisinde doğru verilmiştir?
++ Usul ve füruna (anne-baba, çocuk)
+- Yoksullara
+- Borçlulara
+- Yolda kalmışa
+- Köle azadına
+= Kişi kendi ana-babasına ve çocuklarına zekât veremez.
+
+?? fikih
+Fıtır sadakası kime vaciptir?
++ Nisap miktarı mala sahip müslümana
+- Yalnız hacca gidene
+- Yalnız yoksula
+- Yalnız yetime
+- Yalnız imama
+= Hanefîlerde fıtır sadakası nisap sahibine vâciptir.
+
+?? fikih
+İtikâf için en az süre Hanefîlerde nedir?
++ Nâfile itikâf için kısa bir an
+- Bir ay
+- Kırk gün
+- On gün
+- Bir yıl
+= Vâcip itikâfta oruç şart, nâfilede süre sınırı yoktur.
+
+?? fikih
+Ramazan'ın son on gününde yapılan sünnet itikâf hangi hükümdedir?
++ Sünnet-i kifâye
+- Farz
+- Vâcip
+- Haram
+- Mekruh
+= Mahallenin bir kısmı yaparsa diğerlerinden sorumluluk düşer.
+
+?? fikih
+Alışverişte "hıyâr-ı şart" nedir?
++ Şartla belirli süre geri dönme hakkı
+- Fiyat indirimi
+- Kefalet
+- Rehin
+- Vekâlet
+= Taraflar üç güne kadar seçimlik hak şart koşabilir.
+
+?? fikih
+Faiz çeşitlerinden "ribe'l-fadl" ne demektir?
++ Aynı cinsin fazlayla değişimi
+- Gecikme cezası
+- Ödünç verme
+- Ortaklık
+- Rehin
+= Altın-altın gibi mislî mallar eşit ve peşin değişilmelidir.
+
+?? fikih
+Rehin (ipotek) ile ilgili doğru ifade hangisidir?
++ Borç karşılığı mal güvence olarak bırakılır
+- Mal sahibi olur
+- Ödünç olarak kullanılır
+- Faiz alınır
+- Hibe edilir
+= Bakara 283'te rehinden söz edilir.
+
+?? kuran
+Ayetel Kürsî hangi sûrenin kaçıncı âyetidir?
++ Bakara 255
+- Âl-i İmrân 18
+- Nisâ 58
+- Mâide 3
+- Hışr 22
+= Kur'an'ın en faziletli âyetlerinden kabul edilir.
+
+?? kuran
+Bakara sûresinin son iki âyetine ne ad verilir?
++ Âmenerrasûlü
+- Ayetü'l-Kürsî
+- Besmele
+- Tebbet
+- Hamd
+= Hadiste geceleyin okunmasının yeterli olacağı bildirilmiştir.
+
+?? kuran
+"Nûr" âyeti hangi sûrededir?
++ Nûr 35
+- Bakara 35
+- Yâsîn 35
+- Hac 35
+- Fâtır 35
+= "Allah göklerin ve yerin nûrudur" ifadesi geçer.
+
+?? kuran
+Hangi sûre Kur'an'ın kalbi olarak anılır?
++ Yâsîn
+- Fâtiha
+- Mülk
+- İhlâs
+- Nâs
+= Bu nitelendirme rivayetlere dayanır.
+
+?? kuran
+"Yâ eyyühe'l-müzzemmil" ifadesiyle hangi sûre başlar?
++ Müzzemmil
+- Müddessir
+- Kalem
+- Duhâ
+- Şems
+= Müzzemmil, örtüsüne bürünen anlamına gelir.
+
+?? kuran
+Kur'an'da hiç besmele ile başlamayan sûre hangisidir?
++ Tevbe
+- Fâtiha
+- Bakara
+- Nâs
+- Ankebût
+= Tevbe sûresinin başında besmele yoktur.
+
+?? kuran
+Kur'an'da iki yerde besmele geçen sûre hangisidir?
++ Neml
+- Tevbe
+- Hûd
+- Yûsuf
+- Kehf
+= Neml'de hem başta hem 30. âyette geçer.
+
+?? tefsir
+Müfessirlerin "esbâb-ı nüzûl" ilmiyle neyi araştırdığı söylenir?
++ Âyetin iniş sebebini
+- Âyet sayısını
+- Sûre adını
+- Harekeleri
+- Mushaf sayfasını
+= Nüzûl sebebi âyetin anlaşılmasına yardımcı olur.
+
+?? tefsir
+"Müteşâbih" âyet ne demektir?
++ Anlamı kapalı ve yoruma açık âyet
+- Hüküm âyeti
+- Kıssa âyeti
+- Secde âyeti
+- Dua âyeti
+= Âl-i İmrân 7'de muhkem ve müteşâbih ayrımı yapılır.
+
+?? tefsir
+"Muhkem" âyet ne demektir?
++ Anlamı açık ve kesin âyet
+- Anlamı kapalı âyet
+- Sayısı belli âyet
+- Secde âyeti
+- Dua âyeti
+= Muhkem âyetler "Kitab'ın anası" diye nitelenir.
+
+?? tefsir
+Tefsirde "rivâyet" ekolü neye dayanır?
++ Kur'an, sünnet ve sahâbe sözlerine
+- Yalnız akla
+- Şiire
+- Hayale
+- Rüyaya
+= Taberî rivâyet tefsirinin en önemli kaynağıdır.
+
+?? tefsir
+Fahreddîn er-Râzî'nin tefsiri hangi adla bilinir?
++ Mefâtîhu'l-Gayb
+- Câmiu'l-Beyân
+- el-Keşşâf
+- Tefsîru'l-Kur'âni'l-Azîm
+- Envâru't-Tenzîl
+= Eser kelâmî tartışmalarla bilinir.
+
+?? tefsir
+"Keşşâf" tefsirinin müellifi kimdir?
++ ez-Zemahşerî
+- Taberî
+- Râzî
+- Kurtubî
+- Beyzâvî
+= Eser Mutezilî görüşler taşır ve belâgat yönüyle öne çıkar.
+
+?? tefsir
+"Envârü't-Tenzîl" adlı tefsir kime aittir?
++ Beyzâvî
+- Taberî
+- İbn Kesîr
+- Kurtubî
+- Zemahşerî
+= Beyzâvî tefsiri medreselerde yaygın okutulmuştur.
+
+?? kelam
+Ehl-i sünnette "kader" inancı neyi ifade eder?
++ Allah'ın her şeyi bilmesi ve takdir etmesi
+- İnsanın hiçbir iradesinin olmaması
+- Yalnız insanın yaratıcı olması
+- Her şeyin tesadüf olması
+- Olayların sebebi olmaması
+= Kader ilâhî ilmi, kazâ ise gerçekleşmeyi ifade eder.
+
+?? kelam
+"Ecel" kavramı neyi ifade eder?
++ Ölüm vakti
+- Doğum
+- Rızık
+- Evlilik
+- Hac
+= Kur'an'da her ümmetin bir eceli olduğu bildirilir.
+
+?? kelam
+"Rızık" konusunda Ehl-i sünnet görüşü nedir?
++ Rızık Allah'tan olup çalışmak gerekir
+- Rızık çalışmadan gelir
+- Rızık yalnız servettir
+- Rızık yalnız tesadüftür
+- Rızık hiç yoktur
+= Hûd 6'da rızkın Allah'a ait olduğu bildirilir.
+
+?? kelam
+"Şefaat" inancı neyi ifade eder?
++ İzinle bağışlanma için aracılık
+- Allah'a ortak koşma
+- Günahların silinmesi
+- Hesabın kalkması
+- Cezanın artması
+= Bakara 255'e göre şefaat Allah'ın izniyledir.
+
+?? kelam
+"Berzah âlemi" ne demektir?
++ Ölümle diriliş arasındaki âlem
+- Cennet
+- Cehennem
+- Dünya
+- Mahşer
+= Mü'minûn 100'de berzah ifadesi geçer.
+
+?? kelam
+İsrâfil'in görevi nedir?
++ Sûr'a üflemek
+- Vahiy getirmek
+- Rızık dağıtmak
+- Can almak
+- Cehennem bekçiliği
+= Kıyamette sûra üfürülecektir.
+
+?? kelam
+Mîkâil'in görevi nedir?
++ Rızık ve yağmur işleriyle görevli melek
+- Vahiy getirmek
+- Sûr'a üflemek
+- Can almak
+- Cehennem bekçiliği
+= Mîkâil Bakara 98'de anılır.
+
+?? hadis
+"İlim öğrenmek her müslümana farzdır" sözü hangi konuyu vurgular?
++ İlmin önemini
+- Savaşı
+- Ticareti
+- Hacca gitmeyi
+- Zekâtı
+= Hadis eğitim ve öğrenmeyi teşvik eder.
+
+?? hadis
+"Kolaylaştırınız, zorlaştırmayınız" hadisi neyi anlatır?
++ Dinde kolaylık ilkesini
+- Hac menâsikini
+- Zekât nisabını
+- Savaş kurallarını
+- Miras payını
+= Hz. Peygamber müjdeleyici olmayı öğütlemiştir.
+
+?? hadis
+"Ameller niyetlere göredir" hadisini hangi sahâbî rivayet eder?
++ Ömer b. Hattâb
+- Ebû Hüreyre
+- Âişe
+- Enes
+- İbn Abbas
+= Hadis Buhârî ve Müslim'de geçer.
+
+?? hadis
+Hadis ilminde "isnad" nedir?
++ Hadisin kaynağına ulaşan râvi zinciri
+- Hadisin metni
+- Hadis kitabı
+- Hadis şerhi
+- Hadis ezberi
+= İsnad hadisin güvenilirliğini ölçmede esastır.
+
+?? hadis
+"Sika" râvi ne demektir?
++ Güvenilir râvi
+- Yalancı râvi
+- Unutkan râvi
+- Meçhul râvi
+- Zayıf râvi
+= Hem adaleti hem zaptı güçlü olan râviye sika denir.
+
+?? hadis
+"Mevzû" hadis nedir?
++ Uydurma hadis
+- Sahih hadis
+- Hasen hadis
+- Mütevâtir hadis
+- Kudsî hadis
+= Mevzû hadis Hz. Peygamber'e nispet edilen uydurma sözdür.
+
+?? hadis
+"Mürsel" hadis nedir?
++ Tâbiînin sahâbîyi atlayarak doğrudan Hz. Peygamber'e nispet ettiği hadis
+- Senedi tam hadis
+- Sahâbînin sözü
+- Uydurma hadis
+- Kudsî hadis
+= Senedde sahâbî halkası düşmüştür.
+
+?? siyer
+Hz. Peygamber'in dünyaya geldiği yıl hangi olayla anılır?
++ Fil Olayı
+- Hicret
+- Bedir
+- Hendek
+- Fetih
+= Doğum Fil Vak'ası yılında gerçekleşmiştir.
+
+?? siyer
+Hz. Peygamber'in annesi Âmine nerede vefat etmiştir?
++ Ebvâ
+- Mekke
+- Medine
+- Tâif
+- Hayber
+= Medine'den dönerken Ebvâ'da vefat etmiştir.
+
+?? siyer
+Hz. Peygamber'in süt annesi kimdir?
++ Halîme
+- Hatice
+- Âişe
+- Fâtıma
+- Sevde
+= Halîme Benî Sa'd kabilesindendir.
+
+?? siyer
+Hz. Peygamber kaç yaşında vahiy almaya başlamıştır?
++ Kırk
+- Yirmi beş
+- Otuz
+- Elli
+- On beş
+= İlk vahiy Hira Mağarası'nda gelmiştir.
+
+?? siyer
+Hz. Hatice ile evlendiğinde Hz. Peygamber kaç yaşındaydı?
++ Yirmi beş
+- On beş
+- Kırk
+- Otuz beş
+- Elli
+= Hz. Hatice ticaret ortaklığı sonrasında evlenme teklif etmiştir.
+
+?? siyer
+Habeşistan'a ilk hicreti yönlendiren sebep nedir?
++ Mekke'deki baskı ve işkence
+- Ticaret
+- Savaş
+- Hac
+- Av
+= Müslümanlar Necâşî'nin himayesine sığınmıştır.
+
+?? siyer
+Tâif yolculuğu hangi yıl yapılmıştır?
++ Nübüvvetin onuncu yılı
+- Hicretten sonra
+- Nübüvvetin ilk yılı
+- Fetihten sonra
+- Hudeybiye'den sonra
+= Bu yıl "hüzün yılı" olarak anılır.
+
+?? mezhep
+Ehl-i hadîs olarak bilinen mezhep imamı hangisidir?
++ Ahmed b. Hanbel
+- Ebû Hanîfe
+- Mâlik
+- Şâfiî
+- Evzâî
+= Hanbelî mezhebi hadise ağırlık veren bir gelenektir.
+
+?? mezhep
+Mâlikî mezhebinde Medine halkının ameli neyi ifade eder?
++ Delil kabul edilen uygulamayı
+- Kıyas dışı yorum
+- İcmâ dışı karar
+- Hadis reddini
+- Örfü
+= Mâlik, Medine ehlinin amelini önemli delil saymıştır.
+
+?? mezhep
+Şâfiî'nin hukuk usulünü sistemleştirdiği eserin adı nedir?
++ er-Risâle
+- el-Muvatta
+- el-Mebsût
+- el-Hidâye
+- el-Mecelle
+= er-Risâle usûl-i fıkhın ilk telifi kabul edilir.
+
+?? dinler
+Yahudilerin kutsal kitabı hangisidir?
++ Tevrat
+- İncil
+- Zebur
+- Kur'an
+- Veda
+= Tevrat Hz. Mûsâ'ya verilmiştir.
+
+?? dinler
+Hindu dininde kutsal kitaplardan biri hangisidir?
++ Vedalar
+- İncil
+- Tevrat
+- Zebur
+- Tripitaka
+= Vedalar Hinduizmin en eski kutsal metinleridir.
