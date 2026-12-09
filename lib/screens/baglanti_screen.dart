@@ -28,6 +28,8 @@ void baglantiPenceresi(BuildContext context, String yer, {String baslik = 'Bu sa
   showModalBottomSheet(
     context: context,
     showDragHandle: true,
+    isScrollControlled: true,
+    constraints: BoxConstraints(maxHeight: MediaQuery.of(context).size.height * 0.75),
     builder: (c) => SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
@@ -39,17 +41,21 @@ void baglantiPenceresi(BuildContext context, String yer, {String baslik = 'Bu sa
             style: const TextStyle(fontSize: 12.5, color: Colors.grey),
           ),
           const SizedBox(height: 10),
-          Wrap(spacing: 6, runSpacing: 6, children: [
-            for (final b in l)
-              ActionChip(
-                avatar: Text(b.ikon),
-                label: Text('${b.ad} · ${b.yerler.length}'),
-                onPressed: () {
-                  Navigator.pop(c);
-                  baglantiAc(context, b);
-                },
-              ),
-          ]),
+          Flexible(
+            child: SingleChildScrollView(
+              child: Wrap(spacing: 6, runSpacing: 6, children: [
+                for (final b in l)
+                  ActionChip(
+                    avatar: Text(b.ikon),
+                    label: Text('${b.ad} · ${b.yerler.length}'),
+                    onPressed: () {
+                      Navigator.pop(c);
+                      baglantiAc(context, b);
+                    },
+                  ),
+              ]),
+            ),
+          ),
         ]),
       ),
     ),
