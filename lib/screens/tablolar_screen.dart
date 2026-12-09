@@ -9,6 +9,9 @@ Color _renk(Tablo t) => t.mbstsDisi ? _oabtRenk : areaById(t.alan).color;
 String _alanAdi(Tablo t) => t.mbstsDisi ? 'ÖABT (MBSTS dışı)' : areaById(t.alan).name;
 
 /// "a; b; c" biçimindeki listeleri alt alta yazar.
+/// Türkçe büyük harf (i → İ, ı → I).
+String _buyuk(String s) => s.replaceAll('i', 'İ').replaceAll('ı', 'I').toUpperCase();
+
 String _hucreMetni(String s) {
   final p = s.split('; ');
   return p.length >= 3 ? p.map((x) => '• $x').join('\n') : s;
@@ -173,7 +176,7 @@ class _TabloScreenState extends State<TabloScreen> {
                       const SizedBox(width: 10),
                       Expanded(
                         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                          Text(t.ad.toUpperCase(), style: const TextStyle(color: Colors.white, fontSize: 19, fontWeight: FontWeight.w900)),
+                          Text(_buyuk(t.ad), style: const TextStyle(color: Colors.white, fontSize: 19, fontWeight: FontWeight.w900)),
                           Text('${_alanAdi(t)} · ${t.satirSayisi} satır', style: const TextStyle(color: Colors.white70, fontSize: 12.5)),
                         ]),
                       ),
@@ -223,7 +226,7 @@ class _TabloScreenState extends State<TabloScreen> {
               for (final s in b.sutun) _baslikHucre(s),
             ],
           ),
-          for (var ri = 0; ri < b.satir.length; ri++) _satir(context, '$bi:$ri', b.satir[ri], renk, ri.isOdd),
+          for (var ri = 0; ri < b.satir.length; ri++) _satir(context, '$bi:$ri', b.satir[ri], b.sutun, renk, ri.isOdd),
         ],
       ),
     ];
@@ -234,7 +237,7 @@ class _TabloScreenState extends State<TabloScreen> {
         child: Text(s, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
       );
 
-  TableRow _satir(BuildContext context, String anahtar, TabloSatir r, Color renk, bool tek) {
+  TableRow _satir(BuildContext context, String anahtar, TabloSatir r, List<String> sutun, Color renk, bool tek) {
     final link = r.madde.isNotEmpty && entryExists(r.madde);
     return TableRow(
       decoration: BoxDecoration(color: tek ? renk.withValues(alpha: 0.05) : Colors.white),
@@ -258,19 +261,19 @@ class _TabloScreenState extends State<TabloScreen> {
               ),
             )
           else
-            _cevapHucre('$anahtar:$i', r.hucre[i], i, renk),
+            _cevapHucre('$anahtar:$i', r.hucre[i], i, renk, vurgu: i == 1 && (!widget.tablo.bizim || sutun[1] == 'Cevap')),
       ],
     );
   }
 
-  Widget _cevapHucre(String anahtar, String s, int i, Color renk) {
+  Widget _cevapHucre(String anahtar, String s, int i, Color renk, {required bool vurgu}) {
     final kapali = _gizli && !_acik.contains(anahtar);
     final stil = TextStyle(
       fontSize: 13.5,
       height: 1.3,
-      fontWeight: i == 1 ? FontWeight.w700 : FontWeight.w500,
+      fontWeight: vurgu ? FontWeight.w700 : FontWeight.w500,
       fontStyle: i >= 2 && widget.tablo.bizim ? FontStyle.italic : FontStyle.normal,
-      color: i == 1 ? const Color(0xFF8B1E1E) : const Color(0xFF333A45),
+      color: vurgu ? const Color(0xFF8B1E1E) : const Color(0xFF333A45),
     );
     return GestureDetector(
       behavior: HitTestBehavior.opaque,
@@ -284,7 +287,7 @@ class _TabloScreenState extends State<TabloScreen> {
                 decoration: BoxDecoration(color: renk.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(6)),
                 child: Text('dokun', style: TextStyle(fontSize: 11, color: renk)),
               )
-            : Text(_hucreMetni(s), textAlign: i == 1 ? TextAlign.center : TextAlign.start, style: stil),
+            : Text(_hucreMetni(s), textAlign: vurgu && s.length < 60 ? TextAlign.center : TextAlign.start, style: stil),
       ),
     );
   }
