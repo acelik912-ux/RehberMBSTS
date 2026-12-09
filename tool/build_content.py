@@ -469,6 +469,10 @@ def parse_tablolar(allent, qs, tahta, errors):
     """Tablolar bölümü: (1) uygulamanın kendi bilgilerinden alan tabloları, (2) content/tablolar/*.txt (DKAB ÖABT tabloları).
     Çıktı: [{id,t,ic,a,k,n:[not],s:[{t,c:[sütun],r:[{n,i,c:[hücre],e}]}]}]"""
     out = []
+    def duz(t):
+        # [[id|yazı]] / [[id]] bağlantılarını ve **kalın** işaretlerini düz yazıya çevir
+        t = LINK.sub(lambda m: m.group(2) or (allent[m.group(1)]['t'] if m.group(1) in allent else m.group(1)), t)
+        return t.replace('**', '').replace('__', '')
     # 1) Bizim bilgiler: her alan için konu özetleri + terimler + soru-cevap
     files = {}
     for e in allent.values():
@@ -484,7 +488,7 @@ def parse_tablolar(allent, qs, tahta, errors):
             rows = []
             for e in es:
                 n += 1
-                rows.append({'n': n, 'i': e.get('ic', '📘'), 'c': [e['t'], e.get('o', ''), e.get('ih', '')], 'e': e['id']})
+                rows.append({'n': n, 'i': e.get('ic', '📘'), 'c': [e['t'], duz(e.get('o', '')), duz(e.get('ih', ''))], 'e': e['id']})
             bolumler.append({'t': f'Konular · {g}', 'c': ['Konu', 'Özet', 'Hafıza ipucu'], 'r': rows})
         b = boards.get(a)
         if b:
@@ -492,7 +496,7 @@ def parse_tablolar(allent, qs, tahta, errors):
                 rows = []
                 for x in k['x']:
                     n += 1
-                    rows.append({'n': n, 'i': k.get('ic', '🔤'), 'c': [x['t'], x['a'], x.get('n', ''), x.get('o', '')], 'e': x.get('m', '') if x.get('m', '') in allent else ''})
+                    rows.append({'n': n, 'i': k.get('ic', '🔤'), 'c': [duz(x['t']), duz(x['a']), duz(x.get('n', '')), duz(x.get('o', ''))], 'e': x.get('m', '') if x.get('m', '') in allent else ''})
                 bolumler.append({'t': 'Terimler · ' + re.sub(r'^\d+\s*·\s*', '', k['t']), 'c': ['Terim', 'Anlamı', 'Ne işe yarar?', 'Örnek'], 'r': rows})
         rows = []
         for q in qs:
@@ -500,7 +504,7 @@ def parse_tablolar(allent, qs, tahta, errors):
                 continue
             n += 1
             ic = allent[q['e']].get('ic', '❓') if q.get('e') in allent else '❓'
-            rows.append({'n': n, 'i': ic, 'c': [q['q'], q['s'][q['c']], q.get('x', '')], 'e': q.get('e', '') or ''})
+            rows.append({'n': n, 'i': ic, 'c': [duz(q['q']), duz(q['s'][q['c']]), duz(q.get('x', ''))], 'e': q.get('e', '') or ''})
         if rows:
             bolumler.append({'t': 'Soru – cevap', 'c': ['Soru', 'Cevap', 'Açıklama'], 'r': rows})
         if bolumler:
