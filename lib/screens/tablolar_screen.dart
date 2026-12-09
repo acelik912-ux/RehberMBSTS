@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../app_state.dart';
+import '../baglanti.dart';
 import '../content.dart';
 import '../tablolar.dart';
+import 'baglanti_screen.dart';
 
 const _oabtRenk = Color(0xFF6A3D9A);
 Color _renk(Tablo t) => t.mbstsDisi ? _oabtRenk : areaById(t.alan).color;
@@ -110,6 +112,14 @@ class _TabloScreenState extends State<TabloScreen> {
   bool _hazir = false;
 
   @override
+  void initState() {
+    super.initState();
+    Baglanti.yukle().then((_) {
+      if (mounted) setState(() {});
+    });
+  }
+
+  @override
   void dispose() {
     _tc.dispose();
     super.dispose();
@@ -184,6 +194,10 @@ class _TabloScreenState extends State<TabloScreen> {
                   ),
                   for (final n in t.notlar)
                     Padding(padding: const EdgeInsets.only(top: 6), child: Text('ℹ️ $n', style: const TextStyle(fontSize: 12.5, color: Colors.black54))),
+                  const Padding(
+                    padding: EdgeInsets.only(top: 6),
+                    child: Text('🔗 Numarası halkalı satırlara dokun: o satırdaki kişi, eser ve kavramların uygulamadaki bütün bağlantıları açılır.', style: TextStyle(fontSize: 12.5, color: Colors.black54)),
+                  ),
                   if (_gizli)
                     const Padding(
                       padding: EdgeInsets.only(top: 6),
@@ -232,6 +246,26 @@ class _TabloScreenState extends State<TabloScreen> {
     ];
   }
 
+  Widget _noHucre(BuildContext context, String anahtar, TabloSatir r, Color renk) {
+    final yer = 't:${widget.tablo.id}:$anahtar';
+    final bagli = Baglanti.yerde(yer).isNotEmpty;
+    final no = Text('${r.no}', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w900, color: renk, fontSize: 13));
+    if (!bagli) return Padding(padding: const EdgeInsets.all(4), child: no);
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () => baglantiPenceresi(context, yer),
+      child: Center(
+        child: Container(
+          width: 28,
+          height: 28,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: renk, width: 1.5)),
+          child: Text('${r.no}', style: TextStyle(fontWeight: FontWeight.w900, color: renk, fontSize: r.no >= 100 ? 10.5 : 12)),
+        ),
+      ),
+    );
+  }
+
   Widget _baslikHucre(String s) => Padding(
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 7),
         child: Text(s, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
@@ -242,10 +276,7 @@ class _TabloScreenState extends State<TabloScreen> {
     return TableRow(
       decoration: BoxDecoration(color: tek ? renk.withValues(alpha: 0.05) : Colors.white),
       children: [
-        Padding(
-          padding: const EdgeInsets.all(4),
-          child: Text('${r.no}', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w900, color: renk, fontSize: 13)),
-        ),
+        _noHucre(context, anahtar, r, renk),
         Padding(padding: const EdgeInsets.all(4), child: Text(r.ikon, textAlign: TextAlign.center, style: const TextStyle(fontSize: 20))),
         for (var i = 0; i < r.hucre.length; i++)
           if (i == 0)

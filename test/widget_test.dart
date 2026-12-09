@@ -28,6 +28,8 @@ import 'package:rehber_mbsts/vhki.dart';
 import 'package:rehber_mbsts/kaynaklar.dart';
 import 'package:rehber_mbsts/plan.dart';
 import 'package:rehber_mbsts/tablolar.dart';
+import 'package:rehber_mbsts/baglanti.dart';
+import 'package:rehber_mbsts/screens/baglanti_screen.dart';
 import 'package:rehber_mbsts/screens/plan_screen.dart';
 import 'package:rehber_mbsts/screens/kaynaklar_screen.dart';
 import 'package:rehber_mbsts/screens/tablolar_screen.dart';
@@ -495,6 +497,64 @@ void sinavTestleri() {
     await tester.pump();
     expect(find.text('dokun'), findsWidgets);
     expect(tester.takeException(), isNull);
+  });
+
+  test('bağlantı haritası: her yer gerçekten var, ağdaki komşular listede', () async {
+    final c = await Content.load();
+    final t = {for (final x in await Tablo.yukle()) x.id: x};
+    final l = await Baglanti.yukle();
+    expect(l.length, greaterThan(200));
+    for (final b in l) {
+      expect(b.yerler.length, greaterThanOrEqualTo(2), reason: b.id);
+      if (b.madde.isNotEmpty) expect(c.entries.containsKey(b.madde), isTrue, reason: b.id);
+      for (final y in b.yerler) {
+        final p = y.split(':');
+        switch (p[0]) {
+          case 'm':
+            expect(c.entries.containsKey(p[1]), isTrue, reason: '${b.id} $y');
+          case 't':
+            expect(t[p[1]]!.bolumler[int.parse(p[2])].satir.length, greaterThan(int.parse(p[3])), reason: '${b.id} $y');
+          case 'q':
+            expect(int.parse(p[1]), lessThan(c.questions.length), reason: '${b.id} $y');
+          case 's':
+            expect(int.parse(p[1]), inInclusiveRange(1, 100), reason: '${b.id} $y');
+          default:
+            fail('bilinmeyen yer $y');
+        }
+      }
+      for (final k in b.birlikte) {
+        expect(Baglanti.bul(k.$1), isNotNull, reason: '${b.id} -> ${k.$1}');
+      }
+    }
+    final mutezile = l.firstWhere((b) => b.ad == 'Mutezile');
+    expect(mutezile.birlikte.map((x) => Baglanti.bul(x.$1)!.ad), contains('Vâsıl b. Atâ'));
+  });
+
+  testWidgets('bağlantı haritası ekranları açılır', (tester) async {
+    content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Tablo.yukle());
+    final l = (await tester.runAsync(() => Baglanti.yukle()))!;
+    final tmp = Directory.systemTemp.createTempSync('rehber-bag');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    tester.view.physicalSize = const Size(1080, 2340);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    for (final w in <Widget>[
+      const BaglantilarScreen(),
+      BaglantiScreen(baglanti: l.firstWhere((b) => b.ad == 'Mutezile')),
+      BaglantiScreen(baglanti: l.firstWhere((b) => b.ad == 'Gazâlî')),
+      const EntryScreen(id: 'mutezile'),
+    ]) {
+      await tester.pumpWidget(MaterialApp(home: w));
+      await tester.pump(const Duration(milliseconds: 200));
+      expect(tester.takeException(), isNull);
+    }
+    expect(find.byIcon(Icons.hub), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.hub));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 600));
+    expect(find.textContaining('Vâsıl b. Atâ'), findsWidgets);
   });
 }
 

@@ -12,6 +12,7 @@ import 'vhki_screen.dart';
 import 'kaynaklar_screen.dart';
 import 'plan_screen.dart';
 import 'tablolar_screen.dart';
+import 'baglanti_screen.dart';
 import 'sinavlar_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'saray_screen.dart';
@@ -171,6 +172,14 @@ class HomeScreen extends StatelessWidget {
                 sub: '60 soruluk hazır sınavlar, anında açıklamalı',
                 color: const Color(0xFF2B4C7E),
                 onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'osym-sinavlar'), builder: (_) => const SinavlarScreen())),
+              ),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.hub,
+                label: 'Bağlantı haritası',
+                sub: 'Bir kişi, eser, mezhep ya da kavramın geçtiği her yer tek sayfada',
+                color: const Color(0xFF37474F),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'baglantilar'), builder: (_) => const BaglantilarScreen())),
               ),
               const SizedBox(height: 10),
               _Action(

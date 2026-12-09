@@ -553,6 +553,95 @@ def parse_tablolar(allent, qs, tahta, errors):
     return out
 
 
+BAG_TUR = {'kisi': 'Kişi', 'mezhep': 'Mezhep / fırka', 'din': 'Din', 'eser': 'Eser', 'kavram': 'Kavram', 'olay': 'Olay / yer'}
+
+
+def bag_norm(s):
+    """Bağlantı eşleşmesi için: Türkçe/Arapça işaretleri sadeleştir, kesme ve tireyi boşluk yap."""
+    m = {'â': 'a', 'Â': 'a', 'î': 'i', 'Î': 'i', 'û': 'u', 'Û': 'u', 'ı': 'i', 'İ': 'i', 'I': 'i', 'ş': 's', 'Ş': 's',
+         'ç': 'c', 'Ç': 'c', 'ğ': 'g', 'Ğ': 'g', 'ö': 'o', 'Ö': 'o', 'ü': 'u', 'Ü': 'u', 'é': 'e', 'É': 'e'}
+    out = ''.join(' ' if c in "'’ʿʾ‘-–—" else m.get(c, c.lower()) for c in s)
+    return ' ' + re.sub(r'[^a-z0-9]+', ' ', out).strip() + ' '
+
+
+def parse_baglantilar(allent, qs, tablolar, sinav_nolar, errors):
+    """content/baglantilar.txt -> baglantilar.json: her kişi/eser/mezhep/kavramın geçtiği bütün yerler ve birlikte geçtiği diğerleri."""
+    p = ROOT / 'content/baglantilar.txt'
+    if not p.exists():
+        return {'v': [], 'y': []}
+    varlik = []
+    for no, raw in enumerate(p.read_text(encoding='utf-8').splitlines(), 1):
+        ln = raw.strip()
+        if not ln or ln.startswith('#') or ln.startswith('## '):
+            continue
+        haric = []
+        if ' ! ' in ln:
+            ln, h = ln.split(' ! ', 1)
+            haric = [x.strip() for x in h.split(';') if x.strip()]
+        f = [x.strip() for x in ln.split('|')]
+        if len(f) < 2 or f[0] not in BAG_TUR:
+            errors.append(f'baglantilar.txt:{no} hatalı satır')
+            continue
+        adlar = [f[1]] + ([x.strip() for x in f[2].split(';') if x.strip()] if len(f) > 2 else [])
+        varlik.append({'ad': f[1], 'tur': f[0], 'adlar': adlar, 'haric': haric})
+    # Yerler: (anahtar, metin). Anahtar türleri: m:id, t:tablo:bölüm:satır, q:index, s:sınav:index
+    yerler = []
+    for e in allent.values():
+        govde = e.get('b', '')
+        if isinstance(govde, list):
+            govde = ' '.join(map(str, govde))
+        yerler.append(('m:' + e['id'], e['t'] + ' ' + ' '.join(e.get('k', [])) + ' ' + e.get('o', '') + ' ' + str(govde)))
+    for t in tablolar:
+        for bi, b in enumerate(t['s']):
+            for ri, r in enumerate(b['r']):
+                yerler.append((f"t:{t['id']}:{bi}:{ri}", ' '.join(r['c'])))
+    for i, q in enumerate(qs):
+        yerler.append((f'q:{i}', q['q'] + ' ' + q['s'][q['c']] + ' ' + q.get('x', '')))
+    for n in sinav_nolar:
+        for i, q in enumerate(json.loads((OUT / f'sinav_{n:03d}.json').read_text(encoding='utf-8'))):
+            yerler.append((f's:{n}:{i}', q['q'] + ' ' + q['s'][q['c']] + ' ' + q.get('x', '')))
+    normal = [(k, bag_norm(t)) for k, t in yerler]
+    basliklar = {bag_norm(e['t']).strip(): e['id'] for e in allent.values()}
+    for e in allent.values():
+        for k in e.get('k', []):
+            basliklar.setdefault(bag_norm(k).strip(), e['id'])
+    sonuc = []
+    for v in varlik:
+        kalip = re.compile('|'.join(r'(?<= )' + re.escape(bag_norm(a).strip()) + r'(?= )' for a in sorted(v['adlar'], key=len, reverse=True)))
+        hr = [bag_norm(h) for h in v['haric']]
+        bulunan = []
+        for k, t in normal:
+            for h in hr:
+                t = t.replace(h, ' ')
+            if kalip.search(t):
+                bulunan.append(k)
+        madde = next((basliklar[bag_norm(a).strip()] for a in v['adlar'] if bag_norm(a).strip() in basliklar), '')
+        if madde and 'm:' + madde not in bulunan:
+            bulunan.insert(0, 'm:' + madde)
+        kaynak = {k.split(':')[0] + (':' + k.split(':')[1] if k.startswith('t:') else '') for k in bulunan}
+        if len(bulunan) < 2 or len(kaynak) < 2:
+            continue
+        sonuc.append({'id': re.sub(r'[^a-z0-9]+', '-', bag_norm(v['ad']).strip()), 'ad': v['ad'], 'tur': v['tur'], 'e': madde, 'y': bulunan})
+    # Birlikte geçenler (sınav soruları hariç, çünkü çok geniş): ortak yer sayısı
+    yer_varlik = {}
+    for i, v in enumerate(sonuc):
+        for k in v['y']:
+            if not k.startswith('s:'):
+                yer_varlik.setdefault(k, []).append(i)
+    for i, v in enumerate(sonuc):
+        say = {}
+        for k in v['y']:
+            for j in yer_varlik.get(k, []):
+                if j != i:
+                    say[j] = say.get(j, 0) + 1
+        v['b'] = [[sonuc[j]['id'], c] for j, c in sorted(say.items(), key=lambda x: (-x[1], sonuc[x[0]]['ad']))[:14]]
+    ids = [v['id'] for v in sonuc]
+    if len(ids) != len(set(ids)):
+        errors.append('bağlantı id tekrarı')
+    print(f'bağlantı haritası: {len(sonuc)}/{len(varlik)} varlık, {sum(len(v["y"]) for v in sonuc)} yer')
+    return sonuc
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     allent = {}
@@ -612,7 +701,9 @@ def main():
     (OUT / 'terim.json').write_text(json.dumps(build_terim(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'vhki.json').write_text(json.dumps(parse_vhki(errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (OUT / 'tablolar.json').write_text(json.dumps(parse_tablolar(allent, qs, tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    tablolar = parse_tablolar(allent, qs, tahta, errors)
+    (OUT / 'tablolar.json').write_text(json.dumps(tablolar, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'baglantilar.json').write_text(json.dumps(parse_baglantilar(allent, qs, tablolar, sinav_nolar, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'kaynaklar.json').write_text(json.dumps(parse_kaynaklar(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

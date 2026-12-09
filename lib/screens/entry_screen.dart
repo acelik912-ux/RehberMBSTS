@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../app_state.dart';
+import '../baglanti.dart';
 import '../content.dart';
 import '../store.dart';
 import '../tts.dart';
@@ -8,6 +9,7 @@ import '../widgets/entry_icon.dart';
 import '../widgets/player_bar.dart';
 import '../widgets/read_bar.dart';
 import '../widgets/rich_body.dart';
+import 'baglanti_screen.dart';
 import 'entry_editor.dart';
 import 'note_editor.dart';
 
@@ -24,6 +26,9 @@ class _EntryScreenState extends State<EntryScreen> {
   void initState() {
     super.initState();
     store.visit(widget.id);
+    Baglanti.yukle().then((_) {
+      if (mounted) setState(() {});
+    });
   }
 
   @override
@@ -51,6 +56,12 @@ class _EntryScreenState extends State<EntryScreen> {
             foregroundColor: Colors.white,
             title: Text(e.title),
             actions: [
+              if (Baglanti.yerde('m:${e.id}').isNotEmpty)
+                IconButton(
+                  tooltip: 'Bağlantılar',
+                  icon: const Icon(Icons.hub),
+                  onPressed: () => baglantiPenceresi(context, 'm:${e.id}', baslik: 'Bu konuda geçen kişi, eser ve kavramlar'),
+                ),
               ListenButton(ids: [e.id]),
               IconButton(
                 tooltip: 'Favori',
