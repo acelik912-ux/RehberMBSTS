@@ -1,0 +1,82 @@
+@tablo dkab-dinler | Dinler Tarihi | 🌍 | dinler
+!sutun Soru | Cevap
+> Kaynakta iki satır "52" numaralıydı; ikincisi 53 yapıldı. Satırlardaki fotoğraflar yerine sembol kullanıldı.
+## Alanın kaynakları
+1 | 📜 | Dinler tarihinin en eski Türkçe kaynağı? | Şemseddin Sâmi – Esâtîr
+2 | 📜 | Karşılaştırmalı Dinler Tarihi alanında ilk özgün eser? | Şehristânî – El-Milel ve'n-Nihal
+3 | 👳 | Tahkîku Mâ li'l-Hind'i yazan? | Bîrûnî
+4 | 🧔 | Esâtîr'in yazarı? | Şemseddin Sâmi
+5 | 📖 | El-Milel ve'n-Nihal? | Şehristânî
+6 | 📜 | Ginza, Draşya Yahya, Kolasta hangi dinin kutsal metinleri? | Sâbiîlik
+## Hinduizm
+7 | 🕉️ | Sanatana Dharma hangi din? | Hinduizm
+8 | 📜 | Şruti hangi dinin kutsal kitabıdır? | Hinduizm
+9 | 📜 | Şruti kaça ayrılır? | Vedalar, Brahmanalar, Aranyakalar, Upanişadlar
+10 | 📜 | Smriti hangi dinin kitabıdır? | Hinduizm
+11 | ✨ | Brahman hangi tanrıdır? | Yaratıcı
+12 | ✨ | Vişnu hangi tanrıdır? | Koruyucu
+13 | ✨ | Şiva hangi tanrıdır? | Yok edici
+14 | 🔱 | Brahman, Vişnu ve Şiva hangi dine aittir? | Hinduizm
+15 | 🛕 | Mandir hangi dinin tapınağıdır? | Hinduizm
+## Budizm
+16 | 🧘 | Siddhartha Gotama hangi dinin kurucusudur? | Budizm
+17 | 4️⃣ | Dört Soylu Gerçek hangi dine aittir? | Budizm
+18 | ☸️ | Sekiz Dilimli Yol hangi dine aittir? | Budizm
+19 | 💎 | Üç Cevher nedir? | Buddha – Dhamma – Sangha
+20 | 🧺 | Tripitaka (Üç Sepet) hangi dine aittir? | Budizm
+21 | 🏯 | Pagoda, Vihara, Kutsal Diş Tapınağı hangi dine aittir? | Budizm
+22 | 🕯️ | Nirvana hangi dinde vardır? | Budizm
+23 | 🕉️ | Mokşa hangi dinde vardır? | Hinduizm
+24 | 🛤️ | Hinayana, Mahayana, Vajrayana nedir? | Budizmin mezhepleri
+## Caynizm
+25 | 🧘 | Vardhamana hangi dinin kurucusudur? | Caynizm
+26 | 🔄 | Hayatı yükseliş ve çöküş olarak ikiye ayıran din? | Caynizm
+27 | 👥 | Halkı sıradan ve rahipler olarak ikiye ayıran din? | Caynizm
+28 | ✋ | Beş Büyük Yemin hangi dinde vardır? | Caynizm: Ahimsa, yalan yok, çalma yok, aşırı cinsellik yok, mülkiyet asgari düzey
+29 | 🧘 | Tirthankara nedir? | Caynizmin ruhani lideri
+30 | 📜 | Agamalar hangi dinin kutsal kitaplarıdır? | Caynizm
+31 | 📜 | Agamalar kaça ayrılır? | Purvalar, Angalar, Angabahlar
+32 | 💎 | Doğru inanç, doğru bilgi, doğru davranış hangi dine aittir? | Caynizm
+33 | 👕 | Gök giyinenler ve beyaz giyinenler hangi dinin mezhepleridir? | Caynizm
+34 | 🌱 | Her şeyin bir ruhu (Jiva) olduğunu söyleyen din? | Caynizm
+## Sihizm
+35 | 👳 | Guru Nanak hangi dinin kurucusudur? | Sihizm
+36 | 🛕 | Hindistan'ın Pencap bölgesinde kurulan din? | Sihizm
+37 | 🔤 | Nam, Ram, Gobind tanrı adlarını kullanan din? | Sihizm
+38 | 📜 | Tanrının yeryüzüne gelmeyeceğini söyleyen inanç (Ajuni)? | Sihizm
+39 | 🛕 | Gurdvara ve Altın Tapınak hangi dine aittir? | Sihizm
+40 | 📖 | Guru Granth Sahib hangi dinin kutsal kitabıdır? | Sihizm
+41 | ⚔️ | Khalsa teşkilatı hangi dine aittir? | Sihizm
+## Taoizm ve Konfüçyanizm
+42 | 🧓 | Lao Tzu hangi dinin kurucusudur? | Taoizm
+43 | ☯️ | Taoizmde yaratılış aşamaları? | Tao → Yin-Yang → Yin-Yang nefesi → Evren
+44 | 📜 | Tao Te King hangi dinin kutsal kitabıdır? | Taoizm
+45 | 🏯 | Tanrıları Tien olan din? | Konfüçyanizm
+46 | 📚 | Konfüçyanizmin kutsal kitapları? | Yi King, Şu King, Şi King, Li King, Sun Kiyu King
+47 | 👨‍👩‍👦 | Konfüçyanizmin beş insani ilişkisi? | Amir-memur, ebeveyn-çocuk, karı-koca, kardeş, arkadaş-dost
+48 | 🤝 | Beş insani ilişki hangi dine aittir? | Konfüçyanizm
+## Şintoizm
+49 | ⛩️ | Tanrıların yolu anlamına gelen din? | Şintoizm
+50 | 👴 | Ataların ruhuna tapınan din? | Şintoizm
+51 | ⛩️ | Kami inancı hangi dinde vardır? | Şintoizm
+52 | ⛩️ | Jinja hangi dinin tapınağıdır? | Şintoizm
+53 | ☀️ | Amaterasu hangi dinde önemlidir? | Şintoizm
+54 | 📜 | Kojiki ve Nihongi hangi dinin kutsal kitaplarıdır? | Şintoizm
+55 | ⛩️ | Tori Kapısı hangi dinin önemli simgesidir? | Şintoizm
+## Zerdüştlük, Sâbiîlik, Maniheizm
+56 | 🔥 | Avesta hangi dinin kutsal kitabıdır? | Zerdüştlük
+57 | ✨ | Işık peygamberi olarak Hz. Yahya'yı kabul edenler? | Sâbiîlik
+58 | 📜 | Ginza hangi dinin kutsal metnidir? | Sâbiîlik
+59 | 🎉 | Panja en önemli bayramı olan din? | Sâbiîlik
+60 | 🔆 | Maniheizm | Mânî'nin kurduğu din
+61 | 🔱 | Üç mühür nedir? | Eline, diline, gönlüne sahip olmak
+62 | 🎉 | Bema Bayramı hangi dinindir? | Maniheizm
+## Hristiyanlık kavramları
+63 | ✝️ | Passion nedir? | Hz. İsa'nın son günleri
+64 | ✝️ | Oğulun tenleşmesi nedir? | İnkarnasyon
+65 | ✝️ | Atonement nedir? | Hz. İsa'nın insanların günahları için ölmesi
+66 | ✝️ | Ascension? | Hz. İsa'nın yükselişi
+67 | ✝️ | Resurrection nedir? | Hz. İsa'nın ölümden dirilmesi
+68 | 💧 | Konfirmasyon? | Vaftizi pekiştirme
+69 | 🍞 | Evharistiya? | Son Akşam Yemeği (Ekmek–Şarap Ayini)
+70 | 🥚 | Paskalya Bayramı? | Hz. İsa'nın dirilişi anısına

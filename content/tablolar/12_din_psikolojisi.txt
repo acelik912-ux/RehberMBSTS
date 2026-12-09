@@ -1,0 +1,87 @@
+@tablo dkab-dpsik | Din Psikolojisi | 💭 | oabt
+!sutun Soru | Cevap
+## W. James
+1 | 👥 | Dini bireysel ve kurumsal olarak ikiye ayıran | W. James
+2 | 🛡️ | Dinî Tecrübenin Çeşitliliği | W. James
+3 | ⏳ | İnanma İradesi | W. James
+## Allport
+4 | 🤝 | Dindarlığı iç güdümlü – dış güdümlü olarak ikiye ayıran | G. Allport
+5 | 👤 | Birey ve Din | Allport
+6 | 📖 | Din Psikolojisi | Allport
+## Fromm
+7 | 🔱 | Psikanaliz ve Din | Fromm
+8 | ⚖️ | Dindarlığı otoriter – hümaniter olarak ikiye ayıran | Fromm
+## Freud
+9 | 📖 | Bir Yanılsamanın Geleceği | Freud
+10 | 📜 | Musa ve Tek Tanrıcılık | Freud
+11 | 🗿 | Totem ve Tabu | Freud
+## Jung
+12 | ☀️ | Din Nevrozdan Kurtarandır | Jung
+13 | 🔱 | Psikoloji ve Din | Jung
+14 | 🧘 | Modern İnsan Ruhunu Arıyor | Jung
+15 | 🪶 | Eyüp'e Cevap | Jung
+16 | 👁️ | Arketip ve Kollektif Bilinç(dışı) kavramları | Jung
+## V. Frankl
+17 | ☁️ | Gizli Tanrı (Hidden God) kavramı | V. Frankl
+18 | ❤️ | Logoterapi kavramı | V. Frankl
+19 | ⛰️ | İnsanın Anlam Arayışı | V. Frankl
+20 | 🧠 | Bilinçdışı Tanrı | V. Frankl
+## Alfred Adler
+21 | 👥 | Tanrıyı insanlar ortaya çıkarmıştır diyen | Alfred Adler
+22 | ➡️ | Bireysel psikoloji; geçmiş kadar geleceğin de önemli olduğunu savunan | Alfred Adler
+23 | 👥 | Dinin motivasyon ve sosyal destek olduğunu söyleyen | Alfred Adler
+24 | 🏆 | Zafer kavramını sık kullanan | Alfred Adler
+## Maslow
+25 | 🧗 | Kendini gerçekleştirme kavramı | Maslow
+26 | 📖 | Dini kuralcı ve içsel olarak ayıran | Maslow
+27 | ⛰️ | Dinler, Değerler ve Doruk Deneyimler | Maslow
+28 | 📖 | İnsan Olmanın Psikolojisi | Maslow
+## Diğer Batı düşünürleri
+29 | 🪶 | Din Psikolojisi adıyla ilk kitabı yazan | Starbuck
+30 | 🇺🇸 | Amerika'da ilk psikoloji laboratuvarını açan | G. S. Hall
+31 | 🇩🇪 | İlk psikoloji laboratuvarını kuran | W. Wundt
+32 | 🏛️ | Clark Din Psikolojisi Okulu | G. S. Hall
+33 | 🧬 | The God Gene (Tanrı Geni) | Dean Hamer
+34 | 🔗 | Bağlanma Teorisi | Kirkpatrick
+## Erikson
+35 | 👨‍👩‍👦 | Psikososyal Gelişim | Erikson
+36 | 🔗 | Dinî kimlik ardışık devam eder | Erikson
+## İslam bilim geleneği
+37 | 🕌 | İslam dünyasının ilk psikoloğu | Hâris el-Muhâsibî
+38 | 👁️ | İç gözlem ve iç görü kavramları | Hâris el-Muhâsibî
+39 | ⚖️ | Er-Riâye li Hukûkillâh | Hâris el-Muhâsibî
+40 | 📖 | Risâle fî Mâhiyyeti'n-Nevm | Kindî
+41 | 🪶 | El-Hîle li Def'i'l-Ahzân | Kindî
+42 | ☁️ | Rüya ve vahiy psikolojisinde ilk sistemli teori | Fârâbî
+43 | ⚕️ | İlk özgün ruh sağlığı kitabı (Tıbb-ı Rûhânî) | Zekeriyyâ er-Râzî
+44 | ⚕️ | Tıbb-ı Rûhânî | Zekeriyyâ er-Râzî
+45 | 📖 | Kitâbü'n-Nefs ve'r-Rûh | Fahreddin Râzî
+46 | 📗 | İhyâu Ulûmi'd-Dîn | Gazâlî
+47 | 📗 | El-Munkız mine'd-Dalâl | Gazâlî
+48 | 📖 | Mukaddime | İbn Haldun
+49 | 👥 | Asabiyet Teorisi | İbn Haldun
+50 | 🪶 | Nefs ilmi ile en çok eser yazan | İbn Sînâ
+51 | 📖 | Risâle fî Def'i'l-Gammi mine'l-Mevt | İbn Sînâ
+52 | 📖 | Es-Salâtü ve Mâhiyyetühâ | İbn Sînâ
+53 | 🔯 | Fusûsü'l-Hikem | İbn Arabî
+## Dindarlık ve kuramlar
+54 | ⭐ | Glock ve Stark: dindarlığın boyutları | İnanç – İbadet – Tecrübe – Bilgi – Etki
+55 | 👥 | Din psikolojisinin kurucusu | W. James
+56 | 🚫 | Din bireysel tecrübe ve insan için yararlıdır diyen | W. James
+57 | 🤝 | Dindarlığı iç güdümlü – dış güdümlü ayıran | Allport
+58 | ⚖️ | Hümaniter dini savunan | Fromm
+59 | ☀️ | Din nevroz değil, nevrozdan kurtarandır diyen | Jung
+60 | ☁️ | Gizli Tanrı ve bilinçdışı din anlayışı | Frankl
+61 | ❤️ | Logoterapiyi insan–Tanrı ilişkisi olarak açıklayan | Frankl
+## Diğer kuramlar ve çalışmalar
+62 | 🔱 | Freud'dan sonra psikanalizin temsilcisi | Adler
+63 | 👤 | Bireysel Psikoloji sistemini kuran | Adler
+64 | 🪶 | Ölçme-değerlendirme yapan, Din Psikolojisi kitabını yazan | Starbuck
+## Diğer kitap, çalışma ve görüşler
+65 | 📖 | Genç Adam Luther | Erikson
+66 | ⚠️ | Kimlik bunalımı kavramını ilk kullanan | Erikson
+67 | 🧬 | The God Gene çalışmasıyla tanınan Amerikalı genetikçi | Dean Hamer
+68 | 🕌 | İslam dünyasında insanın iç hayatını inceleyen ilk bilgin | Muhâsibî
+69 | ☁️ | Rüya ve vahiy psikolojisinin ilk sistemli teorisini ortaya koyan | Fârâbî
+70 | 🧠 | Kişilik ve karakter bozukluklarıyla ilgilenen | Ebû Bekir Râzî
+71 | 💡 | İnsandaki temel psikolojik güdüler güç ve bilgi isteğidir diyen | Fahreddin Râzî

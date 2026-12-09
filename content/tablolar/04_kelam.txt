@@ -1,0 +1,66 @@
+@tablo dkab-kelam | Kelam | ☝️ | kelam
+!sutun Konu | Cevap
+> Görselde 22–23, 45 (kesik), 46 ve 68–70. maddeler yok.
+1 | 🕌 | Kelamın 3 temel konusu | İlâhiyyât – Nübüvvât – Sem'iyyât (Ahiret)
+2 | 📖 | Kelamın kaynakları | Kur'an – Sünnet – Akıl – Havâss-ı Selîme (sağlam duyu organları)
+3 | 🚩 | Siyasi-itikadî ilk mezhep | Haricîler
+4 | 🤝 | Haricîlere göre amel | İmanın bir cüzüdür.
+5 | 👥 | Halifelikte Kureyşlilik şartı yoktur diyen mezhep | Haricîlik
+6 | ⚔️ | Zalim imama başkaldırmak zorunludur diyen mezhep | Haricîlik
+7 | ❌ | Haricîlere göre büyük günah işleyen | Kâfirdir.
+8 | ✅ | Mürcie'ye göre büyük günah işleyen | Günahkâr ama mümindir.
+9 | 🚫 | Mürcie'ye göre amel | İmandan bir cüz değildir.
+10 | 🟰 | Mürcie'ye göre iman | Artmaz, eksilmez.
+11 | 🧑 | Mürcie'ye göre iman (tanımı) | Allah ve Resûlünü bilmek ve tanımaktır.
+12 | 👤 | Cebriyye'nin kurucusu | Cehm b. Safvân
+13 | 👥 | Cehm b. Safvân hangi mezhebin kurucusudur? | Cebriyye
+14 | 🧠 | Cebriyye'nin iman anlayışı | İman Allah'ı bilmek, küfür ise onu bilmemektir.
+15 | 🪶 | Cebriyye'yi sistemleştiren | Ca'd b. Dirhem
+16 | 📖 | İlâhî sıfatlar ve Halku'l-Kur'an konusunu ilk konuşan | Ca'd b. Dirhem
+17 | 🙋 | Kaderi reddedenler | Kaderiyye
+18 | 👥 | Kaderiyye temsilcileri | Ma'bed el-Cühenî – Gaylân ed-Dımeşkî – Katâde
+19 | 🧱 | Kaderiyye'nin temelini atanlar | Gaylân ed-Dımeşkî – Ma'bed el-Cühenî
+20 | ⚖️ | Mütekaddimûn dönemi delilleri | Temsilî kıyas (Analoji), İn'ikâsü'l-Edille, Sebr ve Taksîm, İstidlâl, Kıyâsü'l-Gâib ale'ş-Şâhid
+21 | 🧩 | Olaylar arasındaki benzerlikten hareketle bilinenden bilinmeyene ulaşma | Temsilî Kıyas (Analoji)
+24 | 📈 | İstikrâ yöntemi | Tümevarım
+25 | 🧠 | Bir veya daha çok önermeden başka önerme çıkarma | İstidlâl
+26 | 🔭 | Görünenden görünmeyene ulaşma | Kıyâsü'l-Gâib ale'ş-Şâhid
+27 | 👤 | Ehl-i Sünnet'te kelam faaliyetlerini ilk başlatan | İbn Küllâb
+28 | 📖 | Eş'arî mezhebini sistemleştiren | Bâkıllânî
+29 | 👥 | Gazâlî'den sonra Eş'arî temsilcileri | Fahreddin Râzî – Kadı Beydâvî – Cürcânî
+30 | 🕌 | Mâtürîdîliğin yayılması | Ebû Yusuf'un başkadı olmasıyla
+31 | 👥 | Mâtürîdî temsilcileri | Semerkandî – Pezdevî – Nesefî
+32 | 👥 | İlk itikadî mezhep | Mutezile
+33 | 📖 | Kelam ilmini ilk sistemleştirenler | Mutezile
+34 | 👑 | Mutezile'nin resmî mezhep olduğu dönem | Me'mûn – Mu'tasım
+35 | 🪶 | Kelama dair ilk eser yazan | Vâsıl b. Atâ
+36 | 📋 | Usûl-i Hamse'yi ilk dile getiren | Gaylân ed-Dımeşkî
+37 | 🕋 | Mutezile, Rü'yetullah konusunu hangi prensip altında ele alır? | Tevhid
+38 | 🚫 | Mutezile'ye göre Rü'yetullah | Yoktur.
+39 | ⚖️ | Salâh-aslah prensibini hangi esas altında ele alır? | Adalet
+40 | 🏋️ | Mutezile'ye göre teklîf-i mâ lâ yutâk | Allah kuluna gücünün üstünde yük yüklemez.
+41 | ⚖️ | Teklîf-i mâ lâ yutâk hangi esas altında incelenir? | Adalet
+42 | ✅ | Mutezile'ye göre Allah'ın kulun menfaatine olan şeyi yaratması | Allah'a vaciptir.
+43 | 🧩 | Mutezile'ye göre amel | İmandan bir cüzdür.
+44 | ⏰ | "Öldürülen kişi eceliyle ölmemiştir." görüşü | Mutezile
+47 | 🧠 | "Mantık bilmeyenin ilmine güvenilmez." diyen | Gazâlî
+48 | 👥 | Felsefileşmiş Kelam Dönemi temsilcileri | Gazâlî – Şehristânî – Kadı Beydâvî
+49 | 🪶 | Kelam Cem ve Tahkik Dönemi temsilcisi | Teftâzânî
+50 | 💡 | "Yeni bilimden yararlanalım, verileri kullanıp dinle uzlaştıralım." düşüncesi | Abdüllatif Harpûtî
+51 | 📘 | Târîh-i İlm-i Kelâm | Abdüllatif Harpûtî
+52 | 📚 | Tenkîhu'l-Kelâm eseri | Abdüllatif Harpûtî
+53 | 👤 | Yeni İlm-i Kelâm eseri sahibi | İzmirli İsmail Hakkı
+54 | 📖 | Yeni İlm-i Kelâm eseri | İzmirli İsmail Hakkı
+55 | 👥 | "Toplumun ihtiyaç duyduğu meselelere öncelik verelim." düşüncesi | Muhammed Abduh
+56 | 🆕 | Kelamda yenilik ihtiyacını ilk dile getiren (Tabiatçı Kelam) | Seyyid Ahmed Han
+57 | 🖊️ | "Yeni İlm-i Kelâm" tabirini ilk kullanan | Şiblî Nu'mânî
+58 | 💬 | Kader konusunu tartışmaya açan ilk kişi | Gaylân ed-Dımeşkî
+59 | 📢 | Kaderin olmadığını ilk yüksek sesle söyleyen | Ma'bed el-Cühenî
+60 | 💬 | İlâhî sıfatlar, Halku'l-Kur'an ve insan fiillerini ilk tartışan | Ca'd b. Dirhem
+61 | ☪️ | Evvel ve Âhir kavramlarının yalnız Allah için kullanılacağını savunan | Cehm b. Safvân
+62 | 🌙 | İsra ve Miraç'ın bedenen değil ruhen gerçekleştiğini söyleyen | Hasan Basrî
+63 | 💚 | "İman kalbin tasdikinden ibarettir." diyen mezhep | Ehl-i Sünnet
+64 | 📖 | "İman marifetten (bilgiden) ibarettir." diyen mezhep | Cehmiyye (Cebriyye)
+65 | 👄 | "İman dilin ikrarından ibarettir." diyen mezhepler | Mürcie – Kerrâmiyye
+66 | 👥 | "İman tasdik, ikrar ve ameldir." diyen mezhepler | Haricîler – Mutezile – Selef – Şia
+67 | 🛡️ | Zâtî (Selbî/Tenzihî) sıfatlar | Vücûd, Kıdem, Bekâ, Vahdâniyyet, Muhâlefetün li'l-Havâdis, Kıyâm bi Nefsihî

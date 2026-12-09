@@ -1,0 +1,69 @@
+@tablo dkab-mezhep | Kelam – Mezhepler Tarihi | 🧭 | mezhep
+> Görselde 33–35 ve 67–70. satırlar yok.
+## Eserler ve kavramlar
+!sutun Konu / Eser / Kavram | İlgili kişi / Mezhep / Açıklama
+1 | 📘 | El-Usûlü'l-Hamse | Allâf (Mutezile)
+2 | 📘 | El-Muğnî | Kadı Abdülcebbâr (Mutezile'nin son görüşü)
+3 | ✴️ | Berâhîn-i Ahmediyye | Kadıyanîlik
+4 | 🪶 | Yeni İlm-i Kelâm | İzmirli İsmail Hakkı
+5 | 📘 | Kitâbü't-Tevhîd | Mâtürîdî
+6 | 📘 | Te'vîlâtü'l-Kur'ân | Mâtürîdî
+7 | 📘 | El-İbâne | Eş'arî
+8 | 📘 | El-Lüma' | Eş'arî
+9 | 📘 | Et-Temhîd | Bâkıllânî
+10 | 📘 | İ'câzü'l-Kur'ân | Bâkıllânî
+11 | 📘 | Târîh-i İlm-i Kelâm | Abdüllatif Harpûtî
+12 | 📘 | Tenkîhu'l-Kelâm | Abdüllatif Harpûtî
+13 | 🚩 | Mecmû' | Zeydiyye
+14 | 👥 | El-Makâlât ve'l-Fırak | Kummî (İmâmiyye)
+15 | 👥 | Fıraku'ş-Şîa | Nevbahtî (İmâmiyye)
+16 | ❇️ | El-Akdes | Bahâîlik / Bâbîlik
+17 | ❇️ | El-Beyân | Bahâîlik / Bâbîlik
+18 | ❇️ | Meşrîku'l-Envâr | Bahâîlik / Bâbîlik
+19 | ✳️ | Kitâbü Mecmû | Nusayrîlik
+20 | 🔺 | Resâilü'l-Hikme | Dürzîlik
+21 | 🔺 | Hikmetü'ş-Şerîfe | Dürzîlik
+22 | 🔆 | Kitâbü Cilve | Yezîdîlik
+23 | 🔆 | Mushaf-ı Reş | Yezîdîlik
+24 | 📚 | Her grubun kendi görüşlerini savunduğu kitaplara | Makâlât denir.
+25 | 📘 | Makâlâtü'l-İslâmiyyîn | Eş'arî
+26 | 👥 | İtikadî ve siyasî gayeler etrafında oluşan zümreleşmelere | Fırka denir.
+27 | 📘 | Ehl-i sünnetin özelliklerini anlatan eser | Abdülkâhir Bağdâdî, El-Fark Beyne'l-Fırak
+28 | 📘 | El-Fark Beyne'l-Fırak | Abdülkâhir Bağdâdî
+29 | 📘 | El-Milel ve'n-Nihal | Şehristânî
+30 | 🙋 | Ehl-i sünnetin karşıtı olan gruba verilen ad | Ehl-i Bid'at
+31 | 🗡️ | Mârika | Haricî
+32 | 🗡️ | Şurât | Haricî
+## Sorular
+!sutun Konu / Soru | Açıklama / Cevap
+36 | ⚔️ | Haricîliğin doğuş sebebi | Sıffîn Hakem Olayı
+37 | 🏳️ | Haricîlik mezhep olarak ne zaman teşekkül etti? | Nehrevan Savaşı'ndan sonra
+38 | 👥 | "Hilafet şer'î değil sosyal bir ihtiyaçtır." diyen mezhep | Haricîlik
+39 | 👥 | "Halifelik; adil, âlim ve zâhid olmak şartıyla hür veya köle her Müslümanın hakkıdır." diyen mezhep | Haricîlik
+40 | 👥 | "Zalim imama başkaldırmak zorunludur." diyen mezhep | Haricîlik
+41 | ☠️ | Haricîlerin en sert kolu | Ezârika
+42 | ☠️ | Kendi bölgelerine hicret etmeyen Haricîleri kâfir sayan kol | Ezârika
+43 | 👤 | Necedât'ın kurucusu | Necde b. Âmir
+44 | 👤 | Nâfi' b. Ezrak'ı ilk eleştiren kişi | Necde b. Âmir
+45 | ☪️ | İbâdiyye'nin kurucusu | Abdullah b. İbâd
+46 | 🌍 | İbâdîlerin günümüzde en çok yaşadığı ülke | Umman
+47 | 👤 | "Mürtekib-i kebîre nimet küfrü içindedir." görüşü | İbâdiyye
+48 | 👥 | Şukkâk | Mürcie
+49 | 👤 | Mürcie terimini ilk kullanan kişi | Haricî Nâfi' b. Ezrak
+50 | 💡 | Mürcie'nin ortaya çıkış sebepleri | Sert Haricî zihniyeti; Emevî-Hâşimî çekişmesi; Emevîlerin politik ve ekonomik siyaseti
+51 | 💡 | Mürcie tavrı sergileyen ilk sahâbîler | Abdullah b. Ömer; Sa'd b. Ebî Vakkâs; Muhammed b. Mesleme; Üsâme b. Zeyd
+52 | 👤 | Mutezile'nin kurucusu | Vâsıl b. Atâ
+53 | 👤 | Vâsıl b. Atâ'nın ayrıldığı kişi | Hasan-ı Basrî (Mürtekib-i kebîre konusunda)
+54 | 👑 | Mutezile'nin resmî mezhep olduğu dönem | Me'mûn
+55 | 👑 | Mihne olayı ne zaman başladı? | Me'mûn döneminde başladı.
+56 | 📖 | Mutezile'nin son görüşü | Kadı Abdülcebbâr (El-Muğnî)
+57 | 👤 | Tevhid, Emr-i bi'l-ma'rûf ve El-Menzile esaslarını getiren | Vâsıl b. Atâ
+58 | 👤 | Adalet ile Va'd-Vaîd esaslarını getiren | Amr b. Ubeyd
+59 | 📖 | Usûl-i Hamse'yi sistemleştiren | Allâf (El-Usûlü'l-Hamse)
+60 | 🏺 | Arap edebiyatında meşhur Mutezilî | Câhız
+61 | 👥 | Mutezile'nin diğer isimleri | Kaderiyye; Cehmiyye; Muattıla; Vaîdiyye; Tevhid ve Adalet Ehli
+62 | ⚖️ | Mutezile "Teaddüd-i Kudemâ"yı hangi esas altında açıklar? | Tevhid
+63 | ⚖️ | "İnsan kendi fiillerinin yaratıcısıdır." hangi esas altında? | Adalet
+64 | ⚖️ | "Şefaat yoktur." hangi esas altında? | Adalet
+65 | 🏛️ | Mutezile Basra Kolu temsilcileri | Vâsıl; Nazzâm; Câhız (Yunan felsefesinin etkisi görülür.)
+66 | 🏛️ | Mutezile Bağdat Kolu temsilcisi | Bişr b. Mu'temir (Hz. Ali en faziletli sahabedir; te'vil yoktur.)

@@ -27,6 +27,10 @@ import 'package:rehber_mbsts/screens/vhki_screen.dart';
 import 'package:rehber_mbsts/vhki.dart';
 import 'package:rehber_mbsts/kaynaklar.dart';
 import 'package:rehber_mbsts/plan.dart';
+import 'package:rehber_mbsts/tablolar.dart';
+import 'package:rehber_mbsts/screens/plan_screen.dart';
+import 'package:rehber_mbsts/screens/kaynaklar_screen.dart';
+import 'package:rehber_mbsts/screens/tablolar_screen.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
 import 'package:rehber_mbsts/widgets/not_katman.dart';
@@ -447,4 +451,50 @@ void sinavTestleri() {
     expect(sinavNet(40, 8), 40);
     expect(sinavNet(0, 4), 0);
   });
+
+  test('tablolar: her satırın hücre sayısı sütunlarla aynı, bağlantılar içerikte var', () async {
+    final c = await Content.load();
+    final l = await Tablo.yukle();
+    expect(l.where((t) => t.bizim).length, 8);
+    expect(l.where((t) => !t.bizim).length, 13);
+    for (final t in l) {
+      expect(t.satirSayisi, greaterThan(10), reason: t.id);
+      for (final b in t.bolumler) {
+        for (final r in b.satir) {
+          expect(r.hucre.length, b.sutun.length, reason: '${t.id} ${r.no}');
+          expect(r.hucre.first.trim(), isNotEmpty, reason: '${t.id} ${r.no}');
+          if (r.madde.isNotEmpty) expect(c.entries.containsKey(r.madde), isTrue, reason: '${t.id} ${r.madde}');
+        }
+      }
+    }
+  });
+
+  testWidgets('tablolar, kaynak eserler ve çalışma planı ekranları açılır', (tester) async {
+    content = (await tester.runAsync(() => Content.load()))!;
+    final l = (await tester.runAsync(() => Tablo.yukle()))!;
+    await tester.runAsync(() => KaynakEser.yukle());
+    await tester.runAsync(() => PlanHafta.yukle());
+    final tmp = Directory.systemTemp.createTempSync('rehber-tablo');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    tester.view.physicalSize = const Size(1080, 2340);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    for (final w in <Widget>[
+      const TablolarScreen(),
+      const KaynaklarScreen(),
+      const PlanScreen(),
+      TabloScreen(tablo: l.firstWhere((t) => t.id == 'bizim-fikih')),
+      TabloScreen(tablo: l.firstWhere((t) => t.id == 'dkab-tefsir')),
+    ]) {
+      await tester.pumpWidget(MaterialApp(home: w));
+      await tester.pump(const Duration(milliseconds: 200));
+      expect(tester.takeException(), isNull);
+    }
+    await tester.tap(find.byIcon(Icons.visibility_off));
+    await tester.pump();
+    expect(find.text('dokun'), findsWidgets);
+    expect(tester.takeException(), isNull);
+  });
 }
+

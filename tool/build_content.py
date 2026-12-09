@@ -461,6 +461,98 @@ def parse_plan(allent, errors, sinavlar):
     return out
 
 
+TABLO_ALAN = {'fikih': 'Fıkıh', 'hadis': 'Hadis', 'kelam': 'Kelam', 'kuran': "Kur'an-ı Kerim", 'tefsir': 'Tefsir', 'siyer': 'Siyer', 'mezhep': 'Mezhepler', 'dinler': 'Dinler Tarihi'}
+TABLO_SIRA = ['fikih', 'kuran', 'tefsir', 'kelam', 'hadis', 'siyer', 'mezhep', 'dinler']
+
+
+def parse_tablolar(allent, qs, tahta, errors):
+    """Tablolar bölümü: (1) uygulamanın kendi bilgilerinden alan tabloları, (2) content/tablolar/*.txt (DKAB ÖABT tabloları).
+    Çıktı: [{id,t,ic,a,k,n:[not],s:[{t,c:[sütun],r:[{n,i,c:[hücre],e}]}]}]"""
+    out = []
+    # 1) Bizim bilgiler: her alan için konu özetleri + terimler + soru-cevap
+    files = {}
+    for e in allent.values():
+        files.setdefault(e['a'], []).append(e)
+    boards = {b['id']: b for b in tahta['b']}
+    for a in TABLO_SIRA:
+        bolumler = []
+        gruplar = {}
+        for e in files.get(a, []):
+            gruplar.setdefault(e.get('g') or 'Diğer', []).append(e)
+        n = 0
+        for g, es in gruplar.items():
+            rows = []
+            for e in es:
+                n += 1
+                rows.append({'n': n, 'i': e.get('ic', '📘'), 'c': [e['t'], e.get('o', ''), e.get('ih', '')], 'e': e['id']})
+            bolumler.append({'t': f'Konular · {g}', 'c': ['Konu', 'Özet', 'Hafıza ipucu'], 'r': rows})
+        b = boards.get(a)
+        if b:
+            for k in b['k']:
+                rows = []
+                for x in k['x']:
+                    n += 1
+                    rows.append({'n': n, 'i': k.get('ic', '🔤'), 'c': [x['t'], x['a'], x.get('n', ''), x.get('o', '')], 'e': x.get('m', '') if x.get('m', '') in allent else ''})
+                bolumler.append({'t': 'Terimler · ' + re.sub(r'^\d+\s*·\s*', '', k['t']), 'c': ['Terim', 'Anlamı', 'Ne işe yarar?', 'Örnek'], 'r': rows})
+        rows = []
+        for q in qs:
+            if q['a'] != a:
+                continue
+            n += 1
+            ic = allent[q['e']].get('ic', '❓') if q.get('e') in allent else '❓'
+            rows.append({'n': n, 'i': ic, 'c': [q['q'], q['s'][q['c']], q.get('x', '')], 'e': q.get('e', '') or ''})
+        if rows:
+            bolumler.append({'t': 'Soru – cevap', 'c': ['Soru', 'Cevap', 'Açıklama'], 'r': rows})
+        if bolumler:
+            ic = {'fikih': '⚖️', 'kuran': '📖', 'tefsir': '📘', 'kelam': '☝️', 'hadis': '📜', 'siyer': '🌙', 'mezhep': '🧭', 'dinler': '🌍'}[a]
+            out.append({'id': 'bizim-' + a, 't': TABLO_ALAN[a], 'ic': ic, 'a': a, 'k': 'bizim', 'n': [], 's': bolumler})
+    # 2) DKAB ÖABT tabloları (görsellerden yazıya aktarılan)
+    for p in sorted((ROOT / 'content/tablolar').glob('*.txt')):
+        cur, bol, cols = None, None, ['Konu', 'Cevap']
+        for no, raw in enumerate(p.read_text(encoding='utf-8').splitlines(), 1):
+            ln = raw.strip()
+            yer = f'{p.name}:{no}'
+            if not ln or ln.startswith('#') and not ln.startswith('## '):
+                continue
+            if ln.startswith('@tablo '):
+                f = [x.strip() for x in ln[7:].split('|')]
+                if len(f) != 4 or (f[3] not in AREAS and f[3] != 'oabt'):
+                    errors.append(f'tablo başlığı hatalı: {yer}')
+                    continue
+                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'a': f[3], 'k': 'dkab', 'n': [], 's': []}
+                out.append(cur)
+                bol = None
+            elif cur is None:
+                errors.append(f'tablo: @tablo olmadan satır: {yer}')
+            elif ln.startswith('> '):
+                cur['n'].append(ln[2:].strip())
+            elif ln.startswith('!sutun '):
+                cols = [x.strip() for x in ln[7:].split('|')]
+                if bol is not None and not bol['r']:
+                    bol['c'] = cols
+            elif ln.startswith('## '):
+                bol = {'t': ln[3:].strip(), 'c': cols, 'r': []}
+                cur['s'].append(bol)
+            else:
+                f = [x.strip() for x in ln.split(' | ')]
+                if bol is None:
+                    bol = {'t': '', 'c': cols, 'r': []}
+                    cur['s'].append(bol)
+                if len(f) != len(bol['c']) + 2 or not f[0].isdigit() or not all(f):
+                    errors.append(f'tablo satırı hatalı ({len(f) - 2}/{len(bol["c"])} hücre): {yer}')
+                    continue
+                if any(r['n'] == int(f[0]) for b in cur['s'] for r in b['r']):
+                    errors.append(f'tablo satır no tekrar: {yer}')
+                bol['r'].append({'n': int(f[0]), 'i': f[1], 'c': f[2:], 'e': ''})
+    ids = [t['id'] for t in out]
+    if len(ids) != len(set(ids)):
+        errors.append('tablo id tekrarı')
+    for t in out:
+        if not any(b['r'] for b in t['s']):
+            errors.append(f'boş tablo: {t["id"]}')
+    return out
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     allent = {}
@@ -520,6 +612,7 @@ def main():
     (OUT / 'terim.json').write_text(json.dumps(build_terim(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'vhki.json').write_text(json.dumps(parse_vhki(errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'tablolar.json').write_text(json.dumps(parse_tablolar(allent, qs, tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'kaynaklar.json').write_text(json.dumps(parse_kaynaklar(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

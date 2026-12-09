@@ -1,0 +1,82 @@
+@tablo dkab-tefsir | Tefsir Posteri | 📜 | tefsir
+> Kaynak posterde 35. madde yok (34'ten 36'ya geçiyor). Tür: Rivayet, Dirayet, Mezhebî, İşârî, Fıkhî, Lugavî, İçtimaî, İlmî.
+## A) Tefsir yazar ve eserleri
+!sutun Konu | Yazar | Eser | Tür / Ekol | Hafıza kodu
+1 | 🎁 | Fezâilü'l-Kur'an hakkında ilk eser | İmam Şâfiî | Menâfiu'l-Kur'an | Fezâil | Şâfiî = Menâfi
+2 | 🎁 | Menâfiu'l-Kur'an | İmam Şâfiî | Menâfiu'l-Kur'an | Fezâil | Şâfiî = Menâfi
+3 | 📖 | Kur'an'ın baştan sona ilk tefsiri | Mukâtil b. Süleyman | Tefsîru'l-Kebîr | Rivayet | Mukâtil ilk büyük tefsiri yaptı
+4 | ⚖️ | İlk fıkhî tefsir | Mukâtil b. Süleyman | Tefsîru Hamsi Mie Âye | Fıkhî | Mukâtil = 500 ayet
+5 | 3️⃣ | Tefsîru'l-Kur'âni'l-Azîm isimli eseri yazan 3 kişi | İbn Kesîr – İbn Ebî Hâtim – Semerkandî | Tefsîru'l-Kur'âni'l-Azîm | Rivayet | 3 Azîm
+6 | 🔍 | el-Keşf ve'l-Beyân | Sa'lebî | el-Keşf ve'l-Beyân | Rivayet | Sa'lebî keşf yaptı
+7 | 💎 | ed-Dürrü'l-Mensûr | Süyûtî | ed-Dürrü'l-Mensûr | Rivayet | Süyûtî = Dürr
+8 | 🕌 | Câmiu'l-Beyân | Taberî | Câmiu'l-Beyân | Rivayet | Taberî Câmi yaptı
+9 | 🪧 | Meâlimü't-Tenzîl | Begavî | Meâlimü't-Tenzîl | Rivayet | Begavî yol gösterir
+10 | 🔑 | Mefâtîhu'l-Gayb | Fahreddin Râzî | Mefâtîhu'l-Gayb | Dirayet | Râzî = Gaybın anahtarı
+11 | 🤔 | Te'vîlâtü'l-Kur'an | Mâtürîdî | Te'vîlâtü'l-Kur'an | Dirayet | Mâtürîdî tevil eder
+12 | 🕵️ | el-Keşşâf | Zemahşerî | el-Keşşâf | Dirayet | Zema keşif yapar
+13 | 🧭 | İrşâdü'l-Akli's-Selîm | Ebüssuûd Efendi | İrşâdü'l-Akli's-Selîm | Dirayet | Ebüssuûd aklı irşad eder
+14 | 📖 | Medârikü't-Tenzîl | Nesefî | Medârikü't-Tenzîl | Dirayet | Nesefî medarik okur
+15 | 💡 | Envârü't-Tenzîl | Beyzâvî | Envârü't-Tenzîl | Dirayet | Beyzâvî = Nurlar
+16 | 📜 | Meâni'l-Kur'an | Ferrâ | Meâni'l-Kur'an | Dirayet | Ferrâ = Mânâ
+17 | 👻 | Rûhu'l-Meânî | Âlûsî | Rûhu'l-Meânî | Dirayet | Âlûsî = Ruh
+18 | ⚖️ | Tenzîhü'l-Kur'an | Kadı Abdülcebbâr | Tenzîhü'l-Kur'an | Mezhebî | Kadı tenzih eder
+19 | 📚 | Câmiu't-Te'vîl | Ebû Müslim el-İsfahânî | Câmiu't-Te'vîl | Mezhebî | İsfahânî tevil toplar
+20 | 💎 | Gurerü'l-Fevâid | Şerîf Murtazâ | Gurerü'l-Fevâid | Mezhebî | Murtazâ = Fevâid
+21 | 🔎 | el-Keşşâf | Zemahşerî | el-Keşşâf | Mezhebî | Keşşâf = Zemahşerî
+22 | ☪️ | Tefsîr-i Kummî | Kummî | Tefsîr-i Kummî | Mezhebî | Kummî = Şia
+23 | 📖 | et-Tıbyân | Ca'fer et-Tûsî | et-Tıbyân | Mezhebî | Tûsî = Tıbyân
+24 | 📚 | Mecmeu'l-Beyân | Tabersî | Mecmeu'l-Beyân | Mezhebî | Tabersî = Mecme
+25 | ⚖️ | el-Mîzân | Tabâtabâî | el-Mîzân | Mezhebî | Tabâtabâî = Mîzân
+26 | 🧥 | Himyânü'z-Zâd | Itfeyyiş | Himyânü'z-Zâd | Mezhebî | Itfeyyiş = Himyân
+27 | ✨ | Hakâiku't-Tefsîr | Sülemî | Hakâiku't-Tefsîr | İşârî | Sülemî = Hakikat
+28 | 🐦 | Letâifü'l-İşârât | Kuşeyrî | Letâifü'l-İşârât | İşârî | Kuş işaret bırakır
+29 | 🔺 | Rûhu'l-Beyân | İsmail Hakkı Bursevî | Rûhu'l-Beyân | İşârî | Bursa'nın ruhu
+30 | 👑 | Tefsîru'l-Kur'âni'l-Azîm | Tüsterî | Tefsîru'l-Kur'âni'l-Azîm | İşârî | Tüsterî = Azîm
+31 | ⚖️ | Ahkâmü'l-Kur'an | İmam Şâfiî – Cessâs | Ahkâmü'l-Kur'an | Fıkhî | Ahkâm = Şâfiî & Cessâs
+## B) Fıkhî – lugavî – içtimaî – ilmî tefsirler
+!sutun Konu | Yazar | Eser | Tür / Ekol | Hafıza kodu
+32 | 🏛️ | el-Câmi' li Ahkâmi'l-Kur'an | Kurtubî | el-Câmi' li Ahkâmi'l-Kur'an | Fıkhî | Kurtubî = Ahkâm
+33 | 5️⃣ | Tefsîru Hamsi Mie Âye (ilk tedvin edilen fıkhî tefsir) | Mukâtil b. Süleyman | Tefsîru Hamsi Mie Âye | Fıkhî | Mukâtil = 500 ayet
+34 | 🔤 | Garîbü'l-Kur'an – İ'râbü'l-Kur'an – Meâni'l-Kur'an | Lugavî tefsirler | Lugavî tefsirler | Lugavî | Garip – İ'rab – Mânâ
+36 | 💡 | el-Menâr | Reşîd Rızâ | el-Menâr | İçtimaî | Menâr = Işık
+37 | 👥 | Tefsîru'l-Merâgî | Mustafa Merâgî | Tefsîru'l-Merâgî | İçtimaî | Merâgî = Toplum
+38 | 📦 | Fî Zılâli'l-Kur'an | Seyyid Kutub | Fî Zılâli'l-Kur'an | İçtimaî | Kutunun içinde Zıl var → Kutub
+39 | 🔑 | Mefâtîhu'l-Gayb | F. Râzî | Mefâtîhu'l-Gayb | İlmî | Râzî = Gaybın anahtarı
+40 | 💎 | Cevâhir fî Tefsîri'l-Kur'an | Tantâvî Cevherî | Cevâhir fî Tefsîri'l-Kur'an | İlmî | Cevherî = Cevâhir
+41 | 📜 | Tefsîru'l-Hadîs | M. İzzet Derveze | Tefsîru'l-Hadîs | Rivayet | Derveze = Hadis
+42 | 🖊️ | Edebî Tefsir (kurucu) | Emîn el-Hûlî | Edebî Tefsir | Edebî | Emîn = Edeb
+43 | ✅ | el-Burhân | Zerkeşî | el-Burhân | İlmî (⚠️ aslında bir ulûmü'l-Kur'ân eseridir) | Zerkeşî = Burhân
+44 | ❓ | Garîbü'l-Kur'an (ilk çalışma) | Nâfi' b. Ezrak | Garîbü'l-Kur'an | Lugavî | Nâfi' = Garip
+45 | 🗻 | el-Müfredât fî Garîbi'l-Kur'an (Kur'an'ın tamamı) | er-Râgıb el-İsfahânî | el-Müfredât fî Garîbi'l-Kur'an | Lugavî | İsfahânî = Müfredât
+46 | 🔒 | 7 kat göğün üzerinde bulunan, şeytanlara yasaklanan bir yer | — | Levh-i Mahfûz | — | Levh-i Mahfûz (şeytan giremez)
+47 | 🔢 | Nüzûl aşamaları | — | 1. Levh-i Mahfûz; 2. Beytü'l-İzze; 3. Hz. Peygamber | — | 3 aşama: Levh – Beyt – Peygamber
+48 | ⬇️ | Vahyin toplu olarak indirilmesi | — | İnzâl | — | Toplu iniş = İnzâl
+49 | ☁️ | Kur'an'ın bir bütün hâlinde indirildiği, dünya semasında yere en yakın gökte bulunan yer | — | Beytü'l-İzze | — | Yere en yakın gök = Beytü'l-İzze
+50 | 📅 | Kur'an'ın 23 yılda parça parça nazil olması | — | Tencîmü'l-Kur'an | — | 23 yılda parça parça = Tencîm
+## C) Kur'an tarihi – cem' – çoğaltma – harekeleme
+!sutun Konu | Bilgi | Hafıza kodu
+51 | 🕋 | Mekke'de önemli vahiy kâtibi | Abdullah b. Sa'd b. Ebû Serh | Mekke = Abdullah b. Sa'd
+52 | 🕌 | Medine'de önemli vahiy kâtibi | Übey b. Ka'b | Medine = Übey b. Ka'b
+53 | 👥 | Kur'an cem edilmesinde heyettekiler | Hz. Ali; Hz. Osman; Abdullah b. Mes'ûd; Ebû Mûsâ el-Eş'arî; Übey b. Ka'b; Ebü'd-Derdâ (⚠️ Kaynakta böyle; cem heyetinin başında Zeyd b. Sâbit bulunur.) | 6 kişi = Ali – Osman – Mes'ûd – Ebû Mûsâ – Übey – Ebü'd-Derdâ
+54 | 📖 | Toplama işinde eksik kalan ayet | Ahzâb 23. ayet | Eksik ayet = Ahzâb 23
+55 | 🧑 | Eksik olan Ahzâb 23 hangi sahabenin yanında bulunmuş? | Huzeyme b. Sâbit | Huzeyme'de bulundu
+56 | 📜 | Kur'an'ın çoğaltma teklifini yapan | Huzeyfe b. Yemân | Çoğaltma teklifi = Huzeyfe
+57 | 👑 | İlk harekeleme hangi dönemde? | Abdülmelik b. Mervân dönemi | İlk harekeleme = Abdülmelik
+58 | ⚫ | İlk harekelemeyi yapan | Ebü'l-Esved ed-Düelî | Harekelemeyi yapan = Esved
+59 | 🎲 | Harflerin noktalarını koyanlar | 1. Nasr b. Âsım; 2. Yahyâ b. Ya'mer | Noktaları koyanlar = Nasr & Yahyâ
+60 | ✏️ | Bugünkü harekeleme hangi dönemde yapıldı? | Ebü'l-Abbâs (Abbâsîler) dönemi | Bugünkü harekeleme = Ebü'l-Abbâs
+## D) Kur'an isimleri – süslemeler – ilimler – tevkîfî bilgiler
+!sutun Konu | Bilgi | Hafıza kodu
+61 | ✏️ | Bugünkü harekelemeyi kim yaptı? | Halîl b. Ahmed | Harekelemeyi yapan = Halîl b. Ahmed
+62 | ⭐ | Kur'an'ın isimleri | el-Furkân; el-Burhân; el-Hüdâ; eş-Şifâ; er-Rûh; el-Beyân | 6 isim = Furkân – Burhân – Hüdâ – Şifâ – Rûh – Beyân
+63 | 5️⃣ | Ayetlerin 5'er 5'er ayrılmasına konulan işaret | Tahmîsü'l-Kur'an | 5'er 5'er = Tahmîs
+64 | 🔟 | 10 ayette bir işaret konması | Avâşîrü'l-Kur'an | 10 ayet = Avâşîr
+65 | 📖 | Ayet ve sûre özelliklerinden bahseden ilim | Havâssü'l-Kur'an | Ayet ve sûre özellikleri = Havâss
+66 | 📜 | Sûre başlangıçlarıyla ilgilenen ilim | Fevâtihu's-Süver | Sûre başları = Fevâtih
+67 | 🎁 | Fezâilü'l-Kur'an hakkında ilk eser (tekrar) | İmam Şâfiî | Şâfiî = Menâfi
+68 | ✅ | Ayet tertibi | Tevkîfîdir | Tertip = Tevkîfî
+69 | ✅ | Sûre sırası | Tevkîfîdir | Sıra = Tevkîfî
+70 | ✅ | Sûrelerin ayrılması | Tevkîfîdir | Ayrılma = Tevkîfî
+71 | ❌ | Sûre isimleri | Tevkîfî değildir | İsimler = Tevkîfî değil
+72 | 📖 | En uzun ayet | Bakara 282. ayet (Müdâyene – borçlanma) | En uzun = Bakara 282
+73 | ✅ | "Besmeleler sûreleri ayırmak için konmuştur; sûreden ayrı, başlı başına bir ayettir." diyen mezhep | Hanefî | Hanefî = Açılış ayrı ayet

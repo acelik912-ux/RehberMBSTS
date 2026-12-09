@@ -1,0 +1,82 @@
+@tablo dkab-felsefe | Din Felsefesi ve İslam Felsefesi | 🧠 | oabt
+!sutun Soru | Cevap
+1 | 🍃 | Spinoza hangi dinî tasavvurda yer alır? | Panteizm
+2 | 🕉️ | Max Müller'in Tanrı anlayışı nedir? | Henoteizm
+## Tanrı anlayışları (deliller)
+3 | 🧑 | Descartes ve Anselm hangi delilin temsilcisidir? | Ontolojik delil
+4 | 🌌 | Kozmolojik delilin temsilcileri kimlerdir? | Fârâbî, İbn Sînâ, Gazâlî, Leibniz, Aquinas
+5 | ⏳ | Hudûs delilinin temsilcileri kimlerdir? | Kindî, Gazâlî
+6 | 🔑 | İmkân delilinin temsilcileri kimlerdir? | Fârâbî, İbn Sînâ
+7 | ⚙️ | Teleolojik delilin temsilcileri kimlerdir? | W. Paley, İbn Rüşd, Platon
+8 | 🌍 | İnâyet-İhtira delili kime aittir? | İbn Rüşd
+9 | 👑 | Ekmel Varlık delilinin temsilcisi kimdir? | Fârâbî
+10 | ⚖️ | Ahlak delilinin temsilcileri kimlerdir? | Kant, Lewis
+11 | 🙏 | Dinî tecrübe delilinin temsilcileri kimlerdir? | W. James, J. Hick, Swinburne, Plantinga
+12 | ✨ | Nizam-Estetik delilinin temsilcisi kimdir? | Gazzâlî
+## Din felsefesi (teodise, din dili vb.)
+13 | 🧠 | Katı akılcılığın temsilcisi kimdir? | Clifford
+14 | 🙏 | İmancılık (Fideizm) temsilcileri kimlerdir? | Kierkegaard, Pascal
+15 | 🌍 | "Mevcut dünya mümkün dünyaların en iyisidir." sözü kime aittir? | Gazâlî (bu görüşle Leibniz de bilinir)
+16 | 🧍 | Özgür irade teodisesinin temsilcisi kimdir? | Plantinga
+17 | 🌱 | Ruhsal olgunlaşma teodisesinin temsilcisi kimdir? | J. Hick
+18 | 💀 | Kötülük problemini ilk sistemleştiren kimdir? | Epikür
+19 | 🔄 | Süreç teodisesinin temsilcileri kimlerdir? | Epikür, David Hume (⚠️ Kaynakta böyle; süreç teodisesi genellikle Whitehead, Hartshorne ve Griffin ile anılır.)
+20 | ✅ | Doğrulama ilkesinin temsilcisi kimdir? | A. J. Ayer
+21 | 📖 | Dil, Doğruluk ve Mantık eseri kime aittir? | A. J. Ayer
+22 | ❌ | Yanlışlama ilkesinin temsilcisi kimdir? | Antony Flew
+23 | ⏳ | Eskatolojik din dili kime aittir? | J. Hick
+24 | ⚖️ | Analoji din dili temsilcisi kimdir? | Thomas Aquinas
+25 | 🧩 | Dil oyunları temsilcisi kimdir? | Whitehead (⚠️ Kaynakta böyle; "dil oyunları" kavramı Wittgenstein'a aittir.)
+26 | 👥 | Dinî çeşitlilik (çoğulculuk) görüşünün temsilcisi kimdir? | J. Hick
+## İslam felsefesi – genel bilgiler
+27 | ⚛️ | Ebû Bekir Râzî'nin 5 ezelî ilkesi nelerdir? | Tanrı, Ruh, Madde, Mekân, Zaman
+28 | ⚕️ | Tıbb-ı Rûhânî eseri kime aittir? | Ebû Bekir Râzî
+29 | 🍃 | Tabiatçıların temsilcileri kimlerdir? | Ebû Bekir Râzî, Câbir bin Hayyân
+30 | ⚛️ | Dehriyye (Maddeciler) temsilcisi kimdir? | İbn Râvendî
+31 | 📖 | İhvân-ı Safâ'yı Batı'ya tanıtan kimdir? | Kâsım el-Mecrîtî
+32 | 🏛️ | Meşşâîliğin kurucusu kimdir? | Aristo
+33 | 👥 | Meşşâî filozoflar kimlerdir? | Kindî, Fârâbî, İbn Sînâ, İbn Bâcce, İbn Rüşd
+34 | ☀️ | Sudûr ve İlk Muharrik görüşü kimlere aittir? | Fârâbî ve İbn Sînâ
+35 | 🪶 | "Feylesûfü'l-Arab" lakabı kime aittir? | Kindî
+## Kindî
+36 | 📖 | Kitâb fi'l-Felsefeti'l-Ûlâ kime aittir? | Kindî
+37 | 📜 | Risâle fî Hudûdi'l-Eşyâ kime aittir? | Kindî
+38 | ❤️ | Risâle fi'l-Ahlâk kime aittir? | Kindî
+39 | 🎭 | Risâle fi'l-Hîle li Def'i'l-Ahzân kime aittir? | Kindî
+40 | ⚛️ | Kitâbü'l-İbâne kime aittir? | Kindî
+41 | ☁️ | Risâle fî Mâhiyyeti'n-Nevm ve'r-Rü'yâ kime aittir? | Kindî
+## Fârâbî
+42 | 🔗 | Kozalite (illiyet) delili kime aittir? | Fârâbî
+43 | 📚 | İhsâü'l-Ulûm kime aittir? | Fârâbî
+44 | 🎵 | Mûsikî el-Kebîr kime aittir? | Fârâbî
+45 | 🧠 | Risâle fî Mâhiyyeti'n-Nefs kime aittir? | Fârâbî
+46 | 👤 | Risâle fî Meâni'l-Akl kime aittir? | Fârâbî
+47 | 🙌 | Tahsîlü's-Saâde kime aittir? | Fârâbî
+## İbn Sînâ
+48 | 👳 | "Şeyhü'r-Reis" lakabı kime aittir? | İbn Sînâ
+49 | 📚 | Eş-Şifâ kime aittir? | İbn Sînâ
+50 | 🛟 | En-Necât kime aittir? | İbn Sînâ
+51 | 👆 | El-İşârât ve't-Tenbîhât kime aittir? | İbn Sînâ
+52 | 📜 | Dânişnâme-i Alâî kime aittir? | İbn Sînâ
+53 | ⏳ | El-Mebde' ve'l-Meâd kime aittir? | İbn Sînâ
+54 | 👁️ | Uyûnü'l-Hikme kime aittir? | İbn Sînâ
+55 | ⚕️ | El-Kânûn fi't-Tıb kime aittir? | İbn Sînâ
+56 | ☀️ | Hikmetü'l-Meşrıkıyye kime aittir? | İbn Sînâ
+## İbn Bâcce
+57 | 👳 | Avempace (İbn Sâiğ) kimdir? | İbn Bâcce
+58 | 👑 | Tedbîrü'l-Mütevahhid kime aittir? | İbn Bâcce
+59 | 👤 | Kitâbü'n-Nefs kime aittir? | İbn Bâcce
+60 | 🎯 | Fi'l-Gâyeti'l-İnsâniyye kime aittir? | İbn Bâcce
+61 | 🌱 | Nevâbit (Ayrık Otu) kavramı kime aittir? | İbn Bâcce
+## İbn Rüşd
+62 | 🪶 | "Şârih (Commentator)" lakabı kime aittir? | İbn Rüşd
+63 | 📚 | Bidâyetü'l-Müctehid kime aittir? | İbn Rüşd
+64 | 🪶 | Faslü'l-Makâl kime aittir? | İbn Rüşd
+65 | ⚔️ | Tehâfütü't-Tehâfüt kime aittir? | İbn Rüşd
+## İbn Meymûn
+66 | ❓ | Delâletü'l-Hâirîn kime aittir? | İbn Meymûn
+67 | ✡️ | "Reis", "İkinci Mûsâ" lakapları kime aittir? | İbn Meymûn
+68 | 🕯️ | Kitâbü's-Sirâc kime aittir? | İbn Meymûn
+## İşrâkî ekol
+69 | ☀️ | İşrâkî ekolün temsilcileri kimlerdir? | Sühreverdî, İbn Tufeyl
+70 | 💡 | Hikmetü'l-İşrâk eseri kime aittir? | Sühreverdî

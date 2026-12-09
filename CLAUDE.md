@@ -8,3 +8,4 @@
 - Kullanıcı verisi telefonda `rehber_veri.json` + `gorseller/` klasöründe; veri biçimini değiştirirsen eski veriyi okuyabilmeye dikkat et.
 - Kullanıcıyla Türkçe konuş; kullanıcı Samsung S25 kullanıyor, APK'yı Releases sayfasından indiriyor.
 - Özetler kaynak kitaplardan kopyalanmaz; kendi cümlelerimizle yazılır.
+- Tablolar bölümü: `content/tablolar/*.txt` (DKAB ÖABT görsellerinden yazıya aktarılan tablolar; `@tablo id | ad | emoji | alan/oabt`, `!sutun`, `## bölüm`, `no | emoji | hücreler`) + uygulamanın kendi maddeleri/terimleri/soruları → `build_content.py` → `tablolar.json`. Ekran yakınlaştırılabilir gerçek yazıdır (resim değil).

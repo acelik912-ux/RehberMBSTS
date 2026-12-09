@@ -1,0 +1,65 @@
+@tablo dkab-hadis | Hadis | 📜 | hadis
+!sutun Konu | Açıklama / Cevap
+> Görselde 32–35 ve 67–70. satırlar yok (ekran görüntüsü kesik).
+1 | 👥 | Hadis tarihinde tespit dönemi | Peygamber – Sahabe – Tâbiûn
+2 | 📅 | Hicrî 1. asrın sonlarına kadar olan dönem | Tespit dönemi
+3 | 📋 | Rivayeti azaltma yöntemleri | Şahit isteme, Kur'an ile karşılaştırma, yemin ettirme, ravileri inceleme
+4 | 🧑 | 1000'den az hadis rivayet eden sahabe | Mukillûn
+5 | 💬 | "Millet çarşıda gezerken ben karın tokluğuna Resûlullah'a hizmet ederdim" sözü | Ebû Hüreyre
+6 | 🏅 | En çok hadis rivayet eden (5374) | Ebû Hüreyre
+7 | 👥 | Müksirûn sahabeler | Ebû Hüreyre, Abdullah b. Ömer, Enes b. Mâlik, Hz. Âişe, Abdullah b. Abbas, Câbir b. Abdullah, Ebû Saîd el-Hudrî
+8 | 🖋️ | Hadis yazımı için özel izin verilen sahabe | Abdullah b. Amr b. Âs
+9 | 📖 | Sahîfetü's-Sâdıka'nın sahibi | Abdullah b. Amr b. Âs
+10 | 🐪 | Rihle hangi dönemde? | Tespit dönemi
+11 | ⚠️ | Hadis uydurmaları hangi dönemde başladı? | Tedvin dönemi
+12 | 🏛️ | Devlet eliyle hadisleri toplatan ilk halife | Ömer b. Abdülaziz
+13 | 🔗 | Hadisi ilk söyleyenine ulaştıran zincir | Sened
+14 | 📚 | İsnad sistemi hangi dönemde? | Tedvin dönemi
+15 | 🌿 | Hadisin farklı senedlerini belirtme | Tarik
+16 | 🧑 | İsnad hakkında ilk görüş bildiren | İbn Sîrîn
+17 | 🧑 | İsnadı hadise ilk uygulayan | İbn Şihâb ez-Zührî
+18 | 📅 | Tasnif dönemi | Hicrî II–IV. asırlar
+19 | 📖 | Sahih hadisleri konularına göre ilk toplayanlar | Buhârî ve Müslim
+20 | ⭐ | "Hicrî III. asır hadisin altın çağıdır." diyen | Talat Koçyiğit
+21 | ⏳ | Müteahhirûn dönemi | Hicrî V. asır
+22 | ✨ | Tezhip dönemi | Hicrî V. asır
+23 | 🎓 | Akademik hadisçiliği başlatan | Tayyip Okiç
+24 | 🏛️ | Anadolu'daki ilk Dârülhadis | Çankırı Dârülhadisi
+25 | 🇹🇷 | Osmanlı'daki ilk Dârülhadis | İznik (I. Murad dönemi)
+26 | 🧕 | Hicrî I. asırda en çok tenkit yapan | Hz. Âişe
+27 | 🔍 | Tenkitte en geniş faaliyet | Şu'be b. Haccâc
+28 | 📜 | Günümüze ulaşan ilk hadis mecmuası | Hemmâm b. Münebbih – Sahîfe-i Sahîha
+29 | 📖 | Sahîfe-i Sahîha'nın yazarı | Hemmâm b. Münebbih
+30 | 🇹🇷 | İlk Türkçe Hadis Tarihi | İzmirli İsmail Hakkı
+31 | 🖋️ | Hadis tarihi üzerine ilk … (görselde kesik) | Talat Koçyiğit
+36 | 🖋️ | Cerh ve ta'dîli toplu yazan | Tâceddin es-Sübkî
+37 | 📖 | Kâide fi'l-Cerh | Tâceddin es-Sübkî
+38 | 📖 | Garîbü'l-Hadîs hakkında ilk eser | Ebû Ubeyd Kâsım b. Sellâm – Garîbü'l-Hadîs
+39 | 📖 | İhtilâfü'l-Hadîs | İmam Şâfiî
+40 | 📖 | Te'vîlü Muhtelifi'l-Hadîs | İbn Kuteybe
+41 | 📖 | Esbâbü Vürûdi'l-Hadîs hakkında ilk müstakil eser | Ukberî
+42 | 🚩 | Hadisin ibtidâsı | Bize en yakın taraf
+43 | 🚩 | Hadisin müntehâsı | Hz. Peygamber'e en yakın taraf
+44 | ⚖️ | İhtilaflı hadisleri çözme yolları | Cem ve telif, nesh, tercih, tevakkuf
+45 | ⭐ | Rivayet usullerinin en makbulü | Semâ
+46 | 👂 | Hocanın ağzından dinleme | Semâ
+47 | 🧑‍🏫 | Öğrenci okur, hoca onaylar | Kıraat (Arz)
+48 | ✅ | Hocanın rivayet izni vermesi | İcâzet
+49 | 🤝 | Kitabı elden vermesi | Münâvele
+50 | 📢 | Hadisleri semâ ile aldığını bildirmesi | İ'lâm
+51 | ✍️ | Hocanın söylediklerini yazdırması | İmlâ
+52 | 🛡️ | Müteşeddid cerh-ta'dîl âlimi | Nesâî
+53 | 🛡️ | Mutevassıt cerh-ta'dîl âlimi | Ahmed b. Hanbel
+54 | 🛡️ | Mütesâhil cerh-ta'dîl âlimleri | Tirmizî, Taberânî
+55 | 📚 | Başka senedlerle aynı kitabı rivayet etme | Müstahreç
+56 | 📕 | Şartlara uygun olup kitaplara alınmayan hadisleri toplayan eser | Müstedrek
+57 | 🔤 | Hadisleri alfabetik sıraya göre toplama | Etraf
+58 | 🔍 | Kaynak araştırması | Tahrîc
+59 | 📚 | Fazla rivayetleri bir araya getiren eser | Zevâid
+60 | 📚 | Ferd ve garîb rivayetleri toplayan eser | Fevâid
+61 | ❌ | Adalet kusurları | Kizbü'r-râvî, İttihâmü'r-râvî bi'l-kizb, Cehâlet, Fisk, Bid'at
+62 | 🎯 | Zabt kusurları | Fartu'l-gafle, Vehim, Kesretü'l-galat, Sûü'l-hıfz, Muhâlefetü's-sika
+63 | 👤 | Yaşlılık vb. sebeple hafızanın bozulması | İhtilât
+64 | ⬆️ | Hz. Peygamber'e ait söz | Merfû
+65 | 🧍 | Sahabeye ait söz | Mevkuf
+66 | 👥 | Tâbiûn'a ait söz | Maktû

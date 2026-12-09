@@ -11,6 +11,7 @@ import 'dil_screen.dart';
 import 'vhki_screen.dart';
 import 'kaynaklar_screen.dart';
 import 'plan_screen.dart';
+import 'tablolar_screen.dart';
 import 'sinavlar_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'saray_screen.dart';
@@ -170,6 +171,14 @@ class HomeScreen extends StatelessWidget {
                 sub: '60 soruluk hazır sınavlar, anında açıklamalı',
                 color: const Color(0xFF2B4C7E),
                 onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'osym-sinavlar'), builder: (_) => const SinavlarScreen())),
+              ),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.table_chart,
+                label: 'Tablolar',
+                sub: 'Konu–cevap tabloları: bizim 8 alan + 13 DKAB tablosu',
+                color: const Color(0xFF00695C),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'tablolar'), builder: (_) => const TablolarScreen())),
               ),
               const SizedBox(height: 10),
               _Action(

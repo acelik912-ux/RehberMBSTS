@@ -1,0 +1,57 @@
+@tablo dkab-degitim | Din Eğitimi Tarihi | 🏫 | oabt
+!sutun Soru | Cevap
+## Eğitim ve medrese terimleri
+1 | 🕌 | Fatih döneminde açılan medrese | Sahn-ı Semân
+2 | 👥 | Müderrisin yardımcısı | Muîd
+3 | 🎓 | Yetişmiş talebe | Dânişmend (Suhte)
+4 | 🧑 | İlk ve orta dereceli medreselere giden | Molla (Sofu)
+5 | 📜 | Medrese tahsilini tamamlayana verilen belge | İcâzet
+6 | 📖 | Atama sırası için yazılan defter | Matlab
+7 | ⏳ | Atanana kadar staj yapma | Mülâzemet
+8 | 🧑‍🏫 | Halka açık dersleri veren | Dersiâm
+9 | 🧑 | Devlet adamlarının çocuklarına ders veren | Müeddip
+10 | 🪶 | Küttaplarda ders veren | Muallim
+11 | 💼 | Medrese öğrencilerinin tatilde staj yapmaları | Cerre çıkma
+## Tanzimat ve Osmanlı eğitim kurumları
+12 | 🏛️ | Maarif Nezareti | 1839 (Tanzimat Dönemi) (⚠️ Kaynakta böyle; Maarif-i Umûmiye Nezareti genellikle 1857 olarak verilir.)
+13 | 🏫 | Medâris-i İlmiye Nezareti | 27 Şubat 1910
+14 | 🔧 | Islâh-ı Medâris | 1914
+15 | 📚 | Medresetü'l-Mütehassısîn | 1915
+16 | 🏫 | Dârülmuallimîn ve Dârülmuallimât | II. Abdülhamid Dönemi
+17 | 📖 | Ulûm-ı Âliye-i Dîniyye Bölümü | 1900–1915
+## Cumhuriyet dönemi din eğitimi kurumları
+18 | 🏠 | İmam Hatip Liseleri kapatıldı | 1932 (1952'de yeniden açıldı) (⚠️ Kaynaklarda kapanış 1930, yeniden açılış 1951 olarak da geçer.)
+19 | 📅 | İHL'nin 8 yıl olması | 1955
+20 | 💼 | İHL'nin meslek lisesi statüsü ve katsayı sorunu | 1974
+21 | 🏫 | İlk Anadolu İmam Hatip Lisesi | 1985 (Beykoz)
+22 | 🏛️ | İlahiyat Fakülteleri kapatıldı | 1933
+23 | 🏛️ | Ankara Üniversitesi İlahiyat Fakültesi açıldı | 1949
+24 | 🎓 | Yüksek İslam Enstitüleri açıldı | 1959
+25 | ⛰️ | Erzurum İslami İlimler Fakültesi açıldı | 1971
+26 | 🔄 | Yüksek İslam Enstitülerinin İlahiyat Fakültelerine dönüştürülmesi | 1983
+27 | 👥 | İlahiyat ve DKAB Öğretmenliği ayrıldı | 1997
+28 | 🔗 | DKAB Bölümünün İlahiyat Fakültelerine bağlanması | 2012–2013
+## Din dersleri ve müfredat
+29 | ✏️ | Program dışı ilkokullara din dersi konulması | 1949
+30 | ⏰ | DİB'e bağlı program içi haftada 1 saat zorunlu ahlak dersi | 1950
+31 | 📓 | Ortaokullarda isteğe bağlı din dersi | 1956
+32 | 📓 | Liselerde isteğe bağlı din dersi | 1967
+33 | ⏰ | Liselerde din dersinin 2 saate çıkarılması | 2017–2018
+## Yasalar ve düzenlemeler
+34 | ⚖️ | Tevhid-i Tedrisat Kanunu | 3 Mart 1924
+35 | 📄 | Daha yetkin vaizler yetiştirmek için nizamname | Tevcîh-i Cihât
+36 | 🕌 | Medresetü'l-Vâizîn | 1912
+37 | 🕌 | Medresetü'l-Eimme ve'l-Hutebâ | 1913
+38 | 🕌 | Medresetü'l-İrşâd | 1919
+39 | ⏰ | 4–7. sınıflar için haftada 1 saat zorunlu ahlak dersi | 1974–1975
+40 | 📗 | Din dersinin adının Din Kültürü ve Ahlak Bilgisi olması | 1986
+41 | 👥 | Gayrimüslim öğrencilerin muaf tutulması | 1990
+42 | 🔨 | Din, vicdan ve ibadet özgürlüğünü güvence altına alan anayasa | 1924 Anayasası
+43 | 📕 | "Din eğitimi" ifadesinin ilk kez yer aldığı anayasa | 1961 Anayasası
+44 | 👨‍👧 | Küçük çocukların veli iznine bağlı din dersi | 1961 Anayasası
+45 | 📋 | Din eğitiminin anayasal olarak zorunlu olması | 1982 Anayasası
+## Günümüzde din ve devletler
+46 | 🌐 | Mezhepler üstü, dinler arası açılımlı politika | 2006
+47 | 👑 | Resmî dini olan devletler | İngiltere, İtalya, İspanya (⚠️ Kaynakta böyle; İtalya ve İspanya'nın bugün resmî dini yoktur, Katolik Kilisesi ile özel anlaşmaları vardır.)
+48 | 🌐 | Laik devletler | Türkiye, ABD, Almanya, Fransa, Belçika, Hollanda
+49 | 🚫 | Din karşıtı devletler | Kuzey Kore, Çin

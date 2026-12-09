@@ -1,0 +1,66 @@
+@tablo dkab-tecvid | Tecvid – Kıraat | 🎙️ | kuran
+!sutun Soru (Konu) | Cevap
+> Görselde 102–105 ve 137–141. satırlar yok; 71. satırdaki örnek kelime görselde de yok.
+70 | 🔄 | Mahreç veya sıfat bakımından yakın olan iki harften birincisi sakin, ikincisi harekeli olursa | İdğâm-ı Mütekâribeyn
+71 | 🔤 | "…" örneğinde hangi tecvid vardır? (örnek görselde yok) | İdğâm-ı Mütekâribeyn
+72 | 🔤 | İdğâm-ı Mütekâribeyn harfleri | Lâm – Râ (tek örnek)
+73 | 🔤 | Tenvin veya nûn-i sâkinden sonra ihfâ harflerinden biri gelirse | İhfâ
+74 | 🔤 | İhfânın hükmü | Vaciptir.
+75 | 🗣️ | Tenvin veya nûn-i sâkinden sonra boğaz harfleri gelirse | İzhâr
+76 | 🔤 | İzhâr hangi harflerde vaciptir? | Boğaz harflerinde (6 harf).
+77 | 🔤 | Tenvin veya nûn-i sâkinden sonra be harfi gelirse | İklâb
+78 | 🔤 | İklâbın hükmü | Vaciptir.
+79 | 👄 | Sakin mimden sonra harekeli mim gelirse | İdğâm-ı Misleyn Mealgunne
+80 | 🔤 | Sakin mimden sonra harekeli be gelirse | İhfâ-i Şefevî
+81 | 🔤 | Sakin mimden sonra mim ve be dışında bir harf gelirse | İzhâr-ı Şefevî
+82 | 〰️ | Med harfinden sonra hemze veya sükûn bulunmazsa | Medd-i Tabîî
+83 | 🔤 | Medd-i Tabîî'nin hükmü | Vaciptir, 1 elif uzatılır.
+84 | 🔤 | Aynı kelimede med harfinden sonra hemze gelirse | Medd-i Muttasıl
+85 | 🔤 | Medd-i Muttasıl'ın hükmü | Vaciptir.
+86 | 🔤 | Med harfi bir kelimede, hemze diğer kelimede olursa | Medd-i Munfasıl
+87 | 🔤 | Medd-i Munfasıl'ın hükmü | Caizdir.
+88 | 〰️ | Harf-i lînden sonra sükûn-i lâzım veya ârız gelirse | Medd-i Lîn
+89 | 🔤 | Medd-i Lîn'in hükmü | Caizdir.
+90 | 🔤 | Med harfinden sonra sükûn-i lâzım gelirse | Medd-i Lâzım
+91 | ⚫ | Med harfinden sonra şeddeli harf gelirse | Kelime-i Müsakkale
+92 | ⚪ | Med harfinden sonra cezim gelirse | Kelime-i Muhaffefe
+93 | 🔤 | Şeddeli harfte med örneği | Harf-i Müsakkale
+94 | 🔤 | Cezimli harfte med örneği | Harf-i Muhaffefe
+95 | 🔤 | Med harfinden sonra sükûn-i ârız gelirse | Medd-i Ârız
+96 | 🔤 | Medd-i Ârız'ın hükmü | Caizdir.
+97 | ⏳ | Ârızî sükûnun harekesi fetha olursa okunuş şekilleri | Tûl – Tevassut – Kasr
+98 | ⏳ | Ârızî sükûnun harekesi esre olursa okunuş şekilleri | Tûl – Tevassut – Kasr – Kasr ile Revm
+99 | ⏳ | Ârızî sükûnun harekesi ötre olursa okunuş şekilleri | Tûl – Tevassut – Kasr – Kasr ile Revm – Tûl ile İşmâm – Tevassut ile İşmâm – Kasr ile İşmâm
+100 | 〰️ | Kelime sonundaki harekeyi gizli sesle belirtmeye | Revm
+101 | 👄 | Dudakları öne doğru … (görselde kesik) | İşmâm
+106 | ⭐ | Teshîlin tek örneği | Fussilet 41/44
+107 | 📖 | Zamirin uzatılarak okunduğu örnek | Furkan 69
+108 | 🔤 | Râ'nın hem ince hem kalın okunduğu yer | Kullu Firkın örneği
+109 | 🛑 | Sözün tamamen bittiği yerde yapılan vakıf | Vakf-ı Tâm
+110 | ↩️ | Cümle tamam olup mana sonraki cümleyle ilgiliyse | Vakf-ı Kâfî
+111 | 🔗 | Cümle tamam olsa da lafız yönünden bağlantı varsa | Vakf-ı Hasen
+112 | ⚠️ | Mana tamamlanmadan durmaya | Vakf-ı Kabîh
+113 | ❗ | Vakf-ı Lâzım'ın hükmü | Durmak vaciptir.
+114 | ⏸️ | Vakf-ı Mutlak | Durmak iyi, geçmek caizdir.
+115 | ⭕ | Vakf-ı Câiz | Durmak da geçmek de caizdir.
+116 | ↪️ | Vasıl alameti | Geçmek iyi, durmak caizdir.
+117 | 🔤 | Önceki durakla aynı hükmü taşıyan durak | C işareti
+118 | ❓ | Vakf-ı Murahhas | Zaruret hâlinde durulabilir.
+119 | 🧍 | Rükû işareti | Konu bitimini gösterir, namazda rükû yapılabilir.
+120 | 🔠 | Vakf alameti (AB) | Durmak tercih edilir.
+121 | ⇄ | Vakf-ı Mücevvez | Durulabilir, geçmek daha uygundur.
+122 | ⚖️ | Birinde durulursa diğerinde durulmayan vakıf | Vakf-ı Muâneka (Murâkabe)
+123 | 🫁 | Nefes almadan çok kısa durmaya | Sekte
+124 | 📖 | Sekte örnekleri | Kehf, Yâsîn, Kıyâme, Mutaffifîn
+125 | 🔤 | Hâ-i sekt bulunan kelimeler | Bakara 259, En'âm 90, Hâkka 19, 20, 25, 26, 28, 29, Kâria 10
+126 | 🧑‍🏫 | Kıraat ilminde otorite olan kişiye | İmam
+127 | 👥 | Kıraat imamının rivayetini nakleden kişiye | Râvî
+128 | 🔗 | Râvîlerden gelen rivayet zincirine | Tarîk
+129 | 👤 | İmam olan kıraat âlimi | Âsım
+130 | 👤 | Âsım'ın râvîsi | Hafs
+131 | 🔗 | Hafs'ın tariklerinden biri | Ezrak (⚠️ Ezrak, Verş'in tarikidir; Hafs'ın tarikleri Ubeyd b. Sabbâh ve Amr b. Sabbâh'tır. Kaynaktaki bilgi hatalı görünüyor.)
+132 | 🧑‍🏫 | Yedi kıraat imamını sistemleştiren âlim | Ebû Bekir İbn Mücâhid
+133 | 👥 | İmam Mâlik ve Ahmed b. Hanbel'in takdir ettiği kıraat imamı | Nâfi
+134 | ⭐ | Nâfi'nin "güzel" lakabını verdiği râvî | Kâlûn
+135 | 🙂 | Yüzünün beyazlığından dolayı bu lakabı alan râvî | Verş
+136 | 🌍 | Mısır hariç Kuzey Afrika'da yaygın kıraat | Verş rivayeti

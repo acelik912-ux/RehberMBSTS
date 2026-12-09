@@ -1,0 +1,67 @@
+@tablo dkab-dsos | Din Sosyolojisi | 🏙️ | oabt
+!sutun Soru | Cevap
+## Klasik düşünürler
+1 | 👥 | Din kutsalın tecrübesidir | R. Otto
+2 | 🛡️ | Din, insan problemlerini çözme aracıdır | Freud
+3 | 💰 | Din halkın afyonudur | Karl Marx
+4 | 👥 | Din, bir cemaatin oluşmasını sağlayan ayin ve inançlar sistemidir | Émile Durkheim
+5 | 🏛️ | "Her şeyin ölçüsü Tanrıdır" diyen | Eflatun
+6 | 🏛️ | Devlet eseri | Eflatun
+7 | ✝️ | Tanrı Sitesi | Saint Augustin
+8 | 📖 | İlahiyat Mecmuası (Summa Theologica) | Aquinaslı Saint Thomas
+## Sosyoloji klasikleri
+9 | 👥 | Din sosyolojisi terimini ilk kullanan | Émile Durkheim
+10 | 📖 | İntihar eseri kime aittir? | Émile Durkheim
+11 | 📖 | Dinî Hayatın İlkel Biçimleri (Başlangıç Şekilleri) | Émile Durkheim
+12 | 👤 | Sosyoloji kavramını ilk kullanan | Auguste Comte
+13 | 📖 | Pozitivizmin İlmihali | Auguste Comte
+14 | 📊 | Üç Hal Yasası | Auguste Comte
+15 | 🍃 | Natüralizmi esas alan sosyolog | Max Müller
+16 | ⚙️ | Din sosyolojisini sistemleştiren | Max Weber
+17 | ⭐ | Sistematik din sosyolojisinin kurucusu | Max Weber
+## Max Weber ve J. Wach
+18 | 📖 | Din Sosyolojisi Hakkında Makaleler | Max Weber
+19 | 📖 | Protestan Ahlakı ve Kapitalizmin Ruhu | Max Weber
+20 | 📖 | Din Sosyolojisine Giriş | Joachim Wach
+21 | ⚖️ | Dinî deneyimi teorik, pratik ve sosyolojik olarak üçe ayıran | Joachim Wach
+## Teori ve kuramlar
+22 | 🔄 | Diyalektik din sosyolojisi ile ilgilenen | Karl Marx
+23 | 📖 | Kapital | Karl Marx
+24 | 🌳 | Evrimci din kuramını ortaya atan | Spencer
+25 | 🧠 | Marx'ın fikir babası | Feuerbach
+26 | 👻 | Dinin kaynağı animizmdir (ruhçuluktur) | E. Tylor
+27 | 🧙 | Dinin kaynağı büyüdür | J. Frazer
+## Modern din sosyolojisi
+28 | 👁️ | Görünmeyen Din | T. Luckmann
+29 | 👥 | Dinin Sosyal Gerçekliği | Peter Berger
+30 | ☂️ | Kutsal Şemsiye | Peter Berger
+31 | 🇺🇸 | Sivil din teorisi | Bellah
+32 | 🇺🇸 | Amerika'da Sivil Din makalesi | Bellah
+## İslam düşüncesi
+33 | 🪶 | Es-Siyâsetü'l-Medeniyye | Fârâbî
+34 | 🏙️ | El-Medînetü'l-Fâzıla | Fârâbî
+35 | ✴️ | İdeal Site | Gazâlî
+## İbn Haldun
+36 | 🌍 | "Coğrafya kaderdir" | İbn Haldun
+37 | 🔄 | Toplumların hayatında 5 tavır dönemi vardır | İbn Haldun
+38 | 📕 | Kitâbü'l-İber | İbn Haldun
+39 | 📕 | Mukaddime | İbn Haldun
+## Ahmet Cevdet Paşa
+40 | 📖 | Mukaddime'yi Türkçeye kazandıran | Ahmet Cevdet Paşa
+41 | 📖 | Tezâkir | Ahmet Cevdet Paşa
+## Ziya Gökalp
+42 | 👤 | Durkheim sosyolojisinin Türkiye'deki temsilcisi | Ziya Gökalp
+43 | 📖 | İlmî İçtimaî Dinî | Ziya Gökalp
+44 | 📖 | Türkiye'deki ilk din sosyolojisi kitabı | Ziya Gökalp – İlmî İçtimaî Dinî
+45 | 👥 | Milletler 3 aşamadan geçer (Kavim – Ümmet – Millet) | Ziya Gökalp
+## Prens Sabahattin
+46 | 👥 | Le Play temsilcisi | Prens Sabahattin
+47 | 📖 | Türkiye Nasıl Kurtulabilir | Prens Sabahattin
+## Cumhuriyet dönemi
+48 | 🪶 | Cumhuriyet döneminde din sosyolojisiyle ilgili ilk müstakil eseri yazan | Hilmi Ziya Ülken
+49 | 🧑‍🏫 | Cumhuriyet döneminde ilk din sosyolojisi öğretimi | Mehmet Karasan
+## Çağdaş düşünürler
+50 | 🌍 | Modern Dünya (Sistemi) Teorisi | Immanuel Wallerstein
+51 | 🕸️ | Küresel Dünya Düzensizliği | Zygmunt Bauman
+52 | 🌍 | Glokalleşme | Roland Robertson
+53 | 🌍 | Modernliğin Küreselleşmesi | Anthony Giddens

@@ -1,0 +1,83 @@
+@tablo dkab-fikih | Fıkıh – Hızlı Ezber | ⚖️ | fikih
+!sutun Konu / Soru | Cevap
+> Görselde 38–40 ve 69–70. satırlar yok.
+## Temel kaynaklar ve mezhepler
+1 | 📘 | Kitâbü'l-Harâc | Ebû Yûsuf
+2 | 👥 | İcma için ümmetin tamamını şart koşan âlim | Bâkıllânî
+3 | 🚫 | Sahabe icmaını kabul etmeyen mezhep | Şia
+4 | ⏳ | İcmanın kabulü için inkırâzü'l-asrı şart koşan âlim | Şâfiî
+5 | ✋ | Kıyasa şiddetle karşı çıkanlar | Zâhirî – Şia
+6 | ⚖️ | Kıyasa önem verenler | Hanefî – Şâfiî – Mâlikî
+7 | ⚖️ | Kıyası yetersiz görüp zor durumda kullanan | Hanbelî
+8 | 🤔 | İstihsanı en çok kullanan | Hanefî
+9 | 🤔 | İstihsanı en sert eleştiren | Şâfiî / İmam Şâfiî
+10 | 🌱 | İstıslahı en çok kullanan | Mâlikî
+11 | ⏳ | İstishabı en çok kullanan | Şâfiî – Gazâlî
+12 | 🛑 | Sedd-i zerâiyi en çok kullanan | Mâlikî – Hanbelî
+13 | 🕌 | Amel-i Ehl-i Medine'yi en çok kullanan mezhep | Mâlikî
+## İbadetler (abdest – namaz)
+14 | 💔 | Zorlama altında boşamayı geçerli sayan mezhep | Hanefî
+15 | 💧 | Başın tamamını mesh etmenin farz olduğunu söyleyen | Mâlikî – Hanbelî
+16 | 💧 | Abdestte tertibi farz kabul eden | Hanbelî – Şâfiî
+17 | 🫧 | Delk (ovalama) hangi mezhepte farz? | Mâlikî
+18 | 😄 | Namazda gülmeyi hem abdesti hem namazı bozan kabul eden | Hanefî
+19 | 🥾 | Meste hiç delik olmaması şartını arayan | Şâfiî – Hanbelî
+20 | 🥾 | Mest yürüyemeyecek duruma düşmemelidir diyen | Mâlikî
+21 | 🥾 | 3 küçük ayak parmağı büyüklüğünde sökük/delik olmamalıdır diyen | Hanefî
+22 | 🪨 | Teyemmümle namazdan sonra vakit içinde su bulunursa | Hanefî: Gerekmez; Şâfiî: İade gerekir
+23 | 👗 | Setr-i avreti sünnet kabul eden mezhep | Mâlikî
+24 | 🌅 | Ortalık aydınlanmadan kılmayı müstehap gören | İsfar – Hanefî
+25 | 🌙 | Tağlîs | Diğer 3 mezhep: Karanlıkta kılma
+## Fıkıh ve eserler
+26 | 💬 | "Fıkıh, kişinin lehine ve aleyhine olan şeyleri bilmesidir." diyen | Ebû Hanîfe
+27 | 📘 | Fıkıh usulüne dair ilk eser | İmam Şâfiî – Er-Risâle
+28 | 📘 | El-Mustasfâ | Gazâlî
+29 | 📘 | İslam Hukuk İlminin Esasları | Zekiyyüddin Şâban
+## Şeriatın kısımları ve fıkıh konuları
+30 | 📜 | Şeriatın nass yoluyla bildirilen kısmı | Şer'-i Münezzel
+31 | 💡 | Şeriatın içtihatla elde edilen kısmı | Şer'-i Müevvel
+32 | 📚 | Fıkıh konuları | İbadet; Münâkehât; Muâmelât; Ukûbât; Ferâiz
+## İslam hukuku ilimleri
+33 | 🏛️ | İdare, anayasa, vergi ve cezaları ihtiva eden alan | El-Ahkâmü's-Sultâniyye / Siyâsetü'ş-Şer'iyye
+34 | 🌍 | Devletler hukukuna ne denir? | Siyer
+35 | 📝 | Resmî ve hukuki yazışmaları, senetleri konu edinir | Şürût
+36 | 📚 | İslam hukukundaki küllî kaideleri ve benzer meseleleri konu edinir | Eşbâh ve Nezâir
+## Küllî kaideler
+37 | 🧩 | "Şek ile yakîn zâil olmaz" | Kesin olarak bilinen şey şüphe ile yok sayılamaz.
+## İcma
+41 | 👥 | İcma şartları | Müçtehidler; Hz. Peygamber'in vefatından sonra; Şer'î bir konuda ittifak
+42 | 👥 | Sükûtî icmada ümmetin tamamının fikir belirtmesini şart koşan âlim | Bâkıllânî
+43 | 👥 | İcma edilen hükümler | Yakînen sabittir, inkârı küfürdür.
+44 | 🛡️ | Ümmetin dalâlet üzere birleşmemesini ifade eden kavram | İsmetü'l-ümme
+## Kıyas
+45 | ⚖️ | Kıyasın maddeleri (rükünleri) | Asıl; Aslın hükmü; İllet; Fer'
+46 | ⚖️ | Kıyasa şiddetle karşı olan mezhep | Zâhirî
+47 | ⚖️ | Kıyasa önem veren mezhepler | Hanefî – Şâfiî – Mâlikî
+48 | ⚖️ | Kıyası yetersiz görüp zorunlu hâlde başvuran | Hanbelî
+## İstihsan
+49 | 🤔 | "Namazda gülmek abdesti de bozar." (örneği) | İstihsan
+50 | 🤔 | İstihsanı en çok kullanan | Hanefî
+51 | 🤔 | "İstihsan yapan kendi başına din koymuş olur." diyen | İmam Şâfiî
+## İstıslah
+52 | 🌱 | Menfaati sağlamak için kullanılan delil (celb-i menfaat, def'-i mazarrat) | İstıslah (Örn: Kur'an'ın mushaf hâline getirilmesi)
+53 | 🌱 | İstıslahı en çok kullanan | Mâlikî
+## İstishab
+54 | ⏳ | İstishabı çok kullananlar | İmam Şâfiî – Gazâlî – Mâlikî
+55 | ⏳ | Naslarda aksine düzenleme yoksa bir şeyden faydalanmanın mübah olduğuna hükmetmek | İbâha-i Asliyye İstishabı
+56 | ⏳ | Sebep ortadan kalkmadıkça hükmün devam ettiğini kabul eden istishab | Vasıf İstishabı
+## Sedd-i zerâi
+57 | 🛑 | Sedd-i zerâiyi çok kullanan | Mâlikî – Hanbelî
+## Tâbiûn dönemi ekolleri
+58 | 👥 | Tâbiûn dönemi Mekke hadis ekolü temsilcileri | Atâ; İkrime; Abdullah b. Ömer (⚠️ Abdullah b. Ömer genellikle Medine ile anılır; Mekke'de Mücâhid de sayılır.)
+59 | 👥 | Tâbiûn dönemi Medine ekolü temsilcisi | Saîd b. Müseyyib
+60 | 👥 | Tâbiûn dönemi Rey/Kûfe ekolü temsilcileri | Alkame b. Kays; İbrâhim en-Nehaî; Saîd b. Cübeyr
+## Fıkıh tarihi
+61 | 📜 | Fıkha dair ilk yazılı metinler hangi dönemde? | Tâbiûn dönemi
+62 | 🕌 | Müçtehid imamlar dönemi | Etbâü't-Tâbiîn dönemi, H. 2–4. yüzyıl
+63 | 🌟 | Fıkhın altın çağı | Müçtehid imamlar dönemi
+64 | 📚 | Fıkhın tedvin edilmesi hangi dönem? | Müçtehid imamlar dönemi
+65 | 💭 | Farazî konuların konuşulduğu dönem | Müçtehid imamlar dönemi
+## Ebû Hanîfe
+66 | 📖 | Ebû Hanîfe'nin başvurduğu kaynaklar | Kitap, Sünnet, İcma, Sahabe kavli, Kıyas, İstihsan
+67 | 🎁 | Zekât vermemek için hibe vermek | Hiyel
+68 | 👤 | Hiyel konusunda eleştirilen âlim | Ebû Hanîfe

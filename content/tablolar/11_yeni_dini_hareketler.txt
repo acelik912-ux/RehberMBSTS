@@ -1,0 +1,66 @@
+@tablo dkab-ydh | Yeni Dini Hareketler | 🧩 | dinler
+!sutun Soru | Cevap
+## Yehova Şahitleri
+1 | 👑 | Yehova Şahitleri kurucusu | Charles Russell
+2 | 👥 | Charles Russell hangi hareketin kurucusudur? | Yehova Şahitleri
+3 | ✡️ | Yahve ve Adonay adını birleştirerek Tanrı'yı ifade eden hareket | Yehova Şahitleri
+4 | 🚫 | Askerliğe, siyasete ve savaşa karşı olan hareket | Yehova Şahitleri
+5 | 📝 | 1881'de resmî dernek kuran, teslise inanmayan hareket | Yehova Şahitleri
+6 | 🌾 | Mucizevi buğday sattığını iddia eden kurucu | Charles Russell
+## Mormonlar
+7 | 🧑 | Mormonlar kurucusu | Joseph Smith
+8 | 👥 | Joseph Smith hangi hareketin kurucusudur? | Mormonlar
+9 | 🕊️ | İsa ve Melek Moroni'nin kendisine göründüğünü iddia eden hareket | Mormonlar
+10 | 📕 | Kitabını İncil ve Tevrat'ın devamı sayan hareket | Mormonlar
+11 | 📍 | Utah merkezli kurulan hareket | Mormonlar
+## Yedinci Gün Adventizmi
+12 | 🪑 | İsa Mesih'in krallığını kurmak için döneceğine inanan hareket | Yedinci Gün Adventizmi
+13 | 🧑 | Yedinci Gün Adventizmi kurucusu | William Miller
+14 | 📅 | 1844'te İsa gelecek kehanetinde bulunan hareket | Yedinci Gün Adventizmi
+15 | 👥 | Kendilerini Ahir Zaman Cemaati gören hareket | Yedinci Gün Adventizmi
+16 | ⛪ | William Miller'in kurduğu hareket | Yedinci Gün Adventizmi
+## Moonculuk
+17 | ☯️ | Moonculuk kurucusu | Sun Myung Moon
+18 | 👥 | Sun Myung Moon hangi hareketin kurucusudur? | Moonculuk
+19 | ⛪ | Birleşik Kilise hangi hareketin adıdır? | Moonculuk
+20 | 🕊️ | Kutsal Ruh Birliği hangi hareketin adıdır? | Moonculuk
+21 | 📕 | İlahi Prensip kitabı hangi harekete aittir? | Moonculuk
+22 | 💬 | Allah, Buda ve Musa ile konuştuğunu söyleyen hareket | Moonculuk
+23 | 🇰🇷 | Seul'de Birleşik Kilise'yi kuran hareket | Moonculuk
+24 | 🌏 | Uzak Doğu ve Hristiyan unsurlarını birleştiren hareket | Moonculuk
+25 | 💍 | Stadyumlarda toplu nikâh törenleri yapan hareket | Moonculuk
+## Nation of Islam
+26 | ☪️ | Nation of Islam kurucusu | Wallace D. Fard
+27 | 👥 | Wallace D. Fard hangi hareketi kurmuştur? | Nation of Islam
+28 | 🇺🇸 | ABD'de siyahi Müslümanları savunan hareket | Nation of Islam
+29 | ✊ | Siyahların Allah'ın seçkin kulları olduğunu savunan hareket | Nation of Islam
+30 | 🧑 | Elijah Muhammed hangi hareketin önderidir? | Nation of Islam
+31 | ⭐ | Nation of Islam'ın lideri | Elijah Muhammed
+32 | 👤 | Malcolm X'in İslam'ı kabulünde etkili olan hareket | Nation of Islam
+33 | 👥 | İlk insanların siyah olduğunu savunan hareket | Nation of Islam
+## Hare Krişna
+34 | 🕉️ | Hinduizmin esaslarını savunan hareket | Hare Krishna
+35 | ☮️ | Hippi kökenli gençlerin ilgi gösterdiği hareket | Hare Krishna
+## Tanrının Çocukları
+36 | 👥 | David Berg tarafından kurulan hareket | Tanrının Çocukları
+37 | 👤 | Tanrının Çocukları hareketinin kurucusu | David Berg
+38 | 📢 | Kendisini ahir zaman peygamberi gören kişi | David Berg
+39 | ❤️ | Tanrının Çocukları hareketi (kurucusu) | David Berg
+## Halkın Mabedi
+40 | 👤 | Jim Jones hangi hareketin kurucusudur? | Halkın Mabedi
+41 | 👤 | Halkın Mabedi kurucusu | Jim Jones
+42 | 🌴 | 1977'de Guyana'da Jonestown'u kuran hareket | Halkın Mabedi
+43 | ☠️ | 1978'de 911 kişinin toplu ölümüyle anılan hareket | Halkın Mabedi
+## Transandantal Meditasyon
+44 | 🧘 | Maharishi Mahesh'in kurduğu hareket | Transandantal Meditasyon
+45 | 🧠 | Özel meditasyonla aydınlanmayı amaçlayan hareket | Transandantal Meditasyon
+46 | 😄 | "Kıkırdayan Guru" lakaplı kişi | Maharishi Mahesh
+47 | 🌐 | 2000'de Dünya Barışı Ülkesi kurmaya çalışan hareket | Transandantal Meditasyon
+48 | 🕉️ | Kişiye özel mantraları olan hareket | Transandantal Meditasyon
+## Sayentoloji
+49 | 👤 | Ron Hubbard hangi hareketin kurucusudur? | Sayentoloji
+50 | 👤 | Sayentoloji hareketinin kurucusu | Ron Hubbard
+51 | ⚛️ | Bilim dini olarak adlandırılan hareket | Sayentoloji
+52 | 📘 | Bilim kurgu yazarı olan kurucu | Ron Hubbard
+53 | 📕 | Dianetik kitabı kime aittir? | Sayentoloji (Ron Hubbard)
+54 | 🔗 | Ruhları bedenlerinden kurtarmayı amaçlayan hareket | Sayentoloji

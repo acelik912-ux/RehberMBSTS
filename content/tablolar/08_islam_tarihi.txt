@@ -1,0 +1,106 @@
+@tablo dkab-tarih | İslam Tarihi | 🌙 | siyer
+!sutun Konu | Cevap
+> Görselde 20 ve 40. maddelerin cevabı kesik; 60, 80 ve 100. maddeler yok.
+## İslam öncesi Arabistan
+1 | 🏰 | Kuzey Arabistan'da kurulan devletler | Nabatîler, Tedmürlüler, Gassânîler, Hîreliler (Lahmîler), Kindeliler
+2 | 🏛️ | Merkezi Petra olan devlet | Nabatîler
+3 | 🏛️ | Kitabeleri günümüze ulaşan, Palmyra olarak da bilinen devlet | Tedmürlüler
+4 | ✝️ | Hz. Ömer döneminde Yermük'ten sonra fethedilen, Hristiyan Arap devleti | Gassânîler
+5 | 👑 | Münzir hükümdarlarıyla tanınan devlet | Hîreliler (Lahmîler)
+6 | 🌴 | Hucr b. Amr'ın kurduğu devlet | Kindeliler
+7 | 🗺️ | Güney Arabistan devletleri | Main, Sebe, Himyer
+8 | 🧱 | Me'rib (Arim) Seddi ile meşhur devlet | Sebe
+9 | 🔥 | Zûnüvâs'ın Hristiyanları yaktığı devlet | Himyer
+10 | ⛺ | Hicaz'daki ilk kabile | Amâlika
+11 | 🗿 | Mekke'ye put getiren kişi | Amr b. Luhay
+12 | ⚫ | Hacerülesved'i götüren kabile | Cürhümlüler
+13 | 🧔 | Kureyş adını veren kişi | Fihr b. Mâlik
+14 | 👑 | "Mücemmi" lakaplı kişi | Kusay b. Kilâb
+15 | 🤝 | Hılfü'l-Mutayyibîn | Abdümenâf oğulları
+16 | 🤝 | Ahlâf (Hılfü'l-Ekâtiddem) | Abdüddâr oğulları
+17 | 🗿 | En büyük put | Hübel
+18 | 🗿 | Sakîf kabilesinin putu | Lât
+19 | 🗿 | En eski put | Menât
+20 | 🗿 | Anne olarak görülen put | (görselde kesik)
+## Cahiliye hayatı
+21 | ⛺ | En meşhur panayır | Ukâz
+22 | ⛺ | Ukâz'dan sonra kurulan panayır | Mecenne
+23 | ⛺ | Mecenne'den sonra kurulan panayır | Zülmecâz
+24 | ⛺ | Recep ayında kurulan panayır | Hubâşe
+25 | 🏛️ | Arab-ı Bâide | Âd, Semûd, Medyen, Amâlika
+26 | 🌴 | Arab-ı Âribe | Kahtânîler
+27 | 👥 | Arab-ı Müsta'ribe | İsmâiloğulları (Adnânîler)
+28 | 📜 | Ticaret anlaşması | İlâf
+29 | 🚶 | En büyük ceza | Kabileden kovma (Hul')
+30 | ⚔️ | Haram aylarda yapılan savaş | Ficâr
+31 | 🤝 | Dostluk anlaşması | Velâ
+32 | 👪 | Büyük oğlun üvey annesiyle evlenmesi | Makt Nikâhı
+33 | 👪 | Eşini başka erkeğe sunma | İstibdâ Nikâhı
+34 | 👪 | Mehirsiz kız değişimi | Şiğâr Nikâhı
+35 | 🔄 | Eş değiştirme | Bedel Nikâhı
+36 | 📖 | Hz. Muhammed isminin geçtiği sureler | Âl-i İmrân 144, Ahzâb 40, Muhammed 2, Fetih 29
+37 | 👥 | Hılfü'l-Fudûl'un sebebi | Âs b. Vâil'in haksızlığı
+38 | 🏠 | Hılfü'l-Fudûl toplantısı | Abdullah b. Cüd'ân'ın evi
+39 | 🎤 | Kuss b. Sâide'nin konuşması | Ukâz Panayırı
+40 | 🕋 | Kâbe hakemliğinde "İlk giren hakem olsun." (diyen) | (görselde kesik)
+## Mekke dönemi
+41 | 🚢 | Kâbe'yi Bizans gemisi kerestesiyle tamir eden | Bâkûm er-Rûmî
+42 | 🧔 | Asıl adı Amr b. Hişâm olan kişi | Ebû Cehil
+43 | 📖 | Zorla inkâr eden mümin | Nahl 106 (Ammâr b. Yâsir)
+44 | 🌴 | Tebbet Suresi'nde adı geçen | Ebû Leheb
+45 | 🪙 | Tekâsür Suresi'ne konu olan zengin | Velîd b. Muğîre
+46 | 😠 | "Soyu kurudu" diyen kişi | Âs b. Vâil
+47 | 💬 | "6 ay senin dinin, 6 ay benim dinim" diyen | Utbe b. Rebîa
+48 | 📢 | Davetin aşamaları | Müddessir 1-5 → Şuarâ 214 → Hicr 94
+49 | 🚢 | I. Habeşistan Hicreti (615) | 4 kadın, 11 erkek, başkan Hz. Osman
+50 | 👥 | II. Habeşistan Hicreti'nde Necâşî ile konuşan müşrikler | Amr b. Âs, Abdullah b. Rebîa
+51 | ⭐ | Garânik olayı | Necm 19-20
+52 | 🚫 | Boykot yılları | 616-619
+53 | 📜 | Boykot metnini yazan | Mansûr b. İkrime
+54 | 😢 | Hüzün yılı | 620
+55 | 🤝 | I. Akabe görüşmesi | 618
+56 | 👥 | İlk Medineli Müslümanlar | 6 kişi
+57 | 🤲 | I. Akabe Biatı (Bey'atü'n-Nisâ) | 621
+58 | 📅 | I. Akabe Biatı tarihi | 621
+59 | 🗡️ | II. Akabe Biatı (Bey'atü'l-Harp) | 622
+## Miraç ve hicret
+61 | 🌙 | Miraç | Recep ayının 27. gecesi (621)
+62 | 🎁 | Miraçta verilenler | 5 vakit namaz, Bakara'nın son iki ayeti, şirk koşmayanların cennete gireceği müjdesi
+63 | 🐪 | Hicret tarihi | 622
+64 | 🚶 | İlk hicret eden | Ebû Seleme
+65 | 🚶 | Son hicret eden | Hz. Abbas
+66 | 🧭 | Hicret yol kılavuzu | Abdullah b. Ureykıt
+67 | 🧕 | Zâtü'n-Nitâkayn | Esmâ bint Ebû Bekir
+68 | 🐎 | Atının ayakları kuma batan kişi | Sürâka b. Mâlik
+69 | 🏡 | Kuba'da misafir olunan kişi | Külsûm b. Hidm
+## Medine dönemi
+70 | 🏠 | Bekârlar evi | Sa'd b. Heyseme'nin evi
+71 | 🕌 | Takva üzerine kurulan ilk mescit | Kuba Mescidi
+72 | ⛰️ | İlk cuma namazı | Rânûnâ Vadisi
+73 | ❤️ | Mihmandâr-ı Resûl | Ebû Eyyûb el-Ensârî
+74 | 👶 | Medine'de doğan ilk Müslüman çocuk | Abdullah b. Zübeyr
+75 | 🧎 | Namazın 2 rekâttan 4 rekâta çıkarılması | Hicretten 1 ay sonra
+76 | 📜 | Medine Vesikası'nın hazırlandığı ev | Enes b. Mâlik'in evi
+77 | 🕌 | Ezanın başlaması | Hicrî 1-2. yıl
+78 | ☁️ | Ezanı rüyasında gören sahabi | Abdullah b. Zeyd
+79 | 🕋 | Kıble değişimi ayeti | Bakara 144
+81 | 📋 | İlk nüfus sayımını yapan | Ka'b b. Mâlik
+82 | 📅 | Cuma namazının farz olması | Hicrî 1. yıl
+83 | 🌙 | Ramazan orucunun farz olması | Hicrî 2. yıl
+84 | 💰 | Zekâtın farz olması | Hicrî 2. yıl
+## Seriyyeler ve gazveler
+85 | ⚔️ | Sîfü'l-Bahr Seriyyesi komutanı | Hz. Hamza
+86 | 🐟 | Habat yaprağı ve amber balığı olayı | Sîfü'l-Bahr Seriyyesi
+87 | 🚩 | Râbiğ Seriyyesi komutanı | Ubeyde b. Hâris
+88 | 🏹 | İlk ok atan sahabi | Sa'd b. Ebû Vakkâs
+89 | 🐎 | Bedir öncesi dört seriyye | Sîfü'l-Bahr, Râbiğ, Harrâr, Batn-ı Nahle
+90 | 🛡️ | Bedir öncesi gazveler | Ebvâ, Buvât, Bedrü'l-Ûlâ, Zülüşeyre
+91 | 🚩 | Harrâr Seriyyesi komutanı | Sa'd b. Ebû Vakkâs
+92 | 🗡️ | Haram ayda Amr b. Hadramî'nin öldürüldüğü seriyye | Batn-ı Nahle
+93 | 🌴 | İlk askerî sefer | Veddân (Ebvâ) Gazvesi
+94 | 🌴 | Veddân Gazvesi | Ebvâ
+95 | 🌴 | Safvân Gazvesi | Bedrü'l-Ûlâ
+96 | 🤝 | Müdlicoğulları ile sulh yapılan gazve | Zülüşeyre
+97 | 📖 | Savaşa izin veren ayet | Hac 39-40
+98 | 📖 | Batn-ı Nahle üzerine inen ayet | Bakara 217
+99 | ⚔️ | İslam savaş hukukunun temellerinin atıldığı savaş | Bedir
