@@ -581,3 +581,33 @@ Bkz. [[mutevatir]], [[meshur]].
 @img sema/ravi_tan.png
 @img sema/tahammul_kod.png
 > Kullanım: Her kodu söyle, sonra kapatıp açılımını yaz. Yazamadığın kodun maddesine dön: [[merfu]], [[meshur]], [[mutabi]], [[zayif]], [[ravi-tan]], [[tahammul-yollari]], [[kutub-i-sitte]].
+
+@@ riyazus-salihin | Riyâzü's-Sâlihîn ve öne çıkan ahlâk hadisleri | Eser türleri | Nevevî; ihlâs ve niyet; ahlâk hadisleri |
+= Nevevî'nin âyet ve hadislerle ahlâk ve âdâbı konu konu derlediği eser ile sınavda öne çıkan hadis temaları.
+- Müellifi **Nevevî**; ilk babı **ihlâs ve niyet**, ilk hadisi "Ameller niyetlere göredir".
+## Tema → hadis anahtarı
+- **Kolaylık**: "Kolaylaştırın, zorlaştırmayın" (Muâz ve Ebû Mûsâ'ya); "Din kolaylıktır".
+- **Dil**: "Ya hayır söylesin ya sussun"; "Müslüman, elinden ve dilinden emin olunandır"; "Duyduğunu söylemesi yalan olarak yeter".
+- **Kul hakkı**: **Müflis** hadisi; "Zulüm kıyamet günü karanlıklardır"; "Haksız alınan bir karış toprak".
+- **Komşu ve akraba**: "Cebrâil komşu hakkında o kadar tavsiye etti ki..."; "Rızkının bollaşmasını isteyen akrabasını gözetsin".
+- **Merhamet**: "Merhamet etmeyene merhamet edilmez" (Akra' b. Hâbis); susamış köpeğe su veren.
+- **Öfke ve haset**: "Güçlü, öfke anında kendine hâkim olandır"; "Haset iyilikleri yer".
+- **Gıybet**: "Kardeşini hoşlanmayacağı şeyle anman"; doğru değilse **bühtan**.
+- **Münafık alameti**: Yalan, sözünde durmamak, emanete hıyanet.
+- **Zaman**: "İki nimet: sağlık ve boş vakit"; "Beş şeyden önce beş şeyin kıymetini bil".
+- **Ölümden sonra devam eden üç amel**: Sadaka-i câriye, faydalı ilim, hayırlı evlat.
+- **Yedi sınıf**: Adil yönetici, mescide bağlı kişi, gizli sadaka veren...
+- **Sevgi ve kardeşlik**: "Selâmı yayın"; "Hediyeleşin"; "Kişi sevdiğiyle beraberdir"; "Mümin müminin aynasıdır".
+- **Diğer**: "Dünyada garip gibi ol" (İbn Ömer); "Güzel bir çığır açan"; "Allah suretlere değil, kalplere bakar"; "Utanmıyorsan dilediğini yap".
+Bkz. [[erbaun]].
+
+@@ sahabe-rivayet | Sahâbe döneminde rivayet ve hadisin korunması | Hadis tarihi | sahâbenin adaleti; müksirûn; rivayet bi'l-mânâ; rıhle; istidrâk; uydurma sebepleri |
+= Sahâbenin hadis rivayetindeki titizliği ve hadislerin uydurmalardan korunması için alınan tedbirler.
+- **Sahâbenin adaleti**: Ehl-i sünnete göre sahâbenin hepsi adildir; ayrıca cerh-ta'dîle tabi tutulmaz. Bu yüzden **mürsel-i sahâbî** kabul edilir.
+- **Müksirûn** (binden fazla rivayet): Ebû Hüreyre, İbn Ömer, Enes, Hz. Âişe, İbn Abbas, Câbir, Ebû Saîd el-Hudrî.
+- **Titizlik**: Hz. Ömer, Ebû Mûsâ'dan şahit istedi (istizan hadisi); Hz. Ali râviye yemin ettirirdi (Ebû Bekir hariç); Hz. Âişe bazı rivayetleri Kur'an'a dayanarak düzeltti (Zerkeşî, *el-İcâbe*).
+- **Rıhle**: Bir hadis için yolculuk (Câbir'in Şam'a bir aylık yolculuğu).
+- **Yazı**: Önce "Kur'an dışında yazmayın" (karışmasın diye), sonra izin ("Ebû Şâh'a yazın"; Abdullah b. Amr'ın Sahîfe-i Sâdıka'sı). Bkz. [[sahife]].
+- **Rivayet bi'l-mânâ**: Dili ve anlamı iyi bilen râvinin anlamı aktarması caizdir.
+- **Uydurma sebepleri**: Siyasi ayrılık, mezhep taassubu, iyi niyetle teşvik, kıssacılık. Tedbir: **isnad** ("İsnad dindendir" — Abdullah b. Mübârek) ve [[cerh-tadil]]. "Kim bana bilerek yalan isnat ederse..." hadisi lafzî mütevâtirdir.
+Bkz. [[mevzu]].

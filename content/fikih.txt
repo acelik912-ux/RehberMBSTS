@@ -889,3 +889,31 @@ Eğitilmiş av hayvanı (**cârih**) besmeleyle gönderilmeli, avdan yememiş ol
 - **Hakkul'ibâd**: kişi menfaati; sahibi bağışlayabilir.
 - Karışık haklar: ağırlık hangisindeyse ona bağlanır.
 && 🗂️⚖️ | Üç çekmeceli bir dolap: İbâdât (seccade), Muâmelât (tartı ve imza), Ukûbât (tokmak). Yanında iki anahtar: biri yalnızca Allah'ın (kimse bırakamaz), biri kulun (sahibi bırakabilir).
+
+@@ hac-cezalari | Hac ve ihram cezaları | İbadetler: zekât, hac, kurban | dem; bedene; sadaka; ceza orucu; ihram yasakları |
+= İhram yasaklarının çiğnenmesi veya haccın vâciplerinin terki hâlinde gereken cezalar (Hanefî).
+## Ceza türleri
+- **Bedene** (deve veya sığır): Cünüp veya hayızlı olarak ziyaret tavafı (temiz olarak iade edilirse düşer); Arafat'tan sonra tıraştan önce cinsel ilişki.
+- **Dem** (koyun-keçi): Bir uzvun tamamına koku; bir gün boyu dikişli giymek; başın dörtte birini tıraş; bir el veya ayağın tırnaklarının tamamını kesmek; vâcip terki (Müzdelife vakfesi, veda tavafı, Arafat'tan güneş batmadan ayrılmak, ziyaret tavafını bayram günlerinden sonraya bırakmak — Ebû Hanîfe).
+- **Sadaka** (fitre miktarı): Uzvun bir kısmına koku, bir günden az dikişli giymek, başın dörtte birinden azını tıraş.
+- **Av cezası**: Öldürdüğünün dengi (Mâide 95).
+## İlkeler
+- Hanefîlere göre yasak unutarak veya bilmeyerek yapılsa da ceza gerekir.
+- Arafat vakfesinden önce cinsel ilişki haccı bozar: menâsik tamamlanır, kurban kesilir, hac kaza edilir.
+- Özür (hastalık, yaşlılık) sebebiyle vâcip terk edilirse ceza gerekmez (örnek: Müzdelife'den erken ayrılmak).
+- Hedy ve dem kurbanları **Harem** bölgesinde kesilir. Kurbana gücü yetmeyen temettü hacısı 3+7 gün oruç tutar (Bakara 196).
+- İhramlıya serbest olanlar: gölgelenmek, Hanefîlere göre nikâh akdi.
+%% "Büyük suça büyük hayvan": Bedene > Dem > Sadaka.
+Bkz. [[hac]], [[tahallul]], [[ihsar-fevat]].
+
+@@ guncel-fetvalar | Güncel konularda Din İşleri Yüksek Kurulu yaklaşımı | Muâmelât | DİYK; hilal; temkin; altın nisabı; kredi kartı; taksitli satış; kan bağışı; piyango; vekâletle kurban |
+= Diyanet'in uygulamalarında ve Din İşleri Yüksek Kurulunun yayımlanmış görüşlerinde öne çıkan güncel konular (ayrıntıları Kurulun güncel kararlarından kontrol edin).
+- **Takvim**: Kamerî aylar **1978 İstanbul Hilal Konferansı** kararlarına göre astronomik hesapla belirlenir. Namaz vakitlerine ihtiyat için **temkin** eklenir.
+- **Altın nisabı**: Diyanet uygulamasında **80,18 gram** (20 miskal). Gümüşte 200 dirhem.
+- **Kredi kartı**: Borç zamanında ödenip faize düşülmemek şartıyla kullanılabilir.
+- **Taksitli (vadeli) satış**: Fiyat akit sırasında kesinleşirse peşinden yüksek olması caizdir; gecikmeye bağlı sonradan artış faizdir.
+- **Kan bağışı**: Hayat kurtarmaya vesile olduğu için caizdir (Mâide 32).
+- **Piyango ve şans oyunları**: Kumar kapsamında; caiz değil (Mâide 90).
+- **Zekât ve kurbanın vekâletle verilmesi**: Caizdir; vekil zekâtı fakire temlik eder, kurbanı vaktinde keser ([[ibadette-vekalet]]).
+- **Organ bağışı** ve tıbbi konularda Kurul, zaruret ve fayda ölçülerini dikkate alır.
+!! Bu maddedeki ifadeler özet niteliğindedir; sınavdan önce Kurulun resmî sitesindeki güncel metinlerle karşılaştırın.

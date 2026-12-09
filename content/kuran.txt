@@ -260,3 +260,158 @@ Bkz. [[tefsir-ekolleri]], [[israiliyat]].
 - **İctimâî**: Toplumsal meseleleri Kur'an ışığında inceler; muhatapların sosyal, bireysel ve toplumsal ihtiyaçlarını ve güncel hayatı merkeze alır.
 - **İlim ve konu merkezli (ihtisas) tefsir**: Belli konuları merkeze alır → **ahkâm tefsirleri** ve **konulu tefsirler**.
 Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]].
+
+@area kuran
+
+@@ vahiy | Vahiy ve geliş şekilleri | Kur'an tarihi | sâdık rüya; çan sesi; Dıhye suretinde; ilham; Şûrâ 51 |
+= Allah'ın peygamberlerine bildirmek istediklerini olağan dışı bir yolla iletmesi.
+## Geliş şekilleri
+- **Sâdık rüya**: Vahyin başlangıcı.
+- **Melek görünmeden kalbe bildirmesi**.
+- **Meleğin insan suretinde gelmesi**: Çoğunlukla **Dıhye el-Kelbî** suretinde; Cibrîl hadisinde tanınmayan bir yolcu suretinde.
+- **Çan sesi gibi**: En ağır gelen şekil.
+- **Meleğin asıl suretinde görünmesi**.
+- **Perde arkasından** konuşma (Mi'râc). Şûrâ 51 bu yolları özetler.
+## Bilinmesi gerekenler
+- Kur'an'ı getiren melek: **Cebrâil** = er-Rûhu'l-emîn (Şuarâ 193), Rûhu'l-kudüs (Bakara 97).
+- **Vahiy – ilham**: Vahiy peygamberlere gelir ve bağlayıcıdır; ilham herkese olabilir, dinî hüküm kaynağı değildir.
+- Hz. Peygamber vahyi unutmamak için acele edince **Kıyâme 16–19** indi: "Onu toplamak ve okutmak bize aittir."
+- **Arza**: Her Ramazan Cebrâil ile Kur'an'ın karşılıklı okunması; son yıl iki kez (**arza-i ahîre**).
+%% "RüKİÇAP" → Rüya · Kalbe · İnsan suretinde · Çan sesi · Asıl suret · Perde arkası.
+
+@@ kuran-isimleri | Kur'an'ın isimleri ve sayısal bilgiler | Kur'an tarihi | Furkân; Zikr; Kitâb; Hüdâ; Nûr; sûre; âyet; cüz; hizb; mukattaa; Zehrâveyn; Muavvizeteyn |
+= Kur'an'ın kendisi için kullandığı isimler ve mushafla ilgili sık sorulan sayısal bilgiler.
+## İsimleri
+- **Kur'an**: Okunan. **Furkân**: Hak ile bâtılı ayıran. **Zikr**: Hatırlatıcı öğüt (Hicr 9). **Kitâb**: Yazılıp toplanan. **Hüdâ, Nûr, Şifâ, Rahmet**.
+- "Mushaf" adı Hz. Ebû Bekir döneminde toplanan nüshaya verildi.
+## Sayılar
+- **114 sûre**; Kûfe sayımına göre **6236 âyet** (sayım farkı âyet sonlarının belirlenmesinden). Yaygın görüş: **86 Mekkî, 28 Medenî**. İniş süresi: ~13 yıl Mekke + 10 yıl Medine.
+- **30 cüz – 60 hizb**; hizbin dörtte biri **rub'**; namazda okunan yaklaşık on âyetlik bölüm **aşr-ı şerif**.
+- En uzun sûre Bakara, en kısa Kevser; en uzun âyet **Bakara 282** (müdâyene).
+- **Hurûf-ı mukattaa**: 29 sûrenin başında; tekrarsız 14 harf.
+- Besmele: Tevbe hariç her sûrenin başında; Neml 30'da ikinci kez.
+## Sûre lakapları
+- Fâtiha: Ümmü'l-kitâb, **Seb'u'l-mesânî** (Hicr 87), el-Esâs, eş-Şifâ, es-Salât. Yâsîn: Kur'an'ın kalbi.
+- **Zehrâveyn**: Bakara + Âl-i İmrân. **Muavvizeteyn**: Felak + Nâs.
+- Hayvan adı taşıyanlar: Bakara (inek), En'âm, Nahl (arı), Neml (karınca), Ankebût (örümcek), Fil, Âdiyât.
+- Peygamber adı taşıyanlar: Yûnus, Hûd, Yûsuf, İbrâhîm, Nûh, Muhammed (Mûsâ adında sûre yoktur).
+
+@@ harf-sifatlari | Mahreç, harf sıfatları ve ra/lâm hükümleri | Tecvid | mahreç; hems; cehr; isti'lâ; kalkale; tefhîm; terkîk; lafzatullah; şemsî; kamerî |
+= Harflerin çıkış yerleri ve onları birbirinden ayıran sıfatlar.
+- **Mahreç**: Harfin çıktığı yer; yaygın kabule göre **17** (boğaz, dil, dudak, ağız boşluğu, geniz).
+- **Hems**: Nefesin aktığı harfler → "**fehassehû şahsun sekete**". Zıddı **cehr**.
+- **İsti'lâ** (her zaman kalın) → "**hussa dağtın kız**" (hı, sad, dad, ğayn, tı, kâf, zı).
+- **Kalkale** → "**kutbu cedin**" (kâf, tı, be, cim, dal): Sakin olunca sarsılarak okunur. Kelime ortasında **suğrâ**, sonunda vakıfla **kübrâ**.
+- **Tefhîm** kalın, **terkîk** ince okumaktır.
+## Ra
+- Üstün veya ötreliyse kalın, **esreliyse ince**. Sakinse önceki harfe bakılır: "Fir'avn" (önce esre) ince.
+- Vakıfta önünde sakin ye varsa ince: "hayr".
+## Lafzatullah
+- Önceki harf üstün/ötreli → lâm kalın; esreli → ince ("Bismillâh").
+## Lâm-ı tarif
+- **Şemsî** 14 harf: Lâm okunmaz, idgam olur ("eş-şems"). **Kamerî** 14 harf: Lâm okunur ("el-kamer").
+- **Şedde**: Harf iki harf hükmündedir. **Gunne**: Genizden gelen ses; şeddeli nûn ve mîmde bir elif miktarı.
+
+@@ hafs-ozel | Hafs rivayetinin özel okuyuşları | Tecvid | sekte; imâle; teshîl; işmâm; Mecrâhâ; ea'cemiyyün |
+= Türkiye'de okunan Âsım kıraati Hafs rivayetinde kuralın dışına çıkan ve sınavda sorulan özel yerler.
+- **Sekte** (nefes almadan kısa duraklama) 4 yerde: **Kehf 1** (ıvecâ), **Yâsîn 52** (merkadinâ), **Kıyâme 27** (men râk), **Mutaffifîn 14** (bel râne).
+- **İmâle** tek yerde: **Hûd 41** "Mecrâhâ" → "mecrêhâ".
+- **Teshîl** tek yerde: **Fussilet 44** "ea'cemiyyün" (ikinci hemze yumuşak).
+- **İşmâm**: Yûsuf 11 "te'mennâ" kelimesinde dudakları büzmek.
+- Med uzunlukları (Şâtıbiyye tarikiyle): Muttasıl ve munfasıl 4–5 elif; lâzım 6 elif; [[med]].
+- Hafs, Kûfeli kıraat imamı **Âsım**'ın râvisidir ([[kiraat]]); Kuzey Afrika'da **Verş**, Libya-Tunus'ta **Kâlûn** (ikisi de Nâfi'den) yaygındır.
+%% Sekte kodu: "**K**ehf **Y**olunda **K**ıyamet **M**ühürlü" → Kehf 1, Yâsîn 52, Kıyâme 27, Mutaffifîn 14.
+
+@@ tilavet-adab | Tilâvet secdesi ve Kur'an okuma âdâbı | Tecvid | secde âyetleri; hıfz; lahn-i celî; lahn-i hafî; tahkîk; tedvîr; hadr; mukabele; hatim |
+= Kur'an okumanın hükümleri, edepleri ve secde âyetleri.
+## Tilâvet secdesi
+- Hanefîlere göre **vâcip**; okuyan da dinleyen de yapar. Aynı mecliste aynı âyet tekrarlanırsa bir secde yeter.
+- Hanefîlere göre **14 yer**: A'râf, Ra'd, Nahl, İsrâ, Meryem, Hac (1. secde), Furkân, Neml, Secde, Sâd, Fussilet, Necm, İnşikâk, Alak. İlki A'râf 206, sonu Alak 19.
+## Hükümler
+- **Hıfz**: Namaza yetecek kadarı farz-ı ayn, tamamı farz-ı kifâye.
+- **Tecvid**: Okuyan herkes için gerekli; ayrıntılı ilmi farz-ı kifâye. "Kur'an'ı tertîl ile oku" (Müzzemmil 4).
+- **Lahn-i celî**: Anlamı bozan açık hata (haram). **Lahn-i hafî**: Tecvid inceliklerindeki hata.
+- Abdestsiz kişi ezberden okuyabilir, mushafa dokunamaz (Vâkıa 79). Cünüp okuyamaz.
+- Başlarken **istiâze** sünnet (Nahl 98). "Âmin" ve "Sadakallâhü'l-azîm" Kur'an'dan değildir.
+## Okuma çeşitleri
+- **Tahkîk** (en ağır), **tedvîr** (orta), **hadr** (hızlı). **Mukabele**: Birinin okuyup diğerlerinin takip etmesi.
+- Hatim tavsiyesi: Bir ayda; üç günden kısa sürede okuyanın anlayamayacağı bildirilir.
+%% Secde sûreleri: "A Ra Na İ Me Ha Fu Ne Se Sa Fu Ne İn A".
+
+@@ icaz-kissa | İ'câz, tehaddî ve Kur'an'ın anlatım yolları | Kur'an'da kıssalar | i'câz; tehaddî; kasem; emsâl; kıssa; ahsenü'l-kasas |
+= Kur'an'ın benzerinin getirilemeyişi ve öğretirken kullandığı yemin, benzetme ve kıssa gibi yollar.
+- **Tehaddî**: "Benzerini getirin" meydan okuması (Bakara 23, Yûnus 38, Hûd 13, İsrâ 88).
+- **İ'câz yönleri**: Dil ve üslup, gaybdan haberler, 23 yılda inmesine rağmen çelişkisizlik (Nisâ 82).
+- **Kasem** (yemin): Asr, Fecr, Duhâ, Tîn gibi sûreler yeminle başlar.
+- **Emsâl** (benzetme): Örümcek evi (Ankebût 41), nur âyeti (Nûr 35).
+- **Kıssalar**: Amaç ibret ve teselli; ayrıntılı kronoloji değil (Yûsuf 111). "**Ahsenü'l-kasas**": Yûsuf kıssası (tek sûrede bütünlük). En çok anlatılan: **Mûsâ**.
+- Kur'an'da adı geçen 25 peygamber; adı geçen tek kadın **Meryem**; tek sahâbî **Zeyd**. Hz. Âdem'in eşinin adı geçmez.
+Bkz. [[kavimler]].
+
+@area tefsir
+
+@@ tefsir-eserleri | Başlıca tefsirler ve müellifleri | Tefsir çeşitleri | Taberî; Zemahşerî; Râzî; Beyzâvî; Kurtubî; Cessâs; İbn Kesîr; Elmalılı; Kur'an Yolu |
+= Sınavda müellifi ve özelliği sorulan klasik ve modern tefsirler.
+## Rivayet ağırlıklı
+- **Mukātil b. Süleyman**: Günümüze ulaşan ilk tam tefsirlerden.
+- **Taberî** – *Câmiu'l-beyân*: Rivayet tefsirinin temel eseri.
+- **İbn Kesîr** – *Tefsîru'l-Kur'âni'l-azîm*: Kur'an'la, sünnetle tefsir; isrâiliyata eleştirel.
+## Dirayet ağırlıklı
+- **Mâtürîdî** – *Te'vîlâtü'l-Kur'ân*. **Zemahşerî** – *el-Keşşâf* (belâgat; Mutezilî).
+- **Fahreddin er-Râzî** – *Mefâtîhu'l-gayb*. **Beyzâvî** – *Envârü't-tenzîl*.
+## Ahkâm (fıkhî)
+- **Cessâs** – *Ahkâmü'l-Kur'ân* (Hanefî). **İbnü'l-Arabî** – *Ahkâmü'l-Kur'ân* (Mâlikî). **Kurtubî** – *el-Câmi' li-ahkâmi'l-Kur'ân*.
+## İşârî ve yardımcı eserler
+- **Kuşeyrî** – *Letâifü'l-işârât* ([[isari-tefsir]]).
+- **Râgıb el-İsfahânî** – *el-Müfredât* (kelime anlamları). **Vâhidî** – *Esbâbü'n-nüzûl*; **Suyûtî** – *Lübâbü'n-nükûl*, *el-İtkân* (müfessirde 15 ilim).
+## Modern
+- **Elmalılı M. Hamdi Yazır** – *Hak Dini Kur'an Dili* (TBMM kararıyla Diyanet yazdırdı).
+- **Kur'an Yolu** – Diyanet; H. Karaman, M. Çağrıcı, İ. K. Dönmez, S. Gümüş (MBSTS kaynak eseri).
+- *el-Menâr* (M. Abduh – R. Rızâ), *Fî Zılâli'l-Kur'ân* (Seyyid Kutub), *Tefhîmü'l-Kur'ân* (Mevdûdî).
+
+@@ tefsir-tevil | Tefsir, te'vil ve müfessirin şartları | Tefsir çeşitleri | te'vil; Kur'an'ın Kur'an'la tefsiri; mahmûd re'y; mezmûm re'y |
+= Tefsir ile te'vil arasındaki fark, tefsirin kaynak sırası ve müfessirde aranan nitelikler.
+- **Tefsir**: Daha çok rivayete dayanan, anlamı açıklama. **Te'vil**: Lafzın muhtemel anlamlarından birini delille tercih etme (dirayet ağırlıklı).
+## Kaynak sırası
+1. **Kur'an'ın Kur'an'la tefsiri**: Fâtiha 7 "nimet verilenler" → Nisâ 69.
+2. **Sünnetle tefsir**: En'âm 82 "zulüm" → şirk (Lokmân 13); Enfâl 60 "kuvvet" → atıcılık.
+3. Sahâbe ve tâbiîn sözleri ([[tefsir-ekolleri]]; Mücâhid İbn Abbas'a Kur'an'ı defalarca arz etti).
+4. Dil ve sağlam akıl.
+## Re'y tefsiri
+- **Mahmûd**: Dil, usûl ve rivayet bilgisine dayanan. **Mezmûm**: Bilgisiz veya mezhep taassubuyla yapılan.
+## Müfessirde aranan bilgiler
+Arap dili ve belâgat, esbâb-ı nüzûl, nâsih-mensûh, kıraat, hadis, fıkıh usûlü, kelâm.
+- Tefsirde genel ilke: "Hükümde lafzın umumu esastır, sebebin hususu değil" ([[esbab-i-nuzul]]).
+
+@@ kuran-ogutler | Kur'an'daki öğüt toplulukları | Kur'an ilimleri | İsrâ 23-39; Lokmân 12-19; Furkân 63-77; Mü'minûn 1-11; Hucurât; En'âm 151-153; Nahl 90 |
+= Sınavda sıkça "hangi sûrede?" diye sorulan, ahlâkî öğütlerin bir arada geçtiği âyet grupları.
+- **İsrâ 23–39**: Anne babaya "öf" bile deme; tebzir etme (26–27); harcamada orta yol (29); çocukları öldürme; zinaya yaklaşma (32); ölçüyü tam yap (35); bilmediğin şeyin ardına düşme (36); kibirle yürüme.
+- **Lokmân 12–19**: Şirk büyük zulümdür (13); anne baba ama şirke itaat yok (14–15); hardal tanesi (16); namaz, iyiliği emretme, sabır (17); kibir yok, sesi alçalt (18–19).
+- **Furkân 63–77**: "Rahmân'ın kulları": vakarla yürüme, gece ibadeti, israf ve cimrilik yok (67), yalan şahitlik yok (72), "Bize eş ve çocuklarımızdan göz aydınlığı ver" (74).
+- **Mü'minûn 1–11**: Namazda huşû, boş sözden yüz çevirme, zekât, iffet, emanet ve ahde vefa.
+- **Hucurât**: Peygamber'e saygı (1–2), haberi araştır (6), barıştır (9–10), alay ve kötü lakap yok (11), zan, tecessüs, gıybet yok (12), üstünlük takvada (13).
+- **En'âm 151–153**: On öğüt; "dosdoğru yol" ile biter.
+- **Nûr 27–31**: İzinsiz eve girmeme, gözleri haramdan sakınma.
+- **Bakara 177**: Birr âyeti. **Nahl 90**: Adalet, ihsan, akrabaya yardım (hutbe sonu). **Âl-i İmrân 134**: Öfkeyi yutma.
+%% "İLFMH-EN" → İsrâ · Lokmân · Furkân · Mü'minûn · Hucurât · En'âm · Nûr.
+
+@@ kisa-sureler | Kısa sûrelerin ana konuları | Kur'an ilimleri | Duhâ; İnşirâh; Tîn; Alak; Kadr; Zilzâl; Asr; Hümeze; Fil; Kureyş; Mâûn; Kevser; Kâfirûn; Nasr; Tebbet; İhlâs; Felak; Nâs |
+= Namazda en çok okunan kısa sûrelerin tek cümlelik konuları.
+- **Duhâ**: Vahyin gecikmesine teselli; yetime ve isteyene iyi davran.
+- **İnşirâh**: Göğsün açılması; "güçlükle beraber kolaylık" (iki kez).
+- **Tîn**: İnsan en güzel biçimde yaratıldı.
+- **Alak**: İlk vahiy; oku, kalemle öğretti; son âyet secde âyetidir.
+- **Kadr**: Kur'an'ın Kadir gecesinde inişi; bin aydan hayırlı.
+- **Beyyine**: Apaçık delil; cennet ehli ebedî (8).
+- **Zilzâl**: Zerre kadar hayır ve şerrin görülmesi.
+- **Kâria – Tekâsür**: Kıyamet; çokluk yarışının gafleti.
+- **Asr**: Kurtuluşun dört şartı: iman, salih amel, hakkı ve sabrı tavsiye.
+- **Hümeze**: Arkadan çekiştirme, kaş göz işaretiyle alay, mal biriktirme.
+- **Fil – Kureyş**: Ebrehe'nin helâki ve ardından Kureyş'e verilen güven ve ticaret nimeti (sûreler arası münâsebet).
+- **Mâûn**: Yetimi itmek, namazda gösteriş, yardımı engellemek.
+- **Kevser**: Bol nimet; düşmanı "ebter".
+- **Kâfirûn**: Uzlaşma teklifine ret; "Sizin dininiz size, benim dinim bana."
+- **Nasr**: Bir görüşe göre son inen tam sûre; vefatın yaklaştığına işaret.
+- **Tebbet**: Ebû Leheb ve karısı.
+- **İhlâs**: Tevhid; Kur'an'ın üçte birine denk.
+- **Felak – Nâs** (Muavvizeteyn): Kötülüklerden ve vesveseden Allah'a sığınma.
