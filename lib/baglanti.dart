@@ -36,7 +36,9 @@ class Baglanti {
 
   static Future<List<Baglanti>> yukle() async {
     if (_liste != null) return _liste!;
-    final j = jsonDecode(await rootBundle.loadString('assets/content/baglantilar.json')) as List;
+    // loadString büyük dosyada ayrı isolate açar; doğrudan çözmek hem hızlı hem testlerde güvenli.
+    final d = await rootBundle.load('assets/content/baglantilar.json');
+    final j = jsonDecode(utf8.decode(d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes))) as List;
     final l = [for (final x in j) Baglanti.fromJson(x as Map<String, dynamic>)];
     for (final b in l) {
       _id[b.id] = b;

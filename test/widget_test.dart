@@ -82,6 +82,7 @@ void main() {
 
   testWidgets('ana sayfa ve bağlantılı metin çizilir', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     // Ana sayfa tembel liste: düğme sayısı arttıkça "Hadis" ekran dışında kalıyordu; uzun bir ekran kullan.
     tester.view.physicalSize = const Size(1000, 6000);
     tester.view.devicePixelRatio = 1.0;
@@ -103,6 +104,7 @@ void main() {
 
   testWidgets('madde, alan, kart, test ve defter ekranları hatasız açılır', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     final tmp = Directory.systemTemp.createTempSync('rehber');
     store.dir = tmp;
     store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
@@ -161,6 +163,7 @@ void main() {
 
   testWidgets('deneme, sonuç, test menüsü ve ayarlar ekranları açılır', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     final tmp = Directory.systemTemp.createTempSync('rehber2');
     store.dir = tmp;
     store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
@@ -204,6 +207,7 @@ void main() {
 
   testWidgets('her sayfanın altında Sesli oku çubuğu ve not ekranında mikrofon düğmesi var', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     final tmp = Directory.systemTemp.createTempSync('rehber3');
     store.dir = tmp;
     store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
@@ -257,6 +261,7 @@ void main() {
 
   testWidgets('kapalı şema ve cami sarayı ekranları açılır, bilemedim kart ekler', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     final h = (await tester.runAsync(() => Hafiza.load()))!;
     final tmp = Directory.systemTemp.createTempSync('rehber3');
     store.dir = tmp;
@@ -473,6 +478,7 @@ void sinavTestleri() {
 
   testWidgets('tablolar, kaynak eserler ve çalışma planı ekranları açılır', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     final l = (await tester.runAsync(() => Tablo.yukle()))!;
     await tester.runAsync(() => KaynakEser.yukle());
     await tester.runAsync(() => PlanHafta.yukle());
@@ -532,8 +538,18 @@ void sinavTestleri() {
 
   testWidgets('bağlantı haritası ekranları açılır', (tester) async {
     content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
     await tester.runAsync(() => Tablo.yukle());
     final l = (await tester.runAsync(() => Baglanti.yukle()))!;
+    final secili = [l.firstWhere((b) => b.ad == 'Mutezile'), l.firstWhere((b) => b.ad == 'Gazâlî')];
+    // Sınav dosyaları gerçek zamanda önceden yüklenir (ekran önbellekten okur).
+    await tester.runAsync(() async {
+      for (final b in secili) {
+        for (final k in b.tip('s:').take(15)) {
+          await sinavYukle(int.parse(k.split(':')[1]));
+        }
+      }
+    });
     final tmp = Directory.systemTemp.createTempSync('rehber-bag');
     store.dir = tmp;
     store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
@@ -542,8 +558,8 @@ void sinavTestleri() {
     addTearDown(tester.view.reset);
     for (final w in <Widget>[
       const BaglantilarScreen(),
-      BaglantiScreen(baglanti: l.firstWhere((b) => b.ad == 'Mutezile')),
-      BaglantiScreen(baglanti: l.firstWhere((b) => b.ad == 'Gazâlî')),
+      BaglantiScreen(baglanti: secili[0]),
+      BaglantiScreen(baglanti: secili[1]),
       const EntryScreen(id: 'mutezile'),
     ]) {
       await tester.pumpWidget(MaterialApp(home: w));

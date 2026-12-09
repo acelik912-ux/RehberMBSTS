@@ -15,9 +15,13 @@ const _bos = 9; // "boş bırak, cevabı göster"
 
 String _no(int n) => n.toString().padLeft(3, '0');
 
+final _sinavOnbellek = <int, List<Question>>{};
+
 Future<List<Question>> sinavYukle(int n) async {
+  final c = _sinavOnbellek[n];
+  if (c != null) return c;
   final j = jsonDecode(await rootBundle.loadString('assets/content/sinav_${_no(n)}.json')) as List;
-  return [for (final q in j) Question.fromJson(q as Map<String, dynamic>)];
+  return _sinavOnbellek[n] = [for (final q in j) Question.fromJson(q as Map<String, dynamic>)];
 }
 
 /// DİB-MBSTS'de yanlışlar dikkate alınmaz: ham puan = doğru sayısı
