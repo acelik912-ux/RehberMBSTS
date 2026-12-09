@@ -372,6 +372,95 @@ def parse_hikaye(tahta, errors):
     return out
 
 
+def parse_kaynaklar(allent, errors):
+    """content/kaynaklar.txt -> assets/content/kaynaklar.json (MBSTS kaynak eserleri ve ilgili maddeler)."""
+    out, cur = [], None
+    p = ROOT / 'content/kaynaklar.txt'
+    if not p.exists():
+        return out
+    for raw in p.read_text(encoding='utf-8').splitlines():
+        ln = raw.strip()
+        if not ln or ln.startswith('#'):
+            continue
+        if ln.startswith('@eser '):
+            f = [x.strip() for x in ln[6:].split('|')]
+            if len(f) != 5:
+                errors.append(f'kaynak satırı 5 alan olmalı: {ln[:50]}')
+                continue
+            alanlar = [a.strip() for a in f[4].split(',') if a.strip()]
+            for a in alanlar:
+                if a not in AREAS:
+                    errors.append(f'kaynak alanı geçersiz: {f[0]} -> {a}')
+            cur = {'id': f[0], 't': f[1], 'y': f[2], 'ic': f[3], 'a': alanlar, 'd': '', 'o': [], 'e': []}
+            out.append(cur)
+        elif cur is None:
+            errors.append(f'kaynak: @eser olmadan satır: {ln[:40]}')
+        elif ln.startswith(': '):
+            cur['d'] = ln[2:].strip()
+        elif ln.startswith('- '):
+            cur['o'].append(ln[2:].strip())
+        elif ln.startswith('= '):
+            for i in [x.strip() for x in ln[2:].split(',') if x.strip()]:
+                if i not in allent:
+                    errors.append(f'kaynak maddesi yok: {cur["id"]} -> {i}')
+                cur['e'].append(i)
+        else:
+            errors.append(f'kaynak satırı tanınmadı: {ln[:40]}')
+    return out
+
+
+def parse_plan(allent, errors, sinavlar):
+    """content/plan.txt -> assets/content/plan.json (haftalık çalışma planı)."""
+    import datetime
+    out, cur = [], None
+    p = ROOT / 'content/plan.txt'
+    if not p.exists():
+        return out
+    for raw in p.read_text(encoding='utf-8').splitlines():
+        ln = raw.strip()
+        if not ln or (ln.startswith('#') and not ln.startswith('# sinav')):
+            continue
+        if ln.startswith('@hafta '):
+            f = [x.strip() for x in ln[7:].split('|')]
+            if len(f) != 3:
+                errors.append(f'plan satırı 3 alan olmalı: {ln[:40]}')
+                continue
+            try:
+                d = datetime.date.fromisoformat(f[1])
+            except ValueError:
+                errors.append(f'plan tarihi hatalı: {ln[:40]}')
+                continue
+            if d.weekday() != 0:
+                errors.append(f'plan haftası pazartesi başlamalı: {f[1]}')
+            if out and (int(f[0]) != out[-1]['n'] + 1 or d != datetime.date.fromisoformat(out[-1]['d']) + datetime.timedelta(days=7)):
+                errors.append(f'plan haftaları ardışık değil: {f[0]}')
+            cur = {'n': int(f[0]), 'd': f[1], 't': f[2], 'x': '', 'g': [], 'e': [], 's': []}
+            out.append(cur)
+        elif cur is None:
+            errors.append(f'plan: @hafta olmadan satır: {ln[:40]}')
+        elif ln.startswith(': '):
+            cur['x'] = ln[2:].strip()
+        elif ln.startswith('- '):
+            cur['g'].append(ln[2:].strip())
+        elif ln.startswith('= '):
+            for i in [x.strip() for x in ln[2:].split(',') if x.strip()]:
+                if i not in allent:
+                    errors.append(f'plan maddesi yok: hafta {cur["n"]} -> {i}')
+                cur['e'].append(i)
+        elif ln.startswith('# sinav '):
+            a, b = [int(x) for x in ln[8:].split('-')]
+            cur['s'] = list(range(a, b + 1))
+            for n in cur['s']:
+                if n not in sinavlar:
+                    errors.append(f'plan sınavı yok: hafta {cur["n"]} -> {n}')
+        else:
+            errors.append(f'plan satırı tanınmadı: {ln[:40]}')
+    tum = [n for h in out for n in h['s']]
+    if len(tum) != len(set(tum)):
+        errors.append('plan: aynı sınav birden çok haftada')
+    return out
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     allent = {}
@@ -422,13 +511,16 @@ def main():
             errors.append(f'soru maddesi yok: {q["e"]}')
         if q['a'] not in AREAS:
             errors.append(f'soru alanı: {q["a"]}')
-    (OUT / 'sinavlar.json').write_text(json.dumps(parse_sinavlar(allent, errors)), encoding='utf-8')
+    sinav_nolar = parse_sinavlar(allent, errors)
+    (OUT / 'sinavlar.json').write_text(json.dumps(sinav_nolar), encoding='utf-8')
+    (OUT / 'plan.json').write_text(json.dumps(parse_plan(allent, errors, set(sinav_nolar)), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'saray.json').write_text(json.dumps(parse_saray(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     tahta = parse_tahta(allent, errors)
     (OUT / 'tahta.json').write_text(json.dumps(tahta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'terim.json').write_text(json.dumps(build_terim(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'vhki.json').write_text(json.dumps(parse_vhki(errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'kaynaklar.json').write_text(json.dumps(parse_kaynaklar(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps({'files': files, 'questions': 'sorular.json', 'saray': 'saray.json', 'maskeler': 'maskeler.json'}, ensure_ascii=False), encoding='utf-8')

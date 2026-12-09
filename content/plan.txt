@@ -1,0 +1,163 @@
+# 4 Nisan 2027 MBSTS'ye kadar haftalık çalışma planı. Biçim:
+# @hafta no | başlangıç (pazartesi, YYYY-AA-GG) | başlık
+# : kısa açıklama
+# - görev (işaretlenebilir)
+# = madde-id-1, madde-id-2 ...
+# # sinav ilk-son
+
+@hafta 1 | 2026-12-07 | Fıkıh usulü ve tecvid temelleri
+: Bütün fıkıh konularının anahtarı olan hüküm türleri ve deliller; Kur'an Bilgisi'nin en çok sorulan tecvid kuralları.
+- Fıkıh usulü: deliller ve hüküm türleri maddelerini oku
+- Tecvid: sakin nûn–tenvin, sakin mîm ve idgam kurallarını örnek kelimelerle çalış
+- Sınav 1–6'yı çöz; yanlış yaptığın soruların açıklamalarını oku
+- Her gün tekrar kartlarını bitir
+= fikih-usulu, ser-i-hukum, teklifi-hukum, vazi-hukum, icma, kiyas, istihsan, kulli-kaideler, nun-sakin, mim-sakin, idgam
+# sinav 1-6
+
+@hafta 2 | 2026-12-14 | Taharet, namaz ve hadis usûlüne giriş
+: Fıkıh sorularının en kalabalık bölümü olan taharet ve namaz; hadisin râvi sayısına göre ayrımı.
+- Abdest, gusül, teyemmüm ve özür hâllerini oku
+- Namazın şartları, farzları, vâcipleri ve namazı bozanları karşılaştır
+- Hadis usûlü: sened, metin, mütevâtir, meşhur, azîz, garîb
+- Sınav 7–12'yi çöz
+- Her gün tekrar kartlarını bitir
+= su-necaset, abdest-gusul-farzlari, teyemmum, hayiz-nifas-ozur, namaz-vakitleri, namaz-sart-farz, namaz-vacipleri, namaz-bozanlar, sehiv-secdesi, hadis, sunnet, sened, mutevatir, ahad, meshur, aziz, garib
+# sinav 7-12
+
+@hafta 3 | 2026-12-21 | Namazın özel hâlleri ve Allah'ın varlığı
+: Cemaat, cuma, yolculuk ve cenaze; kelâmda Allah'ın varlığının delilleri ve sıfatları.
+- Cemaat, cuma, yolculuk, cenaze ve nâfile namazlar
+- Kaza namazı, mesbûk ve lâhik örnek olaylarını çöz
+- Kelam: varlık delilleri, sıfatlar ve esmâ-i hüsnâ
+- Sınav 13–18'i çöz
+= cemaat-saf, cuma-namazi, sefer-kasr, cenaze-namazi, nafile-vacip-namazlar, kaza-namazi, mesbuk-lahik, varlik-delilleri, hudus-delili, imkan-delili, sifatlar, subuti-sifatlar, tekvin, esma-husna
+# sinav 13-18
+
+@hafta 4 | 2026-12-28 | Oruç, zekât ve hadisin sıhhati
+: Oruç ve zekâtın hesaplı soruları; hadislerin sahih-zayıf ayrımı ve sened kopuklukları.
+- Orucu bozanlar: yalnız kaza mı, kaza ve kefâret mi? Tabloyu çıkar
+- Zekât oranları ve nisapları (altın, gümüş, hayvanlar, öşür)
+- Hadis usûlü: sahih, hasen, zayıf; mürsel, munkatı', mu'dal; cerh-ta'dîl
+- Sınav 19–24'ü çöz
+= oruc, oruc-bozanlar, zekat, zekat-oranlari, havelan-i-havl, osur, sahih, hasen, zayif, muallak, mursel, munkati, mudal, mevzu, saz, munker, cerh-tadil, tahammul-yollari
+# sinav 19-24
+
+@hafta 5 | 2027-01-04 | Hac, kurban ve tecvidin incelikleri
+: Hac İlmihali'nin cezaları ve menâsik sırası; medler, vakıf ve harf sıfatları.
+- Haccın günlerini sırayla yaz (8–13 Zilhicce)
+- Hac cezaları: bedene, dem, sadaka — hangi ihlale hangisi?
+- Kurban, adak, yemin ve kefâretler
+- Tecvid: med çeşitleri, vakıf, harf sıfatları, Hafs'ın özel yerleri
+- Sınav 25–30'u çöz
+= hac, hac-turleri, tahallul, ihsar-fevat, hac-cezalari, kurban, adak, yemin, kefaret, med, vakf, harf-sifatlari, hafs-ozel, tilavet-adab
+# sinav 25-30
+
+@hafta 6 | 2027-01-11 | Aile, miras ve Mekke dönemi
+: İlmihal II'nin aile ve miras konuları; Hz. Peygamber'in hayatının ilk yarısı.
+- Nikâh, talâk, iddet ve hidâne
+- Miras paylarını örnek olaylarla çöz (eş, anne, baba, kız)
+- Siyer: doğumdan hicrete kronolojiyi kendi cümlelerinle yaz
+- Sınav 31–36'yı çöz
+= nikah, talak-evlilik-engel, iddet, hidane, miras, ashabul-feraiz-asabe, cahiliye-devletleri, kusay, siyer-cocukluk, siyer-genclik, siyer-biset, siyer-davet, siyer-mekke-zor, hicret
+# sinav 31-36
+
+@hafta 7 | 2027-01-18 | Muamelat, ceza, güncel fetvalar ve Medine dönemi
+: Akitler, ortaklıklar ve faiz; Din İşleri Yüksek Kurulu görüşleri; Medine'deki düzen ve gazveler.
+- Akit türleri, muhayyerlikler ve ortaklıklar
+- Faiz, garar, ihtikâr gibi ticari yasaklar
+- Güncel fetvalar maddesini oku; Kurulun güncel metinleriyle karşılaştır
+- Siyer: hicret yolculuğu, Medine'nin ilk yılları, Bedir–Uhud–Hendek–Hudeybiye
+- Sınav 37–42'yi çöz
+= akit-turleri, satis-turleri, muhayyerlik, sirketler, ticaret-terimleri, fuzuli, mal-turleri, ceza-ilkeleri, ispat, guncel-fetvalar, siyer-hicret-yolu, medine-vesikasi, ashab-i-suffe, gazveler, siyer-bedir-uhud, siyer-hendek-huneyn
+# sinav 37-42
+
+@hafta 8 | 2027-01-25 | Tefsir usûlü ve Kur'an tarihi
+: Cerrahoğlu'nun Tefsir Usulü'ndeki kavramlar ve müfessir–eser eşleştirmeleri; vahiyden kıraatlere Kur'an tarihi.
+- Tefsir türleri ve sahâbe–tâbiîn ekolleri
+- Ulûmü'l-Kur'ân: esbâb-ı nüzûl, nesih, muhkem-müteşâbih, Mekkî-Medenî
+- Müfessir–eser eşleştirmesi listesini ezberle
+- Vahiy, cem' ve istinsah, harekeleme, kıraatler
+- Sınav 43–48'i çöz
+= tefsir-tevil, tefsir-ekolleri, ibn-abbas, rivayet-tefsiri, dirayet-tefsiri, isari-tefsir, israiliyat, ulumul-kuran, esbab-i-nuzul, nasih-mensuh, muhkem-mutesabih, tefsir-eserleri, vahiy, kuran-tarihi, harekeleme, kiraat, mekki-medeni, kuran-isimleri
+# sinav 43-48
+
+@hafta 9 | 2027-02-01 | İman esasları ve hadis tarihi
+: Melekler, kitaplar, peygamberler, ahiret ve kader; hadislerin yazılıp toplanması ve Kütüb-i sitte.
+- İman esaslarını sırayla oku; ahiret hâllerini sıraya koy
+- Mucize ve diğer olağanüstü hâlleri karşılaştır
+- Hadis tarihi: sahifeler, tedvin, tasnif, Kütüb-i sitte müellifleri
+- Sınav 49–54'ü çöz
+= iman, iman-meseleleri, melekler, kitaplar, peygamberlik, mucize, ahiret, kader, kesb, hadis-tarihi, sahabe-rivayet, sahife, tedvin, kutub-i-sitte, buhari, muslim
+# sinav 49-54
+
+@hafta 10 | 2027-02-08 | Birinci tekrar haftası ve kelam ekolleri
+: İlk dokuz haftanın tekrarı; Mutezile, Eş'arî, Mâtürîdî ve Selefiyye karşılaştırması.
+- ÖSYM başvurusu 9–17 Şubat'ta: başvurunu yap
+- Fıkıh ve hadis kod kartlarını baştan sona tekrar et
+- Kelam ekollerini tablo hâlinde karşılaştır
+- Bir sınavı 90 dakika süre tutarak çöz
+- Sınav 55–60'ı çöz
+= fikih-kodlari, hadis-kodlari, mutezile, usul-i-hamse, esarilik, maturidilik, selefiyye, haricilik, murcie, kaderiyye
+# sinav 55-60
+
+@hafta 11 | 2027-02-15 | Mezhepler, tasavvuf ve Riyâzü's-Sâlihîn
+: Mezhepler Tarihi'nin 3 sorusu için fırkalar ve tasavvuf; Hadis'te ahlâk hadisleri.
+- Başvurunun son günü 17 Şubat: başvurunu kontrol et
+- Şiî ve bâtınî fırkalar, modern akımlar
+- Tasavvuf kavramları ve tarikat–kurucu eşleştirmesi
+- Riyâz: her hadisin öğüt verdiği değeri tek kelimeyle yaz
+- Sınav 61–66'yı çöz
+= mezhep-kavrami, imamiyye, zeydiyye, ismaililik, batinilik, durzilik, nusayrilik, yezidilik, kadiyanilik, babilik-bahailik, tasavvuf-kavramlari, tasavvuf-sahsiyetler, riyazus-salihin, erbaun
+# sinav 61-66
+
+@hafta 12 | 2027-02-22 | Dinler tarihi ve Kur'an Yolu öğütleri
+: Dinler Tarihi'nin 2 sorusu; "hangi âyet, hangi sûre?" sorularına hazırlık.
+- Her din için kurucu, kutsal metin, temel kavram, bayram tablosu
+- Kur'an'daki öğüt toplulukları ve kısa sûrelerin konuları
+- İ'câz, kasem, emsâl ve kıssalar
+- Sınav 67–72'yi çöz
+= dinler-genel, yahudilik, yahudi-bayramlari, hristiyanlik, protestanlik, yeni-ahit, hinduizm, budizm, diger-hint-dinleri, uzakdogu-dinleri, mecusilik, sabiilik, kuran-ogutler, kisa-sureler, icaz-kissa
+# sinav 67-72
+
+@hafta 13 | 2027-03-01 | Siyer'in son yılları ve İslâm tarihi
+: Veda Haccı ve vefat, Hz. Peygamber'in ailesi ve ahlâkı; dört halife, Emevîler ve Abbâsîler.
+- Hz. Peygamber'in ailesi ve sahâbe lakapları
+- Dört halife dönemi ve iç olaylar (Cemel, Sıffîn, tahkim)
+- Emevî ve Abbâsî dönemlerinin öne çıkan olayları
+- Sınav 73–78'i çöz
+= siyer-son-yillar, siyer-aile, siyer-ahlak, sahabe-lakaplari, ebu-bekir, omer, osman, ali, cemel, siffin, tahkim, emeviler, abbasiler, islam-devletleri
+# sinav 73-78
+
+@hafta 14 | 2027-03-08 | Fıkıh genel tekrarı ve tecvid uygulaması
+: 20 soruluk Fıkıh testine son kez geniş tekrar; tecvidde örnek kelimeden kural bulma.
+- Fıkıh: namaz, oruç, zekât, hac ve miras özetlerini hızlıca geç
+- Kapalı şemada fıkıh kutularını yokla
+- Tecvid: örnek kelimelerle kural bulma alıştırması
+- Sınav 79–84'ü çöz
+= fikih-ilkeleri-sistem, namaz-kavramlari, cem, cebire, ibadette-vekalet, helal-haram-hayvan, nun-sakin, med, hafs-ozel
+# sinav 79-84
+
+@hafta 15 | 2027-03-15 | Zayıf alanlar haftası
+: Deneme sonuçlarında en çok yanlış yaptığın alanlara yoğunlaş.
+- Son denemelerde en çok yanlış yaptığın iki alanın maddelerini yeniden oku
+- Tekrar kartlarında 1. ve 2. kutudaki maddeleri bitir
+- Hadis ve tefsir kod kartlarını tekrar et
+- Sınav 85–90'ı çöz
+= hadis-kodlari, fikih-kodlari, ravi-tan, sunnetin-beyani, kavimler
+# sinav 85-90
+
+@hafta 16 | 2027-03-22 | Süreli denemeler
+: Sınav koşullarına alış: her gün bir sınav, 90 dakika.
+- Her gün bir sınavı 90 dakika süre tutarak çöz
+- Yanlışlarını not defterine yaz ve ertesi gün tekrar et
+- Kapalı şema ve cami sarayı turlarını tamamla
+- Sınav 91–96'yı çöz
+# sinav 91-96
+
+@hafta 17 | 2027-03-29 | Son hafta: hafif tekrar ve sınav günü
+: Yeni konu yok; yalnızca tekrar, dinlenme ve sınava hazırlık.
+- Sınav 97–100'ü ilk dört günde çöz
+- Son iki gün yalnızca tekrar kartları; erken yat
+- Sınava giriş belgesini ve kimliğini hazırla
+- 4 Nisan Pazar: sınav günü
+# sinav 97-100

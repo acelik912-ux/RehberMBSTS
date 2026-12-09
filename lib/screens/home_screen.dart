@@ -9,6 +9,8 @@ import 'area_screen.dart';
 import 'cards_screen.dart';
 import 'dil_screen.dart';
 import 'vhki_screen.dart';
+import 'kaynaklar_screen.dart';
+import 'plan_screen.dart';
 import 'sinavlar_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'saray_screen.dart';
@@ -74,6 +76,14 @@ class HomeScreen extends StatelessWidget {
               ),
               const SizedBox(height: 10),
               _Countdown(days: daysToExam()),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.calendar_month,
+                label: 'Çalışma planı',
+                sub: '17 hafta: konular, görevler, haftanın sınavları',
+                color: const Color(0xFFB9862F),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'plan'), builder: (_) => const PlanScreen())),
+              ),
               const SizedBox(height: 10),
               Row(children: [
                 Expanded(
@@ -160,6 +170,14 @@ class HomeScreen extends StatelessWidget {
                 sub: '60 soruluk hazır sınavlar, anında açıklamalı',
                 color: const Color(0xFF2B4C7E),
                 onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'osym-sinavlar'), builder: (_) => const SinavlarScreen())),
+              ),
+              const SizedBox(height: 10),
+              _Action(
+                icon: Icons.library_books,
+                label: 'Kaynak eserler',
+                sub: 'Sınav kaynak kitapları: neye odaklanmalı, ilgili konular',
+                color: const Color(0xFF6D4C41),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'kaynaklar'), builder: (_) => const KaynaklarScreen())),
               ),
               const SizedBox(height: 10),
               _Action(

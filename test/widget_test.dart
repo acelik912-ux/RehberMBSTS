@@ -25,6 +25,8 @@ import 'package:rehber_mbsts/screens/tahta_screen.dart';
 import 'package:rehber_mbsts/terim.dart';
 import 'package:rehber_mbsts/screens/vhki_screen.dart';
 import 'package:rehber_mbsts/vhki.dart';
+import 'package:rehber_mbsts/kaynaklar.dart';
+import 'package:rehber_mbsts/plan.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
 import 'package:rehber_mbsts/widgets/not_katman.dart';
@@ -405,6 +407,38 @@ void main() {
       expect(it, isNotEmpty, reason: b.id);
       expect(it.every((x) => x.text.trim().isNotEmpty), isTrue, reason: b.id);
     }
+  });
+
+  test('kaynak eserler: her eserin maddeleri içerikte var', () async {
+    final c = await Content.load();
+    final l = await KaynakEser.yukle();
+    expect(l.length, greaterThanOrEqualTo(12));
+    for (final k in l) {
+      expect(k.odak, isNotEmpty, reason: k.id);
+      expect(k.alanlar.every((a) => areas.any((x) => x.id == a)), isTrue, reason: k.id);
+      final yok = k.maddeler.where((id) => !c.entries.containsKey(id)).toList();
+      expect(yok, isEmpty, reason: '${k.id}: $yok');
+    }
+  });
+
+  test('çalışma planı: haftalar ardışık, sınava kadar sürer, her sınav bir kez', () async {
+    final c = await Content.load();
+    final l = await PlanHafta.yukle();
+    expect(l.first.no, 1);
+    for (var i = 1; i < l.length; i++) {
+      expect(l[i].bas.difference(l[i - 1].bas).inDays, 7, reason: 'hafta ${l[i].no}');
+    }
+    expect(l.last.icerir(DateTime(2027, 4, 4)), isTrue);
+    final s = [for (final h in l) ...h.sinavlar];
+    expect(s.toSet().length, s.length);
+    expect(s.length, 100);
+    for (final h in l) {
+      expect(h.gorevler, isNotEmpty, reason: 'hafta ${h.no}');
+      expect(h.maddeler.where((id) => !c.entries.containsKey(id)), isEmpty, reason: 'hafta ${h.no}');
+    }
+    expect(PlanHafta.buHafta(l, DateTime(2026, 12, 9))!.no, 1);
+    expect(PlanHafta.buHafta(l, DateTime(2027, 2, 10))!.no, 10);
+    expect(PlanHafta.buHafta(l, DateTime(2030))!.no, l.last.no);
   });
 }
 
