@@ -2,12 +2,15 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../content.dart';
+import '../tablolar.dart';
 import '../tts.dart';
 import '../widgets/entry_icon.dart';
 import '../widgets/player_bar.dart';
 import '../widgets/read_bar.dart';
 import 'entry_editor.dart';
+import 'hadis_ornek_screen.dart';
 import 'quiz_screen.dart';
+import 'tablolar_screen.dart';
 
 class AreaScreen extends StatefulWidget {
   final Area area;
@@ -83,6 +86,7 @@ class _AreaScreenState extends State<AreaScreen> {
               : ListView(
                   padding: const EdgeInsets.only(bottom: 90),
                   children: [
+                    _AlanTablolari(area: area),
                     for (final g in groups.entries) ...[
                       Padding(
                         padding: const EdgeInsets.fromLTRB(16, 16, 16, 4),
@@ -136,4 +140,46 @@ class _EntryTile extends StatelessWidget {
       ]),
     );
   }
+}
+
+/// Alanın tabloları; Hadis alanında "Örnek hadislerle hadis çeşitleri" öne çıkar.
+class _AlanTablolari extends StatelessWidget {
+  final Area area;
+  const _AlanTablolari({required this.area});
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<List<Tablo>>(
+        future: Tablo.yukle(),
+        builder: (context, snap) {
+          final l = (snap.data ?? const <Tablo>[]).where((t) => t.alan == area.id).toList();
+          final ornek = l.where((t) => t.id == hadisOrnekId).firstOrNull;
+          final diger = l.where((t) => t.id != hadisOrnekId).toList();
+          if (l.isEmpty) return const SizedBox.shrink();
+          return Padding(
+            padding: const EdgeInsets.fromLTRB(12, 12, 12, 0),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              if (ornek != null)
+                Card(
+                  color: area.color.withValues(alpha: 0.10),
+                  child: ListTile(
+                    leading: const Text('📜', style: TextStyle(fontSize: 28)),
+                    title: Text(ornek.ad, style: const TextStyle(fontWeight: FontWeight.w800)),
+                    subtitle: const Text('Solda örnek hadis, sağda türü: mütevâtir, garîb, mürsel, munkatı', mu'dal, şâz, münker…'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => hadisOrnekAc(context),
+                  ),
+                ),
+              if (diger.isNotEmpty)
+                Wrap(spacing: 6, runSpacing: 4, children: [
+                  for (final t in diger)
+                    ActionChip(
+                      avatar: const Icon(Icons.table_chart, size: 18),
+                      label: Text('${t.bizim ? 'Tablo' : 'DKAB'}: ${t.ad}'),
+                      onPressed: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'tablo:${t.id}'), builder: (_) => TabloScreen(tablo: t))),
+                    ),
+                ]),
+            ]),
+          );
+        },
+      );
 }

@@ -5,6 +5,7 @@ import '../baglanti.dart';
 import '../content.dart';
 import '../tablolar.dart';
 import 'baglanti_screen.dart';
+import 'hadis_ornek_screen.dart';
 
 const _oabtRenk = Color(0xFF6A3D9A);
 Color _renk(Tablo t) => t.mbstsDisi ? _oabtRenk : areaById(t.alan).color;
@@ -48,7 +49,7 @@ class TablolarScreen extends StatelessWidget {
                       style: TextStyle(fontSize: 14, height: 1.4),
                     ),
                     const SizedBox(height: 14),
-                    _Baslik('Bizim bilgilerimiz', 'Uygulamadaki konu özetleri, terimler ve sorular; alan alan'),
+                    _Baslik('Bizim bilgilerimiz', 'Uygulamadaki konu özetleri, terimler, sorular ve örnek hadisler'),
                     for (final t in l.where((t) => t.bizim)) _TabloKart(t: t),
                     const SizedBox(height: 14),
                     _Baslik('DKAB ÖABT tabloları', 'Gönderdiğin görsellerden yazıya aktarıldı'),
@@ -90,7 +91,9 @@ class _TabloKart extends StatelessWidget {
         title: Text(t.ad, style: const TextStyle(fontWeight: FontWeight.w800)),
         subtitle: Text('${_alanAdi(t)} · ${t.satirSayisi} satır${t.bolumler.length > 1 ? ' · ${t.bolumler.length} bölüm' : ''}'),
         trailing: const Icon(Icons.chevron_right),
-        onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'tablo:${t.id}'), builder: (_) => TabloScreen(tablo: t))),
+        onTap: () => t.id == hadisOrnekId
+            ? hadisOrnekAc(context)
+            : Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'tablo:${t.id}'), builder: (_) => TabloScreen(tablo: t))),
       ),
     );
   }

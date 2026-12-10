@@ -30,6 +30,7 @@ import 'package:rehber_mbsts/plan.dart';
 import 'package:rehber_mbsts/tablolar.dart';
 import 'package:rehber_mbsts/baglanti.dart';
 import 'package:rehber_mbsts/screens/baglanti_screen.dart';
+import 'package:rehber_mbsts/screens/hadis_ornek_screen.dart';
 import 'package:rehber_mbsts/screens/plan_screen.dart';
 import 'package:rehber_mbsts/screens/kaynaklar_screen.dart';
 import 'package:rehber_mbsts/screens/tablolar_screen.dart';
@@ -462,7 +463,7 @@ void sinavTestleri() {
   test('tablolar: her satırın hücre sayısı sütunlarla aynı, bağlantılar içerikte var', () async {
     final c = await Content.load();
     final l = await Tablo.yukle();
-    expect(l.where((t) => t.bizim).length, 8);
+    expect(l.where((t) => t.bizim).length, 9);
     expect(l.where((t) => !t.bizim).length, 13);
     for (final t in l) {
       expect(t.satirSayisi, greaterThan(10), reason: t.id);
@@ -494,11 +495,21 @@ void sinavTestleri() {
       const PlanScreen(),
       TabloScreen(tablo: l.firstWhere((t) => t.id == 'bizim-fikih')),
       TabloScreen(tablo: l.firstWhere((t) => t.id == 'dkab-tefsir')),
+      const HadisOrnekScreen(),
+      AreaScreen(area: areaById('hadis')),
     ]) {
       await tester.pumpWidget(MaterialApp(home: w));
       await tester.pump(const Duration(milliseconds: 200));
       expect(tester.takeException(), isNull);
     }
+    await tester.pumpWidget(const MaterialApp(home: HadisOrnekScreen()));
+    await tester.pump(const Duration(milliseconds: 200));
+    expect(find.text('Mütevâtir (lafzî)'), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.visibility_off));
+    await tester.pump();
+    expect(find.text('Ne tür?\nDokun'), findsWidgets);
+    await tester.pumpWidget(MaterialApp(home: TabloScreen(tablo: l.firstWhere((t) => t.id == 'dkab-tefsir'))));
+    await tester.pump(const Duration(milliseconds: 200));
     await tester.tap(find.byIcon(Icons.visibility_off));
     await tester.pump();
     expect(find.text('dokun'), findsWidgets);

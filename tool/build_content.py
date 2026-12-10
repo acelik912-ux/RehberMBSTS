@@ -520,10 +520,10 @@ def parse_tablolar(allent, qs, tahta, errors):
                 continue
             if ln.startswith('@tablo '):
                 f = [x.strip() for x in ln[7:].split('|')]
-                if len(f) != 4 or (f[3] not in AREAS and f[3] != 'oabt'):
+                if len(f) not in (4, 5) or (f[3] not in AREAS and f[3] != 'oabt') or (len(f) == 5 and f[4] not in ('bizim', 'dkab')):
                     errors.append(f'tablo başlığı hatalı: {yer}')
                     continue
-                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'a': f[3], 'k': 'dkab', 'n': [], 's': []}
+                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'a': f[3], 'k': f[4] if len(f) == 5 else 'dkab', 'n': [], 's': []}
                 out.append(cur)
                 bol = None
             elif cur is None:
