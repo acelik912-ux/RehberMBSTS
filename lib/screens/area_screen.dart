@@ -164,7 +164,7 @@ class _AlanTablolari extends StatelessWidget {
                   child: ListTile(
                     leading: const Text('📜', style: TextStyle(fontSize: 28)),
                     title: Text(ornek.ad, style: const TextStyle(fontWeight: FontWeight.w800)),
-                    subtitle: const Text('Solda örnek hadis, sağda türü: mütevâtir, garîb, mürsel, munkatı', mu'dal, şâz, münker…'),
+                    subtitle: const Text("Solda örnek hadis, sağda türü: mütevâtir, garîb, mürsel, munkatı', mu'dal, şâz, münker…"),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => hadisOrnekAc(context),
                   ),
