@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""Gemini'nin ürettiği 3x3 görsel ızgarasını dokuz karta böler ve assets/dil_resim/<anahtar>.jpg olarak kaydeder.
+"""Gemini'nin ürettiği 9 çıkartmalı (3 satır x 3) görseli dokuz karta böler, beyaz arka planı siler
+ve assets/dil_resim/<anahtar>.png olarak kaydeder (arka plansız).
 
 Kullanım:
-  python3 tool/resim_kes.py <set-id> <izgara.jpg|png>      # ör. r-f6 izgara.png (sıra: soldan sağa, yukarıdan aşağı)
-  python3 tool/resim_kes.py --tek <anahtar> <resim>          # tek bir kartın görselini koy
+  python3 tool/resim_kes.py <set-id> <gorsel.jpg|png>     # ör. r-f6 gorsel.png (sıra: soldan sağa, yukarıdan aşağı)
+  python3 tool/resim_kes.py --tek <anahtar> <resim>         # tek bir kartın görselini koy
 Sonra: python3 tool/build_content.py
 """
 import pathlib, sys
-from PIL import Image, ImageChops, ImageFilter
+
+import numpy as np
+from PIL import Image
+from scipy import ndimage
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / 'assets/dil_resim'
-BOY = 640
+BOY = 512
 
 
 def set_anahtarlari(set_id):
@@ -27,56 +31,79 @@ def set_anahtarlari(set_id):
     return keys
 
 
-def bantlar(profil, n=3):
-    """Profilde (0..1) arka plan olmayan n bandı bulur; bulamazsa eşit böler."""
-    L = len(profil)
-    esik = 0.08
+def zemin_maskesi(a):
+    """Kenara bağlı, zemin rengine yakın pikseller (arka plan) True."""
+    kose = np.array([a[2, 2], a[2, -3], a[-3, 2], a[-3, -3]], dtype=float)
+    zemin = np.median(kose, axis=0)
+    yakin = np.abs(a.astype(float) - zemin).max(axis=2) < 26
+    etiket, _ = ndimage.label(yakin)
+    kenar = set(np.unique(np.concatenate([etiket[0], etiket[-1], etiket[:, 0], etiket[:, -1]]))) - {0}
+    return np.isin(etiket, list(kenar))
+
+
+def bantlar(dolu, n=3):
+    """Doluluk profilinden n bant; bulunamazsa eşit böler."""
+    L = len(dolu)
     seg, bas = [], None
-    for i, v in enumerate(profil + [0]):
-        if v > esik and bas is None:
+    for i, v in enumerate(list(dolu) + [False]):
+        if v and bas is None:
             bas = i
-        elif v <= esik and bas is not None:
-            if i - bas > L * 0.12:
-                seg.append((bas, i))
+        elif not v and bas is not None:
+            seg.append([bas, i])
             bas = None
+    seg = [s for s in seg if s[1] - s[0] > L * 0.005]  # yalnız kırıntıları at; küçük nesneler komşusuyla birleşir
+    while len(seg) > n:  # en yakın iki parçayı birleştir
+        j = min(range(len(seg) - 1), key=lambda k: seg[k + 1][0] - seg[k][1])
+        seg[j] = [seg[j][0], seg[j + 1][1]]
+        del seg[j + 1]
     if len(seg) == n:
-        return seg
+        return [(s[0], s[1]) for s in seg]
     return [(round(L * k / n), round(L * (k + 1) / n)) for k in range(n)]
 
 
-def kare(im):
-    w, h = im.size
-    m = min(w, h)
-    im = im.crop(((w - m) // 2, (h - m) // 2, (w - m) // 2 + m, (h - m) // 2 + m))
-    ic = round(m * 0.035)  # Gemini'nin kendi çerçevesini kırp
-    return im.crop((ic, ic, m - ic, m - ic)).resize((BOY, BOY), Image.LANCZOS)
+def kart(rgb, arka):
+    """Bir hücreyi kare, arka plansız PNG'ye çevirir."""
+    on = ~arka
+    ys, xs = np.where(on)
+    if len(xs) == 0:
+        raise SystemExit('boş hücre')
+    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    rgba = np.dstack([rgb[y0:y1, x0:x1], np.where(on[y0:y1, x0:x1], 255, 0).astype(np.uint8)])
+    im = Image.fromarray(rgba, 'RGBA')
+    m = max(im.size)
+    pay = round(m * 0.06)
+    tuval = Image.new('RGBA', (m + 2 * pay, m + 2 * pay), (0, 0, 0, 0))
+    tuval.paste(im, (pay + (m - im.width) // 2, pay + (m - im.height) // 2))
+    return tuval.resize((BOY, BOY), Image.LANCZOS)
 
 
 def bol(yol):
-    im = Image.open(yol).convert('RGB')
-    w, h = im.size
-    kose = [im.getpixel(p) for p in [(2, 2), (w - 3, 2), (2, h - 3), (w - 3, h - 3)]]
-    zemin = tuple(sorted(c[i] for c in kose)[1] for i in range(3))
-    fark = ImageChops.difference(im, Image.new('RGB', im.size, zemin)).convert('L').filter(ImageFilter.MedianFilter(5))
-    maske = fark.point(lambda v: 255 if v > 28 else 0)
-    px = maske.load()
-    adim = max(1, min(w, h) // 400)
-    kol = [sum(1 for y in range(0, h, adim) if px[x, y]) / (h / adim) for x in range(w)]
-    sat = [sum(1 for x in range(0, w, adim) if px[x, y]) / (w / adim) for y in range(h)]
-    return [im.crop((x0, y0, x1, y1)) for (y0, y1) in bantlar(sat) for (x0, x1) in bantlar(kol)]
+    a = np.array(Image.open(yol).convert('RGB'))
+    arka = zemin_maskesi(a)
+    on = ~arka
+    satirlar = bantlar(on.mean(axis=1) > 0.004)
+    hucreler = []
+    for (y0, y1) in satirlar:
+        kol = bantlar(on[y0:y1].mean(axis=0) > 0.004)
+        for (x0, x1) in kol:
+            hucreler.append(kart(a[y0:y1, x0:x1], arka[y0:y1, x0:x1]))
+    return hucreler
 
 
 def main(a):
     OUT.mkdir(parents=True, exist_ok=True)
     if len(a) == 3 and a[0] == '--tek':
-        kare(Image.open(a[2]).convert('RGB')).save(OUT / f'{a[1]}.jpg', quality=88)
+        r = np.array(Image.open(a[2]).convert('RGB'))
+        kart(r, zemin_maskesi(r)).save(OUT / f'{a[1]}.png', optimize=True)
         print('kaydedildi:', a[1])
         return
     if len(a) != 2:
         raise SystemExit(__doc__)
     keys = set_anahtarlari(a[0])
-    for k, p in zip(keys, bol(a[1])):
-        kare(p).save(OUT / f'{k}.jpg', quality=88)
+    for k, im in zip(keys, bol(a[1])):
+        for eski in OUT.glob(f'{k}.*'):
+            eski.unlink()
+        im.save(OUT / f'{k}.png', optimize=True)
     print('kaydedildi:', ', '.join(keys))
 
 

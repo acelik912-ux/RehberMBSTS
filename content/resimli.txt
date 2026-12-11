@@ -2,125 +2,126 @@
 # Fiillerde ana biçim "o … yor" (3. tekil şahıs, şimdiki zaman); "·" sonrası sözlük biçimi (mastar / to … / mâzî).
 # @set id | Başlık | emoji | kısa not
 # satır: anahtar | emoji | Türkçe | Boşnakça | İngilizce | İng. okunuş | Arapça (harekeli) | Arap. okunuş | Türkçe sahne (kanca) | Gemini sahnesi (İngilizce)
-# Görsel: assets/dil_resim/<anahtar>.jpg varsa kartta gösterilir; yoksa yer tutucu çıkar. Görselleri tool/resim_kes.py yerleştirir.
+# Görsel: assets/dil_resim/<anahtar>.png (arka plansız) ya da .jpg varsa kartta gösterilir; yoksa yer tutucu çıkar. Görselleri tool/resim_kes.py yerleştirir.
+# Gemini sahneleri çıkartma (sticker) biçimindedir: yalnız çocuk ve gereken nesneler, sahne arka planı yok.
 
 @set r-f1 | Fiiller 1 · Hareket | 🚶 | Yer değiştiren hareketler: git, gel, yürü, koş, otur, kalk, gir, çık, dön.
-gidiyor | 🚶 | gidiyor · gitmek | ide · ići | goes · to go | gouz · tu gou | يَذْهَبُ · ذَهَبَ | yezhebu · zehebe | Çantasını almış, yoldan uzaklaşıyor. | the boy with a small backpack walking away along a path toward a school building in the distance, seen from behind at an angle
-geliyor | 🔙 | geliyor · gelmek | dolazi · dolaziti | comes · to come | kamz · tu kam | يَأْتِي · أَتَى | ye'tî · etâ | Kollarını açmış, sana doğru geliyor. | the boy walking toward the viewer with a happy wave, coming closer along a garden path
-yurur | 👣 | yürüyor · yürümek | hoda · hodati | walks · to walk | voks · tu vok | يَمْشِي · مَشَى | yemşî · meşâ | Parkta sakin sakin yürüyor. | the boy calmly walking in a park, side view, mid-step
-kosuyor | 🏃 | koşuyor · koşmak | trči · trčati | runs · to run | ranz · tu ran | يَجْرِي · جَرَى | yecrî · cerâ | Hızla koşuyor, arkasında toz. | the boy running fast on grass, side view, motion lines behind him
-oturuyor | 🪑 | oturuyor · oturmak | sjedi · sjediti | sits · to sit | sits · tu sit | يَجْلِسُ · جَلَسَ | yeclisu · celese | Sandalyede oturuyor. | the boy sitting on a wooden chair in a room, hands on his knees
-kalkiyor | 🧍 | kalkıyor · kalkmak | ustaje · ustajati | gets up · to get up | gets ap · tu get ap | يَقُومُ · قَامَ | yekûmu · kâme | Sandalyeden ayağa kalkıyor. | the boy standing up from a wooden chair, halfway up, hands pushing on the chair
-giriyor | 🚪 | giriyor · girmek | ulazi · ulaziti | goes in · to enter | gouz in · tu entır | يَدْخُلُ · دَخَلَ | yedhulu · dehale | Kapıdan içeri giriyor. | the boy stepping through an open front door into a house, seen from outside
-cikiyor | 🏃‍♂️ | çıkıyor · çıkmak | izlazi · izlaziti | goes out · to go out | gouz aut · tu gou aut | يَخْرُجُ · خَرَجَ | yahrucu · harace | Kapıdan dışarı çıkıyor. | the boy stepping out of a house door onto the front steps into the garden, seen from the garden
-donuyor | ↩️ | geri dönüyor · dönmek | vraća se · vraćati se | comes back · to return | kamz bek · tu ritörn | يَرْجِعُ · رَجَعَ | yerci'u · raca'a | Okuldan eve geri dönüyor. | the boy with a backpack arriving back at his home's gate, a curved arrow-shaped path behind him
+gidiyor | 🚶 | gidiyor · gitmek | ide · ići | goes · to go | gouz · tu gou | يَذْهَبُ · ذَهَبَ | yezhebu · zehebe | Çantasını almış, yoldan uzaklaşıyor. | the boy with a small backpack walking away, seen from behind at an angle, a small arrow pointing away from the viewer
+geliyor | 🔙 | geliyor · gelmek | dolazi · dolaziti | comes · to come | kamz · tu kam | يَأْتِي · أَتَى | ye'tî · etâ | Kollarını açmış, sana doğru geliyor. | the boy walking toward the viewer, waving happily
+yurur | 👣 | yürüyor · yürümek | hoda · hodati | walks · to walk | voks · tu vok | يَمْشِي · مَشَى | yemşî · meşâ | Parkta sakin sakin yürüyor. | the boy walking calmly, side view, mid-step
+kosuyor | 🏃 | koşuyor · koşmak | trči · trčati | runs · to run | ranz · tu ran | يَجْرِي · جَرَى | yecrî · cerâ | Hızla koşuyor, arkasında toz. | the boy running fast, side view, small motion lines behind him
+oturuyor | 🪑 | oturuyor · oturmak | sjedi · sjediti | sits · to sit | sits · tu sit | يَجْلِسُ · جَلَسَ | yeclisu · celese | Sandalyede oturuyor. | the boy sitting on a small wooden chair, hands on his knees
+kalkiyor | 🧍 | kalkıyor · kalkmak | ustaje · ustajati | gets up · to get up | gets ap · tu get ap | يَقُومُ · قَامَ | yekûmu · kâme | Sandalyeden ayağa kalkıyor. | the boy standing up from a small wooden chair, halfway up
+giriyor | 🚪 | giriyor · girmek | ulazi · ulaziti | goes in · to enter | gouz in · tu entır | يَدْخُلُ · دَخَلَ | yedhulu · dehale | Kapıdan içeri giriyor. | the boy stepping through an open door frame, going in (only the door frame, no walls)
+cikiyor | 🏃‍♂️ | çıkıyor · çıkmak | izlazi · izlaziti | goes out · to go out | gouz aut · tu gou aut | يَخْرُجُ · خَرَجَ | yahrucu · harace | Kapıdan dışarı çıkıyor. | the boy stepping out of an open door frame toward the viewer, going out (only the door frame, no walls)
+donuyor | ↩️ | geri dönüyor · dönmek | vraća se · vraćati se | comes back · to return | kamz bek · tu ritörn | يَرْجِعُ · رَجَعَ | yerci'u · raca'a | Okuldan eve geri dönüyor. | the boy walking back with a backpack, a curved U-turn arrow behind him
 
 @set r-f2 | Fiiller 2 · Evde bir gün | 🏠 | Sabahtan akşama evdeki işler.
-uyaniyor | ⏰ | uyanıyor · uyanmak | budi se · buditi se | wakes up · to wake up | veyks ap · tu veyk ap | يَسْتَيْقِظُ · اِسْتَيْقَظَ | yesteykızu · isteykaza | Çalar saat çalıyor, yatakta gerinerek uyanıyor. | the boy sitting up in bed stretching his arms, an alarm clock ringing on the bedside table, morning light
-uyuyor | 😴 | uyuyor · uyumak | spava · spavati | sleeps · to sleep | sliips · tu sliip | يَنَامُ · نَامَ | yenâmu · nâme | Yatakta uyuyor, pencerede ay. | the boy sleeping in bed under a blanket, the moon visible through the window
-yiyor | 🍽️ | yiyor · yemek | jede · jesti | eats · to eat | iits · tu iit | يَأْكُلُ · أَكَلَ | ye'kulu · ekele | Masada kaşıkla yemek yiyor. | the boy sitting at a table eating food from a plate with a spoon
+uyaniyor | ⏰ | uyanıyor · uyanmak | budi se · buditi se | wakes up · to wake up | veyks ap · tu veyk ap | يَسْتَيْقِظُ · اِسْتَيْقَظَ | yesteykızu · isteykaza | Çalar saat çalıyor, yatakta gerinerek uyanıyor. | the boy sitting up in a small bed stretching his arms, a ringing alarm clock next to the bed
+uyuyor | 😴 | uyuyor · uyumak | spava · spavati | sleeps · to sleep | sliips · tu sliip | يَنَامُ · نَامَ | yenâmu · nâme | Yatakta uyuyor, pencerede ay. | the boy sleeping in a small bed under a blanket, a little crescent moon above
+yiyor | 🍽️ | yiyor · yemek | jede · jesti | eats · to eat | iits · tu iit | يَأْكُلُ · أَكَلَ | ye'kulu · ekele | Masada kaşıkla yemek yiyor. | the boy eating from a plate with a spoon at a small table
 iciyor | 🥛 | içiyor · içmek | pije · piti | drinks · to drink | drinks · tu drink | يَشْرَبُ · شَرِبَ | yeşrebu · şeribe | Bardaktan su içiyor. | the boy drinking a glass of water
-yikiyor | 🧼 | yıkıyor · yıkamak | pere · prati | washes · to wash | voşız · tu voş | يَغْسِلُ · غَسَلَ | yağsilu · ğasele | Lavaboda ellerini köpükle yıkıyor. | the boy washing his hands with soap foam at a bathroom sink, water running
+yikiyor | 🧼 | yıkıyor · yıkamak | pere · prati | washes · to wash | voşız · tu voş | يَغْسِلُ · غَسَلَ | yağsilu · ğasele | Lavaboda ellerini köpükle yıkıyor. | the boy washing his hands with soap foam under a small tap
 giyiyor | 🧥 | giyiyor · giymek | oblači · oblačiti | puts on · to put on | puts on · tu put on | يَلْبَسُ · لَبِسَ | yelbesu · libise | Mavi montunu giyiyor. | the boy putting on a blue jacket, one arm in the sleeve
 cikariyor | 👕 | çıkarıyor · çıkarmak | skida · skidati | takes off · to take off | teyks of · tu teyk of | يَخْلَعُ · خَلَعَ | yahle'u · hala'a | Kırmızı ceketini çıkarıyor. | the boy taking off a red jacket, pulling it off his shoulders
-pisiriyor | 🍳 | pişiriyor · pişirmek | kuha · kuhati | cooks · to cook | kuks · tu kuk | يَطْبُخُ · طَبَخَ | yatbuhu · tabaha | Ocakta tavada yumurta pişiriyor. | the boy wearing a small apron cooking an egg in a frying pan on a stove, with a little steam
-temizliyor | 🧹 | temizliyor · temizlemek | čisti · čistiti | cleans · to clean | kliinz · tu kliin | يُنَظِّفُ · نَظَّفَ | yunazzıfu · nazzafa | Süpürgeyle odayı temizliyor. | the boy sweeping the floor with a broom, a small pile of dust
+pisiriyor | 🍳 | pişiriyor · pişirmek | kuha · kuhati | cooks · to cook | kuks · tu kuk | يَطْبُخُ · طَبَخَ | yatbuhu · tabaha | Ocakta tavada yumurta pişiriyor. | the boy in a small apron cooking an egg in a frying pan
+temizliyor | 🧹 | temizliyor · temizlemek | čisti · čistiti | cleans · to clean | kliinz · tu kliin | يُنَظِّفُ · نَظَّفَ | yunazzıfu · nazzafa | Süpürgeyle odayı temizliyor. | the boy sweeping with a broom, a little pile of dust
 
 @set r-f3 | Fiiller 3 · Elle yapılan işler | ✋ | Al, ver, tut, aç, kapat, koy, getir, taşı, kes.
-aliyor | 🤲 | alıyor · almak | uzima · uzimati | takes · to take | teyks · tu teyk | يَأْخُذُ · أَخَذَ | ye'huzu · ehaze | Masadaki elmayı alıyor. | the boy reaching out and taking a red apple from a table
-veriyor | 🎁 | veriyor · vermek | daje · davati | gives · to give | givz · tu giv | يُعْطِي · أَعْطَى | yu'tî · a'tâ | Annesine bir çiçek veriyor. | the boy handing a flower to his mother (only her hand and sleeve are visible at the edge)
-tutuyor | ✊ | tutuyor · tutmak | drži · držati | holds · to hold | houldz · tu hould | يُمْسِكُ · أَمْسَكَ | yumsiku · emseke | İki eliyle bir balon tutuyor. | the boy holding a big yellow balloon string firmly with both hands
-aciyor | 📖 | açıyor · açmak | otvara · otvarati | opens · to open | oupınz · tu oupın | يَفْتَحُ · فَتَحَ | yeftehu · fetaha | Pencereyi açıyor. | the boy opening a window wide, fresh air coming in
-kapatiyor | 🚪 | kapatıyor · kapatmak | zatvara · zatvarati | closes · to close | klouzız · tu klouz | يُغْلِقُ · أَغْلَقَ | yuğliku · ağlaka | Kapıyı kapatıyor. | the boy pushing a door closed with one hand
-koyuyor | 📦 | koyuyor · koymak | stavlja · stavljati | puts · to put | puts · tu put | يَضَعُ · وَضَعَ | yeda'u · vada'a | Kitabı rafa koyuyor. | the boy putting a book onto a bookshelf
-getiriyor | 🧺 | getiriyor · getirmek | donosi · donositi | brings · to bring | bringz · tu bring | يُحْضِرُ · أَحْضَرَ | yuhdıru · ahdara | Bir tepsiyle bardak getiriyor. | the boy walking toward the viewer carrying a tray with a glass of juice, bringing it
-tasiyor | 🏋️ | taşıyor · taşımak | nosi · nositi | carries · to carry | keriz · tu keri | يَحْمِلُ · حَمَلَ | yahmilu · hamele | Ağır bir kutuyu kucağında taşıyor. | the boy carrying a big cardboard box in his arms, walking
-kesiyor | ✂️ | kesiyor · kesmek | reže · rezati | cuts · to cut | kats · tu kat | يَقْطَعُ · قَطَعَ | yakta'u · kata'a | Makasla kâğıt kesiyor. | the boy cutting a sheet of paper with scissors at a table
+aliyor | 🤲 | alıyor · almak | uzima · uzimati | takes · to take | teyks · tu teyk | يَأْخُذُ · أَخَذَ | ye'huzu · ehaze | Masadaki elmayı alıyor. | the boy reaching out and taking a red apple
+veriyor | 🎁 | veriyor · vermek | daje · davati | gives · to give | givz · tu giv | يُعْطِي · أَعْطَى | yu'tî · a'tâ | Annesine bir çiçek veriyor. | the boy holding out a flower to give it to someone (only a hand reaching from the edge)
+tutuyor | ✊ | tutuyor · tutmak | drži · držati | holds · to hold | houldz · tu hould | يُمْسِكُ · أَمْسَكَ | yumsiku · emseke | İki eliyle bir balon tutuyor. | the boy holding a yellow balloon string firmly with both hands
+aciyor | 📖 | açıyor · açmak | otvara · otvarati | opens · to open | oupınz · tu oupın | يَفْتَحُ · فَتَحَ | yeftehu · fetaha | Pencereyi açıyor. | the boy opening a small window frame wide (only the window frame)
+kapatiyor | 🚪 | kapatıyor · kapatmak | zatvara · zatvarati | closes · to close | klouzız · tu klouz | يُغْلِقُ · أَغْلَقَ | yuğliku · ağlaka | Kapıyı kapatıyor. | the boy pushing a door closed with one hand (only the door)
+koyuyor | 📦 | koyuyor · koymak | stavlja · stavljati | puts · to put | puts · tu put | يَضَعُ · وَضَعَ | yeda'u · vada'a | Kitabı rafa koyuyor. | the boy putting a book onto a small shelf
+getiriyor | 🧺 | getiriyor · getirmek | donosi · donositi | brings · to bring | bringz · tu bring | يُحْضِرُ · أَحْضَرَ | yuhdıru · ahdara | Bir tepsiyle bardak getiriyor. | the boy walking toward the viewer carrying a tray with a glass of juice
+tasiyor | 🏋️ | taşıyor · taşımak | nosi · nositi | carries · to carry | keriz · tu keri | يَحْمِلُ · حَمَلَ | yahmilu · hamele | Ağır bir kutuyu kucağında taşıyor. | the boy carrying a big cardboard box in his arms
+kesiyor | ✂️ | kesiyor · kesmek | reže · rezati | cuts · to cut | kats · tu kat | يَقْطَعُ · قَطَعَ | yakta'u · kata'a | Makasla kâğıt kesiyor. | the boy cutting a sheet of paper with scissors
 
 @set r-f4 | Fiiller 4 · Duyular ve duygular | 👀 | Bak, dinle, konuş, gül, ağla, bağır, kokla, dokun, tat.
-bakiyor | 👀 | bakıyor · bakmak | gleda · gledati | looks · to look | luks · tu luk | يَنْظُرُ · نَظَرَ | yenzuru · nazara | Dürbünle uzağa bakıyor. | the boy looking through binoculars at something far away
-dinliyor | 🎧 | dinliyor · dinlemek | sluša · slušati | listens · to listen | lisınz · tu lisın | يَسْتَمِعُ · اِسْتَمَعَ | yestemi'u · istema'a | Elini kulağına koyup dinliyor. | the boy cupping his hand behind his ear, listening carefully, small sound waves
-konusuyor | 🗣️ | konuşuyor · konuşmak | govori · govoriti | talks · to talk | toks · tu tok | يَتَكَلَّمُ · تَكَلَّمَ | yetekellemu · tekelleme | Arkadaşıyla konuşuyor. | the boy talking with a friend, both standing, an empty speech bubble near him
-guluyor | 😄 | gülüyor · gülmek | smije se · smijati se | laughs · to laugh | lafs · tu laf | يَضْحَكُ · ضَحِكَ | yadhaku · dahike | Kahkahayla gülüyor. | the boy laughing out loud, holding his belly, eyes closed with joy
-agliyor | 😢 | ağlıyor · ağlamak | plače · plakati | cries · to cry | krayz · tu kray | يَبْكِي · بَكَى | yebkî · bekâ | Dondurması yere düştü, ağlıyor. | the boy crying with tears, his ice cream cone fallen on the ground
-bagiriyor | 📢 | bağırıyor · bağırmak | viče · vikati | shouts · to shout | şauts · tu şaut | يَصْرُخُ · صَرَخَ | yasruhu · saraha | Ellerini ağzına koyup bağırıyor. | the boy shouting loudly with his hands cupped around his mouth, big sound lines
-kokluyor | 🌺 | kokluyor · koklamak | njuši · njušiti | smells · to smell | smelz · tu smel | يَشُمُّ · شَمَّ | yeşummu · şemme | Kırmızı bir çiçeği kokluyor. | the boy bending down and smelling a red flower in a garden, eyes closed
-dokunuyor | ☝️ | dokunuyor · dokunmak | dodiruje · dodirivati | touches · to touch | taçız · tu taç | يَلْمِسُ · لَمَسَ | yelmisu · lemese | Parmağıyla bir yaprağa dokunuyor. | the boy gently touching a large green leaf of a plant with one finger
-tadiyor | 👅 | tadıyor · tatmak | kuša · kušati | tastes · to taste | teysts · tu teyst | يَتَذَوَّقُ · تَذَوَّقَ | yetezevveku · tezevvaka | Kaşıkla çorbanın tadına bakıyor. | the boy tasting soup from a spoon next to a pot, thoughtful face
+bakiyor | 👀 | bakıyor · bakmak | gleda · gledati | looks · to look | luks · tu luk | يَنْظُرُ · نَظَرَ | yenzuru · nazara | Dürbünle uzağa bakıyor. | the boy looking through binoculars
+dinliyor | 🎧 | dinliyor · dinlemek | sluša · slušati | listens · to listen | lisınz · tu lisın | يَسْتَمِعُ · اِسْتَمَعَ | yestemi'u · istema'a | Elini kulağına koyup dinliyor. | the boy cupping his hand behind his ear, listening, small sound waves
+konusuyor | 🗣️ | konuşuyor · konuşmak | govori · govoriti | talks · to talk | toks · tu tok | يَتَكَلَّمُ · تَكَلَّمَ | yetekellemu · tekelleme | Arkadaşıyla konuşuyor. | the boy talking with a friend, an empty speech bubble near him (no letters)
+guluyor | 😄 | gülüyor · gülmek | smije se · smijati se | laughs · to laugh | lafs · tu laf | يَضْحَكُ · ضَحِكَ | yadhaku · dahike | Kahkahayla gülüyor. | the boy laughing out loud, holding his belly
+agliyor | 😢 | ağlıyor · ağlamak | plače · plakati | cries · to cry | krayz · tu kray | يَبْكِي · بَكَى | yebkî · bekâ | Dondurması yere düştü, ağlıyor. | the boy crying, his ice cream cone fallen on the ground in front of him
+bagiriyor | 📢 | bağırıyor · bağırmak | viče · vikati | shouts · to shout | şauts · tu şaut | يَصْرُخُ · صَرَخَ | yasruhu · saraha | Ellerini ağzına koyup bağırıyor. | the boy shouting with his hands cupped around his mouth, sound lines
+kokluyor | 🌺 | kokluyor · koklamak | njuši · njušiti | smells · to smell | smelz · tu smel | يَشُمُّ · شَمَّ | yeşummu · şemme | Kırmızı bir çiçeği kokluyor. | the boy smelling a red flower with his eyes closed
+dokunuyor | ☝️ | dokunuyor · dokunmak | dodiruje · dodirivati | touches · to touch | taçız · tu taç | يَلْمِسُ · لَمَسَ | yelmisu · lemese | Parmağıyla bir yaprağa dokunuyor. | the boy gently touching a big green leaf with one finger
+tadiyor | 👅 | tadıyor · tatmak | kuša · kušati | tastes · to taste | teysts · tu teyst | يَتَذَوَّقُ · تَذَوَّقَ | yetezevveku · tezevvaka | Kaşıkla çorbanın tadına bakıyor. | the boy tasting soup from a spoon next to a small pot
 
 @set r-f5 | Fiiller 5 · Okulda | 📚 | Oku, yaz, çiz, say, düşün, öğret, ders çalış, sor, cevap ver.
-okuyor | 📖 | okuyor · okumak | čita · čitati | reads · to read | riidz · tu riid | يَقْرَأُ · قَرَأَ | yakra'u · kara'e | Açık bir kitap okuyor. | the boy sitting and reading an open book
-yaziyor | ✍️ | yazıyor · yazmak | piše · pisati | writes · to write | rayts · tu rayt | يَكْتُبُ · كَتَبَ | yektubu · ketebe | Defterine kalemle yazıyor. | the boy writing in a notebook with a pencil at a desk (lines only, no readable letters)
-ciziyor | 🎨 | çiziyor · çizmek | crta · crtati | draws · to draw | droz · tu dro | يَرْسُمُ · رَسَمَ | yersumu · reseme | Boya kalemiyle bir güneş çiziyor. | the boy drawing a sun and a house with crayons on paper
-sayiyor | 🔢 | sayıyor · saymak | broji · brojati | counts · to count | kaunts · tu kaunt | يَعُدُّ · عَدَّ | ye'uddu · adde | Parmaklarıyla elmaları sayıyor. | the boy counting five apples on a table, pointing at them with one finger
+okuyor | 📖 | okuyor · okumak | čita · čitati | reads · to read | riidz · tu riid | يَقْرَأُ · قَرَأَ | yakra'u · kara'e | Açık bir kitap okuyor. | the boy reading an open book
+yaziyor | ✍️ | yazıyor · yazmak | piše · pisati | writes · to write | rayts · tu rayt | يَكْتُبُ · كَتَبَ | yektubu · ketebe | Defterine kalemle yazıyor. | the boy writing in a notebook with a pencil (only lines, no letters)
+ciziyor | 🎨 | çiziyor · çizmek | crta · crtati | draws · to draw | droz · tu dro | يَرْسُمُ · رَسَمَ | yersumu · reseme | Boya kalemiyle bir güneş çiziyor. | the boy drawing a sun with crayons on a sheet of paper
+sayiyor | 🔢 | sayıyor · saymak | broji · brojati | counts · to count | kaunts · tu kaunt | يَعُدُّ · عَدَّ | ye'uddu · adde | Parmaklarıyla elmaları sayıyor. | the boy counting five apples, pointing at them with one finger
 dusunuyor | 🤔 | düşünüyor · düşünmek | misli · misliti | thinks · to think | thinks · tu think | يُفَكِّرُ · فَكَّرَ | yufekkiru · fekkera | Elini çenesine koymuş düşünüyor. | the boy thinking with his hand on his chin, an empty thought bubble above his head
-ogretiyor | 🧑‍🏫 | öğretiyor · öğretmek | podučava · podučavati | teaches · to teach | tiiçız · tu tiiç | يُعَلِّمُ · عَلَّمَ | yu'allimu · alleme | Küçük kardeşine tahtada öğretiyor. | the boy standing at a small blackboard pointing at simple shapes, teaching a younger child who sits and watches
-calisiyor | 📝 | ders çalışıyor · çalışmak | uči · učiti | studies · to study | stadiz · tu stadi | يَدْرُسُ · دَرَسَ | yedrusu · derese | Masada kitaplarla ders çalışıyor. | the boy studying at a desk with several open books and a desk lamp
-soruyor | 🙋 | soruyor · sormak | pita · pitati | asks · to ask | asks · tu ask | يَسْأَلُ · سَأَلَ | yes'elu · se'ele | Parmak kaldırıp soru soruyor. | the boy in a classroom raising his hand to ask a question, a question mark above him
-cevapveriyor | 💬 | cevap veriyor · cevaplamak | odgovara · odgovarati | answers · to answer | ansırz · tu ansır | يُجِيبُ · أَجَابَ | yucîbu · ecâbe | Ayağa kalkmış, soruya cevap veriyor. | the boy standing beside his desk confidently answering, an exclamation mark above him
+ogretiyor | 🧑‍🏫 | öğretiyor · öğretmek | podučava · podučavati | teaches · to teach | tiiçız · tu tiiç | يُعَلِّمُ · عَلَّمَ | yu'allimu · alleme | Küçük kardeşine tahtada öğretiyor. | the boy at a small blackboard pointing at simple shapes, a smaller child sitting and watching
+calisiyor | 📝 | ders çalışıyor · çalışmak | uči · učiti | studies · to study | stadiz · tu stadi | يَدْرُسُ · دَرَسَ | yedrusu · derese | Masada kitaplarla ders çalışıyor. | the boy studying at a small desk with open books and a desk lamp
+soruyor | 🙋 | soruyor · sormak | pita · pitati | asks · to ask | asks · tu ask | يَسْأَلُ · سَأَلَ | yes'elu · se'ele | Parmak kaldırıp soru soruyor. | the boy raising his hand to ask a question, a question mark above him
+cevapveriyor | 💬 | cevap veriyor · cevaplamak | odgovara · odgovarati | answers · to answer | ansırz · tu ansır | يُجِيبُ · أَجَابَ | yucîbu · ecâbe | Ayağa kalkmış, soruya cevap veriyor. | the boy standing and answering confidently, an exclamation mark above him
 
 @set r-f6 | Fiiller 6 · Oyunda | ⚽ | Oyna, at, yakala, it, çek, tırman, zıpla, düş, yüz.
-oynuyor | 🧸 | oynuyor · oynamak | igra se · igrati se | plays · to play | pleyz · tu pley | يَلْعَبُ · لَعِبَ | yel'abu · la'ibe | Yerde oyuncak bloklarla oynuyor. | the boy playing with colorful toy blocks on the floor
-atiyor | 🔴 | atıyor · atmak | baca · bacati | throws · to throw | throuz · tu throu | يَرْمِي · رَمَى | yermî · ramâ | Topu ileri atıyor. | the boy throwing a red ball forward in a park
+oynuyor | 🧸 | oynuyor · oynamak | igra se · igrati se | plays · to play | pleyz · tu pley | يَلْعَبُ · لَعِبَ | yel'abu · la'ibe | Yerde oyuncak bloklarla oynuyor. | the boy playing with colorful toy blocks
+atiyor | 🔴 | atıyor · atmak | baca · bacati | throws · to throw | throuz · tu throu | يَرْمِي · رَمَى | yermî · ramâ | Topu ileri atıyor. | the boy throwing a red ball forward
 yakaliyor | 🧤 | yakalıyor · yakalamak | hvata · hvatati | catches · to catch | keçız · tu keç | يَلْتَقِطُ · اِلْتَقَطَ | yeltekıtu · iltekata | Gelen topu iki eliyle yakalıyor. | the boy catching a flying red ball with both hands
-itiyor | 📦 | itiyor · itmek | gura · gurati | pushes · to push | puşız · tu puş | يَدْفَعُ · دَفَعَ | yedfa'u · defe'a | Büyük bir kutuyu itiyor. | the boy pushing a big cardboard box across the floor with both hands
+itiyor | 📦 | itiyor · itmek | gura · gurati | pushes · to push | puşız · tu puş | يَدْفَعُ · دَفَعَ | yedfa'u · defe'a | Büyük bir kutuyu itiyor. | the boy pushing a big cardboard box with both hands
 cekiyor | 🛒 | çekiyor · çekmek | vuče · vući | pulls · to pull | pulz · tu pul | يَسْحَبُ · سَحَبَ | yeshabu · sehabe | Oyuncak arabasını ipinden çekiyor. | the boy pulling a red toy wagon full of toys by its handle
-tirmaniyor | 🪜 | tırmanıyor · tırmanmak | penje se · penjati se | climbs · to climb | klaymz · tu klaym | يَتَسَلَّقُ · تَسَلَّقَ | yetesellaku · tesellaka | Merdivenle ağaca tırmanıyor. | the boy climbing a wooden ladder leaning against a tree
-zipliyor | 🦘 | zıplıyor · zıplamak | skače · skakati | jumps · to jump | camps · tu camp | يَقْفِزُ · قَفَزَ | yakfizu · kafeze | Su birikintisinin üstünden zıplıyor. | the boy jumping high in the air over a small puddle
-dusuyor | 🍂 | düşüyor · düşmek | pada · padati | falls · to fall | folz · tu fol | يَسْقُطُ · سَقَطَ | yeskutu · sekata | Taşa takılıp düşüyor. | the boy tripping over a small stone and falling forward (not hurt, surprised face)
-yuzuyor | 🏊 | yüzüyor · yüzmek | pliva · plivati | swims · to swim | svimz · tu svim | يَسْبَحُ · سَبَحَ | yesbahu · sebaha | Havuzda yüzüyor. | the boy swimming in a blue pool, arms stroking, wearing swim goggles
+tirmaniyor | 🪜 | tırmanıyor · tırmanmak | penje se · penjati se | climbs · to climb | klaymz · tu klaym | يَتَسَلَّقُ · تَسَلَّقَ | yetesellaku · tesellaka | Merdivenle ağaca tırmanıyor. | the boy climbing a short wooden ladder
+zipliyor | 🦘 | zıplıyor · zıplamak | skače · skakati | jumps · to jump | camps · tu camp | يَقْفِزُ · قَفَزَ | yakfizu · kafeze | Su birikintisinin üstünden zıplıyor. | the boy jumping high in the air, arms up
+dusuyor | 🍂 | düşüyor · düşmek | pada · padati | falls · to fall | folz · tu fol | يَسْقُطُ · سَقَطَ | yeskutu · sekata | Taşa takılıp düşüyor. | the boy tripping over a small stone and falling forward, surprised (not hurt)
+yuzuyor | 🏊 | yüzüyor · yüzmek | pliva · plivati | swims · to swim | svimz · tu svim | يَسْبَحُ · سَبَحَ | yesbahu · sebaha | Havuzda yüzüyor. | the boy swimming with swim goggles, a little patch of blue water around him
 
 @set r-f7 | Fiiller 7 · Dışarıda ve çarşıda | 🛒 | Bekle, yardım et, satın al, öde, sür, in, (telefonla) ara, ara, bul.
-bekliyor | ⏳ | bekliyor · beklemek | čeka · čekati | waits · to wait | veyts · tu veyt | يَنْتَظِرُ · اِنْتَظَرَ | yentazıru · intazara | Durakta otobüsü bekliyor. | the boy waiting at a bus stop, looking at his wrist watch
+bekliyor | ⏳ | bekliyor · beklemek | čeka · čekati | waits · to wait | veyts · tu veyt | يَنْتَظِرُ · اِنْتَظَرَ | yentazıru · intazara | Durakta otobüsü bekliyor. | the boy waiting next to a bus stop sign, looking at his wrist watch
 yardimediyor | 🤝 | yardım ediyor · yardım etmek | pomaže · pomagati | helps · to help | helps · tu help | يُسَاعِدُ · سَاعَدَ | yusâ'idu · sâ'ade | Yaşlı amcanın poşetini taşımasına yardım ediyor. | the boy helping an old man carry a shopping bag (the man seen from behind)
-satinaliyor | 🛍️ | satın alıyor · satın almak | kupuje · kupovati | buys · to buy | bayz · tu bay | يَشْتَرِي · اِشْتَرَى | yeşterî · işterâ | Manavdan elma satın alıyor. | the boy buying apples at a fruit stall, the seller's hands giving a paper bag
-oduyor | 💵 | ödüyor · ödemek | plaća · plaćati | pays · to pay | peyz · tu pey | يَدْفَعُ · دَفَعَ | yedfa'u · defe'a | Kasada parayı uzatıyor. Arapçada "itmek" ile aynı fiil! | the boy paying at a shop counter, handing over a banknote
-suruyor | 🚲 | sürüyor · sürmek | vozi · voziti | drives / rides · to drive | drayvz · tu drayv | يَقُودُ · قَادَ | yekûdu · kâde | Bisikletini sürüyor. | the boy riding a bicycle on a park path
-iniyor | ⬇️ | iniyor · inmek | silazi · silaziti | goes down · to go down | gouz daun · tu gou daun | يَنْزِلُ · نَزَلَ | yenzilu · nezele | Merdivenlerden aşağı iniyor. | the boy walking down a staircase holding the handrail
+satinaliyor | 🛍️ | satın alıyor · satın almak | kupuje · kupovati | buys · to buy | bayz · tu bay | يَشْتَرِي · اِشْتَرَى | yeşterî · işterâ | Manavdan elma satın alıyor. | the boy taking a paper bag of apples from a seller's hands at a small fruit crate
+oduyor | 💵 | ödüyor · ödemek | plaća · plaćati | pays · to pay | peyz · tu pey | يَدْفَعُ · دَفَعَ | yedfa'u · defe'a | Kasada parayı uzatıyor. Arapçada "itmek" ile aynı fiil! | the boy handing a banknote over a small shop counter
+suruyor | 🚲 | sürüyor · sürmek | vozi · voziti | drives / rides · to drive | drayvz · tu drayv | يَقُودُ · قَادَ | yekûdu · kâde | Bisikletini sürüyor. | the boy riding a bicycle
+iniyor | ⬇️ | iniyor · inmek | silazi · silaziti | goes down · to go down | gouz daun · tu gou daun | يَنْزِلُ · نَزَلَ | yenzilu · nezele | Merdivenlerden aşağı iniyor. | the boy walking down a few stairs, holding the handrail
 telefonediyor | 📞 | (telefonla) arıyor · aramak | zove · zvati | calls · to call | kolz · tu kol | يَتَّصِلُ · اِتَّصَلَ | yettasılu · ittasale | Telefonla dedesini arıyor. | the boy holding a phone to his ear, making a call, smiling
-ariyor | 🔍 | arıyor · aramak | traži · tražiti | looks for · to look for | luks for · tu luk for | يَبْحَثُ · بَحَثَ | yebhasu · bahase | Büyüteçle kayıp anahtarını arıyor. | the boy searching under a sofa with a magnifying glass
+ariyor | 🔍 | arıyor · aramak | traži · tražiti | looks for · to look for | luks for · tu luk for | يَبْحَثُ · بَحَثَ | yebhasu · bahase | Büyüteçle kayıp anahtarını arıyor. | the boy searching on the floor with a magnifying glass
 buluyor | 🔑 | buluyor · bulmak | nalazi · nalaziti | finds · to find | fayndz · tu faynd | يَجِدُ · وَجَدَ | yecidu · vecede | Anahtarı buldu, sevinçle kaldırıyor. | the boy happily holding up a key he just found, small sparkles around the key
 
 @set r-b1 | Bağlaçlar 1 | 🔗 | Cümleleri birbirine bağlayan kelimeler. Her görsel bağlacın anlamını gösterir.
-ve | ➕ | ve | i | and | end | وَ | ve | Bir elma ve bir armut yan yana. | the boy holding an apple in one hand and a pear in the other hand, both raised
-ama | ↩️ | ama | ali | but | bat | لٰكِنْ | lâkin | Dışarı çıkmak istiyor ama yağmur yağıyor. | the boy at a window holding a ball, wanting to go out, but heavy rain falls outside; slightly sad face
-cunku | 🔙 | çünkü | jer | because | bikoz | لِأَنَّ | li-enne | Montunu giydi, çünkü kar yağıyor. | the boy wearing a warm coat, scarf and hat because snow is falling around him
-veya | 🔀 | veya / ya da | ili | or | or | أَوْ | ev | Çay mı süt mü? İkisinden birini seçecek. | the boy choosing between a cup of tea and a glass of milk on a table, pointing back and forth, thinking
-eger | ❓ | eğer | ako | if | if | إِذَا | izâ | Eğer yağmur yağarsa şemsiyesini açacak. | the boy holding a closed umbrella and looking up at a grey cloud; a small thought bubble shows him under an open umbrella in rain
+ve | ➕ | ve | i | and | end | وَ | ve | Bir elma ve bir armut yan yana. | the boy holding an apple in one hand and a pear in the other, both raised
+ama | ↩️ | ama | ali | but | bat | لٰكِنْ | lâkin | Dışarı çıkmak istiyor ama yağmur yağıyor. | the boy holding a ball, looking sad because a small rain cloud is raining just above him
+cunku | 🔙 | çünkü | jer | because | bikoz | لِأَنَّ | li-enne | Montunu giydi, çünkü kar yağıyor. | the boy in a warm coat, scarf and hat, snowflakes falling around him
+veya | 🔀 | veya / ya da | ili | or | or | أَوْ | ev | Çay mı süt mü? İkisinden birini seçecek. | the boy choosing between a cup of tea and a glass of milk, pointing at both, thinking
+eger | ❓ | eğer | ako | if | if | إِذَا | izâ | Eğer yağmur yağarsa şemsiyesini açacak. | the boy holding a closed umbrella, looking up at a small grey cloud; a thought bubble shows him under an open umbrella
 ile | 🐕 | ile (birlikte) | sa / s | with | vid | مَعَ | me'a | Köpeğiyle birlikte yürüyor. | the boy walking together with his small brown dog on a leash
-icin | 🎁 | için | za | for | for | لِـ · مِنْ أَجْلِ | li · min ecli | Annesi için bir hediye hazırlıyor. | the boy wrapping a gift box with a ribbon, a heart drawn on it, thinking of his mother
-dahi | ✋ | de / da (dahi) | i / također | also / too | olsou / tu | أَيْضًا | eyden | Arkadaşı dondurma yiyor, o da yiyor. | the boy and his friend side by side, both eating the same ice cream, the boy raising his cone as if saying "me too"
+icin | 🎁 | için | za | for | for | لِـ · مِنْ أَجْلِ | li · min ecli | Annesi için bir hediye hazırlıyor. | the boy holding a wrapped gift box with a heart on it
+dahi | ✋ | de / da (dahi) | i / također | also / too | olsou / tu | أَيْضًا | eyden | Arkadaşı dondurma yiyor, o da yiyor. | the boy and his friend side by side, both eating the same kind of ice cream; the boy happily raises his cone toward his friend
 gibi | 🦅 | gibi | kao | like / as | layk / ez | مِثْلَ | misle | Kollarını açmış, kuş gibi uçuyormuş gibi koşuyor. | the boy running with his arms spread like wings, a bird flying above him in the same pose
 
 @set r-b2 | Bağlaçlar 2 | 🔗 | Zaman, sebep ve karşıtlık bildiren bağlaçlar.
-kadar | 🌙 | -e kadar | do | until | antil | حَتَّى | hattâ | Akşama kadar kitap okuyor: pencerede ay doğdu. | the boy still reading a book in an armchair while the window shows the evening moon rising, a clock on the wall
-ragmen | 🌧️ | -e rağmen | uprkos | despite | dispayt | رَغْمَ | ragme | Yağmura rağmen futbol oynuyor. | the boy happily kicking a football in the rain, wet hair, puddles around
-buyuzden | 😪 | bu yüzden | zato | so | sou | لِذٰلِكَ | li-zâlike | Çok yoruldu, bu yüzden erkenden uyudu. | split scene: left half the boy yawning and very tired after playing; right half he is asleep on the sofa, an arrow between the halves
+kadar | 🌙 | -e kadar | do | until | antil | حَتَّى | hattâ | Akşama kadar kitap okuyor: pencerede ay doğdu. | the boy still reading a book in a small armchair, a crescent moon and stars above him
+ragmen | 🌧️ | -e rağmen | uprkos | despite | dispayt | رَغْمَ | ragme | Yağmura rağmen futbol oynuyor. | the boy happily kicking a football while a small rain cloud rains on him
+buyuzden | 😪 | bu yüzden | zato | so | sou | لِذٰلِكَ | li-zâlike | Çok yoruldu, bu yüzden erkenden uyudu. | two small scenes with an arrow between them: the boy yawning and tired, then the boy asleep on a small sofa
 sadece | 1️⃣ | sadece | samo | only | ounli | فَقَطْ | fakat | Tabakta sadece bir kurabiye kaldı. | the boy looking at a big plate with only one cookie left on it
 nene | 🙅 | ne … ne | ni … ni | neither … nor | niidhır … nor | لَا … وَلَا | lâ … ve lâ | Ne çay ne süt istiyor; başını sallıyor. | the boy shaking his head and pushing away both a cup of tea and a glass of milk
-iken | 🎵 | -ken (iken) | dok | while | vayl | بَيْنَمَا | beynemâ | Resim yaparken müzik dinliyor. | the boy drawing a picture while listening to music with headphones, music notes floating
-once | ⏮️ | -den önce | prije | before | bifor | قَبْلَ | kable | Yemekten önce ellerini yıkıyor. | the boy washing his hands at a sink, a set dinner table waiting behind him
-sonra | ⏭️ | -den sonra | poslije · nakon | after | aftır | بَعْدَ | ba'de | Yemekten sonra dişlerini fırçalıyor. | the boy brushing his teeth, an empty plate on a table behind him
-ardindan | ➡️ | ardından (sonra) | zatim · onda | then | den | ثُمَّ | summe | Önce ayakkabısını giyiyor, ardından dışarı çıkıyor. | two-step scene with an arrow: first the boy tying his shoes on a step, then the same boy walking out of the door
+iken | 🎵 | -ken (iken) | dok | while | vayl | بَيْنَمَا | beynemâ | Resim yaparken müzik dinliyor. | the boy drawing a picture while wearing headphones, music notes floating
+once | ⏮️ | -den önce | prije | before | bifor | قَبْلَ | kable | Yemekten önce ellerini yıkıyor. | the boy washing his hands at a small tap, a plate of food waiting next to him
+sonra | ⏭️ | -den sonra | poslije · nakon | after | aftır | بَعْدَ | ba'de | Yemekten sonra dişlerini fırçalıyor. | the boy brushing his teeth, an empty plate next to him
+ardindan | ➡️ | ardından (sonra) | zatim · onda | then | den | ثُمَّ | summe | Önce ayakkabısını giyiyor, ardından dışarı çıkıyor. | two small scenes with an arrow between them: first the boy tying his shoes, then the boy walking out of a door frame
 
 @set r-z1 | Yer bildiren kelimeler | 📍 | Nesnenin nerede olduğunu gösteren kelimeler (zarf / edat).
 ustunde | ⬆️ | üstünde | na · iznad | on / above | on / ıbav | فَوْقَ | fevka | Kedi kutunun üstünde oturuyor. | an orange cat sitting on top of a wooden box, the boy pointing at it
-altinda | ⬇️ | altında | ispod | under | andır | تَحْتَ | tahte | Kedi masanın altında uyuyor. | a grey cat sleeping under a wooden table, the boy kneeling and looking under the table
+altinda | ⬇️ | altında | ispod | under | andır | تَحْتَ | tahte | Kedi masanın altında uyuyor. | a grey cat sleeping under a small wooden table, the boy kneeling and looking under it
 onunde | 🚪 | önünde | ispred | in front of | in frant ov | أَمَامَ | emâme | Kapının önünde duruyor. | the boy standing in front of a closed door, facing the viewer
 arkasinda | 🌳 | arkasında | iza | behind | bihaynd | خَلْفَ | halfe | Ağacın arkasına saklanmış. | the boy hiding behind a tree trunk, peeking out
 arasinda | ↔️ | arasında | između | between | bitviin | بَيْنَ | beyne | İki kutunun arasında duruyor. | the boy standing between two wooden boxes, arms spread toward both
 icinde | 📥 | içinde | u · unutar | in / inside | in / insayd | فِي · دَاخِلَ | fî · dâhile | Top kutunun içinde. | an open cardboard box with a red ball inside it, the boy looking in
 disinda | 📤 | dışında | izvan · vani | outside | autsayd | خَارِجَ | hârice | Top kutunun dışında. | an open cardboard box with a red ball lying outside next to it, the boy pointing at the ball
-etrafinda | 🔄 | etrafında | oko | around | ıraund | حَوْلَ | havle | Ağacın etrafında koşuyor. | the boy running in a circle around a tree, curved arrows around the tree
-yaninda | 👫 | yanında | pored | next to | nekst tu | بِجَانِبِ | bi-cânibi | Köpeğinin yanında oturuyor. | the boy sitting on a bench next to his small brown dog
+etrafinda | 🔄 | etrafında | oko | around | ıraund | حَوْلَ | havle | Ağacın etrafında koşuyor. | the boy running in a circle around a small tree, curved arrows around the tree
+yaninda | 👫 | yanında | pored | next to | nekst tu | بِجَانِبِ | bi-cânibi | Köpeğinin yanında oturuyor. | the boy sitting on a small bench next to his small brown dog
 
 @set r-z2 | Yer ve zaman kelimeleri | 🕰️ | Karşı, yukarı, aşağı, şimdi, bugün, dün, yarın, burada, orada.
-karsisinda | 🏪 | karşısında | nasuprot · preko puta | opposite | opızit | مُقَابِلَ | mukâbile | Evinin karşısında bir fırın var. | the boy standing in front of his house; across the street directly opposite is a small bakery
-yukari | ⏫ | yukarı | gore | up | ap | إِلَى أَعْلَى | ilâ a'lâ | Yukarıdaki uçurtmayı gösteriyor. | the boy pointing up at a kite high in the sky, a big arrow pointing up
-asagi | ⏬ | aşağı | dolje | down | daun | إِلَى أَسْفَلَ | ilâ esfele | Kaydıraktan aşağı kayıyor. | the boy sliding down a playground slide, a big arrow pointing down
-simdi | ⌚ | şimdi | sada | now | nau | الْآنَ | el-âne | Saat tam şimdi: hemen kalkıyor. | the boy looking at a big clock that rings, jumping up right now, exclamation mark
-bugun | 📅 | bugün | danas | today | tudey | الْيَوْمَ | el-yevme | Takvimde bugünü işaretliyor. | the boy pointing at a calendar page with today's day circled in red (no readable numbers)
-dun | ⬅️ | dün | jučer | yesterday | yestırdey | أَمْسِ | emsi | Dünkü fotoğrafa bakıyor: dün parktaydı. | the boy looking at a photo of himself playing in the park, a calendar page with an arrow pointing backward
-yarin | ➡️ | yarın | sutra | tomorrow | tımorou | غَدًا | ğaden | Yarın yolculuk var: bavulunu hazırladı. | the boy next to a packed suitcase looking at a calendar with an arrow pointing forward, a small sun rising
-burada | 📍 | burada | ovdje | here | hiır | هُنَا | hunâ | "Buradayım!" diye ayağının dibini gösteriyor. | the boy pointing down at the ground right where he stands, a red location pin at his feet
-orada | 👉 | orada | tamo | there | der | هُنَاكَ | hunâke | Uzaktaki evi gösteriyor: orada. | the boy pointing far away at a small house on a distant hill
+karsisinda | 🏪 | karşısında | nasuprot · preko puta | opposite | opızit | مُقَابِلَ | mukâbile | Evinin karşısında bir fırın var. | the boy standing on one side of a short street crossing, a small bakery building directly opposite him
+yukari | ⏫ | yukarı | gore | up | ap | إِلَى أَعْلَى | ilâ a'lâ | Yukarıdaki uçurtmayı gösteriyor. | the boy pointing up at a kite above him, a big arrow pointing up
+asagi | ⏬ | aşağı | dolje | down | daun | إِلَى أَسْفَلَ | ilâ esfele | Kaydıraktan aşağı kayıyor. | the boy sliding down a small slide, a big arrow pointing down
+simdi | ⌚ | şimdi | sada | now | nau | الْآنَ | el-âne | Saat tam şimdi: hemen kalkıyor. | the boy jumping up next to a big ringing clock, an exclamation mark
+bugun | 📅 | bugün | danas | today | tudey | الْيَوْمَ | el-yevme | Takvimde bugünü işaretliyor. | the boy pointing at a calendar page with one day circled in red (no readable numbers)
+dun | ⬅️ | dün | jučer | yesterday | yestırdey | أَمْسِ | emsi | Dünkü fotoğrafa bakıyor: dün parktaydı. | the boy holding a calendar page with an arrow pointing backward, a small photo of himself in a park
+yarin | ➡️ | yarın | sutra | tomorrow | tımorou | غَدًا | ğaden | Yarın yolculuk var: bavulunu hazırladı. | the boy next to a packed suitcase, a calendar page with an arrow pointing forward
+burada | 📍 | burada | ovdje | here | hiır | هُنَا | hunâ | "Buradayım!" diye ayağının dibini gösteriyor. | the boy pointing down at his feet, a red location pin on the ground under him
+orada | 👉 | orada | tamo | there | der | هُنَاكَ | hunâke | Uzaktaki evi gösteriyor: orada. | the boy pointing far away at a tiny house on a small hill

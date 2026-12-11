@@ -178,6 +178,18 @@ def parse_saray(allent, errors):
     return {'d': duraklar, 'r': turlar}
 
 
+RESIM_STIL = (
+    "Create ONE square image (1:1) with NINE separate small sticker-style illustrations for a children's picture dictionary, "
+    "arranged in 3 rows of 3 with plenty of empty space between them.\n"
+    "Background: plain pure white (#FFFFFF) everywhere. No scenery, no ground, no frames, no panels, no borders, no shadows on the background: "
+    "each illustration is a cut-out sticker showing only the boy and the one or two objects needed for the action.\n"
+    "Style: warm, soft children's-book illustration, clean dark outlines, gentle shading, bright but soft colors.\n"
+    "Main character in every illustration (always the same boy): about 7 years old, short brown hair, brown eyes, orange T-shirt, blue jeans, brown shoes.\n"
+    "IMPORTANT: no text, no letters, no numbers, no captions and no watermark anywhere in the image.\n"
+    "Illustrations in reading order (left to right, top to bottom):\n"
+)
+
+
 def parse_dil():
     """content/dil.txt -> assets/content/dil.json (bölümler, gruplar, üç dilli satırlar)."""
     bolumler, gruplar, cur = [], [], None
@@ -240,9 +252,9 @@ def parse_dil():
         if key in anahtarlar or not re.fullmatch(r'[a-z0-9]+', key):
             raise SystemExit('resimli anahtar hatalı/tekrar: ' + key)
         anahtarlar.add(key)
-        resim = f'assets/dil_resim/{key}.jpg'
+        resim = next((f'assets/dil_resim/{key}.{u}' for u in ('png', 'jpg') if (ROOT / f'assets/dil_resim/{key}.{u}').exists()), '')
         rset['c'].append({'id': f"{rset['id']}-{len(rset['c']) + 1}", 'e': em, 't': tr, 'bs': bs, 'bo': bs_oku(bs), 'en': en, 'eo': eo, 'ar': ar, 'ao': ao, 'k': k,
-                          'r': key, 'g': resim if (ROOT / resim).exists() else ''})
+                          'r': key, 'g': resim})
         rset['sahne'].append(sahne)
     for g in gruplar:
         if g['b'] != 'R':
@@ -250,16 +262,7 @@ def parse_dil():
         sahneler = g.pop('sahne')
         if len(sahneler) != 9:
             raise SystemExit(f"resimli set 9 kart olmalı: {g['id']}")
-        g['p'] = (
-            "Create ONE square image (1:1) that is a 3x3 grid of nine illustration panels for a children's picture dictionary.\n"
-            "Style: warm, soft children's-book illustration, clean dark outlines, gentle shading, bright but soft colors. "
-            "Every panel is a rounded square with a thin brown border, on a plain light cream background (#F5EFE0) with wide, even gaps between the panels. "
-            "Each panel has its own simple background that fits the scene, and the boy's full body is visible.\n"
-            "Main character in every panel (always the same boy): about 7 years old, short brown hair, brown eyes, orange T-shirt, blue jeans, brown shoes.\n"
-            "IMPORTANT: no text, no letters, no numbers, no captions and no watermark anywhere in the image.\n"
-            "Panels in reading order (left to right, top to bottom):\n"
-            + '\n'.join(f'{i + 1}. {x}' for i, x in enumerate(sahneler))
-        )
+        g['p'] = RESIM_STIL + '\n'.join(f'{i + 1}. {x}' for i, x in enumerate(sahneler))
     return {'b': bolumler, 'g': gruplar}
 
 

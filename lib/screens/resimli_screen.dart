@@ -34,7 +34,7 @@ class KartResmi extends StatelessWidget {
           ),
           clipBehavior: Clip.antiAlias,
           child: c.resim.isNotEmpty
-              ? Image.asset(c.resim, fit: BoxFit.cover)
+              ? Container(color: const Color(0xFFFFF8E8), padding: const EdgeInsets.all(6), child: Image.asset(c.resim, fit: BoxFit.contain))
               : Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                   Text(c.emoji, style: TextStyle(fontSize: emojiBoy)),
                   const SizedBox(height: 4),
@@ -95,7 +95,7 @@ class _IstemKutusu extends StatelessWidget {
         child: ExpansionTile(
           leading: const Icon(Icons.auto_awesome),
           title: Text('$eksik kartın görseli yok', style: const TextStyle(fontWeight: FontWeight.w700)),
-          subtitle: const Text('İstemi kopyala, Gemini\'ye yapıştır, çıkan 3×3 görseli bana gönder; kartlara yerleştiririm.'),
+          subtitle: const Text('İstemi kopyala, Gemini\'ye yapıştır; çıkan 9 çıkartmalı görseli bana gönder, arka planını silip kartlara yerleştiririm.'),
           childrenPadding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
           children: [
             Align(

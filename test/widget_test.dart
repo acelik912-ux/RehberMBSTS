@@ -296,7 +296,7 @@ void main() {
     final v = (await tester.runAsync(() => DilVeri.load()))!;
     expect(v.bolumler.length, 5);
     expect(v.of('R').length, greaterThanOrEqualTo(11));
-    expect(v.of('R').every((g) => g.items.length == 9 && g.istem.contains('3x3')), isTrue);
+    expect(v.of('R').every((g) => g.items.length == 9 && g.istem.contains('NINE separate')), isTrue);
     expect(v.count, greaterThan(500));
     for (final g in v.gruplar) {
       expect(g.items, isNotEmpty);
