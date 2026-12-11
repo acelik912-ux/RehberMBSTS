@@ -5,6 +5,7 @@ import '../dil.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 import 'dil_tani_screen.dart';
+import 'resimli_screen.dart';
 
 /// Kur'ân-ı Kerîm yazısı gibi harekeli nesih: Amiri Quran (SIL Open Font License, assets/fonts/OFL.txt).
 const arapcaYazi = TextStyle(fontFamily: 'AmiriQuran', fontSize: 30, height: 2.0);
@@ -104,9 +105,15 @@ class DilScreen extends StatelessWidget {
                         child: ListTile(
                           leading: Text(g.icon, style: const TextStyle(fontSize: 30)),
                           title: Text(g.title, style: const TextStyle(fontWeight: FontWeight.w700)),
-                          subtitle: Text('${g.items.length} ${g.bolum == 'A' ? 'sahne' : g.bolum == 'K' ? 'kalıp' : 'kelime'} · ${g.items.where((c) => store.visual['dil:${c.id}'] == true).length} bildim'),
+                          subtitle: Text('${g.items.length} ${g.bolum == 'A' ? 'sahne' : g.bolum == 'K' ? 'kalıp' : g.resimli ? 'resimli kart' : 'kelime'} · ${g.items.where((c) => store.visual['dil:${c.id}'] == true).length} bildim'),
                           trailing: const Icon(Icons.chevron_right),
-                          onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'dilgrup:${g.id}'), builder: (_) => DilCalisScreen(grup: g))),
+                          onTap: () => Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              settings: RouteSettings(name: 'dilgrup:${g.id}'),
+                              builder: (_) => g.resimli ? ResimliScreen(grup: g) : DilCalisScreen(grup: g),
+                            ),
+                          ),
                         ),
                       ),
                   ],
@@ -220,11 +227,12 @@ class _DilCalisScreenState extends State<DilCalisScreen> {
             Row(children: [
               if (g.sirali) CircleAvatar(radius: 12, backgroundColor: const Color(0xFF7A4E9A), child: Text('${n + 1}', style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800))),
               if (g.sirali) const SizedBox(width: 8),
-              Text(c.emoji, style: const TextStyle(fontSize: 32)),
+              if (c.resim.isEmpty) Text(c.emoji, style: const TextStyle(fontSize: 32)),
               const Spacer(),
               if (store.visual['dil:${c.id}'] == true) const Icon(Icons.check_circle, color: Color(0xFF3F7A3A), size: 20),
               IconButton(onPressed: () => _sayAll(c), icon: const Icon(Icons.play_circle_outline), tooltip: 'Üçünü sırayla dinle'),
             ]),
+            if (c.resim.isNotEmpty) Center(child: SizedBox(width: 200, child: KartResmi(c: c))),
             Text(c.turkish, style: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w800)),
             LangBlocks(c: c),
             const SizedBox(height: 8),
@@ -263,7 +271,7 @@ class _DilCalisScreenState extends State<DilCalisScreen> {
       const SizedBox(height: 8),
       Text('${_i + 1} / ${_deck.length}', style: const TextStyle(color: Colors.grey)),
       const SizedBox(height: 8),
-      Center(child: Text(c.emoji, style: const TextStyle(fontSize: 56))),
+      Center(child: g.resimli ? SizedBox(width: 230, child: KartResmi(c: c, emojiBoy: 80)) : Text(c.emoji, style: const TextStyle(fontSize: 56))),
       Center(child: Text(c.turkish, textAlign: TextAlign.center, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800))),
       const SizedBox(height: 6),
       const Center(child: Text('Önce kendin söyle (sahneyi gözünün önüne getir).', style: TextStyle(fontSize: 12.5, color: Colors.grey))),

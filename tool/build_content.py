@@ -220,6 +220,46 @@ def parse_dil():
             em, tr, bs, en, eo, ar, ao = f[:7]
             k = f[7] if len(f) == 8 else ''
             tema['c'].append({'id': f"{tema['id']}-{len(tema['c']) + 1}", 'e': em, 't': tr, 'bs': bs, 'bo': bs_oku(bs), 'en': en, 'eo': eo, 'ar': ar, 'ao': ao, 'k': k})
+    # Resimli kelime kartları (content/resimli.txt): bölüm R; görsel varsa assets/dil_resim/<anahtar>.jpg
+    bolumler.append({'id': 'R', 't': 'R · Resimli kelime kartları', 'd': 'Önce fiiller ve bağlaçlar: her kartta resim, Türkçe ve üç dil. Fiillerde "·" sonrası sözlük biçimidir.'})
+    rset = None
+    anahtarlar = set()
+    for raw in (ROOT / 'content/resimli.txt').read_text(encoding='utf-8').splitlines():
+        ln = raw.strip()
+        if not ln or ln.startswith('#'):
+            continue
+        if ln.startswith('@set '):
+            i, t, ic, nt = [x.strip() for x in ln[5:].split('|', 3)]
+            rset = {'id': i, 'b': 'R', 't': t, 'ic': ic, 's': nt, 'c': [], 'sahne': []}
+            gruplar.append(rset)
+            continue
+        f = [x.strip() for x in ln.split('|')]
+        if len(f) != 10 or not all(f):
+            raise SystemExit('resimli satırı 10 alan olmalı: ' + ln[:50])
+        key, em, tr, bs, en, eo, ar, ao, k, sahne = f
+        if key in anahtarlar or not re.fullmatch(r'[a-z0-9]+', key):
+            raise SystemExit('resimli anahtar hatalı/tekrar: ' + key)
+        anahtarlar.add(key)
+        resim = f'assets/dil_resim/{key}.jpg'
+        rset['c'].append({'id': f"{rset['id']}-{len(rset['c']) + 1}", 'e': em, 't': tr, 'bs': bs, 'bo': bs_oku(bs), 'en': en, 'eo': eo, 'ar': ar, 'ao': ao, 'k': k,
+                          'r': key, 'g': resim if (ROOT / resim).exists() else ''})
+        rset['sahne'].append(sahne)
+    for g in gruplar:
+        if g['b'] != 'R':
+            continue
+        sahneler = g.pop('sahne')
+        if len(sahneler) != 9:
+            raise SystemExit(f"resimli set 9 kart olmalı: {g['id']}")
+        g['p'] = (
+            "Create ONE square image (1:1) that is a 3x3 grid of nine illustration panels for a children's picture dictionary.\n"
+            "Style: warm, soft children's-book illustration, clean dark outlines, gentle shading, bright but soft colors. "
+            "Every panel is a rounded square with a thin brown border, on a plain light cream background (#F5EFE0) with wide, even gaps between the panels. "
+            "Each panel has its own simple background that fits the scene, and the boy's full body is visible.\n"
+            "Main character in every panel (always the same boy): about 7 years old, short brown hair, brown eyes, orange T-shirt, blue jeans, brown shoes.\n"
+            "IMPORTANT: no text, no letters, no numbers, no captions and no watermark anywhere in the image.\n"
+            "Panels in reading order (left to right, top to bottom):\n"
+            + '\n'.join(f'{i + 1}. {x}' for i, x in enumerate(sahneler))
+        )
     return {'b': bolumler, 'g': gruplar}
 
 

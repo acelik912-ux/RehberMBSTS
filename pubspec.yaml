@@ -34,6 +34,7 @@ flutter:
     - assets/sema/
     - assets/bahce/
     - assets/hikaye/
+    - assets/dil_resim/
     - assets/fonts/OFL.txt
   fonts:
     - family: AmiriQuran

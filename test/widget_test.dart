@@ -14,6 +14,7 @@ import 'package:rehber_mbsts/dil.dart';
 import 'package:rehber_mbsts/hafiza.dart';
 import 'package:rehber_mbsts/screens/dil_screen.dart';
 import 'package:rehber_mbsts/screens/dil_tani_screen.dart';
+import 'package:rehber_mbsts/screens/resimli_screen.dart';
 import 'package:rehber_mbsts/screens/home_screen.dart';
 import 'package:rehber_mbsts/screens/gorsel_soru_screen.dart';
 import 'package:rehber_mbsts/screens/kapali_sema_screen.dart';
@@ -293,7 +294,9 @@ void main() {
 
   testWidgets('dil bölümü açılır, üç dil alt alta; eklenen resim verisi korunur', (tester) async {
     final v = (await tester.runAsync(() => DilVeri.load()))!;
-    expect(v.bolumler.length, 4);
+    expect(v.bolumler.length, 5);
+    expect(v.of('R').length, greaterThanOrEqualTo(11));
+    expect(v.of('R').every((g) => g.items.length == 9 && g.istem.contains('3x3')), isTrue);
     expect(v.count, greaterThan(500));
     for (final g in v.gruplar) {
       expect(g.items, isNotEmpty);
@@ -314,6 +317,8 @@ void main() {
       DilCalisScreen(grup: v.gruplar.first, sinaBasla: true),
       DilCalisScreen(grup: v.of('B').first),
       DilCalisScreen(grup: v.of('C').first, sinaBasla: true),
+      ResimliScreen(grup: v.of('R').first),
+      DilCalisScreen(grup: v.of('R').first, sinaBasla: true),
       const DilTaniScreen(),
       const DilHaritaScreen(),
       const DilTekrarScreen(),

@@ -21,13 +21,20 @@ class Cumle {
   final String id, emoji, turkish, hook;
   final List<String> texts; // [Boşnakça, İngilizce, Arapça]
   final List<String> readings;
-  Cumle(this.id, this.emoji, this.turkish, this.texts, this.readings, this.hook);
+
+  /// Resimli kartlarda: görsel yolu (yoksa boş) ve görsel anahtarı.
+  final String resim, anahtar;
+  Cumle(this.id, this.emoji, this.turkish, this.texts, this.readings, this.hook, {this.resim = '', this.anahtar = ''});
 }
 
 class DilGrup {
   final String id, bolum, title, icon, story;
   final List<Cumle> items;
-  DilGrup(this.id, this.bolum, this.title, this.icon, this.story, this.items);
+
+  /// Resimli setlerde görselleri üretmek için Gemini istemi.
+  final String istem;
+  DilGrup(this.id, this.bolum, this.title, this.icon, this.story, this.items, {this.istem = ''});
+  bool get resimli => bolum == 'R';
   bool get sirali => bolum == 'A'; // hikâye gruplarında sahneler sırayla gelir
 }
 
@@ -58,7 +65,7 @@ class DilVeri {
   static Future<DilVeri> load() async {
     if (_cache != null) return _cache!;
     final j = jsonDecode(await rootBundle.loadString('assets/content/dil.json')) as Map<String, dynamic>;
-    const sira = 'AKBC';
+    const sira = 'ARKBC';
     final bolumler = [for (final b in j['b'] as List) DilBolum(b['id'] as String, b['t'] as String, b['d'] as String)]
       ..sort((a, b) => sira.indexOf(a.id).compareTo(sira.indexOf(b.id)));
     return _cache = DilVeri(
@@ -68,8 +75,9 @@ class DilVeri {
           DilGrup(g['id'] as String, g['b'] as String, g['t'] as String, g['ic'] as String, g['s'] as String, [
             for (final c in g['c'] as List)
               Cumle(c['id'] as String, c['e'] as String, c['t'] as String, [c['bs'] as String, c['en'] as String, c['ar'] as String],
-                  [c['bo'] as String, c['eo'] as String, c['ao'] as String], c['k'] as String),
-          ]),
+                  [c['bo'] as String, c['eo'] as String, c['ao'] as String], c['k'] as String,
+                  resim: (c['g'] ?? '') as String, anahtar: (c['r'] ?? '') as String),
+          ], istem: (g['p'] ?? '') as String),
       ],
     );
   }
