@@ -263,7 +263,75 @@ def parse_dil():
         if len(sahneler) != 9:
             raise SystemExit(f"resimli set 9 kart olmalı: {g['id']}")
         g['p'] = RESIM_STIL + '\n'.join(f'{i + 1}. {x}' for i, x in enumerate(sahneler))
-    return {'b': bolumler, 'g': gruplar}
+    return {'b': bolumler, 'g': gruplar, 'gs': gorsel_setleri(gruplar)}
+
+
+SAYI = {1: 'ONE', 2: 'TWO', 3: 'THREE', 4: 'FOUR', 5: 'FIVE', 6: 'SIX', 7: 'SEVEN', 8: 'EIGHT', 9: 'NINE'}
+ISTEM_GENEL = (
+    "Create ONE square image (1:1) with {N} separate small sticker-style illustrations for a children's picture dictionary, "
+    "arranged in rows of 3 with plenty of empty space between them.\n"
+    "Background: plain pure white (#FFFFFF) everywhere. No scenery, no ground, no frames, no panels, no borders, no shadows on the background: "
+    "each illustration is a cut-out sticker.\n"
+    "Style: warm, soft children's-book illustration, clean dark outlines, gentle shading, bright but soft colors.\n"
+    "When a person is needed, use the same boy: about 7 years old, short brown hair, brown eyes, orange T-shirt, blue jeans, brown shoes.\n"
+    "Each item below gives a MEANING (an English word, phrase or sentence, sometimes with a short Turkish scene note). "
+    "Draw one clear, simple picture of that meaning: the object itself, the boy acting it out, or a tiny symbolic scene. "
+    "For countries draw the national flag, for numbers draw that many objects, for colors draw objects in that color.\n"
+    "IMPORTANT: never write the words; no text, no letters, no numbers, no captions and no watermark anywhere in the image.\n"
+    "Items in reading order (left to right, top to bottom):\n"
+)
+
+
+def _anlam_anahtari(en):
+    s = en.split(' · ')[-1] if ' · ' in en else en
+    return re.sub(r'\s+', ' ', s.lower().strip(' .!?'))
+
+
+def gorsel_setleri(gruplar):
+    """Bütün dil kartlarına görsel anahtarı verir (aynı anlam tek görsel) ve 9'arlı Gemini istem setleri üretir."""
+    setler, anahtar = [], {}
+    for g in gruplar:
+        if g['b'] != 'R':
+            continue
+        for c in g['c']:
+            anahtar.setdefault(_anlam_anahtari(c['en']), c['r'])
+        setler.append({'t': g['t'], 'k': [c['r'] for c in g['c']], 'w': [c['t'].split(' · ')[0] for c in g['c']], 'p': g['p']})
+    bekleyen = []  # (anahtar, Türkçe, istem satırı, grup başlığı)
+    for g in gruplar:
+        if g['b'] == 'R':
+            continue
+        for c in g['c']:
+            cumle = g['b'] in 'AK'
+            a = ('S:' if cumle else '') + _anlam_anahtari(c['en'])
+            if a not in anahtar:
+                anahtar[a] = c['id'].replace('-', '_')
+                en, k = c['en'], c.get('k', '')
+                if cumle:
+                    satir = f'a small scene for the sentence "{en}" ({k})'
+                elif g['id'] == 'c-ulke':
+                    satir = f'{en} (its flag, or a famous landmark for a city)'
+                elif g['id'] == 'c-sayilar':
+                    satir = f'the number {en} (that many objects)'
+                elif g['id'] in ('c-gunler', 'c-zaman'):
+                    satir = f'{en} (a simple symbolic scene, no letters or numbers)'
+                else:
+                    satir = en + (f' ({k})' if k else '')
+                bekleyen.append((anahtar[a], c['t'], satir, g['t']))
+            c['r'] = anahtar[a]
+            yol = next((f'assets/dil_resim/{c["r"]}.{u}' for u in ('png', 'jpg') if (ROOT / f'assets/dil_resim/{c["r"]}.{u}').exists()), '')
+            c['g'] = yol
+    for i in range(0, len(bekleyen), 9):
+        parca = bekleyen[i:i + 9]
+        basliklar = list(dict.fromkeys(x[3] for x in parca))
+        setler.append({
+            't': ' + '.join(basliklar),
+            'k': [x[0] for x in parca],
+            'w': [x[1] for x in parca],
+            'p': ISTEM_GENEL.replace('{N}', SAYI[len(parca)]) + '\n'.join(f'{j + 1}. {x[2]}' for j, x in enumerate(parca)),
+        })
+    for no, st in enumerate(setler, 1):
+        st['no'] = no
+    return setler
 
 
 def parse_tahta(allent, errors):

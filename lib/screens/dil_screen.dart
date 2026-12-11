@@ -91,6 +91,12 @@ class DilScreen extends StatelessWidget {
                     ),
                   ]),
                   const SizedBox(height: 8),
+                  OutlinedButton.icon(
+                    onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'gorsel-istem'), builder: (_) => const GorselIstemleriScreen())),
+                    icon: const Icon(Icons.auto_awesome),
+                    label: Text('Görsel istemleri · ${v.gorselSetleri.length} görsel'),
+                  ),
+                  const SizedBox(height: 8),
                   FilledButton.tonalIcon(
                     onPressed: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'dil-tekrar'), builder: (_) => const DilTekrarScreen())),
                     icon: const Icon(Icons.replay),
@@ -271,7 +277,7 @@ class _DilCalisScreenState extends State<DilCalisScreen> {
       const SizedBox(height: 8),
       Text('${_i + 1} / ${_deck.length}', style: const TextStyle(color: Colors.grey)),
       const SizedBox(height: 8),
-      Center(child: g.resimli ? SizedBox(width: 230, child: KartResmi(c: c, emojiBoy: 80)) : Text(c.emoji, style: const TextStyle(fontSize: 56))),
+      Center(child: g.resimli || c.resim.isNotEmpty ? SizedBox(width: 230, child: KartResmi(c: c, emojiBoy: 80)) : Text(c.emoji, style: const TextStyle(fontSize: 56))),
       Center(child: Text(c.turkish, textAlign: TextAlign.center, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800))),
       const SizedBox(height: 6),
       const Center(child: Text('Önce kendin söyle (sahneyi gözünün önüne getir).', style: TextStyle(fontSize: 12.5, color: Colors.grey))),

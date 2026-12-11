@@ -43,10 +43,22 @@ class DilBolum {
   DilBolum(this.id, this.title, this.desc);
 }
 
+/// Gemini'ye verilecek bir görsel isteminin kapsadığı kartlar (en çok 9).
+class GorselSet {
+  final int no;
+  final String baslik, istem;
+  final List<String> anahtarlar, kelimeler;
+  GorselSet(this.no, this.baslik, this.istem, this.anahtarlar, this.kelimeler);
+}
+
 class DilVeri {
   final List<DilBolum> bolumler;
   final List<DilGrup> gruplar;
-  DilVeri(this.bolumler, this.gruplar);
+  final List<GorselSet> gorselSetleri;
+  DilVeri(this.bolumler, this.gruplar, [this.gorselSetleri = const []]);
+
+  /// Görseli hazır olan anahtarlar.
+  Set<String> get hazirGorseller => {for (final c in all) if (c.resim.isNotEmpty) c.anahtar};
 
   int get count => gruplar.fold(0, (a, g) => a + g.items.length);
   List<DilGrup> of(String bolum) => gruplar.where((g) => g.bolum == bolum).toList();
@@ -78,6 +90,10 @@ class DilVeri {
                   [c['bo'] as String, c['eo'] as String, c['ao'] as String], c['k'] as String,
                   resim: (c['g'] ?? '') as String, anahtar: (c['r'] ?? '') as String),
           ], istem: (g['p'] ?? '') as String),
+      ],
+      [
+        for (final x in (j['gs'] as List? ?? const []))
+          GorselSet((x['no'] as num).toInt(), x['t'] as String, x['p'] as String, List<String>.from(x['k'] as List), List<String>.from(x['w'] as List)),
       ],
     );
   }

@@ -183,3 +183,71 @@ void _ayrinti(BuildContext context, Cumle c) {
     ),
   );
 }
+
+
+/// Bütün dil kartlarının Gemini istemleri: her biri bir görsel (9 küçük çıkartma) üretir.
+class GorselIstemleriScreen extends StatefulWidget {
+  const GorselIstemleriScreen({super.key});
+  @override
+  State<GorselIstemleriScreen> createState() => _GorselIstemleriScreenState();
+}
+
+class _GorselIstemleriScreenState extends State<GorselIstemleriScreen> {
+  bool _yalnizEksik = true;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        appBar: AppBar(title: const Text('Görsel istemleri')),
+        body: FutureBuilder<DilVeri>(
+          future: DilVeri.load(),
+          builder: (context, snap) {
+            if (!snap.hasData) return const Center(child: CircularProgressIndicator());
+            final v = snap.data!;
+            final hazir = v.hazirGorseller;
+            final tamam = v.gorselSetleri.where((s) => s.anahtarlar.every(hazir.contains)).length;
+            final liste = v.gorselSetleri.where((s) => !_yalnizEksik || !s.anahtarlar.every(hazir.contains)).toList();
+            return ListView(padding: const EdgeInsets.all(12), children: [
+              Text(
+                '${v.gorselSetleri.length} görsel istemi, ${v.gorselSetleri.fold(0, (a, s) => a + s.anahtarlar.length)} kart. Hazır: $tamam görsel.\n'
+                'Sırayla kopyala, Gemini\'ye yapıştır, çıkan görseli numarasıyla bana gönder; arka planını silip kartlara yerleştiririm.',
+                style: const TextStyle(fontSize: 13.5, height: 1.4),
+              ),
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text('Yalnız görseli eksik olanlar'),
+                value: _yalnizEksik,
+                onChanged: (x) => setState(() => _yalnizEksik = x),
+              ),
+              for (final st in liste)
+                Card(
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
+                    child: Row(children: [
+                      CircleAvatar(
+                        backgroundColor: st.anahtarlar.every(hazir.contains) ? const Color(0xFF3F7A3A) : _kirmizi,
+                        child: Text('${st.no}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                          Text(st.baslik, style: const TextStyle(fontWeight: FontWeight.w800)),
+                          Text(st.kelimeler.join(', '), style: const TextStyle(fontSize: 12.5, color: Colors.black54)),
+                          Text('${st.anahtarlar.where(hazir.contains).length}/${st.anahtarlar.length} hazır', style: const TextStyle(fontSize: 12)),
+                        ]),
+                      ),
+                      IconButton(
+                        tooltip: 'İstemi kopyala',
+                        icon: const Icon(Icons.copy),
+                        onPressed: () async {
+                          await Clipboard.setData(ClipboardData(text: st.istem));
+                          if (context.mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('${st.no}. görselin istemi kopyalandı.')));
+                        },
+                      ),
+                    ]),
+                  ),
+                ),
+            ]);
+          },
+        ),
+      );
+}

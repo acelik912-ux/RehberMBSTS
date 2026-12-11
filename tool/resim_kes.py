@@ -3,7 +3,8 @@
 ve assets/dil_resim/<anahtar>.png olarak kaydeder (arka plansız).
 
 Kullanım:
-  python3 tool/resim_kes.py <set-id> <gorsel.jpg|png>     # ör. r-f6 gorsel.png (sıra: soldan sağa, yukarıdan aşağı)
+  python3 tool/resim_kes.py <görsel-no|set-id> <gorsel.jpg|png>   # ör. 12 gorsel.png  ya da  r-f6 gorsel.png
+                                                                  # (sıra: soldan sağa, yukarıdan aşağı; numaralar uygulamadaki "Görsel istemleri" listesindeki gibi)
   python3 tool/resim_kes.py --tek <anahtar> <resim>         # tek bir kartın görselini koy
 Sonra: python3 tool/build_content.py
 """
@@ -19,6 +20,13 @@ BOY = 512
 
 
 def set_anahtarlari(set_id):
+    if set_id.lstrip('g').isdigit():
+        import json
+        gs = json.loads((ROOT / 'assets/content/dil.json').read_text(encoding='utf-8'))['gs']
+        no = int(set_id.lstrip('g'))
+        if not 1 <= no <= len(gs):
+            raise SystemExit(f'görsel numarası 1–{len(gs)} olmalı')
+        return gs[no - 1]['k']
     keys, cur = [], None
     for ln in (ROOT / 'content/resimli.txt').read_text(encoding='utf-8').splitlines():
         ln = ln.strip()
@@ -26,8 +34,8 @@ def set_anahtarlari(set_id):
             cur = ln[5:].split('|')[0].strip()
         elif ln and not ln.startswith('#') and cur == set_id:
             keys.append(ln.split('|')[0].strip())
-    if len(keys) != 9:
-        raise SystemExit(f'{set_id}: 9 anahtar bulunamadı ({len(keys)})')
+    if not keys:
+        raise SystemExit(f'{set_id}: anahtar bulunamadı')
     return keys
 
 
@@ -77,14 +85,16 @@ def kart(rgb, arka):
     return tuval.resize((BOY, BOY), Image.LANCZOS)
 
 
-def bol(yol):
+def bol(yol, adet=9):
     a = np.array(Image.open(yol).convert('RGB'))
     arka = zemin_maskesi(a)
     on = ~arka
-    satirlar = bantlar(on.mean(axis=1) > 0.004)
+    satir_sayisi = (adet + 2) // 3
+    satirlar = bantlar(on.mean(axis=1) > 0.004, satir_sayisi)
     hucreler = []
-    for (y0, y1) in satirlar:
-        kol = bantlar(on[y0:y1].mean(axis=0) > 0.004)
+    for si, (y0, y1) in enumerate(satirlar):
+        n = min(3, adet - 3 * si)
+        kol = bantlar(on[y0:y1].mean(axis=0) > 0.004, n)
         for (x0, x1) in kol:
             hucreler.append(kart(a[y0:y1, x0:x1], arka[y0:y1, x0:x1]))
     return hucreler
@@ -100,7 +110,7 @@ def main(a):
     if len(a) != 2:
         raise SystemExit(__doc__)
     keys = set_anahtarlari(a[0])
-    for k, im in zip(keys, bol(a[1])):
+    for k, im in zip(keys, bol(a[1], len(keys))):
         for eski in OUT.glob(f'{k}.*'):
             eski.unlink()
         im.save(OUT / f'{k}.png', optimize=True)

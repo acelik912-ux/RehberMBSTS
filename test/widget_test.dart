@@ -297,6 +297,10 @@ void main() {
     expect(v.bolumler.length, 5);
     expect(v.of('R').length, greaterThanOrEqualTo(11));
     expect(v.of('R').every((g) => g.items.length == 9 && g.istem.contains('NINE separate')), isTrue);
+    expect(v.gorselSetleri.length, greaterThan(100));
+    expect(v.all.every((c) => c.anahtar.isNotEmpty), isTrue);
+    final setteki = {for (final s in v.gorselSetleri) ...s.anahtarlar};
+    expect(v.all.every((c) => setteki.contains(c.anahtar)), isTrue);
     expect(v.count, greaterThan(500));
     for (final g in v.gruplar) {
       expect(g.items, isNotEmpty);
@@ -318,6 +322,7 @@ void main() {
       DilCalisScreen(grup: v.of('B').first),
       DilCalisScreen(grup: v.of('C').first, sinaBasla: true),
       ResimliScreen(grup: v.of('R').first),
+      const GorselIstemleriScreen(),
       DilCalisScreen(grup: v.of('R').first, sinaBasla: true),
       const DilTaniScreen(),
       const DilHaritaScreen(),
