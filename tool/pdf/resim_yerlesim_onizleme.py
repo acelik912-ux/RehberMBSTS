@@ -1,9 +1,10 @@
 # Yerleşen kart görsellerinin önizleme PDF'i (uygulamaya benzer kart ızgarası):
-# python3 tool/pdf/resim_yerlesim_onizleme.py /home/claude/out
+# python3 tool/pdf/resim_yerlesim_onizleme.py OUT "Kart 401–800" "açıklama" grup[:adet[:baş]] ...
 import asyncio, html as H, json, pathlib, sys
 from playwright.async_api import async_playwright
 root = pathlib.Path(__file__).resolve().parents[2]
-out = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '/home/claude/out'); out.mkdir(parents=True, exist_ok=True)
+out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
+ARALIK, ACIKLAMA, GRUPLAR = sys.argv[2], sys.argv[3], sys.argv[4:]
 D = json.loads((root / 'assets/content/dil.json').read_text(encoding='utf-8'))
 G = {g['id']: g for g in D['g']}
 e = H.escape
@@ -35,13 +36,14 @@ def tel(gid, n=9, bas=0):
 
 tum = [c for g in D['g'] for c in g['c']]
 h = '<html><head><meta charset="utf-8">' + css + '</head><body>'
-h += ('<h2>🖼️ Dil bölümü – gelen görseller yerleşti (Kart 1–400)</h2><p class="not">'
-      f'20 sayfa bölündü, arka planı silindi, kartlara kondu. Uygulamada artık <b>{sum(1 for c in tum if c.get("g"))} / {len(tum)}</b> kartta resim var '
-      '(aynı anlamdaki kelime farklı bölümlerde geçince resmi ortak). Aşağıdaki görünüm uygulamadaki kart ızgarasına benzetilerek çizildi. '
-      '"görsel bekleniyor" yazanlar yeniden istenecek: <b>8 çıkıyor</b> (giriyor ile aynı çizilmiş), <b>altı</b> ve <b>dokuz</b> (sayı yanlış çizilmiş); '
-      '<b>beş</b> ve <b>sekiz</b> için doğru sayıda olan çizimler kullanıldı.</p>')
-yeni = '<div style="page-break-before:always"></div>'
-h += tel('r-f1') + yeni + tel('c-sayilar', 9, 3) + yeni + tel('r-z1') + yeni + tel('c-yiyecek', 9) + yeni + tel('k1', 6) + tel('a5', 3)
+h += (f'<h2>🖼️ Dil bölümü – gelen görseller yerleşti ({e(ARALIK)})</h2><p class="not">'
+      f'Uygulamada artık <b>{sum(1 for c in tum if c.get("g"))} / {len(tum)}</b> kartta resim var '
+      '(aynı anlamdaki kelime farklı bölümlerde geçince resmi ortak). Görünüm uygulamadaki kart ızgarasına benzetilerek çizildi. ' + ACIKLAMA + '</p>')
+parcalar = []
+for x in GRUPLAR:
+    gid, *r = x.split(':')
+    parcalar.append(tel(gid, int(r[0]) if r else 9, int(r[1]) if len(r) > 1 else 0))
+h += '<div style="page-break-before:always"></div>'.join(parcalar)
 h += '</body></html>'
 (out / 'resim_yerlesim.html').write_text(h, encoding='utf-8')
 
@@ -50,7 +52,7 @@ async def main():
     async with async_playwright() as p:
         br = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox', '--allow-file-access-from-files'])
         pg = await br.new_page(); await pg.goto('file://' + str(out / 'resim_yerlesim.html')); await pg.wait_for_timeout(800)
-        await pg.pdf(path=str(out / 'Rehber MBSTS Kart gorselleri 1-400.pdf'), format='A4', print_background=True,
+        await pg.pdf(path=str(out / f'Rehber MBSTS Kart gorselleri {ARALIK.replace("Kart ", "").replace("–", "-")}.pdf'), format='A4', print_background=True,
                      margin={'top': '9mm', 'bottom': '9mm', 'left': '9mm', 'right': '9mm'})
         await br.close()
 asyncio.run(main()); print('ok')
