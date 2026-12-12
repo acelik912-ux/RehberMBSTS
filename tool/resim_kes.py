@@ -9,6 +9,7 @@ Kullanım:
         # --atla: fazladan çizilmiş resimlerin okuma sırasındaki numarası (1'den başlar), atlanır.
         # --ata 224:5  → 224. karta sayfadaki 5. çizim konur (yanlış sıradaki çizimi düzeltmek için)
         # --bos 225    → bu kartlar görselsiz kalır (çizim hatalı; yeniden istenecek)
+  python3 tool/resim_kes.py --kartlar 8,225,228 <resim> [--onizle x.png]   # dağınık kartlar: çizimler okuma sırasıyla bu kartlara
   python3 tool/resim_kes.py <görsel-no|set-id> <gorsel.jpg|png>   # 9'lu (3x3) görsel, ör. 12 gorsel.png ya da r-f6 gorsel.png
   python3 tool/resim_kes.py --tek <anahtar> <resim>         # tek bir kartın görselini koy
   python3 tool/resim_kes.py --liste [ilk] [son]              # kart numarası → anahtar → Türkçe
@@ -180,15 +181,15 @@ def sayfa_cizimleri(a, arka):
     return cizimler, [len([c for c in cizimler if sy0 <= (c[0] + c[1]) / 2 < sy1]) for sy0, sy1 in satirlar]
 
 
-def sayfa(ilk, yol, atla=(), onizle=None, ata=None, bos=()):
+def sayfa(ilk, yol, atla=(), onizle=None, ata=None, bos=(), nolar=None):
     liste = kartlar()
     a = np.array(Image.open(yol).convert('RGB'))
     arka = zemin_maskesi(a, esik=247)
     cizimler, satir_sayilari = sayfa_cizimleri(a, arka)
     secili = [c for i, c in enumerate(cizimler, 1) if i not in atla]
-    kalan = liste[ilk - 1:]
-    adet = min(20, len(kalan))
-    print(f'{yol}: {len(cizimler)} çizim, satırlar {satir_sayilari}; kart {ilk}–{ilk + adet - 1}')
+    kalan = liste[ilk - 1:] if nolar is None else [liste[n - 1] for n in nolar]
+    adet = min(20 if nolar is None else len(nolar), len(kalan))
+    print(f'{yol}: {len(cizimler)} çizim, satırlar {satir_sayilari}; kart ' + (f'{ilk}–{ilk + adet - 1}' if nolar is None else ','.join(map(str, nolar))))
     if len(secili) != adet:
         print(f'  UYARI: {len(secili)} çizim var, {adet} kart bekleniyordu (fazlaysa --atla ile çıkar)')
     eslesme = dict(zip([no for no, _, _ in kalan[:adet]], secili))
@@ -245,6 +246,11 @@ def main(a):
         for no, k, w in kartlar():
             if bas <= no <= son:
                 print(no, k, w, sep=' | ')
+        return
+    if a and a[0] == '--kartlar':
+        nolar = [int(x) for x in a[1].split(',') if x]
+        onizle = a[4] if len(a) > 4 and a[3] == '--onizle' else None
+        sayfa(nolar[0], a[2], onizle=onizle, nolar=nolar)
         return
     if a and a[0] == '--sayfa':
         if len(a) < 3:
