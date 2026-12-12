@@ -42,6 +42,7 @@ import 'package:rehber_mbsts/widgets/player_bar.dart';
 import 'package:rehber_mbsts/widgets/read_bar.dart';
 import 'package:rehber_mbsts/widgets/rich_body.dart';
 import 'package:rehber_mbsts/screens/note_editor.dart';
+import 'package:rehber_mbsts/screens/yanlislar_screen.dart';
 
 void main() {
   sinavTestleri();
@@ -89,10 +90,49 @@ void main() {
     tester.view.physicalSize = const Size(1000, 6000);
     tester.view.devicePixelRatio = 1.0;
     addTearDown(tester.view.reset);
+    await tester.runAsync(() => PlanHafta.yukle());
+    final tmp0 = Directory.systemTemp.createTempSync('rehber-ana');
+    store.dir = tmp0;
+    store.imgDir = Directory('${tmp0.path}/gorseller')..createSync();
     await tester.pumpWidget(const MaterialApp(home: HomeScreen()));
     await tester.pump();
+    await tester.pump(const Duration(milliseconds: 100));
+    // Bugün sekmesi: haftanın planı, tekrar kartları, yanlışlar sırayla
     expect(find.text('Rehber MBSTS'), findsOneWidget);
+    expect(find.text('Bu haftanın planı'), findsOneWidget);
+    expect(find.text('Tekrar kartları'), findsOneWidget);
+    expect(find.text('Yanlışlar'), findsOneWidget);
+    expect(notRegistry.homeTab, 'bugun');
+    // Konular sekmesi: alanlar ve toplu bakış
+    await tester.tap(find.text('Konular'));
+    await tester.pump();
+    expect(notRegistry.homeTab, 'konular');
     expect(find.text('Hadis', skipOffstage: false), findsWidgets);
+    expect(find.text('Tablolar', skipOffstage: false), findsOneWidget);
+    expect(find.text('Bağlantı haritası', skipOffstage: false), findsOneWidget);
+    // Sınav sekmesi: bütün testler ve tek Yanlışlarım
+    await tester.tap(find.text('Sınav'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.text('ÖSYM tarzı sınavlar · 100 sınav'), findsOneWidget);
+    expect(find.text('Yanlışlarım'), findsOneWidget);
+    // Hafıza sekmesi
+    await tester.tap(find.text('Hafıza'));
+    await tester.pump();
+    expect(find.text('Cami sarayı'), findsOneWidget);
+    expect(find.text('Defterim'), findsOneWidget);
+    // Dil sekmesi Ayarlar'dan gizlenebilir
+    expect(find.text('Dil'), findsOneWidget);
+    store.dilGizli = true;
+    await tester.pump();
+    expect(find.text('Dil'), findsNothing);
+    store.dilGizli = false;
+    await tester.pump();
+    expect(find.text('Dil'), findsOneWidget);
+    await tester.tap(find.text('Bugün'));
+    await tester.pump();
+    expect(notRegistry.homeTab, 'bugun');
+    expect(tester.takeException(), isNull);
 
     String? tapped;
     await tester.pumpWidget(MaterialApp(
@@ -195,6 +235,45 @@ void main() {
       await tester.pump(const Duration(milliseconds: 100));
       expect(tester.takeException(), isNull);
     }
+  });
+
+  testWidgets('tek Yanlışlarım: test ve ÖSYM tarzı sınav yanlışları birlikte; yanlışın konusu karta girer', (tester) async {
+    content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
+    final qs = (await tester.runAsync(() => sinavYukle(1)))!;
+    final tmp = Directory.systemTemp.createTempSync('rehber-yanlis');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    // konu testi: yanlış -> Yanlışlarım + konusu tekrar kartı
+    final tq = content.questions.firstWhere((q) => q.entryId.isNotEmpty);
+    store.markQuiz(tq, false);
+    expect(store.isWrongBefore(tq), isTrue);
+    expect(store.inCards(tq.entryId), isTrue);
+    // ÖSYM tarzı sınav 1: ilk soru yanlış, ikinci boş bırakıldı, üçüncü doğru
+    store.sinav[1] = [for (var i = 0; i < 60; i++) i == 0 ? (qs[0].answer + 1) % 5 : (i == 1 ? 9 : (i == 2 ? qs[2].answer : -1))];
+    var l = (await tester.runAsync(() => tumYanlislar()))!;
+    expect(l.length, 3);
+    expect(l.where((y) => y.s != null).map((y) => y.s!.i), [0, 1]);
+    expect(l.firstWhere((y) => y.s?.i == 1).s!.bos, isTrue);
+    store.sinavOgrendim(1, 0);
+    l = (await tester.runAsync(() => tumYanlislar()))!;
+    expect(l.length, 2);
+    expect(store.toJson()['vk'], containsPair('sy:1:0', true));
+    tester.view.physicalSize = const Size(1080, 2340);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(const MaterialApp(home: YanlislarScreen()));
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pump();
+    expect(find.text('Hepsi · 2'), findsOneWidget);
+    expect(find.text('ÖSYM tarzı · 1'), findsOneWidget);
+    expect(find.text('Boş bıraktın'), findsOneWidget);
+    await tester.pumpWidget(MaterialApp(home: YanlisTekrarScreen(yanlislar: l)));
+    await tester.pump();
+    expect(find.textContaining('Yanlışlar · 1 / 2'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
   });
 
   test('soru sesli okuma metni şıkları ve cevabı içerir', () async {
@@ -354,7 +433,12 @@ void main() {
       home: const Scaffold(body: SizedBox.expand(child: Center(child: Text('merhaba')))),
     ));
     await tester.pump();
+    notRegistry.setHomeTab('bugun');
     expect(notRegistry.pageKey, 'home');
+    // ana sayfa sekmeleri kendi baloncuklarını taşır; Bugün eski ana sayfanınkileri ('home')
+    notRegistry.setHomeTab('konular');
+    expect(notRegistry.pageKey, 'home:konular');
+    notRegistry.setHomeTab('bugun');
     await tester.longPressAt(const Offset(100, 300));
     await tester.pumpAndSettle();
     expect(find.text('Baloncuk not'), findsOneWidget);

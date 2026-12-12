@@ -13,7 +13,20 @@ import 'player_bar.dart' show navKey;
 /// Açık sayfaları izler: baloncuklar sayfa adına (RouteSettings.name) bağlanır ve sayfayla birlikte kayar.
 class NotRegistry extends NavigatorObserver with ChangeNotifier {
   final List<Route<dynamic>> _stack = [];
-  final Map<Route<dynamic>, double> offsets = {};
+
+  /// Kaydırma konumu: sayfa başına; ana sayfada sekme başına ayrı tutulur.
+  final Map<Object, double> offsets = {};
+
+  /// Ana sayfada açık sekme. 'bugun' sekmesi eski ana sayfanın baloncuklarını ('home') taşır.
+  String homeTab = 'bugun';
+
+  void setHomeTab(String t) {
+    if (homeTab == t) return;
+    homeTab = t;
+    poke();
+  }
+
+  Object offKey(Route<dynamic> r) => r.settings.name == '/' ? '/|$homeTab' : r;
 
   void poke() {
     if (SchedulerBinding.instance.schedulerPhase == SchedulerPhase.idle) {
@@ -30,11 +43,14 @@ class NotRegistry extends NavigatorObserver with ChangeNotifier {
     final r = top;
     if (r is! PageRoute) return null;
     final n = r.settings.name;
-    if (n == '/') return 'home';
+    if (n == '/') return homeTab == 'bugun' ? 'home' : 'home:$homeTab';
     return n;
   }
 
-  double get offset => offsets[top] ?? 0;
+  double get offset {
+    final t = top;
+    return t == null ? 0 : (offsets[offKey(t)] ?? 0);
+  }
 
   @override
   void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {
@@ -82,10 +98,11 @@ class NotKatman extends StatelessWidget {
     final ctx = n.context;
     final route = ctx == null ? null : ModalRoute.of(ctx);
     if (route == null) return false;
-    final old = notRegistry.offsets[route];
+    final key = notRegistry.offKey(route);
+    final old = notRegistry.offsets[key];
     final now = n.metrics.pixels;
     if (old != now) {
-      notRegistry.offsets[route] = now;
+      notRegistry.offsets[key] = now;
       notRegistry.poke();
     }
     return false;

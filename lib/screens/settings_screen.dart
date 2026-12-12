@@ -131,6 +131,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
             subtitle: const Text('Notlar, görseller, kartlar ve deneme sonuçları'),
             onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'yedek'), builder: (_) => const BackupScreen())),
           ),
+          const Divider(),
+          SwitchListTile(
+            secondary: const Icon(Icons.translate),
+            title: const Text('Ana ekranda Dil sekmesi'),
+            subtitle: const Text('Boşnakça–İngilizce–Arapça bölümü. Gizlemek kayıtlarını silmez.'),
+            value: !store.dilGizli,
+            onChanged: (v) => setState(() => store.dilGizli = !v),
+          ),
           Padding(
             padding: const EdgeInsets.all(16),
             child: Text(

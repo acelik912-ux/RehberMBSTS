@@ -6,9 +6,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../app_state.dart';
+import '../baglanti.dart';
 import '../content.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
+import 'baglanti_screen.dart' show baglantiAc;
 
 const _harf = ['A', 'B', 'C', 'D', 'E'];
 const _bos = 9; // "boş bırak, cevabı göster"
@@ -22,6 +24,31 @@ Future<List<Question>> sinavYukle(int n) async {
   if (c != null) return c;
   final j = jsonDecode(await rootBundle.loadString('assets/content/sinav_${_no(n)}.json')) as List;
   return _sinavOnbellek[n] = [for (final q in j) Question.fromJson(q as Map<String, dynamic>)];
+}
+
+/// Hazır sınavlarda yanlış yapılan ya da "boş bırak, cevabı göster" denen soru.
+class SinavYanlis {
+  final int n, i, cevap;
+  final Question q;
+  const SinavYanlis(this.n, this.i, this.cevap, this.q);
+  bool get bos => cevap == _bos;
+}
+
+/// Çözülen bütün hazır sınavlardaki yanlış/bilinmeyen sorular ("öğrendim" denenler hariç), son sınav önce.
+Future<List<SinavYanlis>> sinavYanlislari() async {
+  final out = <SinavYanlis>[];
+  final nolar = store.sinav.keys.toList()..sort((a, b) => b.compareTo(a));
+  for (final n in nolar) {
+    final ans = store.sinav[n]!;
+    if (!ans.any((a) => a >= 0)) continue;
+    final qs = await sinavYukle(n);
+    for (var i = 0; i < qs.length && i < ans.length; i++) {
+      final a = ans[i];
+      if (a < 0 || a == qs[i].answer || store.sinavOgrenildi(n, i)) continue;
+      out.add(SinavYanlis(n, i, a, qs[i]));
+    }
+  }
+  return out;
 }
 
 /// DİB-MBSTS'de yanlışlar dikkate alınmaz: ham puan = doğru sayısı
@@ -145,6 +172,9 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
   @override
   void initState() {
     super.initState();
+    Baglanti.yukle().then((_) {
+      if (mounted) setState(() {});
+    });
     sinavYukle(widget.n).then((q) {
       if (!mounted) return;
       final eski = store.sinav[widget.n];
@@ -158,10 +188,18 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
     });
   }
 
+  final Set<int> _kartaEklendi = {};
+
   void _sec(int k) {
     if (_ans[_i] >= 0) return;
+    final q = _qs![_i];
     setState(() => _ans[_i] = k);
     store.sinav[widget.n] = List.of(_ans);
+    if (k != q.answer) {
+      // yanlış ya da boş: Yanlışlarım'a düşer, konusu tekrar kartına girer
+      store.visual.remove('sy:${widget.n}:$_i');
+      if (entryExists(q.entryId) && store.yanlisKonu(q.entryId)) _kartaEklendi.add(_i);
+    }
     store.save();
   }
 
@@ -185,6 +223,7 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
       _i = 0;
     });
     store.sinav.remove(widget.n);
+    store.visual.removeWhere((k, _) => k.startsWith('sy:${widget.n}:'));
     store.save();
   }
 
@@ -367,6 +406,48 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
         const SizedBox(height: 6),
         const Text('Açıklama', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800)),
         Text(q.explanation, style: const TextStyle(fontSize: 15.5, height: 1.45)),
+        if (!dogruMu) ...[
+          const SizedBox(height: 6),
+          Text(
+            _kartaEklendi.contains(_i) ? '📌 Yanlışlarım listesine düştü, konusu tekrar kartlarına eklendi.' : '📌 Yanlışlarım listesine düştü.',
+            style: const TextStyle(fontSize: 13, color: Colors.black54),
+          ),
+        ],
+        if (entryExists(q.entryId))
+          TextButton.icon(
+            onPressed: () => openEntry(context, q.entryId),
+            icon: const Icon(Icons.menu_book),
+            label: Text('Konuyu aç: ${store.resolve(content, q.entryId)!.title}'),
+          ),
+        SoruBaglantilari(yer: 's:${widget.n}:$_i'),
+      ]),
+    );
+  }
+}
+
+/// Soruda geçen kişi/eser/kavramlar (bağlantı haritasından); dokununca geçtiği bütün yerler açılır.
+class SoruBaglantilari extends StatelessWidget {
+  final String yer;
+  const SoruBaglantilari({super.key, required this.yer});
+
+  @override
+  Widget build(BuildContext context) {
+    final l = Baglanti.yerde(yer);
+    if (l.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const Text('Bu soruda geçenler', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800)),
+        const SizedBox(height: 4),
+        Wrap(spacing: 6, runSpacing: 6, children: [
+          for (final b in l)
+            ActionChip(
+              visualDensity: VisualDensity.compact,
+              avatar: Text(b.ikon),
+              label: Text(b.ad, style: const TextStyle(fontSize: 12.5)),
+              onPressed: () => baglantiAc(context, b),
+            ),
+        ]),
       ]),
     );
   }

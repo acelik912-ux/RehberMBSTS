@@ -366,7 +366,26 @@ class Store extends ChangeNotifier {
     save();
   }
 
+  // ---------------- ayarlar ----------------
+  /// Ana ekrandaki Dil sekmesi gizli mi (Ayarlar). Ayrı alan yerine visual içinde: veri biçimi değişmez.
+  bool get dilGizli => visual['ayar:dil_gizli'] == true;
+  set dilGizli(bool v) {
+    if (v) {
+      visual['ayar:dil_gizli'] = true;
+    } else {
+      visual.remove('ayar:dil_gizli');
+    }
+    save();
+  }
+
   // ---------------- test ----------------
+  /// Yanlış (ya da bilinmeyen) sorunun konusu tekrar kartlarına girer; true: yeni eklendi.
+  bool yanlisKonu(String entryId) {
+    if (entryId.isEmpty || cards.containsKey(entryId)) return false;
+    cards[entryId] = CardState(1, today());
+    return true;
+  }
+
   void markQuiz(Question q, bool right) {
     final k = qKey(q);
     if (right) {
@@ -374,11 +393,25 @@ class Store extends ChangeNotifier {
       if (quizWrong[k] == 0) quizWrong.remove(k);
     } else {
       quizWrong[k] = (quizWrong[k] ?? 0) + 1;
+      yanlisKonu(q.entryId);
     }
     save();
   }
 
+  /// Hazır (ÖSYM tarzı) sınavda "öğrendim" denip Yanlışlarım'dan çıkarılan soru.
+  bool sinavOgrenildi(int n, int i) => visual['sy:$n:$i'] == true;
+  void sinavOgrendim(int n, int i) {
+    visual['sy:$n:$i'] = true;
+    save();
+  }
+
   bool isWrongBefore(Question q) => quizWrong.containsKey(qKey(q));
+
+  /// Yanlışlarım'da "öğrendim" denen test sorusu listeden çıkar.
+  void testOgrendim(Question q) {
+    quizWrong.remove(qKey(q));
+    save();
+  }
 
   /// Deneme sonucunu kaydeder; yanlış ve boş soruları "Yanlışlarım"a ekler.
   Future<void> addDeneme(DenemeResult d, List<Question> qs, List<int?> answers) async {
@@ -389,6 +422,7 @@ class Store extends ChangeNotifier {
         if (quizWrong[k] == 0) quizWrong.remove(k);
       } else {
         quizWrong[k] = (quizWrong[k] ?? 0) + 1;
+        yanlisKonu(qs[i].entryId);
       }
     }
     denemeler.insert(0, d);

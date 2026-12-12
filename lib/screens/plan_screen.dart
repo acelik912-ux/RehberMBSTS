@@ -37,13 +37,13 @@ class PlanScreen extends StatelessWidget {
                 if (bu != null) ...[
                   Text('Bu hafta', style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
                   const SizedBox(height: 6),
-                  _HaftaKart(h: bu, acik: true, vurgu: true),
+                  HaftaKart(h: bu, acik: true, vurgu: true),
                   const SizedBox(height: 14),
                 ],
                 Text('Bütün haftalar', style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
                 const SizedBox(height: 6),
                 for (final h in l)
-                  _HaftaKart(
+                  HaftaKart(
                     h: h,
                     acik: false,
                     vurgu: false,
@@ -56,11 +56,12 @@ class PlanScreen extends StatelessWidget {
       );
 }
 
-class _HaftaKart extends StatelessWidget {
+/// Bir haftanın kartı: görev kutuları, haftanın sınavları, okunacak konular (Çalışma planı ve Bugün sekmesi).
+class HaftaKart extends StatelessWidget {
   final PlanHafta h;
   final bool acik, vurgu;
   final String? etiket;
-  const _HaftaKart({required this.h, required this.acik, required this.vurgu, this.etiket});
+  const HaftaKart({super.key, required this.h, required this.acik, required this.vurgu, this.etiket});
 
   @override
   Widget build(BuildContext context) {

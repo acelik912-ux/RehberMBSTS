@@ -7,6 +7,8 @@ import '../content.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 import 'deneme_screen.dart';
+import 'sinavlar_screen.dart';
+import 'yanlislar_screen.dart';
 
 class QuizMenuScreen extends StatelessWidget {
   const QuizMenuScreen({super.key});
@@ -15,74 +17,99 @@ class QuizMenuScreen extends StatelessWidget {
   Widget build(BuildContext context) => Readable(
         label: 'yanlış yaptığım sorular (cevaplı)',
         items: () => [for (final q in content.questions.where(store.isWrongBefore)) questionItem(q, withAnswer: true)],
-        child: _page(context),
+        child: Scaffold(appBar: AppBar(title: const Text('Sınav')), body: const TestMerkezi()),
       );
+}
 
-  Widget _page(BuildContext context) {
-    return ListenableBuilder(listenable: store, builder: (context, _) => _build(context));
-  }
+/// Bütün testler tek yerde: ÖSYM tarzı hazır sınavlar, deneme, karışık test, alana göre test ve tek Yanlışlarım.
+class TestMerkezi extends StatelessWidget {
+  const TestMerkezi({super.key});
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(listenable: store, builder: (context, _) => _build(context));
 
   Widget _build(BuildContext context) {
-    final wrong = content.questions.where(store.isWrongBefore).length;
     final last = store.denemeler.isEmpty ? null : store.denemeler.first;
-    return Scaffold(
-      appBar: AppBar(title: const Text('Test')),
-      body: ListView(
-        padding: const EdgeInsets.all(12),
-        children: [
-          Card(
-            color: const Color(0xFF2E5A93),
-            child: ListTile(
-              textColor: Colors.white,
-              iconColor: Colors.white,
-              leading: const Icon(Icons.timer),
-              title: const Text('Deneme sınavı · 60 soru / 90 dk', style: TextStyle(fontWeight: FontWeight.w800)),
-              subtitle: Text(last == null
-                  ? 'Gerçek dağılım: Fıkıh 20, Kur\'an 7, Tefsir 7, Kelam 7, Hadis 7, Siyer 7, Mezhep 3, Dinler 2'
-                  : 'Son deneme: ${last.right}/${last.total} doğru · ${store.denemeler.length} deneme'),
-              onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'deneme'), builder: (_) => const DenemeScreen())),
+    final cozulen = store.sinav.values.where((a) => a.where((x) => x >= 0).length >= 60).length;
+    return ListView(
+      key: const PageStorageKey('sekme-sinav'),
+      padding: const EdgeInsets.all(12),
+      children: [
+        Card(
+          color: const Color(0xFF2B4C7E),
+          child: ListTile(
+            textColor: Colors.white,
+            iconColor: Colors.white,
+            leading: const Icon(Icons.fact_check),
+            title: const Text('ÖSYM tarzı sınavlar · 100 sınav', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(cozulen == 0 ? '60 soru, şıka dokununca doğru/yanlış ve açıklama hemen görünür' : '$cozulen sınav bitti · kaldığın yerden devam'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'osym-sinavlar'), builder: (_) => const SinavlarScreen())),
+          ),
+        ),
+        Card(
+          color: const Color(0xFF2E5A93),
+          child: ListTile(
+            textColor: Colors.white,
+            iconColor: Colors.white,
+            leading: const Icon(Icons.timer),
+            title: const Text('Deneme sınavı · 60 soru / 90 dk', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(last == null
+                ? 'Süreli, gerçek dağılım: Fıkıh 20, Kur\'an 7, Tefsir 7, Kelam 7, Hadis 7, Siyer 7, Mezhep 3, Dinler 2'
+                : 'Son deneme: ${last.right}/${last.total} doğru · ${store.denemeler.length} deneme'),
+            onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'deneme'), builder: (_) => const DenemeScreen())),
+          ),
+        ),
+        if (last != null)
+          Align(
+            alignment: Alignment.centerRight,
+            child: TextButton.icon(
+              onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'deneme-gecmis'), builder: (_) => const DenemeHistoryScreen())),
+              icon: const Icon(Icons.bar_chart),
+              label: const Text('Deneme geçmişi'),
             ),
           ),
-          if (last != null)
-            Align(
-              alignment: Alignment.centerRight,
-              child: TextButton.icon(
-                onPressed: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'deneme-gecmis'), builder: (_) => const DenemeHistoryScreen())),
-                icon: const Icon(Icons.bar_chart),
-                label: const Text('Deneme geçmişi'),
-              ),
-            ),
-          Card(
-            color: const Color(0xFFA8402F),
-            child: ListTile(
-              textColor: Colors.white,
-              iconColor: Colors.white,
-              leading: const Icon(Icons.shuffle),
-              title: const Text('Karışık test (15 soru)', style: TextStyle(fontWeight: FontWeight.w800)),
-              subtitle: const Text('Bütün alanlardan rastgele'),
-              onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'quiz'), builder: (_) => const QuizScreen())),
-            ),
+        Card(
+          color: const Color(0xFFA8402F),
+          child: ListTile(
+            textColor: Colors.white,
+            iconColor: Colors.white,
+            leading: const Icon(Icons.shuffle),
+            title: const Text('Karışık test (15 soru)', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: const Text('Bütün alanlardan rastgele, kısa'),
+            onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'quiz'), builder: (_) => const QuizScreen())),
           ),
-          Card(
-            child: ListTile(
-              leading: const Icon(Icons.replay),
-              title: const Text('Yanlışlarım', style: TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(wrong == 0 ? 'Henüz yanlış yok' : '$wrong soru tekrar bekliyor'),
-              enabled: wrong > 0,
-              onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'quiz-yanlis'), builder: (_) => const QuizScreen(onlyWrong: true))),
-            ),
+        ),
+        Card(
+          child: FutureBuilder<List<Yanlis>>(
+            future: tumYanlislar(),
+            builder: (context, snap) {
+              final n = snap.data?.length;
+              return ListTile(
+                leading: const Icon(Icons.replay),
+                title: const Text('Yanlışlarım', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: Text(n == null ? '…' : (n == 0 ? 'Henüz yanlış yok · bütün testlerin yanlışları burada toplanır' : '$n soru · test, deneme ve ÖSYM tarzı sınavlar bir arada')),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'yanlislar'), builder: (_) => const YanlislarScreen())),
+              );
+            },
           ),
-          const Padding(padding: EdgeInsets.fromLTRB(8, 14, 8, 6), child: Text('Alana göre', style: TextStyle(fontWeight: FontWeight.w800))),
-          for (final a in areas)
-            if (content.questions.any((q) => q.area == a.id))
-              ListTile(
-                leading: CircleAvatar(backgroundColor: a.color, child: Icon(a.icon, color: Colors.white, size: 18)),
-                title: Text(a.name),
-                subtitle: Text('${content.questions.where((q) => q.area == a.id).length} soru'),
-                onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'quiz:${a.id}'), builder: (_) => QuizScreen(area: a.id))),
-              ),
-        ],
-      ),
+        ),
+        const Padding(padding: EdgeInsets.fromLTRB(8, 14, 8, 6), child: Text('Alana göre test', style: TextStyle(fontWeight: FontWeight.w800))),
+        for (final a in areas)
+          if (content.questions.any((q) => q.area == a.id))
+            ListTile(
+              leading: CircleAvatar(backgroundColor: a.color, child: Icon(a.icon, color: Colors.white, size: 18)),
+              title: Text(a.name),
+              subtitle: Text('${content.questions.where((q) => q.area == a.id).length} soru'),
+              onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'quiz:${a.id}'), builder: (_) => QuizScreen(area: a.id))),
+            ),
+        const Padding(
+          padding: EdgeInsets.fromLTRB(8, 12, 8, 0),
+          child: Text('Yanlış yaptığın ya da boş bıraktığın her soru Yanlışlarım\'a düşer; konusu belli olanların konusu tekrar kartlarına da girer.',
+              style: TextStyle(fontSize: 12.5, color: Colors.black54)),
+        ),
+      ],
     );
   }
 }
@@ -140,7 +167,7 @@ class _QuizScreenState extends State<QuizScreen> {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             Text('$_right / ${_qs.length}', style: const TextStyle(fontSize: 48, fontWeight: FontWeight.w900)),
             const SizedBox(height: 8),
-            Text(_right == _qs.length ? 'Mükemmel!' : 'Yanlışların "Yanlışlarım" listesine eklendi.'),
+            Text(_right == _qs.length ? 'Mükemmel!' : 'Yanlışların "Yanlışlarım" listesine, konuları tekrar kartlarına eklendi.', textAlign: TextAlign.center),
             const SizedBox(height: 20),
             FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Bitir')),
           ]),
