@@ -375,6 +375,7 @@ class Store extends ChangeNotifier {
     } else {
       visual.remove('ayar:dil_gizli');
     }
+    notifyListeners(); // ekran dosya yazımını beklemeden güncellensin
     save();
   }
 
