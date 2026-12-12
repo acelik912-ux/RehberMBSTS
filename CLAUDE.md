@@ -9,3 +9,4 @@
 - Kullanıcıyla Türkçe konuş; kullanıcı Samsung S25 kullanıyor, APK'yı Releases sayfasından indiriyor.
 - Özetler kaynak kitaplardan kopyalanmaz; kendi cümlelerimizle yazılır.
 - Tablolar bölümü: `content/tablolar/*.txt` (DKAB ÖABT görsellerinden yazıya aktarılan tablolar; `@tablo id | ad | emoji | alan/oabt`, `!sutun`, `## bölüm`, `no | emoji | hücreler`) + uygulamanın kendi maddeleri/terimleri/soruları → `build_content.py` → `tablolar.json`. Ekran yakınlaştırılabilir gerçek yazıdır (resim değil).
+- Dil kart görselleri: kullanıcı Gemini'den 20'li sayfalar (4×5, Kart 1–1085, sıra = `python3 tool/resim_kes.py --liste`) gönderiyor → `python3 tool/resim_kes.py --sayfa <ilk-kart> <resim> [--onizle x.png]` (fazla çizim `--atla`, yanlış sıradaki `--ata kart:çizim`, hatalı `--bos kart`) → `assets/dil_resim/<anahtar>.webp` → `build_content.py`. Dosya adındaki sayfa numarasına güvenme, içeriği önizlemeyle karşılaştır; sayı kartlarında adedi say.

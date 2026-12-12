@@ -232,7 +232,7 @@ def parse_dil():
             em, tr, bs, en, eo, ar, ao = f[:7]
             k = f[7] if len(f) == 8 else ''
             tema['c'].append({'id': f"{tema['id']}-{len(tema['c']) + 1}", 'e': em, 't': tr, 'bs': bs, 'bo': bs_oku(bs), 'en': en, 'eo': eo, 'ar': ar, 'ao': ao, 'k': k})
-    # Resimli kelime kartları (content/resimli.txt): bölüm R; görsel varsa assets/dil_resim/<anahtar>.jpg
+    # Resimli kelime kartları (content/resimli.txt): bölüm R; görsel varsa assets/dil_resim/<anahtar>.webp|png|jpg
     bolumler.append({'id': 'R', 't': 'R · Resimli kelime kartları', 'd': 'Önce fiiller ve bağlaçlar: her kartta resim, Türkçe ve üç dil. Fiillerde "·" sonrası sözlük biçimidir.'})
     rset = None
     anahtarlar = set()
@@ -252,7 +252,7 @@ def parse_dil():
         if key in anahtarlar or not re.fullmatch(r'[a-z0-9]+', key):
             raise SystemExit('resimli anahtar hatalı/tekrar: ' + key)
         anahtarlar.add(key)
-        resim = next((f'assets/dil_resim/{key}.{u}' for u in ('png', 'jpg') if (ROOT / f'assets/dil_resim/{key}.{u}').exists()), '')
+        resim = next((f'assets/dil_resim/{key}.{u}' for u in ('webp', 'png', 'jpg') if (ROOT / f'assets/dil_resim/{key}.{u}').exists()), '')
         rset['c'].append({'id': f"{rset['id']}-{len(rset['c']) + 1}", 'e': em, 't': tr, 'bs': bs, 'bo': bs_oku(bs), 'en': en, 'eo': eo, 'ar': ar, 'ao': ao, 'k': k,
                           'r': key, 'g': resim})
         rset['sahne'].append(sahne)
@@ -318,7 +318,7 @@ def gorsel_setleri(gruplar):
                     satir = en + (f' ({k})' if k else '')
                 bekleyen.append((anahtar[a], c['t'], satir, g['t']))
             c['r'] = anahtar[a]
-            yol = next((f'assets/dil_resim/{c["r"]}.{u}' for u in ('png', 'jpg') if (ROOT / f'assets/dil_resim/{c["r"]}.{u}').exists()), '')
+            yol = next((f'assets/dil_resim/{c["r"]}.{u}' for u in ('webp', 'png', 'jpg') if (ROOT / f'assets/dil_resim/{c["r"]}.{u}').exists()), '')
             c['g'] = yol
     for i in range(0, len(bekleyen), 9):
         parca = bekleyen[i:i + 9]
