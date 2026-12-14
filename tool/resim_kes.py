@@ -9,6 +9,7 @@ Kullanım:
         # --atla: fazladan çizilmiş resimlerin okuma sırasındaki numarası (1'den başlar), atlanır.
         # --ata 224:5  → 224. karta sayfadaki 5. çizim konur (yanlış sıradaki çizimi düzeltmek için)
         # --bos 225    → bu kartlar görselsiz kalır (çizim hatalı; yeniden istenecek)
+  python3 tool/resim_kes.py --hikaye <resim> [--onizle x.png]   # hikâye kapakları: çizimler sırayla content/dil_hikaye.txt'deki hikâyelere (h_<id>)
   python3 tool/resim_kes.py --kartlar 8,225,228 <resim> [--onizle x.png]   # dağınık kartlar: çizimler okuma sırasıyla bu kartlara
   python3 tool/resim_kes.py <görsel-no|set-id> <gorsel.jpg|png>   # 9'lu (3x3) görsel, ör. 12 gorsel.png ya da r-f6 gorsel.png
   python3 tool/resim_kes.py --tek <anahtar> <resim>         # tek bir kartın görselini koy
@@ -181,8 +182,8 @@ def sayfa_cizimleri(a, arka):
     return cizimler, [len([c for c in cizimler if sy0 <= (c[0] + c[1]) / 2 < sy1]) for sy0, sy1 in satirlar]
 
 
-def sayfa(ilk, yol, atla=(), onizle=None, ata=None, bos=(), nolar=None):
-    liste = kartlar()
+def sayfa(ilk, yol, atla=(), onizle=None, ata=None, bos=(), nolar=None, liste=None):
+    liste = liste or kartlar()
     a = np.array(Image.open(yol).convert('RGB'))
     arka = zemin_maskesi(a, esik=247)
     cizimler, satir_sayilari = sayfa_cizimleri(a, arka)
@@ -246,6 +247,14 @@ def main(a):
         for no, k, w in kartlar():
             if bas <= no <= son:
                 print(no, k, w, sep=' | ')
+        return
+    if a and a[0] == '--hikaye':
+        sys.path.insert(0, str(ROOT / 'tool'))
+        import dil_hikaye
+        hl = dil_hikaye.parse_hikayeler()
+        liste = [(i + 1, f'h_{h["id"]}', h['t'].get('tr', h['id'])) for i, h in enumerate(hl)]
+        onizle = a[3] if len(a) > 3 and a[2] == '--onizle' else None
+        sayfa(1, a[1], onizle=onizle, nolar=[n for n, _, _ in liste], liste=liste)
         return
     if a and a[0] == '--kartlar':
         nolar = [int(x) for x in a[1].split(',') if x]

@@ -225,7 +225,7 @@ class _HikayeScreenState extends State<HikayeScreen> {
     final goruldu = <String>{};
     final l = [
       for (final k in c.kelimeler[d])
-        if (k.r.isNotEmpty && goruldu.add(k.r)) k,
+        if (k.somut && goruldu.add(k.r)) k,
     ];
     if (l.isEmpty) return const SizedBox.shrink();
     return Padding(

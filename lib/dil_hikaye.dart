@@ -21,6 +21,12 @@ class HKelime {
 
   bool get anlamli => g.isNotEmpty;
 
+  /// Cümle altında küçük resim olarak gösterilecek mi: yalnız somut şeyler (isim kartları).
+  /// Sıfat, zarf, fiil, bağlaç kartlarının resimleri (ör. "küçük" = karınca) hikâyede karıştırır;
+  /// onlar yalnız kelimeye dokununca çıkan pencerede görünür.
+  bool get somut => r.isNotEmpty && _somut.hasMatch(r);
+  static final _somut = RegExp(r'/c_(?!sifat|zarf|fiil|edat)[a-z]+\d*_\d+\.');
+
   /// Dinlerken ve başlıkta: noktalamasız kelime.
   String get yalin => w.replaceAll(RegExp(r'[.,!?;:"«»„“”()…—،؛؟]'), '');
 }

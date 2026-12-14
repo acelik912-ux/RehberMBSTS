@@ -313,7 +313,8 @@ void main() {
     // Arapça: ön ek ayrılır (وَ + ذَيْلٌ)
     await tester.tap(find.textContaining('Arap'));
     await tester.pump();
-    await tester.ensureVisible(find.text('وَذَيْلٌ'));
+    // test yazı tipinde her Arapça harf/hareke geniş kutu: cümleler uzar, kaydırarak bul
+    await tester.scrollUntilVisible(find.text('وَذَيْلٌ'), 200, scrollable: find.byType(Scrollable).first);
     await tester.pump();
     await tester.tap(find.text('وَذَيْلٌ'));
     await tester.pumpAndSettle();
