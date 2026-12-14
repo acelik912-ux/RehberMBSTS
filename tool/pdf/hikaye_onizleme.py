@@ -78,8 +78,8 @@ uc = ust('en', 3) + ''.join(
 
 htm = '<html><head><meta charset="utf-8">' + css + '</head><body>'
 htm += ('<h2>📚 Dil → Hikâyeler</h2><p class="not">12 kısa hikâye: Boşnakça, İngilizce ve Arapça (harekeli), her cümlenin Türkçesiyle. '
-        'Her kelimeye dokununca Türkçesi, gerekiyorsa açıklaması ve varsa resmi çıkıyor. Kapaklar şimdilik kart resimlerinden; '
-        'Gemini\'den hikâye sahneleri gelince onlarla değişecek. Görünüm uygulamadaki ekrana benzetilerek çizildi.</p>')
+        'Her kelimeye dokununca Türkçesi, gerekiyorsa açıklaması ve varsa resmi çıkıyor. Kapaklar her hikâyenin kendi sahnesi (Gemini). '
+        'Görünüm uygulamadaki ekrana benzetilerek çizildi.</p>')
 htm += tel('Hikâyeler', liste)
 htm += '<div class="sayfa"></div><h2>Okuma (İngilizce)</h2><p class="not">Dil düğmeleriyle Boşnakça / İngilizce / Arapça / üçü birden. Resimli kelimeler cümlenin altında küçük resim olarak duruyor. "TR" cümlenin Türkçesini açar; üstteki 🌐 hepsini açar, ▶ hikâyeyi baştan dinletir.</p>' + tel('🐰 Tavşanım', en_ic)
 htm += '<div class="sayfa"></div><h2>Kelimeye dokununca</h2><p class="not">Kelime, Türkçesi, kısa açıklama, resmi ve 🔊 dinleme; altta cümlenin Türkçesi.</p>' + tel('🐰 Tavşanım', en_ic2, sheet)
