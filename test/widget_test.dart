@@ -43,6 +43,8 @@ import 'package:rehber_mbsts/widgets/read_bar.dart';
 import 'package:rehber_mbsts/widgets/rich_body.dart';
 import 'package:rehber_mbsts/screens/note_editor.dart';
 import 'package:rehber_mbsts/screens/yanlislar_screen.dart';
+import 'package:rehber_mbsts/screens/hikaye_screen.dart';
+import 'package:rehber_mbsts/dil_hikaye.dart';
 
 void main() {
   sinavTestleri();
@@ -274,6 +276,49 @@ void main() {
     expect(find.textContaining('Yanlışlar · 1 / 2'), findsOneWidget);
     expect(tester.takeException(), isNull);
     store.replaceAllSync({'v': 1});
+  });
+
+  testWidgets('dil hikâyeleri: her kelimenin Türkçesi var, resimler gerçek; kelimeye dokununca anlamı çıkar', (tester) async {
+    final l = (await tester.runAsync(() => Hikaye.yukle()))!;
+    expect(l.length, greaterThanOrEqualTo(12));
+    for (final h in l) {
+      expect(h.baslik.every((t) => t.isNotEmpty), isTrue, reason: h.id);
+      expect(h.kapak.isEmpty || File(h.kapak).existsSync(), isTrue, reason: h.kapak);
+      for (final c in h.cumleler) {
+        expect(c.tr, isNotEmpty);
+        for (var d = 0; d < 3; d++) {
+          for (final k in c.kelimeler[d]) {
+            if (k.yalin.trim().isEmpty) continue;
+            expect(k.anlamli, isTrue, reason: '${h.id} ${k.w}');
+            if (k.r.isNotEmpty) expect(File(k.r).existsSync(), isTrue, reason: k.r);
+          }
+        }
+      }
+    }
+    tester.view.physicalSize = const Size(1080, 2340);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(const MaterialApp(home: HikayelerScreen()));
+    await tester.pump();
+    expect(find.textContaining('Tavşanım'), findsOneWidget);
+    await tester.pumpWidget(MaterialApp(home: HikayeScreen(hikaye: l.firstWhere((h) => h.id == 'tavsan'))));
+    await tester.pump();
+    expect(find.text('My Rabbit'), findsOneWidget);
+    await tester.tap(find.text('rabbit.').first);
+    await tester.pumpAndSettle();
+    expect(find.text('tavşan'), findsWidgets);
+    expect(find.text('Küçük, beyaz bir tavşanım var.'), findsOneWidget);
+    Navigator.of(tester.element(find.text('tavşan').first)).pop();
+    await tester.pumpAndSettle();
+    // Arapça: ön ek ayrılır (وَ + ذَيْلٌ)
+    await tester.tap(find.textContaining('Arap'));
+    await tester.pump();
+    await tester.ensureVisible(find.text('وَذَيْلٌ'));
+    await tester.pump();
+    await tester.tap(find.text('وَذَيْلٌ'));
+    await tester.pumpAndSettle();
+    expect(find.text('ve + kuyruk'), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 
   test('soru sesli okuma metni şıkları ve cevabı içerir', () async {

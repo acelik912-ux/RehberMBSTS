@@ -820,7 +820,19 @@ def main():
     (OUT / 'tablolar.json').write_text(json.dumps(tablolar, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'baglantilar.json').write_text(json.dumps(parse_baglantilar(allent, qs, tablolar, sinav_nolar, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'kaynaklar.json').write_text(json.dumps(parse_kaynaklar(allent, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (OUT / 'dil.json').write_text(json.dumps(parse_dil(), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    dil = parse_dil()
+    (OUT / 'dil.json').write_text(json.dumps(dil, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # Dil hikâyeleri: kelime kelime Türkçesi + kart resimleri (Türkçe kart kelimesi → görsel yolu)
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import dil_hikaye
+    kart_resim = {}
+    for gset in dil['gs']:
+        for k, w in zip(gset['k'], gset['w']):
+            yol = next((f'assets/dil_resim/{k}.{u}' for u in ('webp', 'png', 'jpg') if (ROOT / f'assets/dil_resim/{k}.{u}').exists()), '')
+            if yol:
+                kart_resim.setdefault(w, yol)
+    hikayeler, _ = dil_hikaye.build(kart_resim, errors)
+    (OUT / 'dil_hikaye.json').write_text(json.dumps(hikayeler, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps({'files': files, 'questions': 'sorular.json', 'saray': 'saray.json', 'maskeler': 'maskeler.json'}, ensure_ascii=False), encoding='utf-8')
     by = {}

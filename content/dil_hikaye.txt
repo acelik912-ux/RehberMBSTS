@@ -1,0 +1,474 @@
+# Dil bölümü – Hikâyeler (kendi metinlerimiz; internetteki örnek hikâyelerden kopyalanmadı).
+# @hikaye id | emoji | kapak (kartın Türkçe kelimesi: resmi ondan gelir; assets/dil_resim/h_<id>.webp varsa o kullanılır)
+# = Türkçe başlık | Boşnakça | İngilizce | Arapça
+# Her cümle dört satır: tr: / bs: / en: / ar:  (cümleler arasında boş satır)
+# Her kelimenin anlamı content/dil_hikaye_sozluk.txt'de olmalı; yoksa build_content.py hata verir.
+
+@hikaye tavsan | 🐰 | tavşan
+= Tavşanım | Moj zec | My Rabbit | أَرْنَبِي
+tr: Küçük, beyaz bir tavşanım var.
+bs: Imam malog bijelog zeca.
+en: I have a little white rabbit.
+ar: عِنْدِي أَرْنَبٌ صَغِيرٌ أَبْيَضُ.
+
+tr: Onun adı Pamuk.
+bs: Zove se Pamuk.
+en: Its name is Pamuk.
+ar: اِسْمُهُ بَامُوق.
+
+tr: Uzun kulakları ve kısa bir kuyruğu var.
+bs: Ima duge uši i kratak rep.
+en: It has long ears and a short tail.
+ar: لَهُ أُذُنَانِ طَوِيلَتَانِ وَذَيْلٌ قَصِيرٌ.
+
+tr: Pamuk havucu ve taze otu sever.
+bs: Pamuk voli mrkvu i svježu travu.
+en: Pamuk likes carrots and fresh grass.
+ar: يُحِبُّ بَامُوق الْجَزَرَ وَالْعُشْبَ الطَّازَجَ.
+
+tr: Öğleden sonra kardeşimle bahçede oynar.
+bs: Poslije podne se igra u bašti s mojim bratom.
+en: In the afternoon, it plays in the garden with my brother.
+ar: بَعْدَ الظُّهْرِ يَلْعَبُ فِي الْحَدِيقَةِ مَعَ أَخِي.
+
+tr: Geceleri küçük evinde uyur.
+bs: Noću spava u svojoj maloj kućici.
+en: At night, it sleeps in its little house.
+ar: فِي اللَّيْلِ يَنَامُ فِي بَيْتِهِ الصَّغِيرِ.
+
+tr: Ona her gün su veririm.
+bs: Svaki dan mu dajem vodu.
+en: I give it water every day.
+ar: أُعْطِيهِ الْمَاءَ كُلَّ يَوْمٍ.
+
+tr: Pamuk küçük ama onu çok seviyorum.
+bs: Pamuk je malen, ali ga jako volim.
+en: Pamuk is small, but I love it very much.
+ar: بَامُوق صَغِيرٌ، لَكِنِّي أُحِبُّهُ كَثِيرًا.
+
+@hikaye at | 🐴 | at
+= Atımız | Naš konj | Our Horse | حِصَانُنَا
+tr: Dedemin köyünde bir atımız var.
+bs: U djedovom selu imamo konja.
+en: We have a horse in my grandfather's village.
+ar: لَنَا حِصَانٌ فِي قَرْيَةِ جَدِّي.
+
+tr: O büyük ve kahverengidir.
+bs: Velik je i smeđ.
+en: It is big and brown.
+ar: هُوَ كَبِيرٌ وَبُنِّيٌّ.
+
+tr: Yelesi siyah ve çok güzel.
+bs: Griva mu je crna i jako lijepa.
+en: Its mane is black and very beautiful.
+ar: عُرْفُهُ أَسْوَدُ وَجَمِيلٌ جِدًّا.
+
+tr: Sabahleyin yeşil çayırda koşar.
+bs: Ujutro trči po zelenoj livadi.
+en: In the morning, it runs in the green meadow.
+ar: فِي الصَّبَاحِ يَجْرِي فِي الْمَرْجِ الْأَخْضَرِ.
+
+tr: Dedem ona arpa ve saman verir.
+bs: Djed mu daje ječam i sijeno.
+en: My grandfather gives it barley and hay.
+ar: يُعْطِيهِ جَدِّي الشَّعِيرَ وَالتِّبْنَ.
+
+tr: Yaz tatilinde ata binerim.
+bs: Tokom ljetnog raspusta jašem konja.
+en: In the summer holiday, I ride the horse.
+ar: فِي الْعُطْلَةِ الصَّيْفِيَّةِ أَرْكَبُ الْحِصَانَ.
+
+tr: Dedem beni hep izler.
+bs: Djed me uvijek posmatra.
+en: My grandfather always watches me.
+ar: جَدِّي يُرَاقِبُنِي دَائِمًا.
+
+tr: Atımız güçlü ama çok sakindir.
+bs: Naš konj je snažan, ali jako miran.
+en: Our horse is strong but very calm.
+ar: حِصَانُنَا قَوِيٌّ لَكِنَّهُ هَادِئٌ جِدًّا.
+
+@hikaye okul | 🎒 | okul
+= Okuldan sonra | Poslije škole | After School | بَعْدَ الْمَدْرَسَةِ
+tr: Okul saat üçte biter.
+bs: Škola završava u tri sata.
+en: School ends at three o'clock.
+ar: تَنْتَهِي الْمَدْرَسَةُ فِي السَّاعَةِ الثَّالِثَةِ.
+
+tr: Arkadaşımla eve yürürüm.
+bs: S prijateljem pješačim do kuće.
+en: I walk home with my friend.
+ar: أَمْشِي إِلَى الْبَيْتِ مَعَ صَدِيقِي.
+
+tr: Evde annem bana çay ve simit hazırlar.
+bs: Kod kuće mi mama pripremi čaj i đevrek.
+en: At home, my mother makes tea and simit for me.
+ar: فِي الْبَيْتِ تُحَضِّرُ لِي أُمِّي الشَّايَ وَالسِّمِيطَ.
+
+tr: Sonra odamda ödevimi yaparım.
+bs: Onda u svojoj sobi radim zadaću.
+en: Then I do my homework in my room.
+ar: ثُمَّ أَكْتُبُ وَاجِبِي فِي غُرْفَتِي.
+
+tr: Akşam babamla parkta top oynarız.
+bs: Navečer tata i ja igramo loptu u parku.
+en: In the evening, my father and I play ball in the park.
+ar: فِي الْمَسَاءِ أَلْعَبُ الْكُرَةَ مَعَ أَبِي فِي الْحَدِيقَةِ.
+
+tr: Yemekten sonra biraz okurum.
+bs: Poslije večere malo čitam.
+en: After dinner, I read a little.
+ar: بَعْدَ الْعَشَاءِ أَقْرَأُ قَلِيلًا.
+
+tr: Saat dokuzda dişlerimi fırçalar ve uyurum.
+bs: U devet sati perem zube i idem spavati.
+en: At nine o'clock, I brush my teeth and go to sleep.
+ar: فِي السَّاعَةِ التَّاسِعَةِ أُنَظِّفُ أَسْنَانِي وَأَنَامُ.
+
+@hikaye aile | 👨‍👩‍👧‍👦 | aile
+= Ailem | Moja porodica | My Family | عَائِلَتِي
+tr: Ailemiz beş kişidir.
+bs: Naša porodica ima pet članova.
+en: There are five people in our family.
+ar: عَائِلَتُنَا خَمْسَةُ أَفْرَادٍ.
+
+tr: Babam öğretmen, annem hemşiredir.
+bs: Moj otac je učitelj, a mama je medicinska sestra.
+en: My father is a teacher, and my mother is a nurse.
+ar: أَبِي مُعَلِّمٌ، وَأُمِّي مُمَرِّضَةٌ.
+
+tr: Bir ablam ve küçük bir erkek kardeşim var.
+bs: Imam stariju sestru i mlađeg brata.
+en: I have an older sister and a little brother.
+ar: لِي أُخْتٌ كَبِيرَةٌ وَأَخٌ صَغِيرٌ.
+
+tr: Ablam üniversitede okuyor.
+bs: Moja sestra studira na fakultetu.
+en: My sister studies at university.
+ar: أُخْتِي تَدْرُسُ فِي الْجَامِعَةِ.
+
+tr: Kardeşim altı yaşında ve oyuncak arabaları seviyor.
+bs: Moj brat ima šest godina i voli autiće.
+en: My brother is six years old and loves toy cars.
+ar: أَخِي عُمْرُهُ سِتُّ سَنَوَاتٍ، وَيُحِبُّ سَيَّارَاتِ الْأَلْعَابِ.
+
+tr: Akşamları hep birlikte yemek yeriz.
+bs: Navečer zajedno večeramo.
+en: In the evening, we have dinner together.
+ar: فِي الْمَسَاءِ نَتَعَشَّى مَعًا.
+
+tr: Hafta sonu dedemle nenemi ziyaret ederiz.
+bs: Vikendom posjećujemo djeda i nanu.
+en: At the weekend, we visit my grandparents.
+ar: فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ نَزُورُ جَدِّي وَجَدَّتِي.
+
+tr: Ailemi çok seviyorum.
+bs: Jako volim svoju porodicu.
+en: I love my family very much.
+ar: أُحِبُّ عَائِلَتِي كَثِيرًا.
+
+@hikaye kedi | 🐱 | kedi
+= Kedimiz | Naša mačka | Our Cat | قِطَّتُنَا
+tr: Kedimizin adı Mina.
+bs: Naša mačka se zove Mina.
+en: Our cat's name is Mina.
+ar: اِسْمُ قِطَّتِنَا مِينَا.
+
+tr: Turuncu ve yumuşak tüyleri var.
+bs: Ima meko narandžasto krzno.
+en: She has soft orange fur.
+ar: لَهَا فَرْوٌ بُرْتُقَالِيٌّ نَاعِمٌ.
+
+tr: Bütün gün pencerenin önünde uyur.
+bs: Cijeli dan spava ispred prozora.
+en: She sleeps in front of the window all day.
+ar: تَنَامُ أَمَامَ النَّافِذَةِ طُولَ النَّهَارِ.
+
+tr: Kuşları görünce hemen uyanır.
+bs: Kad vidi ptice, odmah se probudi.
+en: When she sees birds, she wakes up at once.
+ar: عِنْدَمَا تَرَى الطُّيُورَ تَسْتَيْقِظُ فَوْرًا.
+
+tr: Süt içmeyi ve balık yemeyi sever.
+bs: Voli piti mlijeko i jesti ribu.
+en: She likes to drink milk and eat fish.
+ar: تُحِبُّ شُرْبَ الْحَلِيبِ وَأَكْلَ السَّمَكِ.
+
+tr: Akşam kucağıma gelir ve mırlar.
+bs: Navečer mi dođe u krilo i prede.
+en: In the evening, she comes to my lap and purrs.
+ar: فِي الْمَسَاءِ تَأْتِي إِلَى حِضْنِي وَتُخَرْخِرُ.
+
+tr: Mina evimizin neşesidir.
+bs: Mina je radost našeg doma.
+en: Mina is the joy of our home.
+ar: مِينَا فَرْحَةُ بَيْتِنَا.
+
+@hikaye sabah | 🌅 | sabah
+= Sabahım | Moje jutro | My Morning | صَبَاحِي
+tr: Her gün sabah namazı için erken kalkarım.
+bs: Svaki dan rano ustajem na sabah-namaz.
+en: Every day, I get up early for the morning prayer.
+ar: كُلَّ يَوْمٍ أَسْتَيْقِظُ مُبَكِّرًا لِصَلَاةِ الْفَجْرِ.
+
+tr: Abdest alır ve namaz kılarım.
+bs: Uzmem abdest i klanjam.
+en: I make ablution and pray.
+ar: أَتَوَضَّأُ وَأُصَلِّي.
+
+tr: Sonra biraz Kur'an okurum.
+bs: Onda malo učim Kur'an.
+en: Then I read a little Qur'an.
+ar: ثُمَّ أَقْرَأُ قَلِيلًا مِنَ الْقُرْآنِ.
+
+tr: Kahvaltıda peynir, zeytin ve ekmek yeriz.
+bs: Za doručak jedemo sir, masline i hljeb.
+en: For breakfast, we eat cheese, olives and bread.
+ar: فِي الْفُطُورِ نَأْكُلُ الْجُبْنَ وَالزَّيْتُونَ وَالْخُبْزَ.
+
+tr: Babam sıcak çay demler.
+bs: Tata skuha vrući čaj.
+en: My father makes hot tea.
+ar: أَبِي يُعِدُّ الشَّايَ السَّاخِنَ.
+
+tr: Saat yedi buçukta otobüse binerim.
+bs: U pola osam uđem u autobus.
+en: At half past seven, I get on the bus.
+ar: فِي السَّاعَةِ السَّابِعَةِ وَالنِّصْفِ أَرْكَبُ الْحَافِلَةَ.
+
+tr: Güzel bir sabah, güzel bir günün başlangıcıdır.
+bs: Lijepo jutro je početak lijepog dana.
+en: A good morning is the start of a good day.
+ar: الصَّبَاحُ الْجَمِيلُ بِدَايَةُ يَوْمٍ جَمِيلٍ.
+
+@hikaye cuma | 🕌 | cami
+= Cuma günü | Petak | Friday | يَوْمُ الْجُمُعَةِ
+tr: Cuma, Müslümanlar için mübarek bir gündür.
+bs: Petak je mubarek dan za muslimane.
+en: Friday is a blessed day for Muslims.
+ar: الْجُمُعَةُ يَوْمٌ مُبَارَكٌ عِنْدَ الْمُسْلِمِينَ.
+
+tr: Öğleden önce yıkanırız.
+bs: Prije podne se okupamo.
+en: Before noon, we take a bath.
+ar: قَبْلَ الظُّهْرِ نَغْتَسِلُ.
+
+tr: Temiz elbiselerimizi giyeriz.
+bs: Obučemo čistu odjeću.
+en: We put on our clean clothes.
+ar: نَلْبَسُ ثِيَابَنَا النَّظِيفَةَ.
+
+tr: Babamla birlikte camiye giderim.
+bs: S tatom idem u džamiju.
+en: I go to the mosque with my father.
+ar: أَذْهَبُ مَعَ أَبِي إِلَى الْمَسْجِدِ.
+
+tr: İmam hutbe okur, biz dinleriz.
+bs: Imam drži hutbu, a mi slušamo.
+en: The imam gives the sermon, and we listen.
+ar: يَخْطُبُ الْإِمَامُ وَنَحْنُ نَسْتَمِعُ.
+
+tr: Namazdan sonra cemaatle tokalaşırız.
+bs: Poslije namaza se rukujemo s džematom.
+en: After the prayer, we shake hands with the people.
+ar: بَعْدَ الصَّلَاةِ نُصَافِحُ الْمُصَلِّينَ.
+
+tr: Eve dönünce annemin lezzetli yemeği hazırdır.
+bs: Kad se vratimo kući, mamin ukusni ručak je spreman.
+en: When we return home, my mother's tasty food is ready.
+ar: عِنْدَمَا نَرْجِعُ إِلَى الْبَيْتِ يَكُونُ طَعَامُ أُمِّي اللَّذِيذُ جَاهِزًا.
+
+@hikaye ramazan | 🌙 | Ramazan
+= Ramazan | Ramazan | Ramadan | رَمَضَانُ
+tr: Ramazan oruç ayıdır.
+bs: Ramazan je mjesec posta.
+en: Ramadan is the month of fasting.
+ar: رَمَضَانُ شَهْرُ الصِّيَامِ.
+
+tr: Sahurda erkenden kalkar ve yemek yeriz.
+bs: Rano ustajemo na sehur i jedemo.
+en: We wake up early for suhur and eat.
+ar: نَسْتَيْقِظُ مُبَكِّرِينَ لِلسَّحُورِ وَنَأْكُلُ.
+
+tr: Gün boyunca yemeyiz ve içmeyiz.
+bs: Tokom dana ne jedemo i ne pijemo.
+en: During the day, we do not eat or drink.
+ar: طُولَ النَّهَارِ لَا نَأْكُلُ وَلَا نَشْرَبُ.
+
+tr: Akşam ezanını duyunca orucumuzu açarız.
+bs: Kad čujemo akšamski ezan, iftarimo.
+en: When we hear the evening call to prayer, we break our fast.
+ar: عِنْدَمَا نَسْمَعُ أَذَانَ الْمَغْرِبِ نُفْطِرُ.
+
+tr: Önce bir hurma yer ve su içeriz.
+bs: Prvo pojedemo hurmu i popijemo vodu.
+en: First we eat a date and drink water.
+ar: أَوَّلًا نَأْكُلُ تَمْرَةً وَنَشْرَبُ الْمَاءَ.
+
+tr: Gece camide teravih namazı kılarız.
+bs: Noću klanjamo teraviju u džamiji.
+en: At night, we pray tarawih at the mosque.
+ar: فِي اللَّيْلِ نُصَلِّي التَّرَاوِيحَ فِي الْمَسْجِدِ.
+
+tr: Ramazanın sonunda bayram gelir.
+bs: Na kraju ramazana dolazi Bajram.
+en: At the end of Ramadan, Eid comes.
+ar: فِي آخِرِ رَمَضَانَ يَأْتِي الْعِيدُ.
+
+tr: Bayramda çocuklar çok sevinir.
+bs: Za Bajram se djeca jako raduju.
+en: On Eid, children are very happy.
+ar: فِي الْعِيدِ يَفْرَحُ الْأَطْفَالُ كَثِيرًا.
+
+@hikaye pazar | 🧺 | çarşı / pazar
+= Pazarda | Na pijaci | At the Market | فِي السُّوقِ
+tr: Cumartesi annemle pazara giderim.
+bs: U subotu s mamom idem na pijacu.
+en: On Saturday, I go to the market with my mother.
+ar: يَوْمَ السَّبْتِ أَذْهَبُ مَعَ أُمِّي إِلَى السُّوقِ.
+
+tr: Pazarda çok insan ve renkli tezgâhlar var.
+bs: Na pijaci ima mnogo ljudi i šarenih tezgi.
+en: There are many people and colourful stalls at the market.
+ar: فِي السُّوقِ نَاسٌ كَثِيرُونَ وَبَسْطَاتٌ مُلَوَّنَةٌ.
+
+tr: Annem domates, salatalık ve elma alır.
+bs: Mama kupi paradajz, krastavce i jabuke.
+en: My mother buys tomatoes, cucumbers and apples.
+ar: تَشْتَرِي أُمِّي الطَّمَاطِمَ وَالْخِيَارَ وَالتُّفَّاحَ.
+
+tr: Satıcıya "Bu ne kadar?" diye sorar.
+bs: Pita prodavača: "Koliko ovo košta?"
+en: She asks the seller, "How much is this?"
+ar: تَسْأَلُ الْبَائِعَ: «بِكَمْ هَذَا؟»
+
+tr: Satıcı gülümser ve fiyatı söyler.
+bs: Prodavač se nasmiješi i kaže cijenu.
+en: The seller smiles and says the price.
+ar: يَبْتَسِمُ الْبَائِعُ وَيَقُولُ السِّعْرَ.
+
+tr: Ben ağır çantayı taşırım.
+bs: Ja nosim tešku torbu.
+en: I carry the heavy bag.
+ar: أَنَا أَحْمِلُ الْحَقِيبَةَ الثَّقِيلَةَ.
+
+tr: Eve varınca meyveleri yıkarız.
+bs: Kad stignemo kući, operemo voće.
+en: When we get home, we wash the fruit.
+ar: عِنْدَمَا نَصِلُ إِلَى الْبَيْتِ نَغْسِلُ الْفَوَاكِهَ.
+
+@hikaye kis | ⛄ | kar
+= Kış | Zima | Winter | الشِّتَاءُ
+tr: Kışın hava çok soğuk olur.
+bs: Zimi je vrijeme jako hladno.
+en: In winter, the weather is very cold.
+ar: فِي الشِّتَاءِ يَكُونُ الْجَوُّ بَارِدًا جِدًّا.
+
+tr: Bazen bütün gece kar yağar.
+bs: Ponekad pada snijeg cijelu noć.
+en: Sometimes it snows all night.
+ar: أَحْيَانًا يَنْزِلُ الثَّلْجُ طُولَ اللَّيْلِ.
+
+tr: Sabah her yer beyazdır.
+bs: Ujutro je sve bijelo.
+en: In the morning, everything is white.
+ar: فِي الصَّبَاحِ يَكُونُ كُلُّ شَيْءٍ أَبْيَضَ.
+
+tr: Kalın montumu, atkımı ve eldivenlerimi giyerim.
+bs: Obučem debelu jaknu, šal i rukavice.
+en: I put on my thick coat, my scarf and my gloves.
+ar: أَلْبَسُ مِعْطَفِي السَّمِيكَ وَوِشَاحِي وَقُفَّازَاتِي.
+
+tr: Arkadaşlarımla kardan adam yaparım.
+bs: S prijateljima pravim snjegovića.
+en: I make a snowman with my friends.
+ar: أَصْنَعُ مَعَ أَصْدِقَائِي رَجُلَ الثَّلْجِ.
+
+tr: Sonra eve girer ve sobanın yanında ısınırız.
+bs: Onda uđemo u kuću i grijemo se pored peći.
+en: Then we go inside and get warm by the stove.
+ar: ثُمَّ نَدْخُلُ الْبَيْتَ وَنَتَدَفَّأُ بِجَانِبِ الْمِدْفَأَةِ.
+
+tr: Annem bize sıcak çorba verir.
+bs: Mama nam da toplu čorbu.
+en: My mother gives us hot soup.
+ar: تُعْطِينَا أُمِّي حَسَاءً سَاخِنًا.
+
+@hikaye saraybosna | 🏙️ | Saraybosna
+= Saraybosna'da bir gün | Dan u Sarajevu | A Day in Sarajevo | يَوْمٌ فِي سَرَايِيفُو
+tr: Geçen yaz ailemle Saraybosna'ya gittim.
+bs: Prošlog ljeta sam s porodicom išao u Sarajevo.
+en: Last summer, I went to Sarajevo with my family.
+ar: فِي الصَّيْفِ الْمَاضِي ذَهَبْتُ مَعَ عَائِلَتِي إِلَى سَرَايِيفُو.
+
+tr: Şehir dağların arasında, bir nehrin kıyısındadır.
+bs: Grad je između planina, na obali rijeke.
+en: The city is between mountains, on the bank of a river.
+ar: الْمَدِينَةُ بَيْنَ الْجِبَالِ عَلَى ضِفَّةِ نَهْرٍ.
+
+tr: Başçarşı'da eski dükkânları gezdik.
+bs: Na Baščaršiji smo obišli stare dućane.
+en: We walked around the old shops in Baščaršija.
+ar: تَجَوَّلْنَا بَيْنَ الدَّكَاكِينِ الْقَدِيمَةِ فِي بَاشْتْشَارْشِيَا.
+
+tr: Sebil çeşmesinden su içtik.
+bs: Pili smo vodu sa Sebilja.
+en: We drank water from the Sebilj fountain.
+ar: شَرِبْنَا الْمَاءَ مِنْ نَافُورَةِ السَّبِيلِ.
+
+tr: Gazi Hüsrev Bey Camii'nde öğle namazını kıldık.
+bs: Podne-namaz smo klanjali u Gazi Husrev-begovoj džamiji.
+en: We prayed the noon prayer in the Gazi Husrev-beg Mosque.
+ar: صَلَّيْنَا الظُّهْرَ فِي جَامِعِ الْغَازِي خُسْرَو بِك.
+
+tr: Öğle yemeğinde Boşnak köftesi yedik.
+bs: Za ručak smo jeli ćevape.
+en: For lunch, we ate ćevapi.
+ar: فِي الْغَدَاءِ أَكَلْنَا الْكَبَابَ الْبُوسْنِيَّ.
+
+tr: İnsanlar bize karşı çok misafirperverdi.
+bs: Ljudi su bili jako gostoljubivi prema nama.
+en: The people were very kind to us.
+ar: كَانَ النَّاسُ كُرَمَاءَ جِدًّا مَعَنَا.
+
+tr: Saraybosna'yı yine görmek istiyorum.
+bs: Želim ponovo vidjeti Sarajevo.
+en: I want to see Sarajevo again.
+ar: أُرِيدُ أَنْ أَرَى سَرَايِيفُو مَرَّةً أُخْرَى.
+
+@hikaye hoca | 📖 | Kur'an
+= Hocam | Moj hodža | My Qur'an Teacher | شَيْخِي
+tr: Hocam her hafta bize Kur'an öğretir.
+bs: Moj hodža nas svake sedmice podučava Kur'anu.
+en: My teacher teaches us the Qur'an every week.
+ar: شَيْخِي يُعَلِّمُنَا الْقُرْآنَ كُلَّ أُسْبُوعٍ.
+
+tr: O sabırlı ve güler yüzlü bir insandır.
+bs: On je strpljiv i vedar čovjek.
+en: He is a patient and cheerful man.
+ar: هُوَ رَجُلٌ صَبُورٌ بَشُوشٌ.
+
+tr: Önce bir sayfayı yavaşça okur.
+bs: Prvo polako prouči jednu stranicu.
+en: First, he reads a page slowly.
+ar: أَوَّلًا يَقْرَأُ صَفْحَةً بِبُطْءٍ.
+
+tr: Biz dikkatle dinler ve tekrar ederiz.
+bs: Mi pažljivo slušamo i ponavljamo.
+en: We listen carefully and repeat.
+ar: نَحْنُ نَسْتَمِعُ بِانْتِبَاهٍ وَنُكَرِّرُ.
+
+tr: Yanlış okuyunca bizi nazikçe düzeltir.
+bs: Kad pogriješimo, ljubazno nas ispravi.
+en: When we make a mistake, he corrects us kindly.
+ar: عِنْدَمَا نُخْطِئُ يُصَحِّحُ لَنَا بِلُطْفٍ.
+
+tr: Her derste bir ayetin anlamını da anlatır.
+bs: Na svakom času objasni i značenje jednog ajeta.
+en: In every lesson, he also explains the meaning of an ayah.
+ar: فِي كُلِّ دَرْسٍ يَشْرَحُ أَيْضًا مَعْنَى آيَةٍ.
+
+tr: Hocamı çok seviyorum, Allah ondan razı olsun.
+bs: Jako volim svog hodžu, Allah bio zadovoljan njime.
+en: I love my teacher very much; may Allah be pleased with him.
+ar: أُحِبُّ شَيْخِي كَثِيرًا، رَضِيَ اللَّهُ عَنْهُ.

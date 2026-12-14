@@ -5,6 +5,7 @@ import '../dil.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 import 'dil_tani_screen.dart';
+import 'hikaye_screen.dart';
 import 'resimli_screen.dart';
 
 /// Kur'ân-ı Kerîm yazısı gibi harekeli nesih: Amiri Quran (SIL Open Font License, assets/fonts/OFL.txt).
@@ -90,6 +91,17 @@ class DilScreen extends StatelessWidget {
                       ),
                     ),
                   ]),
+                  const SizedBox(height: 8),
+                  Card(
+                    color: const Color(0xFFFFF0F5),
+                    child: ListTile(
+                      leading: const Text('📚', style: TextStyle(fontSize: 30)),
+                      title: const Text('Hikâyeler', style: TextStyle(fontWeight: FontWeight.w800)),
+                      subtitle: const Text('Kısa hikâyeler üç dilde, resimli · kelimeye dokun, Türkçesi çıksın'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'hikayeler'), builder: (_) => const HikayelerScreen())),
+                    ),
+                  ),
                   const SizedBox(height: 8),
                   OutlinedButton.icon(
                     onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'gorsel-istem'), builder: (_) => const GorselIstemleriScreen())),
