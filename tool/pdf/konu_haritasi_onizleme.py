@@ -189,7 +189,7 @@ html = f'''<html><head><meta charset="utf-8">{css}</head><body>
 <div style="padding:24px 30px">
 <h2>Rehber MBSTS · Aşama 1: Konu haritası</h2>
 <div class="not">66 alt konu, öğrenme sırası ve bağlar. {say_es:,} sınav sorusu kendi konusuna bağlandı. Konular sekmesinin en üstünde <b>Konu haritası</b> kapısı var.<br>
-Bu sayfadaki ekranlar uygulamanın gerçek verisiyle çizildi; telefonda görünüm yazı tipine göre biraz değişebilir.</div>
+Bu sayfadaki ekranlar uygulamanın gerçek verisiyle çizildi; telefonda görünüm yazı tipine göre biraz değişebilir. Haritadaki ön koşul çizgileri uygulamada kutuların arasında çizilir, bu önizlemede gösterilmedi.</div>
 <div style="display:flex;gap:30px;justify-content:center">
 <div><div style="text-align:center;font-weight:800;margin-bottom:6px">1 · Harita: Fıkıh, “Namaz” seçili</div>{tel("Konu haritası", chips("fikih") + harita("fikih", "f-namaz") + panel("f-namaz"), "☰")}</div>
 <div><div style="text-align:center;font-weight:800;margin-bottom:6px">2 · Sıra görünümü: Hadis</div>{tel("Konu haritası", chips("hadis") + sira("hadis"), "🌳")}</div>

@@ -793,7 +793,7 @@ void sinavTestleri() {
     await tester.tap(find.byTooltip('Harita görünümü'));
     await tester.pump();
     // başka alan (çipler yatay kayar; doğrudan o alanla aç)
-    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen(alan: 'hadis')));
+    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen(key: ValueKey('hadis'), alan: 'hadis')));
     await tester.pump();
     expect(find.text('Sened kopukluğu'), findsOneWidget);
     await tester.pumpWidget(const MaterialApp(home: KonuScreen(id: 'h-kopukluk')));

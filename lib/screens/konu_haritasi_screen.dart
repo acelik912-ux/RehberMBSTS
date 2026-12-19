@@ -31,6 +31,15 @@ class _KonuHaritasiScreenState extends State<KonuHaritasiScreen> {
   bool _liste = false;
 
   @override
+  void didUpdateWidget(covariant KonuHaritasiScreen old) {
+    super.didUpdateWidget(old);
+    if (old.alan != widget.alan) {
+      _alanId = widget.alan;
+      _secili = null;
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
