@@ -285,9 +285,11 @@ class _Dugum extends StatelessWidget {
                 Text(konu.ad, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, height: 1.2)),
                 const SizedBox(height: 4),
                 Row(children: [
-                  Text('${konu.soruSayisi} soru', style: const TextStyle(fontSize: 11.5, color: Colors.black54)),
-                  const Spacer(),
-                  if (rozet != null) Text(rozet, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: kenar)),
+                  Flexible(child: Text('${konu.soruSayisi} soru', maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: Colors.black54))),
+                  if (rozet != null) ...[
+                    const SizedBox(width: 6),
+                    Flexible(child: Text(rozet, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.end, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: kenar))),
+                  ],
                 ]),
               ]),
             ),
