@@ -835,6 +835,9 @@ def main():
     (OUT / 'dil_hikaye.json').write_text(json.dumps(hikayeler, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'sorular.json').write_text(json.dumps(qs, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps({'files': files, 'questions': 'sorular.json', 'saray': 'saray.json', 'maskeler': 'maskeler.json'}, ensure_ascii=False), encoding='utf-8')
+    # Konu ağacı: alt konular, bağlar, soru→konu eşlemesi, aynı bilgi kümeleri, karışan kavramlar (tool/konu_analiz.py)
+    import konu_analiz
+    konu_analiz.build(allent, errors)
     by = {}
     for e in allent.values():
         by[e['a']] = by.get(e['a'], 0) + 1

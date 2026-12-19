@@ -45,6 +45,8 @@ import 'package:rehber_mbsts/screens/note_editor.dart';
 import 'package:rehber_mbsts/screens/yanlislar_screen.dart';
 import 'package:rehber_mbsts/screens/hikaye_screen.dart';
 import 'package:rehber_mbsts/dil_hikaye.dart';
+import 'package:rehber_mbsts/konu.dart';
+import 'package:rehber_mbsts/screens/konu_haritasi_screen.dart';
 
 void main() {
   sinavTestleri();
@@ -723,5 +725,90 @@ void sinavTestleri() {
     await tester.pump(const Duration(milliseconds: 600));
     expect(find.textContaining('Vâsıl b. Atâ'), findsWidgets);
   });
-}
+  test('konu ağacı: 8 alan, 66 alt konu; bağlar geçerli, sıra ön koşulları önce verir, sorular konulara bağlı', () async {
+    final a = await KonuAgaci.yukle();
+    expect(a.alanSirasi.length, 8);
+    expect(a.konular.length, 66);
+    for (final k in a.konular.values) {
+      expect(areas.any((ar) => ar.id == k.alan), isTrue, reason: k.id);
+      for (final x in [...k.onKosul, ...k.sonra, ...k.ilgili, ...k.karsilastir]) {
+        expect(a.konu(x), isNotNull, reason: '${k.id} -> $x');
+        expect(x, isNot(k.id));
+      }
+      for (final o in k.onKosul) {
+        expect(a.konu(o)!.sonra, contains(k.id), reason: '$o sonrası ${k.id}');
+      }
+    }
+    for (final e in a.alanSirasi.entries) {
+      expect(e.value.length, a.konular.values.where((k) => k.alan == e.key).length);
+      for (var i = 0; i < e.value.length; i++) {
+        for (final o in a.konu(e.value[i])!.onKosul) {
+          if (a.konu(o)!.alan == e.key) expect(e.value.indexOf(o), lessThan(i), reason: '${e.value[i]} önce $o');
+        }
+      }
+    }
+    final toplam = a.konular.values.fold<int>(0, (s, k) => s + k.soruSayisi);
+    expect(toplam, greaterThan(5800));
+    expect(a.soruKonusu('s:1:0'), 'f-hac'); // "haccın farzlarından biri"
+    expect(a.soruKonusu('s:999:0'), isNull);
+    expect(a.konuSorulari('f-namaz').length, a.konu('f-namaz')!.soruSayisi);
+    expect(a.konuSorulari('f-namaz').every((s) => a.soruKonusu(s) == 'f-namaz'), isTrue);
+    expect(a.kumeler.length, greaterThan(100));
+    for (final k in a.kumeler) {
+      expect(k.length, greaterThan(1));
+      expect(a.ayniBilgi(k.first), isNot(contains(k.first)));
+    }
+    expect(a.konuKarisanlari('h-kopukluk').any((g) => g.kavramlar.contains('Muallak')), isTrue);
+    expect(a.konu('m-fikhi')!.maddeler, contains('hanefi'));
+  });
 
+  testWidgets('konu haritası: konuya dokununca bağları vurgulanır; konu sayfası ve aynı bilgiden tek soru alan konu testi açılır', (tester) async {
+    content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() async {
+      await KonuAgaci.yukle();
+      for (var n = 1; n <= 100; n++) {
+        await sinavYukle(n);
+      }
+    });
+    final tmp = Directory.systemTemp.createTempSync('rehber-konu');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    tester.view.physicalSize = const Size(1080, 2340);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen()));
+    await tester.pump();
+    expect(find.text('Basamak 1'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Namaz'), 200, scrollable: find.byType(Scrollable).last);
+    await tester.tap(find.text('Namaz'));
+    await tester.pump();
+    expect(find.text('önce'), findsWidgets); // Taharet
+    expect(find.text('sonra'), findsWidgets); // Cenaze, Hac
+    expect(find.text('Konuyu aç'), findsOneWidget);
+    // sıra görünümü
+    await tester.tap(find.byTooltip('Sıra görünümü'));
+    await tester.pump();
+    expect(find.textContaining('Önce: Fıkıh usulü: hükümler'), findsWidgets);
+    await tester.tap(find.byTooltip('Harita görünümü'));
+    await tester.pump();
+    // başka alan
+    await tester.tap(find.text('Hadis'));
+    await tester.pump();
+    expect(find.text('Sened kopukluğu'), findsOneWidget);
+    await tester.pumpWidget(const MaterialApp(home: KonuScreen(id: 'h-kopukluk')));
+    await tester.pump();
+    expect(find.text('Önce bunlar'), findsOneWidget);
+    expect(find.text('Sınavda karıştırılan kavramlar'), findsOneWidget);
+    expect(find.text('Muallak'), findsWidgets);
+    await tester.tap(find.text('10 soruluk konu testi'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('· 1/10'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    // konu çipi: sınav açıklamasında
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: KonuCipi(soruId: 's:1:0'))));
+    await tester.pump();
+    expect(find.text('Konu: Hac ve umre'), findsOneWidget);
+    store.replaceAllSync({'v': 1});
+  });
+}

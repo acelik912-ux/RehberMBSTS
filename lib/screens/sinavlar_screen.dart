@@ -11,6 +11,7 @@ import '../content.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 import 'baglanti_screen.dart' show baglantiAc;
+import 'konu_haritasi_screen.dart' show KonuCipi;
 
 const _harf = ['A', 'B', 'C', 'D', 'E'];
 const _bos = 9; // "boş bırak, cevabı göster"
@@ -419,6 +420,7 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
             icon: const Icon(Icons.menu_book),
             label: Text('Konuyu aç: ${store.resolve(content, q.entryId)!.title}'),
           ),
+        KonuCipi(soruId: 's:${widget.n}:$_i'),
         SoruBaglantilari(yer: 's:${widget.n}:$_i'),
       ]),
     );
