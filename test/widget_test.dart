@@ -806,7 +806,8 @@ void sinavTestleri() {
     expect(find.textContaining('· 1/10'), findsOneWidget);
     expect(tester.takeException(), isNull);
     // konu çipi: sınav açıklamasında
-    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: KonuCipi(soruId: 's:1:0'))));
+    // yeni MaterialApp: önceki Navigator yığınındaki test ekranı üstte kalmasın
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const Scaffold(body: KonuCipi(soruId: 's:1:0'))));
     await tester.pump();
     expect(find.text('Konu: Hac ve umre'), findsOneWidget);
     store.replaceAllSync({'v': 1});
