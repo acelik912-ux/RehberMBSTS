@@ -851,6 +851,7 @@ void sinavTestleri() {
     // konu testi
     await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuScreen(id: 'h-kopukluk')));
     await tester.pump();
+    await tester.scrollUntilVisible(find.text('10 soruluk konu testi'), 200, scrollable: find.byType(Scrollable).first);
     await tester.tap(find.text('10 soruluk konu testi'));
     await tester.pumpAndSettle();
     expect(find.textContaining('· 1/10'), findsOneWidget);
@@ -902,16 +903,16 @@ void sinavTestleri() {
     }
     await dokun('Öğrenilen');
     await tester.pump();
-    expect(find.text('1/10 konu'), findsOneWidget);
+    expect(find.text('1/10 konu', skipOffstage: false), findsOneWidget);
     await dokun('Tekrar gereken');
     await tester.pump();
-    expect(find.text('1/10 konu'), findsOneWidget);
+    expect(find.text('1/10 konu', skipOffstage: false), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Çalışılmadı'), -120, scrollable: suzgec);
     await tester.ensureVisible(find.text('Çalışılmadı'));
     await tester.pump();
     await tester.tap(find.text('Çalışılmadı'));
     await tester.pump();
-    expect(find.text('8/10 konu'), findsOneWidget);
+    expect(find.text('8/10 konu', skipOffstage: false), findsOneWidget);
     // bağ türleri
     await dokun('İlişkili');
     await dokun('Karşılaştırma');
