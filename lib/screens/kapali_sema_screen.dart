@@ -6,6 +6,7 @@ import '../hafiza.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 import 'gorsel_soru_screen.dart';
+import '../widgets/alan_gorseli.dart';
 
 /// Kapalı şema: şemadaki terimler kapatılır; kutuyu önce aklından söyle, sonra aç.
 class KapaliSemaListScreen extends StatelessWidget {
@@ -42,7 +43,7 @@ class KapaliSemaListScreen extends StatelessWidget {
                       final a = areaById(s.area);
                       return Card(
                         child: ListTile(
-                          leading: Icon(a.icon, color: a.color),
+                          leading: AlanGorseli(area: a, size: 44),
                           title: Text(s.title, style: const TextStyle(fontWeight: FontWeight.w700)),
                           subtitle: Text('${a.name} · ${s.boxes.length} kutu · $known bildim'),
                           trailing: const Icon(Icons.chevron_right),

@@ -11,6 +11,7 @@ import 'entry_editor.dart';
 import 'hadis_ornek_screen.dart';
 import 'quiz_screen.dart';
 import 'tablolar_screen.dart';
+import '../widgets/alan_gorseli.dart';
 
 class AreaScreen extends StatefulWidget {
   final Area area;
@@ -86,6 +87,7 @@ class _AreaScreenState extends State<AreaScreen> {
               : ListView(
                   padding: const EdgeInsets.only(bottom: 90),
                   children: [
+                    _AlanBasligi(area: area, madde: entries.length, bolum: groups.length),
                     _AlanTablolari(area: area),
                     for (final g in groups.entries) ...[
                       Padding(
@@ -182,4 +184,31 @@ class _AlanTablolari extends StatelessWidget {
           );
         },
       );
+}
+
+/// Alan sayfasının üstünde alanın 3B görseli ve kısa sayılar.
+class _AlanBasligi extends StatelessWidget {
+  final Area area;
+  final int madde, bolum;
+  const _AlanBasligi({required this.area, required this.madde, required this.bolum});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.fromLTRB(12, 12, 12, 0),
+      padding: const EdgeInsets.fromLTRB(4, 6, 14, 6),
+      decoration: BoxDecoration(color: area.color.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(16)),
+      child: Row(children: [
+        AlanGorseli(area: area, size: 112),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('Sınavda ${area.questions} soru', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: area.color)),
+            const SizedBox(height: 4),
+            Text('$madde madde · $bolum bölüm', style: const TextStyle(fontSize: 13)),
+          ]),
+        ),
+      ]),
+    );
+  }
 }

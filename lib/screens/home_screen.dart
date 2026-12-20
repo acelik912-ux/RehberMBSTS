@@ -25,6 +25,7 @@ import 'tablolar_screen.dart';
 import 'tahta_screen.dart';
 import 'vhki_screen.dart';
 import 'yanlislar_screen.dart';
+import '../widgets/alan_gorseli.dart';
 
 /// Ana ekran sekmeleri. Kimlikler baloncuk notlarının sayfa anahtarında kullanılır ('bugun' eski ana sayfanınkileri taşır).
 const _sekmeler = <(String, String, IconData, IconData)>[
@@ -431,10 +432,10 @@ class _AreaTile extends StatelessWidget {
       child: InkWell(
         onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'alan:${area.id}'), builder: (_) => AreaScreen(area: area))),
         child: Row(children: [
-          Container(width: 8, height: 74, color: area.color),
-          const SizedBox(width: 12),
-          CircleAvatar(backgroundColor: area.color.withValues(alpha: 0.15), child: Icon(area.icon, color: area.color)),
-          const SizedBox(width: 12),
+          Container(width: 8, height: 80, color: area.color),
+          const SizedBox(width: 8),
+          AlanGorseli(area: area, size: 64),
+          const SizedBox(width: 10),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(area.name, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),

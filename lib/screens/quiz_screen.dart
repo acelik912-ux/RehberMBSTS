@@ -9,6 +9,7 @@ import '../widgets/read_bar.dart';
 import 'deneme_screen.dart';
 import 'sinavlar_screen.dart';
 import 'yanlislar_screen.dart';
+import '../widgets/alan_gorseli.dart';
 
 class QuizMenuScreen extends StatelessWidget {
   const QuizMenuScreen({super.key});
@@ -99,7 +100,7 @@ class TestMerkezi extends StatelessWidget {
         for (final a in areas)
           if (content.questions.any((q) => q.area == a.id))
             ListTile(
-              leading: CircleAvatar(backgroundColor: a.color, child: Icon(a.icon, color: Colors.white, size: 18)),
+              leading: AlanGorseli(area: a, size: 48),
               title: Text(a.name),
               subtitle: Text('${content.questions.where((q) => q.area == a.id).length} soru'),
               onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'quiz:${a.id}'), builder: (_) => QuizScreen(area: a.id))),

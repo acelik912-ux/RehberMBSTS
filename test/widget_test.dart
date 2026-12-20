@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rehber_mbsts/screens/sinavlar_screen.dart';
 import 'package:rehber_mbsts/app_state.dart';
@@ -37,6 +38,7 @@ import 'package:rehber_mbsts/screens/kaynaklar_screen.dart';
 import 'package:rehber_mbsts/screens/tablolar_screen.dart';
 import 'package:rehber_mbsts/store.dart';
 import 'package:rehber_mbsts/tts.dart';
+import 'package:rehber_mbsts/widgets/alan_gorseli.dart';
 import 'package:rehber_mbsts/widgets/not_katman.dart';
 import 'package:rehber_mbsts/widgets/player_bar.dart';
 import 'package:rehber_mbsts/widgets/read_bar.dart';
@@ -810,6 +812,63 @@ void sinavTestleri() {
     await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const Scaffold(body: KonuCipi(soruId: 's:1:0'))));
     await tester.pump();
     expect(find.text('Konu: Hac ve umre'), findsOneWidget);
+    store.replaceAllSync({'v': 1});
+  });
+  test('alan görselleri: 8 alanın her biri için şeffaf (RGBA) PNG paketlenmiş', () async {
+    expect(alanGorselleri.keys.toSet(), {for (final a in areas) a.id});
+    expect(alanGorselleri['mezhep'], 'assets/categories/mezhepler.png');
+    for (final y in alanGorselleri.values) {
+      final b = await rootBundle.load(y);
+      final bytes = b.buffer.asUint8List(b.offsetInBytes, b.lengthInBytes);
+      expect(String.fromCharCodes(bytes.sublist(1, 4)), 'PNG', reason: y);
+      expect(bytes[25], 6, reason: '$y şeffaf (RGBA) olmalı'); // IHDR renk tipi
+      final w = (bytes[16] << 24) | (bytes[17] << 16) | (bytes[18] << 8) | bytes[19];
+      final h = (bytes[20] << 24) | (bytes[21] << 16) | (bytes[22] << 8) | bytes[23];
+      expect([w, h], [1024, 1024], reason: y);
+    }
+  });
+
+  testWidgets('alan görseli: kare kutuda oranı korunur, ekran boyutunda çözülür; görsel yoksa eski simge görünür', (tester) async {
+    tester.view.physicalSize = const Size(1080, 2340);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final a = areaById('mezhep');
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: Center(child: AlanGorseli(area: a, size: 64)))));
+    final img = tester.widget<Image>(find.byType(Image));
+    expect(img.fit, BoxFit.contain);
+    final p = img.image as ResizeImage;
+    expect(p.width, 192); // 64 × 3
+    expect((p.imageProvider as AssetImage).assetName, 'assets/categories/mezhepler.png');
+    expect(tester.getSize(find.byType(AlanGorseli)), const Size(64, 64));
+    // dosya eksikse: hata yok, alanın eski simgesi
+    await tester.runAsync(() async {
+      await tester.pumpWidget(MaterialApp(home: Scaffold(body: Center(child: AlanGorseli(area: a, size: 64, yol: 'assets/categories/yok.png')))));
+      await Future<void>.delayed(const Duration(milliseconds: 300));
+    });
+    await tester.pump();
+    expect(find.byIcon(a.icon), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    // haritada olmayan alan: doğrudan yedek
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: AlanGorseli(area: Area('x', 'X', 0, Colors.grey, Icons.help), size: 40))));
+    expect(find.byIcon(Icons.help), findsOneWidget);
+    // alan listesi, alan sayfası, alana göre test ve kapalı şema ekranları görsellerle hatasız açılır
+    content = (await tester.runAsync(() => Content.load()))!;
+    await tester.runAsync(() => Baglanti.yukle());
+    await tester.runAsync(() => Hafiza.load());
+    final tmp = Directory.systemTemp.createTempSync('rehber-alan');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    for (final w in <Widget>[AreaScreen(area: areaById('fikih')), const QuizMenuScreen(), const KapaliSemaListScreen()]) {
+      await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: w));
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(find.byType(AlanGorseli), findsWidgets);
+      expect(tester.takeException(), isNull);
+    }
+    expect(find.text('Sınavda 20 soru'), findsNothing); // kapalı şema ekranında başlık yok
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: AreaScreen(area: areaById('fikih'))));
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.text('Sınavda 20 soru'), findsOneWidget);
     store.replaceAllSync({'v': 1});
   });
 }
