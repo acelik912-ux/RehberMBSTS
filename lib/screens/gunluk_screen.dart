@@ -1110,7 +1110,7 @@ class _GunSonuScreenState extends State<GunSonuScreen> {
               if (kalan.length > 20) Text('+${kalan.length - 20} iş daha', style: const TextStyle(color: _soluk)),
             ]),
           ),
-        if (pazar && r != null) ...[
+        if (pazar) ...[
           _bolumBasligi('Haftanın günleri'),
           for (var g = 0; g < 7; g++)
             Padding(
