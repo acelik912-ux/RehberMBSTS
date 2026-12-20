@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
@@ -130,28 +131,37 @@ class GunKaydi {
 String testSoruKimligi(Question q) => 't:${qKey(q)}';
 
 /// Konu testinde çözülen hazır sınav sorusu. Sınav cevaplarına (Store.sinav) yazılmaz: sınav yarım başlanmış görünmesin.
+/// Konu testinde çözülen soru ('s:<sınav>:<sıra>' ya da madde testi 'q:<sıra>'): son cevap, günü, doğru mu.
+/// [cevap] < 0: soru atlandı (konu uyuşmuyor); yanlış sayılmaz, yeniden konu sorusu olarak verilmez.
 class KonuCevap {
   final int cevap, gun;
-  const KonuCevap(this.cevap, this.gun);
+  final bool? dogru; // eski kayıtlarda yok
+  const KonuCevap(this.cevap, this.gun, [this.dogru]);
+  bool get atlandi => cevap < 0;
 }
 
-/// Yanlış sorunun aralıklı tekrarı: yanlıştan 1 gün, sonra 3, sonra 7 gün sonra yeniden sorulur.
+/// Yanlış sorunun aralıklı tekrarı (C aşaması kuralı): yanlıştan 1 gün sonra sorulur; tekrar da yanlışsa
+/// 3 gün, o da yanlışsa 7 gün sonra (sonrakiler 7 günde bir). Tekrarda doğru cevap döngüyü tamamlar.
 const yanlisAraliklari = [1, 3, 7];
 
 class YanlisTekrar {
-  final int basamak; // 0..2; 3 = üç aralığı da doğru geçti
+  final int basamak; // 0, 1, 2: sıradaki aralık 1, 3, 7 gün; 3 = döngü tamamlandı
   final int vade; // gün numarası
   const YanlisTekrar(this.basamak, this.vade);
   bool get tamam => basamak >= yanlisAraliklari.length;
 }
 
-/// Cevaptan sonra tekrar durumunun yeni hâli. Yanlışta başa döner; doğruda (zamanı gelmişse) bir basamak ilerler.
-/// Zamanından önce doğru çözmek basamağı ilerletmez. null: tekrar kaydı gerekmez.
+/// Cevaptan sonra tekrar durumunun yeni hâli; null: tekrar kaydı gerekmez.
+/// - Kaydı olmayan soru yanlışsa plan açılır (1 gün sonra).
+/// - Zamanı gelmemiş plan, cevap ne olursa olsun değişmez (bilerek yeniden çözmek planı bozmaz, ikinci plan açılmaz).
+/// - Zamanı gelince doğru cevap döngüyü tamamlar; yanlış cevap bir sonraki aralığa geçer (1 → 3 → 7 → 7 …).
+/// - Tamamlanmış soru yeniden yanlış cevaplanırsa aynı kayıtta yeni döngü başlar.
 YanlisTekrar? yanlisTekrarSonraki(YanlisTekrar? eski, bool dogru, int bugun) {
-  if (!dogru) return YanlisTekrar(0, bugun + yanlisAraliklari[0]);
-  if (eski == null || eski.tamam || eski.vade > bugun) return eski;
-  final b = eski.basamak + 1;
-  return b >= yanlisAraliklari.length ? YanlisTekrar(b, eski.vade) : YanlisTekrar(b, bugun + yanlisAraliklari[b]);
+  if (eski == null || eski.tamam) return dogru ? eski : YanlisTekrar(0, bugun + yanlisAraliklari[0]);
+  if (eski.vade > bugun) return eski;
+  if (dogru) return YanlisTekrar(yanlisAraliklari.length, bugun);
+  final b = math.min(eski.basamak + 1, yanlisAraliklari.length - 1);
+  return YanlisTekrar(b, bugun + yanlisAraliklari[b]);
 }
 
 String qKey(Question q) => q.text.length > 70 ? q.text.substring(0, 70) : q.text;
@@ -186,6 +196,7 @@ class Store extends ChangeNotifier {
   final Map<String, YanlisTekrar> yanlisTekrar = {}; // yanlış soru -> 1-3-7 gün tekrar basamağı
   int gunlukHedef = 180; // dakika
   int? gunlukBaslangic; // günlük rotanın ilk açıldığı gün (öncesi "kayıt yok", geciken sayılmaz)
+  bool eskiYanlislarPlanlandi = false; // C aşamasından önceki yanlışlar tekrar planına bir kez alındı mı
 
   File get _file => File('${dir.path}/rehber_veri.json');
 
@@ -260,11 +271,12 @@ class Store extends ChangeNotifier {
     yanlisTekrar.clear();
     gunlukHedef = 180;
     gunlukBaslangic = null;
+    eskiYanlislarPlanlandi = false;
     _guvenli(() => gunluk.addAll(((j['gl'] as Map?) ?? const {})
         .map((k, v) => MapEntry(int.parse(k as String), GunKaydi.fromJson(Map<String, dynamic>.from(v as Map))))));
     _guvenli(() => konuCevap.addAll(((j['ks'] as Map?) ?? const {}).map((k, v) {
           final l = v as List;
-          return MapEntry(k as String, KonuCevap((l[0] as num).toInt(), (l[1] as num).toInt()));
+          return MapEntry(k as String, KonuCevap((l[0] as num).toInt(), (l[1] as num).toInt(), l.length > 2 ? l[2] == 1 || l[2] == true : null));
         })));
     _guvenli(() => yanlisTekrar.addAll(((j['yt'] as Map?) ?? const {}).map((k, v) {
           final l = v as List;
@@ -274,6 +286,7 @@ class Store extends ChangeNotifier {
       final ga = (j['ga'] as Map?) ?? const {};
       gunlukHedef = (ga['h'] as num?)?.toInt() ?? 180;
       gunlukBaslangic = (ga['b'] as num?)?.toInt();
+      eskiYanlislarPlanlandi = ga['e'] == 1 || ga['e'] == true;
     });
   }
 
@@ -305,9 +318,10 @@ class Store extends ChangeNotifier {
         'bb': bubbles.map((k, v) => MapEntry(k, v.map((b) => b.toJson()).toList())),
         'wc': dilCards.map((k, v) => MapEntry(k, v.toJson())),
         if (gunluk.isNotEmpty) 'gl': {for (final e in gunluk.entries) '${e.key}': e.value.toJson()},
-        if (konuCevap.isNotEmpty) 'ks': konuCevap.map((k, v) => MapEntry(k, [v.cevap, v.gun])),
+        if (konuCevap.isNotEmpty) 'ks': konuCevap.map((k, v) => MapEntry(k, [v.cevap, v.gun, if (v.dogru != null) v.dogru! ? 1 : 0])),
         if (yanlisTekrar.isNotEmpty) 'yt': yanlisTekrar.map((k, v) => MapEntry(k, [v.basamak, v.vade])),
-        if (gunlukHedef != 180 || gunlukBaslangic != null) 'ga': {'h': gunlukHedef, if (gunlukBaslangic != null) 'b': gunlukBaslangic},
+        if (gunlukHedef != 180 || gunlukBaslangic != null || eskiYanlislarPlanlandi)
+          'ga': {'h': gunlukHedef, if (gunlukBaslangic != null) 'b': gunlukBaslangic, if (eskiYanlislarPlanlandi) 'e': 1},
       };
 
   Future<void> _sonYazma = Future.value();
@@ -559,6 +573,7 @@ class Store extends ChangeNotifier {
   void markQuiz(Question q, bool right) {
     final k = qKey(q);
     gunKaydi().soruCevap[testSoruKimligi(q)] = right;
+    yanlisTekrarIsle(testSoruKimligi(q), right);
     if (right) {
       if (quizWrong.containsKey(k)) quizWrong[k] = (quizWrong[k]! - 1).clamp(0, 99);
       if (quizWrong[k] == 0) quizWrong.remove(k);
@@ -592,6 +607,7 @@ class Store extends ChangeNotifier {
     for (var i = 0; i < qs.length; i++) {
       final k = qKey(qs[i]);
       g.soruCevap[testSoruKimligi(qs[i])] = answers[i] == qs[i].answer;
+      yanlisTekrarIsle(testSoruKimligi(qs[i]), answers[i] == qs[i].answer);
       if (answers[i] == qs[i].answer) {
         if (quizWrong.containsKey(k)) quizWrong[k] = (quizWrong[k]! - 1).clamp(0, 99);
         if (quizWrong[k] == 0) quizWrong.remove(k);
@@ -635,11 +651,24 @@ class Store extends ChangeNotifier {
     save();
   }
 
-  /// Konu testinde çözülen hazır sınav sorusu: yalnızca konuCevap ve günlük kayda yazılır, sınav cevaplarına yazılmaz.
+  /// Konu testinde çözülen soru: konuCevap'a (son cevap, gün, doğru mu) yazılır; sınav cevaplarına yazılmaz.
+  /// Hazır sınav sorusu ('s:') ayrıca günlük kayda ve yanlış tekrarına işlenir. Madde testi sorusu ('q:<sıra>')
+  /// bunları markQuiz ile ('t:' kimliğiyle) zaten aldığı için burada yalnızca cevap kaydı tutulur.
   void konuCevapKaydet(String soruId, int cevap, bool dogru) {
-    konuCevap[soruId] = KonuCevap(cevap, today());
-    gunKaydi().soruCevap[soruId] = dogru;
-    yanlisTekrarIsle(soruId, dogru);
+    konuCevap[soruId] = KonuCevap(cevap, today(), dogru);
+    if (soruId.startsWith('s:')) {
+      gunKaydi().soruCevap[soruId] = dogru;
+      yanlisTekrarIsle(soruId, dogru);
+    }
+    notifyListeners();
+    save();
+  }
+
+  /// Konusu uyuşmadığı için atlanan soru: yanlış sayılmaz, yanlış tekrarına girmez, yeniden konu sorusu olarak verilmez.
+  /// Daha önce cevaplanmışsa cevabı korunur.
+  void konuSorusuAtla(String soruId) {
+    if (konuCevap[soruId]?.atlandi == false) return;
+    konuCevap[soruId] = KonuCevap(-1, today());
     notifyListeners();
     save();
   }

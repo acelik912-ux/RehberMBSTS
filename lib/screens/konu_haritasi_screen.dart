@@ -9,8 +9,11 @@ import 'package:flutter/material.dart';
 import '../app_state.dart';
 import '../baglanti.dart';
 import '../content.dart';
+import '../gunluk.dart' show konuSorulariSec, cevaplananSorular, konuSorusuHaricSinavlar, sakliSinavIlk, sinavBitti;
 import '../konu.dart';
 import '../konu_durum.dart';
+import '../plan.dart';
+import '../store.dart' show KonuCevap;
 import '../widgets/alan_gorseli.dart';
 import 'baglanti_screen.dart' show baglantiAc;
 import 'sinavlar_screen.dart' show sinavYukle;
@@ -986,16 +989,13 @@ class _KonuScreenState extends State<KonuScreen> {
     );
   }
 
-  void _testAc(BuildContext context, KonuAgaci agac, Konu k, int adet) {
-    final ids = agac.konuSorulari(k.id)..shuffle(Random());
-    // Aynı bilgi kümesinden yalnız bir soru
-    final secim = <String>[];
-    final gorulen = <String>{};
-    for (final s in ids) {
-      if (gorulen.contains(s)) continue;
-      secim.add(s);
-      gorulen.addAll(agac.ayniBilgi(s));
-      if (secim.length == adet) break;
+  Future<void> _testAc(BuildContext context, KonuAgaci agac, Konu k, int adet) async {
+    final plan = await PlanHafta.yukle();
+    if (!context.mounted) return;
+    final secim = konuTestiSecimi(agac, k.id, adet, buHafta: PlanHafta.buHafta(plan)?.sinavlar ?? const [], tohum: Random().nextInt(1 << 30));
+    if (secim.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Bu konuda çözülmemiş soru kalmadı. Yanlışlarını ya da soru listesini kullanabilirsin.')));
+      return;
     }
     Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'konu-test:${k.id}'), builder: (_) => KonuTestScreen(baslik: k.ad, soruIdleri: secim)));
   }
@@ -1010,7 +1010,7 @@ class KonuSorulariScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final agac = KonuAgaci.hazir!;
     final k = agac.konu(konuId)!;
-    final ids = agac.konuSorulari(konuId);
+    final ids = [for (final id in agac.konuSorulari(konuId)) if (konuListesindeGorunur(id)) id];
     return Scaffold(
       backgroundColor: _krem,
       appBar: AppBar(backgroundColor: _koyuYesil, foregroundColor: _krem, title: Text('${k.ad} · ${ids.length} soru', maxLines: 1, overflow: TextOverflow.ellipsis)),
@@ -1027,17 +1027,19 @@ class KonuSorulariScreen extends StatelessWidget {
             kaynak = 'Hazır sınav $n, soru ${j + 1}';
             final cv = store.sinav[n];
             final a = cv != null && j < cv.length ? cv[j] : -1;
-            durum = a < 0
-                ? const Icon(Icons.radio_button_unchecked, color: Colors.black38)
-                : a == agac.sinavDogru(n, j)
-                    ? const Icon(Icons.check_circle, color: Color(0xFF2E7D4F))
-                    : const Icon(Icons.cancel, color: Color(0xFFC0392B));
+            final kc = store.konuCevap[id];
+            durum = a >= 0
+                ? (a == agac.sinavDogru(n, j) ? const Icon(Icons.check_circle, color: Color(0xFF2E7D4F)) : const Icon(Icons.cancel, color: Color(0xFFC0392B)))
+                : _konuCevapIkonu(kc);
           } else {
             final j = int.parse(p[1]);
             kaynak = 'Madde testi';
-            durum = j < content.questions.length && store.isWrongBefore(content.questions[j])
-                ? const Icon(Icons.cancel, color: Color(0xFFC0392B))
-                : const Icon(Icons.radio_button_unchecked, color: Colors.black38);
+            final kc = store.konuCevap[id];
+            durum = kc != null
+                ? _konuCevapIkonu(kc)
+                : j < content.questions.length && store.isWrongBefore(content.questions[j])
+                    ? const Icon(Icons.cancel, color: Color(0xFFC0392B))
+                    : const Icon(Icons.radio_button_unchecked, color: Colors.black38);
           }
           return Card(
             margin: const EdgeInsets.only(bottom: 6),
@@ -1057,11 +1059,41 @@ class KonuSorulariScreen extends StatelessWidget {
   }
 }
 
-/// Konu testi: seçilen soruları sırayla sorar; madde testi sorularının yanlışları "Yanlışlarım"a düşer.
+Widget _konuCevapIkonu(KonuCevap? kc) => kc == null
+    ? const Icon(Icons.radio_button_unchecked, color: Colors.black38)
+    : kc.atlandi
+        ? const Icon(Icons.skip_next, color: Colors.black45)
+        : kc.dogru == true
+            ? const Icon(Icons.check_circle, color: Color(0xFF2E7D4F))
+            : const Icon(Icons.cancel, color: Color(0xFFC0392B));
+
+/// Konunun soru listesinde görünür mü: 91–100. sınavlar son iki haftaya saklı; o sınav bitmeden soruları gösterilmez.
+bool konuListesindeGorunur(String id) {
+  final p = id.split(':');
+  if (p.length != 3 || p[0] != 's') return true;
+  final n = int.tryParse(p[1]) ?? 0;
+  return n < sakliSinavIlk || sinavBitti(store, n);
+}
+
+/// Konu sayfasındaki konu testi için soru seçimi: daha önce cevaplanmamış (atlanmamış) sorular; 91–100,
+/// bu haftanın ve yarım bırakılmış sınavların soruları hariç; aynı bilgiyi soran iki soru birlikte gelmez.
+List<String> konuTestiSecimi(KonuAgaci agac, String konuId, int adet, {Iterable<int> buHafta = const [], int tohum = 0}) => konuSorulariSec(
+      agac: agac,
+      konular: [konuId],
+      adet: adet,
+      cevaplanan: cevaplananSorular(store, content.questions),
+      haricSinavlar: konuSorusuHaricSinavlar(store, buHafta),
+      tohum: tohum,
+    );
+
+/// Konu testi: seçilen soruları sırayla sorar. Her cevap kaydedilir (konuCevap: cevap, gün, doğru mu); hazır sınav
+/// sorusu sınav cevaplarına yazılmaz. Madde testi sorularının yanlışları "Yanlışlarım"a düşer (markQuiz), hazır sınav
+/// sorularınınkiler de "Konu testi" kaynağıyla. Eşleşen konu gösterilir; konusu uyuşmayan soru atlanabilir (yanlış sayılmaz).
 class KonuTestScreen extends StatefulWidget {
   final String baslik;
   final List<String> soruIdleri;
-  const KonuTestScreen({super.key, required this.baslik, required this.soruIdleri});
+  final bool konuAtlama; // "konu uyuşmuyor, atla" düğmesi (yanlış tekrarında kapalı)
+  const KonuTestScreen({super.key, required this.baslik, required this.soruIdleri, this.konuAtlama = true});
 
   @override
   State<KonuTestScreen> createState() => _KonuTestScreenState();
@@ -1069,7 +1101,7 @@ class KonuTestScreen extends StatefulWidget {
 
 class _KonuTestScreenState extends State<KonuTestScreen> {
   List<(String, Question)>? _qs;
-  int _i = 0, _dogru = 0;
+  int _i = 0, _dogru = 0, _atlanan = 0;
   int? _secim;
   final _yanlis = <(String, Question, int)>[];
 
@@ -1093,6 +1125,7 @@ class _KonuTestScreenState extends State<KonuTestScreen> {
     final (id, q) = _qs![_i];
     final ok = k == q.answer;
     if (id.startsWith('q:')) store.markQuiz(q, ok);
+    store.konuCevapKaydet(id, k, ok);
     setState(() {
       _secim = k;
       if (ok) {
@@ -1122,6 +1155,17 @@ class _KonuTestScreenState extends State<KonuTestScreen> {
         padding: const EdgeInsets.all(16),
         children: [
           Text(kaynak, style: TextStyle(color: a.color, fontWeight: FontWeight.w700, fontSize: 12.5)),
+          if (_konuAdi(id) != null)
+            Padding(
+              padding: const EdgeInsets.only(top: 4),
+              child: Row(children: [
+                const Icon(Icons.hub_outlined, size: 16, color: _koyuYesil),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text('Eşleşen konu: ${_konuAdi(id)}', style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600, color: _koyuYesil)),
+                ),
+              ]),
+            ),
           const SizedBox(height: 6),
           Text(q.text, style: const TextStyle(fontSize: 18, height: 1.45, fontWeight: FontWeight.w600)),
           const SizedBox(height: 14),
@@ -1151,12 +1195,21 @@ class _KonuTestScreenState extends State<KonuTestScreen> {
                 ),
               ),
             ),
+          if (_secim == null && widget.konuAtlama)
+            Align(
+              alignment: Alignment.centerRight,
+              child: TextButton.icon(
+                onPressed: () => _atla(id),
+                icon: const Icon(Icons.skip_next, size: 18),
+                label: const Text('Konu uyuşmuyor, atla'),
+              ),
+            ),
           if (_secim != null) ...[
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: a.color.withValues(alpha: 0.10), borderRadius: BorderRadius.circular(12)),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(_secim == q.answer ? 'Doğru!' : 'Doğru cevap: ${harf[q.answer]}', style: const TextStyle(fontWeight: FontWeight.w800)),
+                Text(_secim == q.answer ? 'Doğru!' : 'Doğru cevap: ${harf[q.answer]}) ${q.options[q.answer]}', style: const TextStyle(fontWeight: FontWeight.w800)),
                 if (q.explanation.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text(q.explanation)),
               ]),
             ),
@@ -1174,6 +1227,21 @@ class _KonuTestScreenState extends State<KonuTestScreen> {
     );
   }
 
+  String? _konuAdi(String id) {
+    final a = KonuAgaci.hazir;
+    final k = a?.soruKonusu(id);
+    return k == null ? null : a!.konu(k)?.ad;
+  }
+
+  void _atla(String id) {
+    store.konuSorusuAtla(id);
+    setState(() {
+      _atlanan++;
+      _i++;
+      _secim = null;
+    });
+  }
+
   Widget _sonuc(BuildContext context, int n) {
     const harf = ['A', 'B', 'C', 'D', 'E'];
     return Scaffold(
@@ -1181,9 +1249,14 @@ class _KonuTestScreenState extends State<KonuTestScreen> {
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
-          Center(child: Text('$_dogru / $n', style: const TextStyle(fontSize: 48, fontWeight: FontWeight.w900))),
+          Center(child: Text('$_dogru / ${n - _atlanan}', style: const TextStyle(fontSize: 48, fontWeight: FontWeight.w900))),
           const SizedBox(height: 6),
           Center(child: Text(widget.baslik, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700))),
+          if (_atlanan > 0)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Text('$_atlanan soru konusu uyuşmadığı için atlandı; yanlış sayılmadı.', textAlign: TextAlign.center, style: const TextStyle(color: Colors.black54)),
+            ),
           const SizedBox(height: 16),
           if (_yanlis.isNotEmpty) ...[
             const Text('Yanlışların', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w800)),

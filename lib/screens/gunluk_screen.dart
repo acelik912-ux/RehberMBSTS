@@ -88,7 +88,7 @@ String isBasligi(GunlukPlan gp, RotaIs i) {
   if (p[0] == 'sinav' && p.length == 3) return 'Sınav ${p[1]} · ${p[2] == '1' ? '1–30' : '31–60'}. sorular';
   if (p[0] == 'yanlis') return 'Yanlış soru';
   if (p[0] == 'kartlar') return '${i.adet} tekrar kartı';
-  if (p[0] == 'ytekrar') return '${i.adet} yanlış tekrarı';
+  if (p[0] == 'ytekrar') return '${i.adet} yanlış sorusunun tekrarı';
   if (p[0] == 'gunsonu') return 'Gün sonu değerlendirmesi';
   return i.id;
 }
@@ -119,6 +119,31 @@ List<String> gununSecilenSorulari(GunlukPlan gp, int gun) {
     store.save();
   }
   return yeni;
+}
+
+/// Yanlış tekrarı kimliklerini konu testi ekranının anladığı kimliklere çevirir: hazır sınav 's:' aynen,
+/// madde testi 't:<anahtar>' → 'q:<sıra>'. Cevap yine aynı tekrar kaydına işlenir (markQuiz 't:' kimliğiyle).
+List<String> tekrarTestKimlikleri(List<String> ids) {
+  final dizin = <String, int>{};
+  for (var j = content.questions.length - 1; j >= 0; j--) {
+    dizin[testSoruKimligi(content.questions[j])] = j;
+  }
+  final out = <String>[];
+  for (final id in ids) {
+    if (id.startsWith('s:')) {
+      out.add(id);
+    } else if (dizin[id] != null) {
+      out.add('q:${dizin[id]}');
+    }
+  }
+  return out;
+}
+
+/// Günlük rota ilk açıldığında: başlangıç günü ve birikmiş yanlışların (bir kez) tekrar planına alınması.
+void gunlukIlkAcilis(int gun) {
+  store.gunlukBaslat(gun);
+  if (store.eskiYanlislarPlanlandi) return;
+  GunlukVeri.yukle().then((gp) => eskiYanlislariPlanla(store, gp.agac, gun));
 }
 
 /// İşin ilgili ekranını açar; dönünce çağıran ekran yeniden hesaplar.
@@ -156,8 +181,13 @@ Future<void> rotaIsiniAc(BuildContext context, GunlukPlan gp, RotaIs i, int gun)
     sayfa = const CardsScreen();
     ad = 'kartlar';
   } else if (p[0] == 'ytekrar') {
-    sayfa = const YanlislarScreen();
-    ad = 'yanlislar';
+    final ids = tekrarTestKimlikleri(bugunTekrarSorulari(store, gun));
+    if (ids.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Bugün tekrar edilecek yanlış soru kalmadı.')));
+      return;
+    }
+    sayfa = KonuTestScreen(baslik: 'Yanlış tekrarı', soruIdleri: ids, konuAtlama: false);
+    ad = 'gunluk-yanlis-tekrari';
   } else if (p[0] == 'gunsonu') {
     sayfa = GunSonuScreen(gun: gun);
     ad = 'gunsonu';
@@ -337,7 +367,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) store.gunlukBaslat(_gun); // öncesindeki günler geciken sayılmaz
+      if (mounted) gunlukIlkAcilis(_gun); // öncesindeki günler geciken sayılmaz; eski yanlışlar tekrar planına
     });
   }
 
@@ -466,7 +496,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) store.gunlukBaslat(_gun);
+      if (mounted) gunlukIlkAcilis(_gun);
     });
   }
 
@@ -628,8 +658,19 @@ class _GunlukScreenState extends State<GunlukScreen> {
         if (l.isEmpty) return 'Bugün henüz yanlış yok. Soru çözdükçe yanlışların burada toplanır.';
         return '${l.length} yanlışın doğru cevabına ve açıklamasına bak.';
       case RotaAdim.tekrar:
-        if (l.isEmpty) return 'Bugün bekleyen tekrar yok.';
-        return [for (final i in l) isBasligi(gp, i)].join(' · ');
+        {
+          if (l.isEmpty) return 'Bugün bekleyen tekrar yok.';
+          final yt = l.where((i) => i.id == 'ytekrar');
+          final sorular = tekrarTestKimlikleri(bugunTekrarSorulari(store, _gun).take(30).toList());
+          final konular = <String>{
+            for (final id in sorular)
+              if (gp.agac.soruKonusu(id) case final k?) gp.agac.konu(k)?.ad ?? k,
+          };
+          final ek = yt.isEmpty
+              ? ''
+              : ' Yanlış sorular 1 gün sonra, yine yanlışsa 3 ve 7 gün sonra sorulur; doğru cevap döngüyü bitirir.${konular.isEmpty ? '' : ' Konular: ${konular.take(4).join(', ')}${konular.length > 4 ? '…' : ''}.'}';
+          return '${[for (final i in l) isBasligi(gp, i)].join(' · ')}.$ek';
+        }
       case RotaAdim.gunSonu:
         return 'Bugünün özeti, yarına kalanlar ve kısa bir not.';
     }
@@ -640,7 +681,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
     final d = _durum(l);
     final dk = l.fold(0.0, (x, i) => x + i.dakika);
     final ilk = l.where((i) => !i.bitti).firstOrNullIs;
-    final satirli = a == RotaAdim.yeniKonu || a == RotaAdim.konuOgrenme || a == RotaAdim.soruCozumu;
+    final satirli = a == RotaAdim.yeniKonu || a == RotaAdim.konuOgrenme || a == RotaAdim.soruCozumu || a == RotaAdim.tekrar;
     final renk = _durumRengi[d]!;
     return _Kart(
       key: ValueKey('adim-${a.index + 1}'),

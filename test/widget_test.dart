@@ -58,6 +58,7 @@ void main() {
   sinavTestleri();
   gunlukTestleri();
   gunlukEkranTestleri();
+  konuSorusuVeTekrarTestleri();
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('içerik yüklenir, bütün bağlantılar ve soru konuları var olan maddelere gider', () async {
@@ -1375,18 +1376,24 @@ void gunlukTestleri() {
     expect(r.yuzde, closeTo(maddeDk / r.toplam, 1e-9));
   });
 
-  test('günlük çalışma 7: yanlış soru 1-3-7 gün sonra yeniden gelir, yanlışta başa döner; ikiz soru önce; eski yanlışlar günde 15', () async {
+  test('günlük çalışma 7: yanlış soru 1 gün sonra gelir; tekrarda yanlışsa 3, sonra 7 gün; doğru döngüyü bitirir; ikiz soru; eski yanlışlar günde 15', () async {
+    // C aşaması kuralı (kullanıcı, 20 Aralık 2026): ilk yanlış → 1 gün; tekrarda yanlış → 3 gün; yine yanlış → 7 gün (sonra 7'şer);
+    // zamanında doğru → döngü tamam. Zamanı gelmemiş plan cevaptan etkilenmez.
     var t = yanlisTekrarSonraki(null, false, 1000)!;
     expect([t.basamak, t.vade, t.tamam], [0, 1001, false]);
-    expect(identical(yanlisTekrarSonraki(t, true, 1000), t), isTrue, reason: 'zamanından önce doğru: ilerlemez');
-    t = yanlisTekrarSonraki(t, true, 1001)!;
+    expect(identical(yanlisTekrarSonraki(t, true, 1000), t), isTrue, reason: 'zamanından önce doğru: plan değişmez');
+    expect(identical(yanlisTekrarSonraki(t, false, 1000), t), isTrue, reason: 'zamanından önce yanlış: ikinci plan açılmaz');
+    t = yanlisTekrarSonraki(t, false, 1001)!;
     expect([t.basamak, t.vade], [1, 1004]);
-    t = yanlisTekrarSonraki(t, true, 1004)!;
+    t = yanlisTekrarSonraki(t, false, 1004)!;
     expect([t.basamak, t.vade], [2, 1011]);
-    t = yanlisTekrarSonraki(t, true, 1011)!;
+    t = yanlisTekrarSonraki(t, false, 1011)!;
+    expect([t.basamak, t.vade], [2, 1018], reason: '7 günden sonra 7 günde bir');
+    t = yanlisTekrarSonraki(t, true, 1018)!;
     expect(t.tamam, isTrue);
-    final u = yanlisTekrarSonraki(const YanlisTekrar(2, 1011), false, 1011)!;
-    expect([u.basamak, u.vade], [0, 1012]);
+    expect(identical(yanlisTekrarSonraki(t, true, 1030), t), isTrue);
+    final u = yanlisTekrarSonraki(t, false, 1030)!;
+    expect([u.basamak, u.vade], [0, 1031], reason: 'tamamlanmış soru yeniden yanlış: aynı kayıtta yeni döngü');
     expect(yanlisTekrarSonraki(null, true, 5), isNull);
     // Store üzerinden: zamanı gelen tekrar çözülünce günün kaydına geçer
     final s = yeniStore();
@@ -1394,7 +1401,7 @@ void gunlukTestleri() {
     expect(s.yanlisTekrar['s:5:3']!.vade, 1001);
     s.yanlisTekrarIsle('s:5:3', true, 1001);
     expect(s.gunKaydi(1001).tekrarEdilen, {'s:5:3'});
-    expect(s.yanlisTekrar['s:5:3']!.basamak, 1);
+    expect(s.yanlisTekrar['s:5:3']!.tamam, isTrue);
     s.yanlisTekrarIsle('s:5:3', false, 1002);
     expect([s.yanlisTekrar['s:5:3']!.basamak, s.yanlisTekrar['s:5:3']!.vade], [0, 1003]);
     // rota: zamanı gelen yanlış tekrarları 5. adımda
@@ -1942,5 +1949,324 @@ void gunlukEkranTestleri() {
     expect([for (final i in sonra.hepsi) '${i.id}=${i.tamam}'], [for (final i in once.hepsi) '${i.id}=${i.tamam}']);
     expect(jsonEncode(t.toJson()), jsonEncode(s.toJson()));
     expect([t.gunlukBaslangic, t.gunlukHedef, t.gunluk[pzt]!.secilen], [pzt, 150, ['q:1']]);
+  });
+}
+
+// ---------------------------------------------------------------- akıllı günlük çalışma: konu soruları ve yanlış tekrarı (C aşaması)
+
+void konuSorusuVeTekrarTestleri() {
+  final pzt = gunNo(DateTime(2026, 12, 21)); // 3. hafta pazartesi
+  const harf = ['A', 'B', 'C', 'D', 'E'];
+
+  Future<KonuAgaci> ekran(WidgetTester tester) async {
+    content = (await tester.runAsync(() => Content.load()))!;
+    final agac = (await tester.runAsync(() async {
+      await Baglanti.yukle();
+      for (final n in [20, 21]) {
+        await sinavYukle(n);
+      }
+      await GunlukVeri.yukle();
+      return KonuAgaci.yukle();
+    }))!;
+    tester.view.physicalSize = const Size(1000, 4000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final tmp = Directory.systemTemp.createTempSync('rehber-konu-sorusu');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    return agac;
+  }
+
+  // sınavda konusu eşlenmiş [bas]'tan sonraki ilk soru
+  int eslenmis(KonuAgaci agac, int n, [int bas = 0]) {
+    for (var i = bas; i < 60; i++) {
+      if (agac.sinavKonusu(n, i) != null) return i;
+    }
+    throw StateError('eşlenmiş soru yok');
+  }
+
+  Future<void> bekle(WidgetTester tester) async {
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
+  }
+
+  testWidgets('C1 konu sorusu: soru, verilen şık, doğru/yanlış ve gün kaydedilir; sınav cevaplarına yazılmaz; eşleşen konu görünür; kayıt geri okunur', (tester) async {
+    final agac = await ekran(tester);
+    final qs20 = (await tester.runAsync(() => sinavYukle(20)))!;
+    final i = eslenmis(agac, 20);
+    final sId = 's:20:$i', sq = qs20[i];
+    final j = [for (var x = 0; x < content.questions.length; x++) if (agac.testKonusu(x) != null) x].first;
+    final qId = 'q:$j', tq = content.questions[j];
+    await tester.pumpWidget(MaterialApp(home: KonuTestScreen(baslik: 'Deneme', soruIdleri: [sId, qId])));
+    await bekle(tester);
+    expect(find.text('Eşleşen konu: ${agac.konu(agac.soruKonusu(sId)!)!.ad}'), findsOneWidget);
+    expect(find.text('Konu uyuşmuyor, atla'), findsOneWidget);
+    final yanlis = (sq.answer + 1) % sq.options.length;
+    await tester.tap(find.text(sq.options[yanlis]).first);
+    await tester.pump();
+    final kc = store.konuCevap[sId]!;
+    expect([kc.cevap, kc.dogru, kc.gun, kc.atlandi], [yanlis, false, today(), false]);
+    expect(store.sinav.containsKey(20), isFalse, reason: 'sınav yarım başlanmış görünmesin');
+    expect(store.gunKaydi().soruCevap[sId], isFalse);
+    expect([store.yanlisTekrar[sId]!.basamak, store.yanlisTekrar[sId]!.vade], [0, today() + 1]);
+    expect(find.text('Doğru cevap: ${harf[sq.answer]}) ${sq.options[sq.answer]}'), findsOneWidget);
+    await tester.tap(find.text('Sonraki soru'));
+    await tester.pump();
+    await tester.tap(find.text(tq.options[tq.answer]).first);
+    await tester.pump();
+    expect(store.konuCevap[qId]!.dogru, isTrue);
+    expect(store.gunKaydi().soruCevap[testSoruKimligi(tq)], isTrue);
+    expect(store.yanlisTekrar.containsKey(qId), isFalse, reason: 'madde testi sorusunun tekrar kaydı t: kimliğiyle tutulur');
+    // uygulama kapatılıp açılınca (dosya biçimi) kayıtlar aynı
+    final t = Store()..replaceAllSync(jsonDecode(jsonEncode(store.toJson())) as Map<String, dynamic>);
+    expect([t.konuCevap[sId]!.cevap, t.konuCevap[sId]!.dogru, t.konuCevap[sId]!.gun], [yanlis, false, today()]);
+    expect(t.konuCevap[qId]!.dogru, isTrue);
+    expect(t.yanlisTekrar[sId]!.vade, today() + 1);
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
+
+  test('C2 cevaplanan ve atlanan soru yeniden konu sorusu olarak gelmez; 91–100 hiçbir konu seçimine girmez; 1–90 kullanılır', () async {
+    final c = await Content.load();
+    final agac = await KonuAgaci.yukle();
+    final s = Store();
+    s.dir = Directory.systemTemp.createTempSync('rehber-c2');
+    s.imgDir = Directory('${s.dir.path}/gorseller')..createSync();
+    List<String> sec() => konuSorulariSec(agac: agac, konular: const ['f-namaz', 'h-sihhat'], adet: 40, cevaplanan: cevaplananSorular(s, c.questions));
+    final l = sec();
+    final sinavdan = l.where((x) => x.startsWith('s:')).toList();
+    expect(sinavdan.length, greaterThanOrEqualTo(2));
+    final dogru = sinavdan.first, atla = sinavdan.last;
+    final p = dogru.split(':');
+    s.konuCevapKaydet(dogru, agac.sinavDogru(int.parse(p[1]), int.parse(p[2]))!, true);
+    s.konuSorusuAtla(atla);
+    final l2 = sec();
+    expect(l2, isNot(contains(dogru)));
+    expect(l2, isNot(contains(atla)));
+    expect(cevaplananSorular(s, c.questions), containsAll([dogru, atla]));
+    // atlanan soru cevaplanmışın üstüne yazılmaz
+    s.konuSorusuAtla(dogru);
+    expect(s.konuCevap[dogru]!.atlandi, isFalse);
+    // 91–100: bütün konulardan, sınırsız seçimde bile yok; 1–90'dan sorular var
+    final hepsi = konuSorulariSec(agac: agac, konular: agac.konular.keys.toList(), adet: 100000, cevaplanan: const {});
+    final nolar = {for (final x in hepsi) if (x.startsWith('s:')) int.parse(x.split(':')[1])};
+    expect(nolar.where((n) => n >= 91), isEmpty);
+    expect(nolar.length, greaterThan(80), reason: '1–90. sınavların soruları kullanılabiliyor');
+    // aynı seçimde aynı soru ya da aynı bilgiyi soran iki soru yok
+    expect(hepsi.length, hepsi.toSet().length);
+    for (final x in hepsi.take(400)) {
+      expect(agac.ayniBilgi(x).where(hepsi.contains), isEmpty, reason: x);
+    }
+  });
+
+  testWidgets('C3 yanlış konu sorusu Yanlışlarım\'da "Konu testi" kaynağıyla; doğru cevap ve açıklama görünür; mükerrer yok; konu durumu turuncu', (tester) async {
+    final agac = await ekran(tester);
+    final qs20 = (await tester.runAsync(() => sinavYukle(20)))!;
+    final i = eslenmis(agac, 20);
+    final id = 's:20:$i', q = qs20[i];
+    final yanlis = (q.answer + 1) % q.options.length;
+    store.konuCevapKaydet(id, yanlis, false);
+    final plan1 = store.yanlisTekrar[id];
+    store.konuCevapKaydet(id, yanlis, false); // aynı gün ikinci kez yanlış
+    expect(identical(store.yanlisTekrar[id], plan1), isTrue, reason: 'ikinci tekrar planı açılmaz');
+    var l = (await tester.runAsync(() => tumYanlislar()))!;
+    expect(l.where((y) => y.kimlik == id).length, 1);
+    final y = l.firstWhere((y) => y.kimlik == id);
+    expect(y.konuTesti, isTrue);
+    expect(y.kaynak, 'Konu testi · Sınav 20, ${i + 1}. soru');
+    expect(y.s!.cevap, yanlis);
+    final konu = agac.soruKonusu(id)!;
+    expect(konuDurumlari(agac, store, content.questions)[konu]!.yanlisSorular, contains(id));
+    // aynı soru hazır sınavda da yanlış: tek kayıt, iki kaynak birlikte
+    store.sinav[20] = List.filled(60, -1)..[i] = yanlis;
+    l = (await tester.runAsync(() => tumYanlislar()))!;
+    expect(l.where((y) => y.kimlik == id).length, 1);
+    expect(l.firstWhere((y) => y.kimlik == id).kaynak, endsWith('konu testinde de yanlış'));
+    store.sinav.remove(20);
+    // ekran: kaynak, filtre, doğru cevap, açıklama, tekrar tarihi
+    await tester.pumpWidget(const MaterialApp(home: YanlislarScreen()));
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pump();
+    expect(find.text('Konu testi · 1'), findsOneWidget);
+    expect(find.textContaining('Konu testi · Sınav 20'), findsOneWidget);
+    expect(find.text('Doğru: ${harf[q.answer]}) ${q.options[q.answer]}'), findsOneWidget);
+    if (q.explanation.isNotEmpty) expect(find.text(q.explanation), findsOneWidget);
+    expect(find.textContaining('Sonraki tekrar 1 gün sonra'), findsOneWidget);
+    // konu testinde doğru çözülünce listeden çıkar
+    store.konuCevapKaydet(id, q.answer, true);
+    l = (await tester.runAsync(() => tumYanlislar()))!;
+    expect(l.where((y) => y.kimlik == id), isEmpty);
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
+
+  test('C4 yanlış tekrarı: 1 gün → (yanlış) 3 gün → (yanlış) 7 gün; doğru döngüyü bitirir; tarih ve durum dosyaya yazılıp geri okunur', () async {
+    final tmp = Directory.systemTemp.createTempSync('rehber-c4');
+    Store ac() {
+      final t = Store()..replaceAllSync(jsonDecode(File('${tmp.path}/rehber_veri.json').readAsStringSync()) as Map<String, dynamic>);
+      t.dir = tmp;
+      t.imgDir = Directory('${tmp.path}/gorseller')..createSync(recursive: true);
+      return t;
+    }
+
+    final s = Store();
+    s.dir = tmp;
+    s.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    const id = 's:7:1';
+    s.yanlisTekrarIsle(id, false, 2000);
+    await s.save();
+    var t = ac();
+    expect([t.yanlisTekrar[id]!.basamak, t.yanlisTekrar[id]!.vade], [0, 2001], reason: 'ilk yanlış: 1 gün sonra');
+    t.yanlisTekrarIsle(id, false, 2000);
+    expect(t.yanlisTekrar[id]!.vade, 2001, reason: 'zamanı gelmeden plan değişmez, ikinci plan açılmaz');
+    t.yanlisTekrarIsle(id, false, 2001);
+    expect([t.yanlisTekrar[id]!.basamak, t.yanlisTekrar[id]!.vade], [1, 2004], reason: 'ilk tekrar yanlış: 3 gün sonra');
+    t.yanlisTekrarIsle(id, false, 2004);
+    expect([t.yanlisTekrar[id]!.basamak, t.yanlisTekrar[id]!.vade], [2, 2011], reason: 'ikinci tekrar yanlış: 7 gün sonra');
+    await t.save();
+    t = ac();
+    expect([t.yanlisTekrar[id]!.basamak, t.yanlisTekrar[id]!.vade], [2, 2011]);
+    expect(t.gunluk[2004]!.tekrarEdilen, {id});
+    t.yanlisTekrarIsle(id, true, 2012); // gecikmeli de olsa zamanı geçmiş tekrar
+    expect(t.yanlisTekrar[id]!.tamam, isTrue);
+    await t.save();
+    t = ac();
+    expect(t.yanlisTekrar[id]!.tamam, isTrue, reason: 'tamamlanma kalıcı; kayıt silinmez');
+    expect(bugunTekrarSorulari(t, 2020), isEmpty);
+  });
+
+  testWidgets('C5 konu uyuşmuyor: atlanan soru yanlış sayılmaz, tekrar planına ve Yanlışlarım\'a girmez, sonuçta ayrı yazılır', (tester) async {
+    final agac = await ekran(tester);
+    final qs20 = (await tester.runAsync(() => sinavYukle(20)))!;
+    final i1 = eslenmis(agac, 20), i2 = eslenmis(agac, 20, i1 + 1);
+    final a = 's:20:$i1', b = 's:20:$i2';
+    await tester.pumpWidget(MaterialApp(home: KonuTestScreen(baslik: 'Deneme', soruIdleri: [a, b])));
+    await bekle(tester);
+    await tester.tap(find.text('Konu uyuşmuyor, atla'));
+    await tester.pump();
+    expect(store.konuCevap[a]!.atlandi, isTrue);
+    expect(store.konuCevap[a]!.dogru, isNull);
+    expect(store.yanlisTekrar.containsKey(a), isFalse);
+    expect(store.gunKaydi().soruCevap.containsKey(a), isFalse, reason: 'konu soruları adımında sayılmaz');
+    await tester.tap(find.text(qs20[i2].options[qs20[i2].answer]).first);
+    await tester.pump();
+    await tester.tap(find.text('Sonucu gör'));
+    await tester.pump();
+    expect(find.text('1 / 1'), findsOneWidget);
+    expect(find.textContaining('atlandı; yanlış sayılmadı'), findsOneWidget);
+    final l = (await tester.runAsync(() => tumYanlislar()))!;
+    expect(l.where((y) => y.kimlik == a), isEmpty);
+    expect(konuDurumlari(agac, store, content.questions)[agac.soruKonusu(a)!]!.yanlisSorular, isNot(contains(a)));
+    expect(store.sinav.containsKey(20), isFalse);
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
+
+  testWidgets('C6 günlük rota: bugünün yanlış tekrarları akıllı tekrar adımında; sayı ve süre; çözüldükçe ilerler; hedef düşse de kalır; tekrar ekranı açılır', (tester) async {
+    final agac = await ekran(tester);
+    final i = eslenmis(agac, 20);
+    final sId = 's:20:$i';
+    final j = [for (var x = 0; x < content.questions.length; x++) if (agac.testKonusu(x) != null) x].first;
+    final tKey = testSoruKimligi(content.questions[j]);
+    store.eskiYanlislarPlanlandi = true;
+    store.gunlukBaslangic = pzt;
+    store.yanlisTekrar[sId] = YanlisTekrar(0, pzt);
+    store.yanlisTekrar[tKey] = YanlisTekrar(1, pzt - 1);
+    store.yanlisTekrar['s:21:${eslenmis(agac, 21)}'] = YanlisTekrar(0, pzt + 3); // zamanı gelmemiş
+    final gp = GunlukVeri.hazir!;
+    var r = gunlukRotaHesapla(gp, pzt)!;
+    var yt = r.isler.firstWhere((x) => x.id == 'ytekrar');
+    expect([yt.adet, yt.dakika, yt.tamam], [2, 2 * soruDakika, 0]);
+    expect(bugunTekrarSorulari(store, pzt), [tKey, sId], reason: 'en eski önce');
+    await tester.pumpWidget(MaterialApp(home: GunlukScreen(gun: pzt)));
+    await tester.pump();
+    final adim5 = find.byKey(const ValueKey('adim-5'));
+    expect(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')), findsOneWidget);
+    expect(find.descendant(of: adim5, matching: find.textContaining('1 gün sonra, yine yanlışsa 3 ve 7 gün')), findsOneWidget);
+    await tester.tap(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')));
+    await bekle(tester);
+    final test = tester.widget<KonuTestScreen>(find.byType(KonuTestScreen));
+    expect(test.soruIdleri, ['q:$j', sId]);
+    expect(test.konuAtlama, isFalse);
+    await tester.pageBack();
+    await bekle(tester);
+    // çözüldükçe ilerler (konu testi ekranındaki cevapla aynı yol)
+    store.yanlisTekrarIsle(sId, true, pzt);
+    store.gunlukHedefKaydet(180);
+    await tester.pump();
+    r = gunlukRotaHesapla(gp, pzt)!;
+    yt = r.isler.firstWhere((x) => x.id == 'ytekrar');
+    expect([yt.adet, yt.tamam], [2, 0.5]);
+    expect(find.descendant(of: adim5, matching: find.text('Sürüyor')), findsOneWidget);
+    expect(store.yanlisTekrar[sId]!.tamam, isTrue);
+    store.yanlisTekrarIsle(tKey, false, pzt);
+    expect([store.yanlisTekrar[tKey]!.basamak, store.yanlisTekrar[tKey]!.vade], [2, pzt + 7]);
+    r = gunlukRotaHesapla(gp, pzt)!;
+    expect(r.isler.firstWhere((x) => x.id == 'ytekrar').bitti, isTrue);
+    // konu soruları adımı tekrar cevaplarını saymaz; yüzdeye girer
+    expect(r.isler.firstWhere((x) => x.id == 'konusoru').tamam, 0);
+    expect(r.toplam, greaterThanOrEqualTo(2 * soruDakika));
+    // hedef düşse de yanlış tekrarı ertelenmez
+    store.yanlisTekrar['s:21:${eslenmis(agac, 21)}'] = YanlisTekrar(0, pzt);
+    store.gunlukHedefKaydet(30);
+    r = gunlukRotaHesapla(gp, pzt)!;
+    expect(r.isler.map((x) => x.id), contains('ytekrar'));
+    expect(r.ertelenen.map((e) => e.isi.id), isNot(contains('ytekrar')));
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
+
+  test('C7 eski yedekler: yeni alanlar boş açılır, eski konu cevabı biçimi okunur; birikmiş yanlışlar bir kez, günde en fazla 15 plana girer', () async {
+    final agac = await KonuAgaci.yukle();
+    final eski = jsonDecode(jsonEncode({
+      'v': 1,
+      'read': ['abdest-gusul-farzlari'],
+      'qw': {'Birinci soru metni': 1, 'İkinci soru metni': 2},
+      'snv': {
+        '1': List.filled(60, 0),
+        '2': [for (var i = 0; i < 60; i++) i < 10 ? 1 : -1],
+      },
+      'vk': {'sy:1:5': true},
+      'ks': {
+        's:30:1': [2, 1000]
+      },
+    })) as Map<String, dynamic>;
+    final s = Store()..replaceAllSync(eski);
+    s.dir = Directory.systemTemp.createTempSync('rehber-c7');
+    s.imgDir = Directory('${s.dir.path}/gorseller')..createSync();
+    expect([s.konuCevap['s:30:1']!.cevap, s.konuCevap['s:30:1']!.gun, s.konuCevap['s:30:1']!.dogru], [2, 1000, null]);
+    expect([s.yanlisTekrar, s.gunluk], [isEmpty, isEmpty]);
+    expect(s.eskiYanlislarPlanlandi, isFalse);
+    final ids = eskiYanlisKimlikleri(s, agac);
+    expect(ids, contains('t:Birinci soru metni'));
+    expect(ids, isNot(contains('s:1:5')), reason: '"öğrendim" denen');
+    for (final x in ids.where((x) => x.startsWith('s:'))) {
+      final p = x.split(':');
+      final n = int.parse(p[1]), i = int.parse(p[2]);
+      expect(s.sinav[n]![i], isNot(agac.sinavDogru(n, i)), reason: x);
+    }
+    final eklenen = eskiYanlislariPlanla(s, agac, 3000);
+    expect(eklenen, ids.length);
+    expect(s.eskiYanlislarPlanlandi, isTrue);
+    final gunde = <int, int>{};
+    for (final v in s.yanlisTekrar.values) {
+      gunde[v.vade] = (gunde[v.vade] ?? 0) + 1;
+    }
+    expect(gunde.values.every((v) => v <= 15), isTrue);
+    expect(gunde.keys.reduce((a, b) => a < b ? a : b), 3001);
+    expect(eskiYanlislariPlanla(s, agac, 3005), 0, reason: 'bir kez');
+    final t = Store()..replaceAllSync(jsonDecode(jsonEncode(s.toJson())) as Map<String, dynamic>);
+    expect(t.eskiYanlislarPlanlandi, isTrue);
+    expect(t.yanlisTekrar.length, ids.length);
+    // bayrağı olmayan eski bir yedek: yeniden planlama var olan planları çoğaltmaz
+    t.eskiYanlislarPlanlandi = false;
+    t.dir = s.dir;
+    t.imgDir = s.imgDir;
+    expect(eskiYanlislariPlanla(t, agac, 3010), 0);
+    expect(t.yanlisTekrar.length, ids.length);
+    // yazılıp yeniden okununca birebir aynı
+    final u = Store()..replaceAllSync(jsonDecode(jsonEncode(t.toJson())) as Map<String, dynamic>);
+    expect(jsonEncode(u.toJson()), jsonEncode(t.toJson()));
   });
 }

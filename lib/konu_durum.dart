@@ -71,6 +71,23 @@ Map<String, KonuDurumBilgi> konuDurumlari(KonuAgaci agac, Store s, List<Question
       }
     }
   }
+  // konu testinde çözülen hazır sınav soruları (sınavın kendisinde cevaplanmadıysa); atlananlar sayılmaz
+  for (final e in s.konuCevap.entries) {
+    final p = e.key.split(':');
+    if (p.length != 3 || p[0] != 's' || e.value.atlandi) continue;
+    final n = int.tryParse(p[1]) ?? -1, i = int.tryParse(p[2]) ?? -1;
+    final cv = s.sinav[n];
+    if (cv != null && i >= 0 && i < cv.length && cv[i] >= 0) continue;
+    final k = agac.sinavKonusu(n, i);
+    if (k == null) continue;
+    cozulen[k] = (cozulen[k] ?? 0) + 1;
+    final dg = e.value.dogru ?? (e.value.cevap == agac.sinavDogru(n, i));
+    if (dg) {
+      dogru[k] = (dogru[k] ?? 0) + 1;
+    } else if (!s.sinavOgrenildi(n, i)) {
+      (yanlis[k] ??= []).add(e.key);
+    }
+  }
   for (var i = 0; i < testSorulari.length; i++) {
     if (!s.isWrongBefore(testSorulari[i])) continue;
     final k = agac.testKonusu(i);

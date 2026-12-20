@@ -440,7 +440,7 @@ GunlukRota? gunlukRota(GunlukPlan gp, Store s, int bugun, {List<Question> testSo
   final plan = _planIsleri(gp, gunPlani, s, maddeVar);
   final isler = <RotaIs>[
     ...plan.where((i) => i.adim != RotaAdim.soruCozumu),
-    if (gunPlani.soruKonulari.isNotEmpty) _konuSorusu(gp.agac, gunPlani.soruKonulari, kayit, testKonu, s.yanlisTekrar.keys.toSet(), konuSoruAdedi),
+    if (gunPlani.soruKonulari.isNotEmpty) _konuSorusu(gp.agac, gunPlani.soruKonulari, kayit, testKonu, kayit?.tekrarEdilen ?? const <String>{}, konuSoruAdedi),
     ...plan.where((i) => i.adim == RotaAdim.soruCozumu),
   ];
 
@@ -518,7 +518,7 @@ GunlukRota? gunlukRota(GunlukPlan gp, Store s, int bugun, {List<Question> testSo
   if (toplam() > hedef + 1e-9) {
     final ki = isler.indexWhere((i) => i.id == 'konusoru');
     if (ki >= 0) {
-      isler[ki] = _konuSorusu(gp.agac, gunPlani.soruKonulari, kayit, testKonu, s.yanlisTekrar.keys.toSet(), hafifKonuSoruAdedi);
+      isler[ki] = _konuSorusu(gp.agac, gunPlani.soruKonulari, kayit, testKonu, kayit?.tekrarEdilen ?? const <String>{}, hafifKonuSoruAdedi);
       hafif = true;
     }
     for (final yari in const [2, 1]) {
@@ -629,6 +629,7 @@ List<String> konuSorulariSec({
     listeler.add([...test, ...sinav]);
   }
   final out = <String>[];
+  final kume = <String>{}; // seçilenlerle aynı bilgiyi soranlar (aynı seçimde iki kez sorulmasın)
   final sira = List.filled(listeler.length, 0);
   var ilerledi = true;
   while (out.length < adet && ilerledi) {
@@ -636,13 +637,14 @@ List<String> konuSorulariSec({
     for (var k = 0; k < listeler.length && out.length < adet; k++) {
       while (sira[k] < listeler[k].length) {
         final id = listeler[k][sira[k]++];
-        if (out.contains(id)) continue;
+        if (out.contains(id) || kume.contains(id)) continue;
         if (id.startsWith('s:')) {
           final n = _sinavNo(id);
           if ((kullanim[n] ?? 0) >= sinavBasinaKonuSorusu) continue;
           kullanim[n] = (kullanim[n] ?? 0) + 1;
         }
         out.add(id);
+        kume.addAll(agac.ayniBilgi(id));
         ilerledi = true;
         break;
       }
@@ -650,6 +652,14 @@ List<String> konuSorulariSec({
   }
   return out;
 }
+
+/// Konu sorusu olarak kullanılmayacak sınavlar (91–100 zaten hiç kullanılmaz): bu haftanın sınavları
+/// (deneme olarak çözülecek) ve yarım bırakılmış sınavlar.
+Set<int> konuSorusuHaricSinavlar(Store s, Iterable<int> buHafta) => {
+      ...buHafta,
+      for (final e in s.sinav.entries)
+        if (e.value.any((a) => a >= 0) && !sinavBitti(s, e.key)) e.key,
+    };
 
 /// Bugünün konu soruları (önerilen): bu haftanın sınavları ve yarım bırakılmış sınavlar hariç.
 List<String> gununKonuSorulari(GunlukPlan gp, Store s, int bugun, List<Question> testSorulari, {int adet = konuSoruAdedi}) {
@@ -666,11 +676,7 @@ List<String> gununKonuSorulari(GunlukPlan gp, Store s, int bugun, List<Question>
     konular: konular,
     adet: adet,
     cevaplanan: cevaplananSorular(s, testSorulari),
-    haricSinavlar: {
-      ...k.hafta.sinavlar,
-      for (final e in s.sinav.entries)
-        if (e.value.any((a) => a >= 0) && !sinavBitti(s, e.key)) e.key,
-    },
+    haricSinavlar: konuSorusuHaricSinavlar(s, k.hafta.sinavlar),
     sinavKullanimi: kullanim,
     tohum: bugun,
   );
@@ -703,4 +709,45 @@ Map<String, YanlisTekrar> eskiYanlislariSirala(List<String> idler, Map<String, Y
     i++;
   }
   return out;
+}
+
+/// Bugün tekrar edilecek yanlış sorular: zamanı gelmiş, döngüsü bitmemiş, bugün henüz tekrar edilmemiş; en eski önce.
+List<String> bugunTekrarSorulari(Store s, int bugun) {
+  final yapilan = s.gunluk[bugun]?.tekrarEdilen ?? const <String>{};
+  final l = [
+    for (final e in s.yanlisTekrar.entries)
+      if (!e.value.tamam && e.value.vade <= bugun && !yapilan.contains(e.key)) e,
+  ]..sort((a, b) => a.value.vade.compareTo(b.value.vade));
+  return [for (final e in l) e.key];
+}
+
+/// C aşamasından önce birikmiş yanlışlar, sırayla: hazır sınavlar (sınav sırasıyla, "öğrendim" denenler hariç),
+/// sonra madde testi/deneme yanlışları ('t:' kimliğiyle).
+List<String> eskiYanlisKimlikleri(Store s, KonuAgaci agac) {
+  final out = <String>[];
+  final nolar = s.sinav.keys.toList()..sort();
+  for (final n in nolar) {
+    final a = s.sinav[n]!;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] < 0) continue;
+      final d = agac.sinavDogru(n, i);
+      if (d == null || a[i] == d || s.sinavOgrenildi(n, i)) continue;
+      out.add('s:$n:$i');
+    }
+  }
+  for (final k in s.quizWrong.keys) {
+    out.add('t:$k');
+  }
+  return out;
+}
+
+/// Birikmiş yanlışları bir kez tekrar planına alır (günde en fazla [eskiYanlisGunluk]); planı olana dokunmaz.
+/// Kaç soru eklendiğini döndürür.
+int eskiYanlislariPlanla(Store s, KonuAgaci agac, int bugun) {
+  if (s.eskiYanlislarPlanlandi) return 0;
+  final yeni = eskiYanlislariSirala(eskiYanlisKimlikleri(s, agac), s.yanlisTekrar, bugun);
+  s.yanlisTekrar.addAll(yeni);
+  s.eskiYanlislarPlanlandi = true;
+  s.save();
+  return yeni.length;
 }
