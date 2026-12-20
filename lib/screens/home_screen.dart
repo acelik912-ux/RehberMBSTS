@@ -8,6 +8,7 @@ import '../tts.dart';
 import '../widgets/not_katman.dart';
 import '../widgets/read_bar.dart';
 import 'area_screen.dart';
+import 'backup_screen.dart' show veriSorunuGoster;
 import 'baglanti_screen.dart';
 import 'bilgi_bahce_screen.dart';
 import 'cards_screen.dart';
@@ -51,6 +52,9 @@ class _HomeScreenState extends State<HomeScreen> {
   void initState() {
     super.initState();
     notRegistry.setHomeTab(_sekme);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) veriSorunuGoster(context); // veri dosyası açılışta okunamadıysa
+    });
   }
 
   void _sec(String id) {

@@ -32,7 +32,10 @@ const konuSoruAdedi = 10;
 const hafifKonuSoruAdedi = 5;
 const sakliSinavIlk = 91; // 91–100: son iki haftanın denemeleri, konu sorusu olarak kullanılmaz
 const sinavBasinaKonuSorusu = 8; // bir sınavdan konu sorusu olarak verilebilecek en fazla soru
-const eskiYanlisGunluk = 15; // ilk açılışta biriken yanlışlardan günde en fazla bu kadarı tekrar sırasına girer
+/// Eski (C aşamasından önceki) yanlışlardan bir çalışma gününde ilk kez tekrara girebilecek en fazla soru. Yalnızca
+/// eski yanlışların sıradan çıkışını sınırlar: yeni yanlışların 1–3–7 tekrarları ve zamanı gelmiş planlı tekrarlar
+/// bu sınıra girmez, ertelenmez.
+const eskiYanlisGunluk = 15;
 
 /// Tahmini süre (dakika).
 const konuDakika = 2.0, soruDakika = 1.5, yanlisDakika = 2.0, kartDakika = 0.5, gunSonuDakika = 2.0;
@@ -696,19 +699,6 @@ String tekrarSorusu(String id, KonuAgaci agac, Set<String> cevaplanan, {Set<int>
   return id;
 }
 
-/// İlk açılışta biriken yanlışlar: hepsi aynı güne düşmesin diye günde en fazla [gunluk] tanesi sırayla
-/// (verilen sırada, ör. sınav sırası) tekrar sırasına girer. Zaten sırada olanlara dokunulmaz.
-Map<String, YanlisTekrar> eskiYanlislariSirala(List<String> idler, Map<String, YanlisTekrar> mevcut, int bugun, {int gunluk = eskiYanlisGunluk}) {
-  final out = <String, YanlisTekrar>{};
-  var i = 0;
-  for (final id in idler) {
-    if (mevcut.containsKey(id) || out.containsKey(id)) continue;
-    out[id] = YanlisTekrar(0, bugun + 1 + i ~/ gunluk);
-    i++;
-  }
-  return out;
-}
-
 /// Yanlış tekrarı kimliği bugünkü soru bankasında açılabilir mi? Metni sonradan değişen ya da kaldırılan madde testi
 /// sorusunun eski 't:' kaydı açılamaz: silinmez, yalnızca rotada sayılmaz ve sorulmaz (yoksa adım hiç bitmezdi).
 /// Soru listesi verilmezse hepsi açılabilir sayılır.
@@ -732,6 +722,20 @@ List<String> bugunTekrarSorulari(Store s, int bugun, {List<Question> testSorular
   return [for (final e in l) e.$3];
 }
 
+/// Soru hâlâ Yanlışlarım'da mı: hazır sınavda yanlış ya da boş bırakılmış ve "öğrendim" denmemiş; madde testi/deneme
+/// sorusu yanlış listesinde.
+bool halaYanlis(Store s, KonuAgaci agac, String id) {
+  final p = id.split(':');
+  if (p.length == 3 && p[0] == 's') {
+    final n = int.tryParse(p[1]), i = int.tryParse(p[2]);
+    final a = n == null ? null : s.sinav[n];
+    if (a == null || i == null || i < 0 || i >= a.length || a[i] < 0) return false;
+    final d = agac.sinavDogru(n!, i);
+    return d != null && a[i] != d && !s.sinavOgrenildi(n, i);
+  }
+  return id.startsWith('t:') && s.quizWrong.containsKey(id.substring(2));
+}
+
 /// C aşamasından önce birikmiş yanlışlar, sırayla: hazır sınavlar (sınav sırasıyla, "öğrendim" denenler hariç),
 /// sonra madde testi/deneme yanlışları ('t:' kimliğiyle; soru listesi verilirse yalnızca bugün bankada olanlar,
 /// yani Yanlışlarım'da görünenler).
@@ -740,12 +744,8 @@ List<String> eskiYanlisKimlikleri(Store s, KonuAgaci agac, {List<Question> testS
   final out = <String>[];
   final nolar = s.sinav.keys.toList()..sort();
   for (final n in nolar) {
-    final a = s.sinav[n]!;
-    for (var i = 0; i < a.length; i++) {
-      if (a[i] < 0) continue;
-      final d = agac.sinavDogru(n, i);
-      if (d == null || a[i] == d || s.sinavOgrenildi(n, i)) continue;
-      out.add('s:$n:$i');
+    for (var i = 0; i < s.sinav[n]!.length; i++) {
+      if (halaYanlis(s, agac, 's:$n:$i')) out.add('s:$n:$i');
     }
   }
   for (final k in s.quizWrong.keys) {
@@ -754,13 +754,79 @@ List<String> eskiYanlisKimlikleri(Store s, KonuAgaci agac, {List<Question> testS
   return out;
 }
 
-/// Birikmiş yanlışları bir kez tekrar planına alır (günde en fazla [eskiYanlisGunluk]); planı olana dokunmaz.
-/// Kaç soru eklendiğini döndürür.
+/// Eski yanlışlardan sırada bekleyen (henüz tekrara girmemiş) soru sayısı.
+int eskiSiradaBekleyen(Store s) => s.eskiKuyruk.length;
+
+/// Tekrara alınmış ama henüz ilk kez sorulmamış eski yanlışlar (bugün ya da önceki günlerden kalan).
+int eskiTekrarBekleyen(Store s) => s.yanlisTekrar.values.where((t) => t.eski && !t.tamam).length;
+
+/// Eski yanlışları sıraya alır (bir kez) ve bugünün payını tekrara koyar; değişiklik varsa kaydeder.
+/// Bir çalışma gününde (uygulamanın açıldığı gün) en fazla [eskiYanlisGunluk] eski yanlış ilk kez tekrara girer ve
+/// tekrarda ilk kez sorulmayı bekleyen eski yanlış hiçbir zaman [eskiYanlisGunluk]'u geçmez: açılmayan günlerin payı
+/// birikmez, sıradakiler sonraki çalışma günlerine kalır. Yeni yanlışlar ve planlı tekrarlar bu sınıra girmez.
+/// Bugün tekrara giren eski yanlış sayısını döndürür.
 int eskiYanlislariPlanla(Store s, KonuAgaci agac, int bugun, {List<Question> testSorulari = const []}) {
-  if (s.eskiYanlislarPlanlandi) return 0;
-  final yeni = eskiYanlislariSirala(eskiYanlisKimlikleri(s, agac, testSorulari: testSorulari), s.yanlisTekrar, bugun);
-  s.yanlisTekrar.addAll(yeni);
-  s.eskiYanlislarPlanlandi = true;
-  s.save();
-  return yeni.length;
+  var degisti = false;
+  if (s.eskiYanlisDuzeni < 2) {
+    _eskiSirayiKur(s, agac, testSorulari);
+    degisti = true;
+  }
+  final once = s.eskiKuyruk.length;
+  final alinan = _eskiGunlukPay(s, agac, bugun, testSorulari);
+  if (degisti || s.eskiKuyruk.length != once) s.save();
+  return alinan;
+}
+
+/// Bir kez: Yanlışlarım'daki eski yanlışlardan tekrar planı olmayanlar sırayla kuyruğa girer. v0.1.137–138 eski
+/// yanlışları tek seferde ileri tarihlere yazmıştı; o planlardan henüz hiç sorulmamış olanlar (sıraları korunarak)
+/// kuyruğa geri alınır. Sorulmuş olanların ve yeni yanlışların planlarına dokunulmaz.
+void _eskiSirayiKur(Store s, KonuAgaci agac, List<Question> testSorulari) {
+  final ids = eskiYanlisKimlikleri(s, agac, testSorulari: testSorulari);
+  final kuyruk = <String>[];
+  if (s.eskiYanlisDuzeni == 1) {
+    final eski = ids.toSet();
+    bool yeniYanlis(String id, int vade) {
+      final k = s.gunluk[vade - yanlisAraliklari[0]];
+      return k != null && (k.sinavCevap[id] == false || k.soruCevap[id] == false);
+    }
+
+    final donen = <(int, int, String)>[];
+    var sira = 0;
+    for (final e in s.yanlisTekrar.entries) {
+      final t = e.value;
+      if (t.basamak == 0 && !t.eski && eski.contains(e.key) && !yeniYanlis(e.key, t.vade)) donen.add((t.vade, sira, e.key));
+      sira++;
+    }
+    donen.sort((a, b) => a.$1 != b.$1 ? a.$1.compareTo(b.$1) : a.$2.compareTo(b.$2));
+    for (final (_, _, id) in donen) {
+      s.yanlisTekrar.remove(id);
+      kuyruk.add(id);
+    }
+  }
+  final kuyrukta = {...s.eskiKuyruk, ...kuyruk};
+  for (final id in ids) {
+    if (!s.yanlisTekrar.containsKey(id) && kuyrukta.add(id)) kuyruk.add(id);
+  }
+  s.eskiKuyruk.addAll(kuyruk);
+  s.eskiYanlisDuzeni = 2;
+}
+
+/// Bugünün payı: sıranın başından, bugün alınan ve sorulmayı bekleyen eski yanlışlarla birlikte en fazla
+/// [eskiYanlisGunluk]. Sırada beklerken "öğrendim" denen, doğru çözülüp listeden çıkan ya da yeni bir yanlışla zaten
+/// olağan tekrar planına girmiş soru sıradan çıkar (planı ve kaydı aynen kalır).
+int _eskiGunlukPay(Store s, KonuAgaci agac, int bugun, List<Question> testSorulari) {
+  final acilir = tekrarAcilabilir(testSorulari);
+  var yer = min(eskiYanlisGunluk - eskiTekrarBekleyen(s), eskiYanlisGunluk - (s.gunluk[bugun]?.eskiAlinan.length ?? 0));
+  var alinan = 0;
+  while (yer > 0 && s.eskiKuyruk.isNotEmpty) {
+    final id = s.eskiKuyruk.removeAt(0);
+    final t = s.yanlisTekrar[id];
+    if (t != null && !t.tamam) continue;
+    if (!halaYanlis(s, agac, id) || !acilir(id)) continue;
+    s.yanlisTekrar[id] = YanlisTekrar(0, bugun, eski: true);
+    s.gunKaydi(bugun).eskiAlinan.add(id);
+    yer--;
+    alinan++;
+  }
+  return alinan;
 }

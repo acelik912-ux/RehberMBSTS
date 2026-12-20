@@ -139,10 +139,10 @@ List<String> tekrarTestKimlikleri(List<String> ids) {
   return out;
 }
 
-/// Günlük rota ilk açıldığında: başlangıç günü ve birikmiş yanlışların (bir kez) tekrar planına alınması.
+/// Günlük rota açıldığında: başlangıç günü; eski yanlışlar sıraya alınır (bir kez) ve bugünün payı (en fazla 15)
+/// tekrara girer.
 void gunlukIlkAcilis(int gun) {
   store.gunlukBaslat(gun);
-  if (store.eskiYanlislarPlanlandi) return;
   GunlukVeri.yukle().then((gp) => eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions));
 }
 
@@ -659,9 +659,13 @@ class _GunlukScreenState extends State<GunlukScreen> {
         return '${l.length} yanlışın doğru cevabına ve açıklamasına bak.';
       case RotaAdim.tekrar:
         {
-          if (l.isEmpty) return 'Bugün bekleyen tekrar yok.';
+          final sirada = eskiSiradaBekleyen(store);
+          final siraNotu = sirada == 0 ? '' : ' Sırada $sirada eski yanlış bekliyor; her çalışma gününde en fazla $eskiYanlisGunluk tanesi tekrara girer.';
+          if (l.isEmpty) return 'Bugün bekleyen tekrar yok.$siraNotu';
           final yt = l.where((i) => i.id == 'ytekrar');
-          final sorular = tekrarTestKimlikleri(bugunTekrarSorulari(store, _gun, testSorulari: content.questions).take(30).toList());
+          final bugunkuler = bugunTekrarSorulari(store, _gun, testSorulari: content.questions);
+          final eskiBugun = bugunkuler.where((id) => store.yanlisTekrar[id]?.eski ?? false).length;
+          final sorular = tekrarTestKimlikleri(bugunkuler.take(30).toList());
           final konular = <String>{
             for (final id in sorular)
               if (gp.agac.soruKonusu(id) case final k?) gp.agac.konu(k)?.ad ?? k,
@@ -669,7 +673,8 @@ class _GunlukScreenState extends State<GunlukScreen> {
           final ek = yt.isEmpty
               ? ''
               : ' Yanlış sorular 1 gün sonra, yine yanlışsa 3 ve 7 gün sonra sorulur; doğru cevap döngüyü bitirir.${konular.isEmpty ? '' : ' Konular: ${konular.take(4).join(', ')}${konular.length > 4 ? '…' : ''}.'}';
-          return '${[for (final i in l) isBasligi(gp, i)].join(' · ')}.$ek';
+          final eskiNotu = eskiBugun == 0 ? '' : ' Bunların $eskiBugun tanesi eski yanlış.';
+          return '${[for (final i in l) isBasligi(gp, i)].join(' · ')}.$eskiNotu$ek$siraNotu';
         }
       case RotaAdim.gunSonu:
         return 'Bugünün özeti, yarına kalanlar ve kısa bir not.';

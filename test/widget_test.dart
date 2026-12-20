@@ -33,6 +33,7 @@ import 'package:rehber_mbsts/plan.dart';
 import 'package:rehber_mbsts/tablolar.dart';
 import 'package:rehber_mbsts/baglanti.dart';
 import 'package:rehber_mbsts/screens/baglanti_screen.dart';
+import 'package:rehber_mbsts/screens/backup_screen.dart';
 import 'package:rehber_mbsts/screens/hadis_ornek_screen.dart';
 import 'package:rehber_mbsts/screens/plan_screen.dart';
 import 'package:rehber_mbsts/screens/kaynaklar_screen.dart';
@@ -1423,17 +1424,6 @@ void gunlukTestleri() {
     expect(tekrarSorusu(kume[0], agac, {...kume.skip(1)}), kume[0], reason: 'ikizleri cevaplanmış');
     final sakliKume = agac.kumeler.where((k) => k.length == 2 && sakli(k[1]) && !sakli(k[0]));
     if (sakliKume.isNotEmpty) expect(tekrarSorusu(sakliKume.first[0], agac, {}), sakliKume.first[0], reason: '91–100 saklı');
-    // eski yanlışlar: günde en fazla 15, sırada olana dokunulmaz
-    final ids = [for (var i = 0; i < 40; i++) 's:1:$i'];
-    final m = eskiYanlislariSirala(ids, {'s:1:0': const YanlisTekrar(1, 5)}, 2000);
-    expect(m.length, 39);
-    expect(m.containsKey('s:1:0'), isFalse);
-    expect(m['s:1:1']!.vade, 2001);
-    final gunler = <int, int>{};
-    for (final v in m.values) {
-      gunler[v.vade] = (gunler[v.vade] ?? 0) + 1;
-    }
-    expect(gunler, {2001: 15, 2002: 15, 2003: 9});
   });
 
   test('günlük çalışma 7b: konu soruları cevaplanmamış, 1–90. sınavlardan (bu hafta ve yarım sınav hariç), sınav başına en fazla 8; aynı gün aynı sonuç', () async {
@@ -2217,11 +2207,21 @@ void konuSorusuVeTekrarTestleri() {
     store.replaceAllSync({'v': 1});
   });
 
-  test('C8 100 eski yanlış: günde en fazla 15 plana girer, sonraki günler kendiliğinden gelir, atlanan gün birikir; hiçbiri kaybolmaz', () async {
+  // 2 sınavda 45'er yanlış (90) + 10 madde testi yanlışı = 100; metni sonradan değişmiş eski bir test sorusu da var
+  Map<String, dynamic> yuzEskiYanlis(KonuAgaci agac, Content c) {
+    List<int> sinavCevap(int n) => [for (var i = 0; i < 60; i++) i < 45 ? (agac.sinavDogru(n, i)! + 1) % 5 : -1];
+    return jsonDecode(jsonEncode({
+      'v': 1,
+      'snv': {'3': sinavCevap(3), '4': sinavCevap(4)},
+      'qw': {for (final q in c.questions.take(10)) qKey(q): 1, 'Metni sonradan değişen eski bir soru': 1},
+    })) as Map<String, dynamic>;
+  }
+
+  test('C8 100 eski yanlış: her çalışma gününde en fazla 15; açılmayan günler birikmez, çözülmeyenler yenisini durdurur; hepsi eksiksiz tamamlanır', () async {
     final c = await Content.load();
     final agac = await KonuAgaci.yukle();
     final gp = GunlukPlan(await PlanHafta.yukle(), agac, (m) => maddeDakikasi(c.entries[m]));
-    final tmp = Directory.systemTemp.createTempSync('rehber-c8');
+    var tmp = Directory.systemTemp.createTempSync('rehber-c8');
     Store ac(Map<String, dynamic> j) {
       final t = Store()..replaceAllSync(j);
       t.dir = tmp;
@@ -2230,84 +2230,140 @@ void konuSorusuVeTekrarTestleri() {
     }
 
     Store dosyadan() => ac(jsonDecode(File('${tmp.path}/rehber_veri.json').readAsStringSync()) as Map<String, dynamic>);
-    // 2 sınavda 45'er yanlış (90) + 10 madde testi yanlışı = 100; metni sonradan değişmiş eski bir test sorusu da var
-    List<int> sinavCevap(int n) => [for (var i = 0; i < 60; i++) i < 45 ? (agac.sinavDogru(n, i)! + 1) % 5 : -1];
-    Map<String, dynamic> veri() => jsonDecode(jsonEncode({
-          'v': 1,
-          'snv': {'3': sinavCevap(3), '4': sinavCevap(4)},
-          'qw': {for (final q in c.questions.take(10)) qKey(q): 1, 'Metni sonradan değişen eski bir soru': 1},
-        })) as Map<String, dynamic>;
+    bool eski(Store s, String id) => s.yanlisTekrar[id]?.eski ?? false;
 
-    // gün gün çalışma: zamanı gelen her yanlış sorulur; ilk sorulduğunda üçte biri yine yanlış, sonra doğru
-    Future<(Map<int, int>, Store)> calis(Store s, int d0, Set<int> atlanan, Map<String, int> ilkSorulma) async {
-      final ilkGun = <int, int>{};
+    // Uygulamanın açıldığı her gün: eski yanlışların payı alınır, zamanı gelen her tekrar sorulur (çözülmeyen günler
+    // hariç). İlk sorulduğunda üçte biri yine yanlış, sonra doğru.
+    Future<Store> calis(Store s, int d0, {Set<int> acilmayan = const {}, Set<int> cozulmeyen = const {}}) async {
       var t = s;
+      final sorulan = <String>{};
       for (var d = d0; d <= d0 + 40; d++) {
-        if (atlanan.contains(d)) continue;
+        if (acilmayan.contains(d)) continue;
+        eskiYanlislariPlanla(t, agac, d, testSorulari: c.questions);
         final bugun = bugunTekrarSorulari(t, d, testSorulari: c.questions);
-        final r = gunlukRota(gp, t, d, testSorulari: c.questions)!;
-        final yt = r.isler.where((x) => x.id == 'ytekrar');
-        expect(yt.isEmpty ? 0 : yt.single.adet, bugun.length, reason: 'rota sayısı = sorulacak soru ($d)');
-        expect(bugun.toSet().length, bugun.length, reason: 'aynı gün aynı soru iki kez yok');
+        final eskiBugun = bugun.where((id) => eski(t, id)).length;
+        expect(eskiBugun, lessThanOrEqualTo(eskiYanlisGunluk), reason: 'gün ${d - d0}: eski yanlış en fazla 15');
+        expect(eskiTekrarBekleyen(t), eskiBugun, reason: 'bekleyen eski yanlışların hepsi bugün görünür');
+        final yt = gunlukRota(gp, t, d, testSorulari: c.questions)!.isler.where((x) => x.id == 'ytekrar');
+        expect(yt.isEmpty ? 0 : yt.single.adet, bugun.length, reason: 'rota sayısı = sorulacak soru');
+        if (cozulmeyen.contains(d)) continue;
         for (final id in bugun) {
-          final ilk = !ilkSorulma.containsKey(id);
-          if (ilk) {
-            ilkSorulma[id] = d;
-            ilkGun[d] = (ilkGun[d] ?? 0) + 1;
-          }
-          t.yanlisTekrarIsle(id, !(ilk && id.hashCode % 3 == 0), d);
+          t.yanlisTekrarIsle(id, !(sorulan.add(id) && id.hashCode % 3 == 0), d);
         }
         expect(bugunTekrarSorulari(t, d, testSorulari: c.questions), isEmpty);
-        expect(gunlukRota(gp, t, d, testSorulari: c.questions)!.isler.where((x) => x.id == 'ytekrar').every((x) => x.bitti), isTrue);
         if (d == d0 + 2) {
           await t.save();
           t = dosyadan(); // uygulama kapanıp açılınca kaldığı yerden
         }
       }
-      return (ilkGun, t);
+      return t;
     }
+
+    Map<int, int> alinan(Store s, int d0) => {
+          for (final e in s.gunluk.entries)
+            if (e.value.eskiAlinan.isNotEmpty) e.key - d0: e.value.eskiAlinan.length,
+        };
 
     final d0 = pzt;
-    // 1) her gün açılırsa
-    var s = ac(veri());
+    var s = ac(yuzEskiYanlis(agac, c));
     final ids = eskiYanlisKimlikleri(s, agac, testSorulari: c.questions);
     expect(ids.length, 100);
-    expect(ids, isNot(contains('t:Metni sonradan değişen eski bir soru')), reason: 'bankada olmayan soru rotaya girmez');
-    expect(eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions), 100);
-    await s.save();
-    s = dosyadan();
-    expect(s.yanlisTekrar.keys.toSet(), ids.toSet());
-    expect(s.quizWrong.length, 11, reason: 'eski kayıt silinmez');
-    final plan = <int, int>{};
-    for (final v in s.yanlisTekrar.values) {
-      plan[v.vade] = (plan[v.vade] ?? 0) + 1;
-    }
-    expect(plan, {d0 + 1: 15, d0 + 2: 15, d0 + 3: 15, d0 + 4: 15, d0 + 5: 15, d0 + 6: 15, d0 + 7: 10});
-    expect(bugunTekrarSorulari(s, d0, testSorulari: c.questions), isEmpty, reason: 'planlandığı gün değil, ertesi gün başlar');
-    final sorulma = <String, int>{};
-    final (ilkGun, s1) = await calis(s, d0, {}, sorulma);
-    s = s1;
-    expect(ilkGun, {d0 + 1: 15, d0 + 2: 15, d0 + 3: 15, d0 + 4: 15, d0 + 5: 15, d0 + 6: 15, d0 + 7: 10});
-    expect(sorulma.keys.toSet(), ids.toSet(), reason: '100 yanlışın hepsi sorulur');
-    expect(s.yanlisTekrar.length, 100);
-    expect(s.yanlisTekrar.values.every((v) => v.tamam), isTrue, reason: 'hepsi doğru cevapla döngüyü bitirir');
-    expect(ids.where((id) => id.hashCode % 3 == 0).every((id) => s.gunluk[sorulma[id]! + 3]!.tekrarEdilen.contains(id)), isTrue,
-        reason: 'ilk tekrarda yanlış olan 3 gün sonra yeniden sorulur');
+    expect(ids, isNot(contains('t:Metni sonradan değişen eski bir soru')), reason: 'bankada olmayan soru sıraya girmez');
+    expect(eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions), 15);
+    expect(eskiSiradaBekleyen(s), 85, reason: 'biriken sayı');
+    expect(s.yanlisTekrar.keys.toList(), ids.take(15).toList(), reason: 'sırayla');
+    expect(bugunTekrarSorulari(s, d0, testSorulari: c.questions).length, 15, reason: 'açıldığı gün başlar');
+    expect(eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions), 0, reason: 'aynı gün yeniden açılınca ek pay yok');
 
-    // 2) 3., 4. ve 5. gün açılmazsa: o günlerin 45 sorusu kaybolmaz, 6. gün 15'iyle birlikte gelir
-    s = ac(veri());
-    eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions);
-    final sorulma2 = <String, int>{};
-    final (ilkGun2, s2) = await calis(s, d0, {d0 + 3, d0 + 4, d0 + 5}, sorulma2);
-    s = s2;
-    expect(ilkGun2, {d0 + 1: 15, d0 + 2: 15, d0 + 6: 60, d0 + 7: 10});
-    expect(sorulma2.keys.toSet(), ids.toSet());
-    expect(s.yanlisTekrar.values.every((v) => v.tamam), isTrue);
+    // 1) her gün açılırsa: 15, 15, 15, 15, 15, 15, 10
+    s = await calis(s, d0);
+    expect(alinan(s, d0), {0: 15, 1: 15, 2: 15, 3: 15, 4: 15, 5: 15, 6: 10});
+    expect(s.yanlisTekrar.keys.toSet(), ids.toSet(), reason: 'hiçbiri kaybolmadı');
+    expect(s.yanlisTekrar.values.every((v) => v.tamam && !v.eski), isTrue, reason: 'hepsi doğru cevapla tamamlandı');
+    expect(s.eskiKuyruk, isEmpty);
+    expect(s.quizWrong.length, 11, reason: 'eski kayıtlar silinmez');
+    for (final id in ids.where((id) => id.hashCode % 3 == 0)) {
+      final ilk = s.gunluk.entries.firstWhere((e) => e.value.eskiAlinan.contains(id)).key;
+      expect(s.gunluk[ilk + 3]!.tekrarEdilen, contains(id), reason: 'ilk tekrarda yine yanlış: 3 gün sonra (1–3–7)');
+    }
+
+    // 2) 3., 4. ve 5. gün açılmaz, 7. gün açılır ama çözülmez: tek günde 60 değil, her gün en fazla 15
+    await s.save();
+    tmp = Directory.systemTemp.createTempSync('rehber-c8b');
+    s = ac(yuzEskiYanlis(agac, c));
+    s = await calis(s, d0, acilmayan: {d0 + 3, d0 + 4, d0 + 5}, cozulmeyen: {d0 + 7});
+    expect(alinan(s, d0), {0: 15, 1: 15, 2: 15, 6: 15, 7: 15, 9: 15, 10: 10},
+        reason: '6. gün yalnız 15; 7. günün çözülmeyen 15\'i 8. gün yeniden gösterilir, 8. gün yeni eski yanlış alınmaz');
+    expect(s.yanlisTekrar.keys.toSet(), ids.toSet());
+    expect(s.yanlisTekrar.values.every((v) => v.tamam && !v.eski), isTrue);
+    expect(s.eskiKuyruk, isEmpty);
   });
 
-  test('C7 eski yedekler: yeni alanlar boş açılır, eski konu cevabı biçimi okunur; birikmiş yanlışlar bir kez, günde en fazla 15 plana girer', () async {
+  test('C9 eski ve yeni yanlışlar karışmaz: yeni yanlışlar sınıra girmez ve ertelenmez, 1–3–7 düzeni aynen; sıradaki soru yeni yanlış olunca bir kez sayılır', () async {
+    final c = await Content.load();
     final agac = await KonuAgaci.yukle();
-    final eski = jsonDecode(jsonEncode({
+    final s = Store()..replaceAllSync(yuzEskiYanlis(agac, c));
+    s.dir = Directory.systemTemp.createTempSync('rehber-c9');
+    s.imgDir = Directory('${s.dir.path}/gorseller')..createSync();
+    final d0 = pzt;
+    final ids = eskiYanlisKimlikleri(s, agac, testSorulari: c.questions);
+    expect(eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions), 15);
+    for (final id in bugunTekrarSorulari(s, d0)) {
+      s.yanlisTekrarIsle(id, true, d0);
+    }
+    // aynı gün 20 yeni yanlış (madde testi) ve sırada bekleyen bir eski yanlış yeniden çözülüp yine yanlış
+    final yeniler = <String>[];
+    for (final q in c.questions.skip(20)) {
+      final id = testSoruKimligi(q);
+      if (!ids.contains(id) && !yeniler.contains(id)) yeniler.add(id);
+      if (yeniler.length == 20) break;
+    }
+    for (final id in yeniler) {
+      s.quizWrong[id.substring(2)] = 1;
+      s.yanlisTekrarIsle(id, false, d0);
+    }
+    final siradaki = s.eskiKuyruk.first;
+    s.yanlisTekrarIsle(siradaki, false, d0);
+    expect(s.yanlisTekrar[siradaki]!.eski, isFalse);
+    expect([for (final id in yeniler) s.yanlisTekrar[id]!.eski], everyElement(isFalse));
+    expect(s.eskiKuyruk, contains(siradaki), reason: 'kuyruk kaydı silinmez; sırası gelince atlanır');
+
+    // ertesi gün: 20 yeni + 1 olağan + 15 eski; yeni yanlışlar sınırlanmaz
+    expect(eskiYanlislariPlanla(s, agac, d0 + 1, testSorulari: c.questions), 15);
+    expect(s.eskiKuyruk, isNot(contains(siradaki)));
+    expect(s.gunluk[d0 + 1]!.eskiAlinan, isNot(contains(siradaki)), reason: 'bir kez: olağan planıyla');
+    final bugun = bugunTekrarSorulari(s, d0 + 1);
+    expect(bugun.toSet(), {...yeniler, siradaki, ...s.gunluk[d0 + 1]!.eskiAlinan});
+    expect(bugun.length, 36);
+    expect(bugun.where((id) => s.yanlisTekrar[id]!.eski).length, 15);
+    // yeni yanlışlar: 1 → 3 → 7 → (7) → doğru: tamam
+    for (final id in bugun) {
+      s.yanlisTekrarIsle(id, !yeniler.contains(id), d0 + 1);
+    }
+    for (final (gun, beklenen) in [(d0 + 4, (2, d0 + 11)), (d0 + 11, (2, d0 + 18))]) {
+      eskiYanlislariPlanla(s, agac, gun, testSorulari: c.questions);
+      final b = bugunTekrarSorulari(s, gun);
+      expect(b.toSet().containsAll(yeniler), isTrue, reason: 'gün ${gun - d0}: planlı tekrar ertelenmedi');
+      for (final id in b) {
+        s.yanlisTekrarIsle(id, !yeniler.contains(id), gun);
+      }
+      expect({for (final id in yeniler) (s.yanlisTekrar[id]!.basamak, s.yanlisTekrar[id]!.vade)}, {beklenen});
+    }
+    expect([for (final id in yeniler) [s.yanlisTekrar[id]!.basamak, s.yanlisTekrar[id]!.vade]].toSet().length, 1);
+    eskiYanlislariPlanla(s, agac, d0 + 18, testSorulari: c.questions);
+    for (final id in bugunTekrarSorulari(s, d0 + 18)) {
+      s.yanlisTekrarIsle(id, true, d0 + 18);
+    }
+    expect([for (final id in yeniler) s.yanlisTekrar[id]!.tamam], everyElement(isTrue));
+    // eski yanlışların hepsi tek kayıtla planda ya da sırada; hiçbiri iki kez yok
+    final hepsi = [...s.yanlisTekrar.keys.where(ids.contains), ...s.eskiKuyruk];
+    expect(hepsi.toSet(), ids.toSet());
+    expect(hepsi.length, ids.length);
+  });
+
+  test('C7 eski yedekler: yeni alanlar boş açılır, eski konu cevabı biçimi okunur; eski yanlışlar bir kez sıraya girer; v0.1.137–138 planı sıraya geri alınır', () async {
+    final agac = await KonuAgaci.yukle();
+    final eskiVeri = {
       'v': 1,
       'read': ['abdest-gusul-farzlari'],
       'qw': {'Birinci soru metni': 1, 'İkinci soru metni': 2},
@@ -2319,13 +2375,13 @@ void konuSorusuVeTekrarTestleri() {
       'ks': {
         's:30:1': [2, 1000]
       },
-    })) as Map<String, dynamic>;
-    final s = Store()..replaceAllSync(eski);
+    };
+    final s = Store()..replaceAllSync(jsonDecode(jsonEncode(eskiVeri)) as Map<String, dynamic>);
     s.dir = Directory.systemTemp.createTempSync('rehber-c7');
     s.imgDir = Directory('${s.dir.path}/gorseller')..createSync();
     expect([s.konuCevap['s:30:1']!.cevap, s.konuCevap['s:30:1']!.gun, s.konuCevap['s:30:1']!.dogru], [2, 1000, null]);
-    expect([s.yanlisTekrar, s.gunluk], [isEmpty, isEmpty]);
-    expect(s.eskiYanlislarPlanlandi, isFalse);
+    expect([s.yanlisTekrar, s.gunluk, s.eskiKuyruk], [isEmpty, isEmpty, isEmpty]);
+    expect(s.eskiYanlisDuzeni, 0);
     final ids = eskiYanlisKimlikleri(s, agac);
     expect(ids, contains('t:Birinci soru metni'));
     expect(ids, isNot(contains('s:1:5')), reason: '"öğrendim" denen');
@@ -2334,27 +2390,248 @@ void konuSorusuVeTekrarTestleri() {
       final n = int.parse(p[1]), i = int.parse(p[2]);
       expect(s.sinav[n]![i], isNot(agac.sinavDogru(n, i)), reason: x);
     }
-    final eklenen = eskiYanlislariPlanla(s, agac, 3000);
-    expect(eklenen, ids.length);
-    expect(s.eskiYanlislarPlanlandi, isTrue);
-    final gunde = <int, int>{};
-    for (final v in s.yanlisTekrar.values) {
-      gunde[v.vade] = (gunde[v.vade] ?? 0) + 1;
-    }
-    expect(gunde.values.every((v) => v <= 15), isTrue);
-    expect(gunde.keys.reduce((a, b) => a < b ? a : b), 3001);
-    expect(eskiYanlislariPlanla(s, agac, 3005), 0, reason: 'bir kez');
+    expect(ids.length, greaterThan(30));
+    expect(eskiYanlislariPlanla(s, agac, 3000), 15);
+    expect(s.eskiYanlisDuzeni, 2);
+    expect(s.yanlisTekrar.keys.toList(), ids.take(15).toList());
+    expect(s.yanlisTekrar.values.every((t) => t.eski && t.basamak == 0 && t.vade == 3000), isTrue);
+    expect(s.eskiKuyruk, ids.skip(15).toList());
+    expect(eskiYanlislariPlanla(s, agac, 3001), 0, reason: 'dünküler sorulmadan yenisi gelmez');
     final t = Store()..replaceAllSync(jsonDecode(jsonEncode(s.toJson())) as Map<String, dynamic>);
-    expect(t.eskiYanlislarPlanlandi, isTrue);
-    expect(t.yanlisTekrar.length, ids.length);
-    // bayrağı olmayan eski bir yedek: yeniden planlama var olan planları çoğaltmaz
-    t.eskiYanlislarPlanlandi = false;
-    t.dir = s.dir;
-    t.imgDir = s.imgDir;
-    expect(eskiYanlislariPlanla(t, agac, 3010), 0);
-    expect(t.yanlisTekrar.length, ids.length);
-    // yazılıp yeniden okununca birebir aynı
-    final u = Store()..replaceAllSync(jsonDecode(jsonEncode(t.toJson())) as Map<String, dynamic>);
-    expect(jsonEncode(u.toJson()), jsonEncode(t.toJson()));
+    expect(jsonEncode(t.toJson()), jsonEncode(s.toJson()), reason: 'yazılıp okununca birebir aynı');
+    expect([t.eskiYanlisDuzeni, t.eskiKuyruk.length, t.yanlisTekrar.values.where((x) => x.eski).length], [2, ids.length - 15, 15]);
+
+    // v0.1.137–138 ile açılmış veri: eski yanlışlar ileri tarihlere yazılmış ('e': 1). Sorulmuş planlar ve yeni yanlış
+    // aynen kalır, hiç sorulmamışlar sıraya geri döner.
+    final yeni = ids[5];
+    final v138 = Store()
+      ..replaceAllSync(jsonDecode(jsonEncode({
+        ...eskiVeri,
+        'yt': {
+          ids[0]: [1, 3004],
+          ids[1]: [3, 3001],
+          for (var i = 2; i < ids.length; i++) ids[i]: [0, i == 5 ? 3003 : 3001 + (i - 2) ~/ 15],
+        },
+        'gl': {
+          '3002': {
+            's': {yeni: 0}
+          }
+        },
+        'ga': {'h': 180, 'e': 1},
+      })) as Map<String, dynamic>);
+    v138.dir = Directory.systemTemp.createTempSync('rehber-c7b');
+    v138.imgDir = Directory('${v138.dir.path}/gorseller')..createSync();
+    expect(v138.eskiYanlisDuzeni, 1);
+    expect(eskiYanlislariPlanla(v138, agac, 3003), 15);
+    expect([v138.yanlisTekrar[ids[0]]!.basamak, v138.yanlisTekrar[ids[0]]!.vade], [1, 3004], reason: 'sorulmuş plan aynen');
+    expect(v138.yanlisTekrar[ids[1]]!.tamam, isTrue);
+    expect([v138.yanlisTekrar[yeni]!.basamak, v138.yanlisTekrar[yeni]!.vade, v138.yanlisTekrar[yeni]!.eski], [0, 3003, false],
+        reason: 'yeni yanlışın planı ertelenmez');
+    final donen = [for (var i = 2; i < ids.length; i++) if (i != 5) ids[i]];
+    expect(v138.gunluk[3003]!.eskiAlinan.toList(), donen.take(15).toList(), reason: 'sıra korunur');
+    expect(v138.eskiKuyruk, donen.skip(15).toList());
+    final hepsi = [...v138.yanlisTekrar.keys, ...v138.eskiKuyruk];
+    expect([hepsi.toSet(), hepsi.length], [ids.toSet(), ids.length], reason: 'hiçbiri kaybolmadı, hiçbiri iki kez değil');
+  });
+
+  testWidgets('C14 rota ve Yanlışlarım: bugünün eski yanlışları ayrı yazılır, sırada bekleyen sayı görünür', (tester) async {
+    await ekran(tester);
+    store.eskiYanlisDuzeni = 2;
+    for (var i = 0; i < 15; i++) {
+      store.yanlisTekrar['s:20:$i'] = YanlisTekrar(0, pzt, eski: true);
+    }
+    store.yanlisTekrar['s:21:0'] = YanlisTekrar(1, pzt); // olağan tekrar
+    store.eskiKuyruk.addAll([for (var i = 0; i < 20; i++) 's:22:$i']);
+    await tester.pumpWidget(MaterialApp(home: GunlukScreen(gun: pzt)));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
+    final adim5 = find.byKey(const ValueKey('adim-5'));
+    expect(find.descendant(of: adim5, matching: find.text('16 yanlış sorusunun tekrarı')), findsOneWidget);
+    expect(find.descendant(of: adim5, matching: find.textContaining('Bunların 15 tanesi eski yanlış.')), findsOneWidget);
+    expect(find.descendant(of: adim5, matching: find.textContaining('Sırada 20 eski yanlış bekliyor')), findsOneWidget);
+    expect(store.eskiKuyruk.length, 20, reason: 'bugünün 15 eski yanlışı çözülmeden yenisi alınmaz');
+    expect(tekrarDurumu('s:22:0'), startsWith('Eski yanlış: tekrar sırasında 1.'));
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
+
+  group('veri dosyası koruması', () {
+    late Directory tmp;
+    setUp(() => tmp = Directory.systemTemp.createTempSync('rehber-koruma'));
+    Store yeni() => Store()
+      ..dir = tmp
+      ..imgDir = Directory('${tmp.path}/gorseller');
+    File ana() => File('${tmp.path}/rehber_veri.json');
+    const bozuk = '{"v":1,"read":["abdest-gus';
+    Future<String> iyiDosya() async {
+      final s = yeni()
+        ..replaceAllSync(jsonDecode(jsonEncode({
+          'v': 1,
+          'read': ['abdest-gusul-farzlari', 'teyemmum'],
+          'snv': {
+            '3': [1, 2, 3]
+          },
+          'yt': {
+            's:3:0': [1, 3004],
+            's:3:1': [0, 3003, 1]
+          },
+          'ga': {'h': 120, 'e': 2},
+          'ek': ['s:3:2'],
+        })) as Map<String, dynamic>);
+      await s.save();
+      return ana().readAsStringSync();
+    }
+
+    test('C10 bozuk dosya: aynen kenara alınır, üstüne yazılmaz; otomatik yedek bulunur ve geri yüklenir', () async {
+      final iyi = await iyiDosya();
+      final a = yeni()..dosyadanYukle(DateTime(2026, 12, 19, 9));
+      expect([a.veriSorunu, a.read.length, a.gunlukHedef], [null, 2, 120]);
+      final yedek = File('${tmp.path}/otomatik_yedek/rehber_veri-20261219.json');
+      expect(yedek.readAsStringSync(), iyi, reason: 'açılışta günlük otomatik yedek');
+      File('${tmp.path}/rehber_veri.json.tmp').writeAsStringSync(iyi); // yarım kalmış son yazım
+
+      ana().writeAsStringSync(bozuk);
+      final b = yeni()..dosyadanYukle(DateTime(2026, 12, 20, 14, 5, 9));
+      final kopya = File('${tmp.path}/rehber_veri.bozuk-20261220-140509.json');
+      expect(kopya.readAsStringSync(), bozuk, reason: 'bozuk dosya aynen saklandı');
+      expect(b.veriSorunu!.bozukKopya, kopya.path);
+      expect([b.read, b.sinav, b.yanlisTekrar, b.eskiKuyruk], [isEmpty, isEmpty, isEmpty, isEmpty], reason: 'yarım veriyle devam edilmez');
+      expect(b.kayitKapali, isFalse);
+      expect(yedek.existsSync(), isFalse, reason: 'otomatik yedekler bozulma klasörüne taşındı (kendiliğinden silinmez)');
+      expect(b.veriSorunu!.adaylar.length, 2, reason: 'günlük yedek + yarım kalmış son yazım');
+      for (final x in b.veriSorunu!.adaylar) {
+        expect(x.dosya.readAsStringSync(), iyi);
+        expect(x.ozet, '2 madde okundu · 1 sınav · 0 kart · 0 not');
+      }
+      // seçim yapılmadan bir şey kaydedilir: bozuk kopyaya ve yedeklere dokunulmaz
+      b.read.add('namaz-vakitleri');
+      await b.save();
+      expect(kopya.readAsStringSync(), bozuk);
+      expect(b.veriSorunu!.adaylar.map((x) => x.dosya.readAsStringSync()), everyElement(iyi));
+      // kapanıp açılırsa yeniden sorulur
+      final c = yeni()..dosyadanYukle(DateTime(2026, 12, 20, 15));
+      expect(c.veriSorunu, isNotNull);
+      expect(c.veriSorunu!.bozukKopya, kopya.path);
+      expect(c.read, {'namaz-vakitleri'});
+      // yedekten kurtarma
+      expect(await c.yedektenKurtar(c.veriSorunu!.adaylar.first.dosya, DateTime(2026, 12, 20, 15, 1)), isTrue);
+      expect(c.veriSorunu, isNull);
+      expect(File('${tmp.path}/rehber_veri.geri-yukleme-oncesi-20261220-150100.json').readAsStringSync(), contains('namaz-vakitleri'),
+          reason: 'geri yüklemeden önceki veri de saklandı');
+      final d = yeni()..dosyadanYukle(DateTime(2026, 12, 21, 8));
+      expect(d.veriSorunu, isNull, reason: 'seçim yapıldı, bir daha sorulmaz');
+      final beklenen = Store()..replaceAllSync(jsonDecode(iyi) as Map<String, dynamic>);
+      expect(jsonEncode(d.toJson()), jsonEncode(beklenen.toJson()), reason: 'eski yanlış sırası ve tekrar planları dahil birebir');
+      expect([d.yanlisTekrar['s:3:1']!.eski, d.eskiKuyruk], [true, ['s:3:2']]);
+      expect(kopya.existsSync(), isTrue, reason: 'bozuk dosya hiç silinmez');
+      expect(d.otomatikYedekler().length, greaterThanOrEqualTo(2));
+    });
+
+    test('C11 kurtarma yoksa ya da başarısızsa: veri ve dosyalar korunur, okunamayan yedek bir şey değiştirmez; kenara alınamayan dosyanın üstüne yazılmaz', () async {
+      // yedek yok
+      ana().writeAsStringSync(bozuk);
+      final a = yeni()..dosyadanYukle(DateTime(2026, 12, 20, 10));
+      expect(a.veriSorunu!.adaylar, isEmpty);
+      expect(File('${tmp.path}/rehber_veri.bozuk-20261220-100000.json').readAsStringSync(), bozuk);
+      a.bosVerilerleDevam();
+      expect([a.veriSorunu, a.kayitKapali], [null, false]);
+      a.read.add('teyemmum');
+      await a.save();
+      expect(yeni()..dosyadanYukle(DateTime(2026, 12, 20, 11)), predicate<Store>((s) => s.veriSorunu == null && s.read.contains('teyemmum')));
+
+      // otomatik yedek de bozuk: aday sayılmaz, silinmez
+      final bozukYedek = File('${tmp.path}/otomatik_yedek/rehber_veri-20261221.json')..writeAsStringSync('{"read": [');
+      ana().writeAsStringSync(bozuk);
+      final b = yeni()..dosyadanYukle(DateTime(2026, 12, 21, 10));
+      expect(b.veriSorunu!.adaylar.where((x) => x.dosya.readAsStringSync() == '{"read": ['), isEmpty);
+      expect(Directory('${tmp.path}/otomatik_yedek/bozulma-20261221-100000').listSync().whereType<File>().map((f) => f.readAsStringSync()),
+          contains('{"read": ['));
+      expect(bozukYedek.existsSync(), isFalse);
+      // okunamayan dosyadan geri yükleme: hiçbir şey değişmez
+      b.read.add('x');
+      await b.save();
+      final once = ana().readAsStringSync();
+      final bad = File('${tmp.path}/bad.json')..writeAsStringSync('[1, 2');
+      expect(await b.yedektenKurtar(bad), isFalse);
+      expect([b.read, ana().readAsStringSync()], [{'x'}, once]);
+      expect(File('${tmp.path}/rehber_veri.bozuk-20261221-100000.json').readAsStringSync(), bozuk);
+
+      // bozuk dosya kenara alınamıyor (aynı adlı klasör var): kayıt kapanır, dosyanın üstüne hiçbir şey yazılmaz
+      Directory('${tmp.path}/rehber_veri.bozuk-20261222-100000.json/engel').createSync(recursive: true);
+      ana().writeAsStringSync(bozuk);
+      final c = yeni()..dosyadanYukle(DateTime(2026, 12, 22, 10));
+      expect([c.kayitKapali, c.veriSorunu!.bozukKopya], [true, null]);
+      c.read.add('y');
+      await c.save();
+      expect(ana().readAsStringSync(), bozuk);
+      c.bosVerilerleDevam();
+      expect(c.kayitKapali, isTrue, reason: 'kopyası yokken üstüne yazılmaz');
+      await c.save();
+      expect(ana().readAsStringSync(), bozuk);
+    });
+
+    test('C12 otomatik yedek: günde bir, son 7 gün', () async {
+      await iyiDosya();
+      for (var g = 1; g <= 10; g++) {
+        yeni().dosyadanYukle(DateTime(2027, 1, g, 9));
+        yeni().dosyadanYukle(DateTime(2027, 1, g, 18)); // aynı gün ikinci açılış yeni kopya almaz
+      }
+      final adlar = Directory('${tmp.path}/otomatik_yedek').listSync().map((f) => f.uri.pathSegments.last).toList()..sort();
+      expect(adlar, [for (var g = 4; g <= 10; g++) 'rehber_veri-202701${g.toString().padLeft(2, '0')}.json']);
+    });
+  });
+
+  testWidgets('C13 kurtarma penceresi: ne yapıldığını söyler, yedekten geri yükler; yedek yoksa boş verilerle devam (360×640)', (tester) async {
+    tester.view.physicalSize = const Size(1080, 1920);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final tmp = Directory.systemTemp.createTempSync('rehber-c13');
+    addTearDown(() {
+      store.replaceAllSync({'v': 1});
+      store.veriSorunu = null;
+      store.kayitKapali = false;
+    });
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    final ana = File('${tmp.path}/rehber_veri.json');
+    store.replaceAllSync({
+      'v': 1,
+      'read': ['abdest-gusul-farzlari']
+    });
+    await tester.runAsync(() => store.save());
+    store.dosyadanYukle(DateTime(2026, 12, 19, 9));
+    ana.writeAsStringSync('{bozuk');
+    store.dosyadanYukle(DateTime(2026, 12, 20, 9, 30));
+    expect(store.read, isEmpty);
+    await tester.pumpWidget(MaterialApp(
+        home: Scaffold(body: Builder(builder: (c) => TextButton(onPressed: () => veriSorunuGoster(c), child: const Text('aç'))))));
+    await tester.tap(find.text('aç'));
+    await tester.pumpAndSettle();
+    expect(find.text('Kayıtlı veriler açılamadı'), findsOneWidget);
+    expect(find.textContaining('“rehber_veri.bozuk-20261220-093000.json” adıyla saklandı'), findsOneWidget);
+    expect(find.text('1 madde okundu · 0 sınav · 0 kart · 0 not'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.text('Bu yedekten geri yükle'));
+    for (var k = 0; k < 30 && find.text('Kayıtlı veriler açılamadı').evaluate().isNotEmpty; k++) {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await tester.pump();
+    }
+    await tester.pumpAndSettle();
+    expect(find.text('Kayıtlı veriler açılamadı'), findsNothing);
+    expect(find.textContaining('yedeğinden geri yüklendi'), findsOneWidget);
+    expect([store.read, store.veriSorunu], [{'abdest-gusul-farzlari'}, null]);
+
+    // yedek yok
+    Directory('${tmp.path}/otomatik_yedek').deleteSync(recursive: true);
+    ana.writeAsStringSync('{bozuk');
+    store.dosyadanYukle(DateTime(2026, 12, 21, 9));
+    await tester.tap(find.text('aç'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Okunabilen bir otomatik yedek bulunamadı'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.text('Tamam'));
+    await tester.pumpAndSettle();
+    expect([store.veriSorunu, store.kayitKapali], [null, false]);
+    expect(File('${tmp.path}/rehber_veri.bozuk-20261221-090000.json').readAsStringSync(), '{bozuk');
   });
 }

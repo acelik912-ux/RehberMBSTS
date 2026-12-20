@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../content.dart';
+import '../gunluk.dart' show eskiYanlisGunluk;
 import '../store.dart' show today, testSoruKimligi, yanlisAraliklari;
 import '../tts.dart';
 import '../widgets/read_bar.dart';
@@ -60,6 +61,10 @@ Future<List<Yanlis>> tumYanlislar() async {
 /// Yanlış tekrarı durumu (1–3–7 gün): Yanlışlarım kartında gösterilir.
 String? tekrarDurumu(String kimlik) {
   final t = store.yanlisTekrar[kimlik];
+  if (t == null || t.tamam) {
+    final sira = store.eskiKuyruk.indexOf(kimlik);
+    if (sira >= 0) return 'Eski yanlış: tekrar sırasında ${sira + 1}. (her çalışma gününde en fazla $eskiYanlisGunluk tanesi tekrara girer)';
+  }
   if (t == null) return null;
   if (t.tamam) return 'Tekrar döngüsü tamamlandı';
   final kalan = t.vade - today();

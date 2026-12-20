@@ -70,6 +70,7 @@ class GunKaydi {
   final Map<String, bool> soruCevap; // konu testi, madde testi, deneme, yanlış tekrarı → doğru mu
   final Set<String> bakilan; // yanlış analizinde açıklamasına bakılan ya da "öğrendim" denen soru
   final Set<String> tekrarEdilen; // zamanı gelmiş yanlış tekrarlarından bugün çözülenler
+  final Set<String> eskiAlinan; // bugün günlük paydan ilk kez tekrara alınan eski yanlışlar (en fazla 15)
   final List<String> secilen; // günün konu soruları (seçildiği gibi saklanır)
   int saniye;
   bool kapandi;
@@ -83,6 +84,7 @@ class GunKaydi {
     Map<String, bool>? soruCevap,
     Set<String>? bakilan,
     Set<String>? tekrarEdilen,
+    Set<String>? eskiAlinan,
     List<String>? secilen,
     this.saniye = 0,
     this.kapandi = false,
@@ -93,6 +95,7 @@ class GunKaydi {
         soruCevap = soruCevap ?? {},
         bakilan = bakilan ?? {},
         tekrarEdilen = tekrarEdilen ?? {},
+        eskiAlinan = eskiAlinan ?? {},
         secilen = secilen ?? [];
 
   static Map<String, bool> _cevaplar(Object? v) =>
@@ -106,6 +109,7 @@ class GunKaydi {
         soruCevap: _cevaplar(j['q']),
         bakilan: Set<String>.from(j['y'] ?? const []),
         tekrarEdilen: Set<String>.from(j['te'] ?? const []),
+        eskiAlinan: Set<String>.from(j['ea'] ?? const []),
         secilen: List<String>.from(j['sec'] ?? const []),
         saniye: (j['sn'] as num?)?.toInt() ?? 0,
         kapandi: j['kp'] == true,
@@ -120,6 +124,7 @@ class GunKaydi {
         if (soruCevap.isNotEmpty) 'q': soruCevap.map((k, v) => MapEntry(k, v ? 1 : 0)),
         if (bakilan.isNotEmpty) 'y': bakilan.toList(),
         if (tekrarEdilen.isNotEmpty) 'te': tekrarEdilen.toList(),
+        if (eskiAlinan.isNotEmpty) 'ea': eskiAlinan.toList(),
         if (secilen.isNotEmpty) 'sec': secilen,
         if (saniye > 0) 'sn': saniye,
         if (kapandi) 'kp': true,
@@ -147,7 +152,10 @@ const yanlisAraliklari = [1, 3, 7];
 class YanlisTekrar {
   final int basamak; // 0, 1, 2: sıradaki aralık 1, 3, 7 gün; 3 = döngü tamamlandı
   final int vade; // gün numarası
-  const YanlisTekrar(this.basamak, this.vade);
+  /// Eski (C aşamasından önceki) yanlış: günlük paydan tekrara alındı, henüz ilk kez sorulmadı. İlk cevapla düşer;
+  /// sonrası olağan 1–3–7 döngüsüdür.
+  final bool eski;
+  const YanlisTekrar(this.basamak, this.vade, {this.eski = false});
   bool get tamam => basamak >= yanlisAraliklari.length;
 }
 
@@ -196,7 +204,15 @@ class Store extends ChangeNotifier {
   final Map<String, YanlisTekrar> yanlisTekrar = {}; // yanlış soru -> 1-3-7 gün tekrar basamağı
   int gunlukHedef = 180; // dakika
   int? gunlukBaslangic; // günlük rotanın ilk açıldığı gün (öncesi "kayıt yok", geciken sayılmaz)
-  bool eskiYanlislarPlanlandi = false; // C aşamasından önceki yanlışlar tekrar planına bir kez alındı mı
+  /// Eski (C aşamasından önceki) yanlışların düzeni: 0 hiç, 1 v0.1.137–138'in tek seferlik tarihli planı,
+  /// 2 sıra (kuyruk): [eskiKuyruk]'tan her çalışma günü en fazla 15 soru tekrara girer.
+  int eskiYanlisDuzeni = 0;
+  bool get eskiYanlislarPlanlandi => eskiYanlisDuzeni >= 2;
+  set eskiYanlislarPlanlandi(bool v) => eskiYanlisDuzeni = v ? 2 : 0;
+  final List<String> eskiKuyruk = []; // tekrara girmeyi bekleyen eski yanlışlar, sırayla
+  // veri dosyası koruması
+  VeriSorunu? veriSorunu; // açılışta veri dosyası okunamadıysa (kullanıcı seçim yapana kadar)
+  bool kayitKapali = false; // okunamayan dosya kenara alınamadıysa hiçbir kayıt yazılmaz (üstüne yazılmasın)
 
   File get _file => File('${dir.path}/rehber_veri.json');
 
@@ -204,13 +220,174 @@ class Store extends ChangeNotifier {
     dir = await getApplicationDocumentsDirectory();
     imgDir = Directory('${dir.path}/gorseller');
     if (!imgDir.existsSync()) imgDir.createSync(recursive: true);
+    dosyadanYukle();
+  }
+
+  // ---------------- veri dosyası koruması ----------------
+  // Açılışta dosya okunabilirse günde bir kopyası otomatik_yedek/rehber_veri-YYYYAAGG.json olarak saklanır (son 7 gün).
+  // Okunamazsa: dosya silinmez, üstüne yazılmaz; rehber_veri.bozuk-<tarih-saat>.json adıyla kenara alınır, o ana
+  // kadarki otomatik yedekler otomatik_yedek/bozulma-<tarih-saat>/ klasörüne taşınır (kendiliğinden silinmez),
+  // okunabilenler kullanıcıya kurtarma seçeneği olarak sunulur. Seçim yapılana kadar her açılışta yeniden sorulur.
+  static const otomatikYedekGun = 7;
+  static final _gunlukYedekAdi = RegExp(r'^rehber_veri-\d{8}\.json$');
+  Directory get _yedekDir => Directory('${dir.path}/otomatik_yedek');
+
+  static String _iki(int x) => x.toString().padLeft(2, '0');
+  static String _gun8(DateTime t) => '${t.year}${_iki(t.month)}${_iki(t.day)}';
+  static String _damga(DateTime t) => '${_gun8(t)}-${_iki(t.hour)}${_iki(t.minute)}${_iki(t.second)}';
+  static String _ad(FileSystemEntity f) => f.uri.pathSegments.lastWhere((x) => x.isNotEmpty);
+
+  /// [dir] içindeki veri dosyasını okur (testler [simdi] verebilir).
+  void dosyadanYukle([DateTime? simdi]) {
+    simdi ??= DateTime.now();
+    veriSorunu = null;
+    kayitKapali = false;
     if (_file.existsSync()) {
+      Object? hata;
       try {
         _fromJson(jsonDecode(_file.readAsStringSync()) as Map<String, dynamic>);
       } catch (e) {
-        debugPrint('veri okunamadı: $e');
+        hata = e;
       }
+      if (hata != null) {
+        debugPrint('veri okunamadı: $hata');
+        _fromJson(const {}); // yarım okunmuş veriyle devam edilmez
+        _bozukDosyayiKoru(simdi, '$hata');
+        return;
+      }
+      _gunlukYedekAl(simdi);
     }
+    veriSorunu = _cozulmemisSorun();
+  }
+
+  void _gunlukYedekAl(DateTime simdi) {
+    try {
+      final d = _yedekDir..createSync(recursive: true);
+      final f = File('${d.path}/rehber_veri-${_gun8(simdi)}.json');
+      if (!f.existsSync()) _file.copySync(f.path);
+      final l = d.listSync().whereType<File>().where((x) => _gunlukYedekAdi.hasMatch(_ad(x))).toList()
+        ..sort((a, b) => _ad(b).compareTo(_ad(a)));
+      for (final x in l.skip(otomatikYedekGun)) {
+        x.deleteSync();
+      }
+    } catch (e) {
+      debugPrint('otomatik yedek alınamadı: $e');
+    }
+  }
+
+  void _bozukDosyayiKoru(DateTime simdi, String hata) {
+    final ts = _damga(simdi);
+    final kopya = File('${dir.path}/rehber_veri.bozuk-$ts.json');
+    var tasindi = false, kopyalandi = false;
+    try {
+      _file.renameSync(kopya.path);
+      tasindi = true;
+    } catch (_) {
+      try {
+        _file.copySync(kopya.path);
+        kopyalandi = true;
+      } catch (_) {}
+    }
+    kayitKapali = !tasindi; // dosya yerinde kaldıysa üstüne hiçbir şey yazılmaz
+    try {
+      final k = Directory('${_yedekDir.path}/bozulma-$ts')..createSync(recursive: true);
+      if (_yedekDir.existsSync()) {
+        for (final f in _yedekDir.listSync().whereType<File>()) {
+          if (_gunlukYedekAdi.hasMatch(_ad(f))) f.renameSync('${k.path}/${_ad(f)}');
+        }
+      }
+      final tmp = File('${_file.path}.tmp');
+      if (tmp.existsSync()) tmp.copySync('${k.path}/rehber_veri-son-yazim.json');
+      File('${k.path}/bilgi.txt').writeAsStringSync('${tasindi || kopyalandi ? _ad(kopya) : ''}\n${hata.replaceAll('\n', ' ')}\n');
+    } catch (e) {
+      debugPrint('bozulma klasörü hazırlanamadı: $e');
+    }
+    veriSorunu = _cozulmemisSorun() ?? VeriSorunu(ts, tasindi || kopyalandi ? kopya.path : null, const [], hata);
+  }
+
+  /// Seçim yapılmamış (çözüldü işareti olmayan) en yeni bozulma kaydı.
+  VeriSorunu? _cozulmemisSorun() {
+    try {
+      if (!_yedekDir.existsSync()) return null;
+      final l = _yedekDir.listSync().whereType<Directory>().where((d) => _ad(d).startsWith('bozulma-') && !File('${d.path}/cozuldu').existsSync()).toList()
+        ..sort((a, b) => _ad(b).compareTo(_ad(a)));
+      if (l.isEmpty) return null;
+      final k = l.first;
+      final ts = _ad(k).substring('bozulma-'.length);
+      final bilgi = File('${k.path}/bilgi.txt');
+      final satir = bilgi.existsSync() ? bilgi.readAsLinesSync() : const <String>[];
+      final kopya = satir.isNotEmpty && satir.first.isNotEmpty && File('${dir.path}/${satir.first}').existsSync() ? '${dir.path}/${satir.first}' : null;
+      final adaylar = k.listSync().whereType<File>().where((f) => _ad(f).endsWith('.json')).map(_aday).whereType<KurtarmaAdayi>().toList()
+        ..sort((a, b) => b.zaman.compareTo(a.zaman));
+      return VeriSorunu(ts, kopya, adaylar, satir.length > 1 ? satir[1] : '');
+    } catch (e) {
+      debugPrint('bozulma kaydı okunamadı: $e');
+      return null;
+    }
+  }
+
+  /// Okunabilen bir yedek dosyası (değilse null) ve içindekilerin kısa özeti.
+  static KurtarmaAdayi? _aday(File f) {
+    try {
+      final t = Store()..replaceAllSync(jsonDecode(f.readAsStringSync()) as Map<String, dynamic>);
+      final ozet = '${t.read.length} madde okundu · ${t.sinav.length} sınav · ${t.cards.length} kart · ${t.notes.length} not';
+      return KurtarmaAdayi(f, f.lastModifiedSync(), ozet);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Ayarlar › Yedekle için: okunabilen otomatik yedekler (günlükler ve bozulma klasörlerindekiler), yeniden eskiye.
+  List<KurtarmaAdayi> otomatikYedekler() {
+    try {
+      if (!_yedekDir.existsSync()) return const [];
+      return _yedekDir.listSync(recursive: true).whereType<File>().where((f) => _ad(f).endsWith('.json')).map(_aday).whereType<KurtarmaAdayi>().toList()
+        ..sort((a, b) => b.zaman.compareTo(a.zaman));
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  /// Yedekten geri yükler. Yedek okunamazsa false döner ve hiçbir şey değişmez. Şu anki dosya (varsa) önce
+  /// rehber_veri.geri-yukleme-oncesi-<tarih-saat>.json olarak saklanır.
+  Future<bool> yedektenKurtar(File f, [DateTime? simdi]) async {
+    final Map<String, dynamic> j;
+    try {
+      j = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+      Store().replaceAllSync(j); // önce ayrı bir yerde dene
+    } catch (e) {
+      debugPrint('yedek okunamadı: $e');
+      return false;
+    }
+    try {
+      if (_file.existsSync()) _file.copySync('${dir.path}/rehber_veri.geri-yukleme-oncesi-${_damga(simdi ?? DateTime.now())}.json');
+    } catch (e) {
+      debugPrint('geri yükleme öncesi kopya alınamadı: $e');
+      return false; // şu anki dosya korunamıyorsa üstüne yazılmaz
+    }
+    _fromJson(j);
+    kayitKapali = false;
+    _sorunCozuldu();
+    await save();
+    return true;
+  }
+
+  /// Kurtarmadan vazgeçip boş verilerle devam. Okunamayan dosyanın kopyası saklandıysa kayıt açılır; saklanamadıysa
+  /// kapalı kalır (dosyanın üstüne yazılmaz).
+  void bosVerilerleDevam() {
+    if (veriSorunu?.bozukKopya != null) kayitKapali = false;
+    _sorunCozuldu();
+  }
+
+  void _sorunCozuldu() {
+    final s = veriSorunu;
+    if (s != null) {
+      try {
+        File('${_yedekDir.path}/bozulma-${s.zaman}/cozuldu').writeAsStringSync('${DateTime.now()}');
+      } catch (_) {}
+    }
+    veriSorunu = null;
+    notifyListeners();
   }
 
   void _fromJson(Map<String, dynamic> j) {
@@ -271,7 +448,8 @@ class Store extends ChangeNotifier {
     yanlisTekrar.clear();
     gunlukHedef = 180;
     gunlukBaslangic = null;
-    eskiYanlislarPlanlandi = false;
+    eskiYanlisDuzeni = 0;
+    eskiKuyruk.clear();
     _guvenli(() => gunluk.addAll(((j['gl'] as Map?) ?? const {})
         .map((k, v) => MapEntry(int.parse(k as String), GunKaydi.fromJson(Map<String, dynamic>.from(v as Map))))));
     _guvenli(() => konuCevap.addAll(((j['ks'] as Map?) ?? const {}).map((k, v) {
@@ -280,14 +458,16 @@ class Store extends ChangeNotifier {
         })));
     _guvenli(() => yanlisTekrar.addAll(((j['yt'] as Map?) ?? const {}).map((k, v) {
           final l = v as List;
-          return MapEntry(k as String, YanlisTekrar((l[0] as num).toInt(), (l[1] as num).toInt()));
+          return MapEntry(k as String, YanlisTekrar((l[0] as num).toInt(), (l[1] as num).toInt(), eski: l.length > 2 && l[2] == 1));
         })));
     _guvenli(() {
       final ga = (j['ga'] as Map?) ?? const {};
       gunlukHedef = (ga['h'] as num?)?.toInt() ?? 180;
       gunlukBaslangic = (ga['b'] as num?)?.toInt();
-      eskiYanlislarPlanlandi = ga['e'] == 1 || ga['e'] == true;
+      final e = ga['e'];
+      eskiYanlisDuzeni = e == true ? 1 : (e as num?)?.toInt() ?? 0;
     });
+    _guvenli(() => eskiKuyruk.addAll(List<String>.from((j['ek'] as List?) ?? const [])));
   }
 
   static void _guvenli(void Function() f) {
@@ -319,9 +499,10 @@ class Store extends ChangeNotifier {
         'wc': dilCards.map((k, v) => MapEntry(k, v.toJson())),
         if (gunluk.isNotEmpty) 'gl': {for (final e in gunluk.entries) '${e.key}': e.value.toJson()},
         if (konuCevap.isNotEmpty) 'ks': konuCevap.map((k, v) => MapEntry(k, [v.cevap, v.gun, if (v.dogru != null) v.dogru! ? 1 : 0])),
-        if (yanlisTekrar.isNotEmpty) 'yt': yanlisTekrar.map((k, v) => MapEntry(k, [v.basamak, v.vade])),
-        if (gunlukHedef != 180 || gunlukBaslangic != null || eskiYanlislarPlanlandi)
-          'ga': {'h': gunlukHedef, if (gunlukBaslangic != null) 'b': gunlukBaslangic, if (eskiYanlislarPlanlandi) 'e': 1},
+        if (yanlisTekrar.isNotEmpty) 'yt': yanlisTekrar.map((k, v) => MapEntry(k, [v.basamak, v.vade, if (v.eski) 1])),
+        if (gunlukHedef != 180 || gunlukBaslangic != null || eskiYanlisDuzeni > 0)
+          'ga': {'h': gunlukHedef, if (gunlukBaslangic != null) 'b': gunlukBaslangic, if (eskiYanlisDuzeni > 0) 'e': eskiYanlisDuzeni},
+        if (eskiKuyruk.isNotEmpty) 'ek': eskiKuyruk,
       };
 
   Future<void> _sonYazma = Future.value();
@@ -329,6 +510,7 @@ class Store extends ChangeNotifier {
   /// Kayıtlar sırayla yazılır: üst üste gelen iki kayıt aynı geçici dosyaya aynı anda yazıp
   /// veri dosyasını bozmasın. Her yazım o anki son durumu yazar.
   Future<void> save() {
+    if (kayitKapali) return Future.value();
     final f = _sonYazma.then((_) => _yaz());
     _sonYazma = f.then((_) {}, onError: (Object e) => debugPrint('veri yazılamadı: $e'));
     return f;
@@ -702,6 +884,22 @@ class Store extends ChangeNotifier {
     _fromJson(j);
     await save();
   }
+}
+
+/// Açılışta veri dosyası okunamadı: ne yapıldığı ve kurtarma seçenekleri.
+class VeriSorunu {
+  final String zaman; // YYYYAAGG-SSDDss
+  final String? bozukKopya; // okunamayan dosyanın saklandığı yol; null: kenara alınamadı
+  final List<KurtarmaAdayi> adaylar; // okunabilen yedekler, yeniden eskiye
+  final String hata;
+  const VeriSorunu(this.zaman, this.bozukKopya, this.adaylar, this.hata);
+}
+
+class KurtarmaAdayi {
+  final File dosya;
+  final DateTime zaman;
+  final String ozet;
+  const KurtarmaAdayi(this.dosya, this.zaman, this.ozet);
 }
 
 /// Bir deneme sınavının özeti. [areas]: alan -> [doğru, yanlış, boş]
