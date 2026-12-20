@@ -310,7 +310,17 @@ class Store extends ChangeNotifier {
         if (gunlukHedef != 180 || gunlukBaslangic != null) 'ga': {'h': gunlukHedef, if (gunlukBaslangic != null) 'b': gunlukBaslangic},
       };
 
-  Future<void> save() async {
+  Future<void> _sonYazma = Future.value();
+
+  /// Kayıtlar sırayla yazılır: üst üste gelen iki kayıt aynı geçici dosyaya aynı anda yazıp
+  /// veri dosyasını bozmasın. Her yazım o anki son durumu yazar.
+  Future<void> save() {
+    final f = _sonYazma.then((_) => _yaz());
+    _sonYazma = f.then((_) {}, onError: (Object e) => debugPrint('veri yazılamadı: $e'));
+    return f;
+  }
+
+  Future<void> _yaz() async {
     final tmp = File('${_file.path}.tmp');
     await tmp.writeAsString(jsonEncode(toJson()));
     await tmp.rename(_file.path);
