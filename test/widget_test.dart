@@ -2217,6 +2217,94 @@ void konuSorusuVeTekrarTestleri() {
     store.replaceAllSync({'v': 1});
   });
 
+  test('C8 100 eski yanlış: günde en fazla 15 plana girer, sonraki günler kendiliğinden gelir, atlanan gün birikir; hiçbiri kaybolmaz', () async {
+    final c = await Content.load();
+    final agac = await KonuAgaci.yukle();
+    final gp = GunlukPlan(await PlanHafta.yukle(), agac, (m) => maddeDakikasi(c.entries[m]));
+    final tmp = Directory.systemTemp.createTempSync('rehber-c8');
+    Store ac(Map<String, dynamic> j) {
+      final t = Store()..replaceAllSync(j);
+      t.dir = tmp;
+      t.imgDir = Directory('${tmp.path}/gorseller')..createSync(recursive: true);
+      return t;
+    }
+
+    Store dosyadan() => ac(jsonDecode(File('${tmp.path}/rehber_veri.json').readAsStringSync()) as Map<String, dynamic>);
+    // 2 sınavda 45'er yanlış (90) + 10 madde testi yanlışı = 100; metni sonradan değişmiş eski bir test sorusu da var
+    List<int> sinavCevap(int n) => [for (var i = 0; i < 60; i++) i < 45 ? (agac.sinavDogru(n, i)! + 1) % 5 : -1];
+    Map<String, dynamic> veri() => jsonDecode(jsonEncode({
+          'v': 1,
+          'snv': {'3': sinavCevap(3), '4': sinavCevap(4)},
+          'qw': {for (final q in c.questions.take(10)) qKey(q): 1, 'Metni sonradan değişen eski bir soru': 1},
+        })) as Map<String, dynamic>;
+
+    // gün gün çalışma: zamanı gelen her yanlış sorulur; ilk sorulduğunda üçte biri yine yanlış, sonra doğru
+    Future<(Map<int, int>, Store)> calis(Store s, int d0, Set<int> atlanan, Map<String, int> ilkSorulma) async {
+      final ilkGun = <int, int>{};
+      var t = s;
+      for (var d = d0; d <= d0 + 40; d++) {
+        if (atlanan.contains(d)) continue;
+        final bugun = bugunTekrarSorulari(t, d, testSorulari: c.questions);
+        final r = gunlukRota(gp, t, d, testSorulari: c.questions)!;
+        final yt = r.isler.where((x) => x.id == 'ytekrar');
+        expect(yt.isEmpty ? 0 : yt.single.adet, bugun.length, reason: 'rota sayısı = sorulacak soru ($d)');
+        expect(bugun.toSet().length, bugun.length, reason: 'aynı gün aynı soru iki kez yok');
+        for (final id in bugun) {
+          final ilk = !ilkSorulma.containsKey(id);
+          if (ilk) {
+            ilkSorulma[id] = d;
+            ilkGun[d] = (ilkGun[d] ?? 0) + 1;
+          }
+          t.yanlisTekrarIsle(id, !(ilk && id.hashCode % 3 == 0), d);
+        }
+        expect(bugunTekrarSorulari(t, d, testSorulari: c.questions), isEmpty);
+        expect(gunlukRota(gp, t, d, testSorulari: c.questions)!.isler.where((x) => x.id == 'ytekrar').every((x) => x.bitti), isTrue);
+        if (d == d0 + 2) {
+          await t.save();
+          t = dosyadan(); // uygulama kapanıp açılınca kaldığı yerden
+        }
+      }
+      return (ilkGun, t);
+    }
+
+    final d0 = pzt;
+    // 1) her gün açılırsa
+    var s = ac(veri());
+    final ids = eskiYanlisKimlikleri(s, agac, testSorulari: c.questions);
+    expect(ids.length, 100);
+    expect(ids, isNot(contains('t:Metni sonradan değişen eski bir soru')), reason: 'bankada olmayan soru rotaya girmez');
+    expect(eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions), 100);
+    await s.save();
+    s = dosyadan();
+    expect(s.yanlisTekrar.keys.toSet(), ids.toSet());
+    expect(s.quizWrong.length, 11, reason: 'eski kayıt silinmez');
+    final plan = <int, int>{};
+    for (final v in s.yanlisTekrar.values) {
+      plan[v.vade] = (plan[v.vade] ?? 0) + 1;
+    }
+    expect(plan, {d0 + 1: 15, d0 + 2: 15, d0 + 3: 15, d0 + 4: 15, d0 + 5: 15, d0 + 6: 15, d0 + 7: 10});
+    expect(bugunTekrarSorulari(s, d0, testSorulari: c.questions), isEmpty, reason: 'planlandığı gün değil, ertesi gün başlar');
+    final sorulma = <String, int>{};
+    final (ilkGun, s1) = await calis(s, d0, {}, sorulma);
+    s = s1;
+    expect(ilkGun, {d0 + 1: 15, d0 + 2: 15, d0 + 3: 15, d0 + 4: 15, d0 + 5: 15, d0 + 6: 15, d0 + 7: 10});
+    expect(sorulma.keys.toSet(), ids.toSet(), reason: '100 yanlışın hepsi sorulur');
+    expect(s.yanlisTekrar.length, 100);
+    expect(s.yanlisTekrar.values.every((v) => v.tamam), isTrue, reason: 'hepsi doğru cevapla döngüyü bitirir');
+    expect(ids.where((id) => id.hashCode % 3 == 0).every((id) => s.gunluk[sorulma[id]! + 3]!.tekrarEdilen.contains(id)), isTrue,
+        reason: 'ilk tekrarda yanlış olan 3 gün sonra yeniden sorulur');
+
+    // 2) 3., 4. ve 5. gün açılmazsa: o günlerin 45 sorusu kaybolmaz, 6. gün 15'iyle birlikte gelir
+    s = ac(veri());
+    eskiYanlislariPlanla(s, agac, d0, testSorulari: c.questions);
+    final sorulma2 = <String, int>{};
+    final (ilkGun2, s2) = await calis(s, d0, {d0 + 3, d0 + 4, d0 + 5}, sorulma2);
+    s = s2;
+    expect(ilkGun2, {d0 + 1: 15, d0 + 2: 15, d0 + 6: 60, d0 + 7: 10});
+    expect(sorulma2.keys.toSet(), ids.toSet());
+    expect(s.yanlisTekrar.values.every((v) => v.tamam), isTrue);
+  });
+
   test('C7 eski yedekler: yeni alanlar boş açılır, eski konu cevabı biçimi okunur; birikmiş yanlışlar bir kez, günde en fazla 15 plana girer', () async {
     final agac = await KonuAgaci.yukle();
     final eski = jsonDecode(jsonEncode({

@@ -143,7 +143,7 @@ List<String> tekrarTestKimlikleri(List<String> ids) {
 void gunlukIlkAcilis(int gun) {
   store.gunlukBaslat(gun);
   if (store.eskiYanlislarPlanlandi) return;
-  GunlukVeri.yukle().then((gp) => eskiYanlislariPlanla(store, gp.agac, gun));
+  GunlukVeri.yukle().then((gp) => eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions));
 }
 
 /// İşin ilgili ekranını açar; dönünce çağıran ekran yeniden hesaplar.
@@ -181,7 +181,7 @@ Future<void> rotaIsiniAc(BuildContext context, GunlukPlan gp, RotaIs i, int gun)
     sayfa = const CardsScreen();
     ad = 'kartlar';
   } else if (p[0] == 'ytekrar') {
-    final ids = tekrarTestKimlikleri(bugunTekrarSorulari(store, gun));
+    final ids = tekrarTestKimlikleri(bugunTekrarSorulari(store, gun, testSorulari: content.questions));
     if (ids.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Bugün tekrar edilecek yanlış soru kalmadı.')));
       return;
@@ -661,7 +661,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
         {
           if (l.isEmpty) return 'Bugün bekleyen tekrar yok.';
           final yt = l.where((i) => i.id == 'ytekrar');
-          final sorular = tekrarTestKimlikleri(bugunTekrarSorulari(store, _gun).take(30).toList());
+          final sorular = tekrarTestKimlikleri(bugunTekrarSorulari(store, _gun, testSorulari: content.questions).take(30).toList());
           final konular = <String>{
             for (final id in sorular)
               if (gp.agac.soruKonusu(id) case final k?) gp.agac.konu(k)?.ad ?? k,

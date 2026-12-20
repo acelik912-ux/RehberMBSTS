@@ -467,9 +467,7 @@ GunlukRota? gunlukRota(GunlukPlan gp, Store s, int bugun, {List<Question> testSo
     isler.add(RotaIs('kartlar', RotaAdim.tekrar, t * kartDakika, kartYapilan / t, adet: t));
   }
   final ytYapilan = kayit?.tekrarEdilen.length ?? 0;
-  final ytBekleyen = s.yanlisTekrar.entries
-      .where((e) => !e.value.tamam && e.value.vade <= bugun && !(kayit?.tekrarEdilen.contains(e.key) ?? false))
-      .length;
+  final ytBekleyen = bugunTekrarSorulari(s, bugun, testSorulari: testSorulari).length;
   if (ytYapilan + ytBekleyen > 0) {
     final t = ytYapilan + ytBekleyen;
     isler.add(RotaIs('ytekrar', RotaAdim.tekrar, t * soruDakika, ytYapilan / t, adet: t));
@@ -711,19 +709,34 @@ Map<String, YanlisTekrar> eskiYanlislariSirala(List<String> idler, Map<String, Y
   return out;
 }
 
-/// Bugün tekrar edilecek yanlış sorular: zamanı gelmiş, döngüsü bitmemiş, bugün henüz tekrar edilmemiş; en eski önce.
-List<String> bugunTekrarSorulari(Store s, int bugun) {
+/// Yanlış tekrarı kimliği bugünkü soru bankasında açılabilir mi? Metni sonradan değişen ya da kaldırılan madde testi
+/// sorusunun eski 't:' kaydı açılamaz: silinmez, yalnızca rotada sayılmaz ve sorulmaz (yoksa adım hiç bitmezdi).
+/// Soru listesi verilmezse hepsi açılabilir sayılır.
+bool Function(String) tekrarAcilabilir(List<Question> testSorulari) {
+  if (testSorulari.isEmpty) return (_) => true;
+  final bankada = {for (final q in testSorulari) testSoruKimligi(q)};
+  return (id) => !id.startsWith('t:') || bankada.contains(id);
+}
+
+/// Bugün tekrar edilecek yanlış sorular: zamanı gelmiş, döngüsü bitmemiş, bugün henüz tekrar edilmemiş, açılabilir;
+/// en eski önce (aynı günde kayıt sırasıyla).
+List<String> bugunTekrarSorulari(Store s, int bugun, {List<Question> testSorulari = const []}) {
   final yapilan = s.gunluk[bugun]?.tekrarEdilen ?? const <String>{};
-  final l = [
-    for (final e in s.yanlisTekrar.entries)
-      if (!e.value.tamam && e.value.vade <= bugun && !yapilan.contains(e.key)) e,
-  ]..sort((a, b) => a.value.vade.compareTo(b.value.vade));
-  return [for (final e in l) e.key];
+  final acilir = tekrarAcilabilir(testSorulari);
+  final l = <(int, int, String)>[];
+  var sira = 0;
+  for (final e in s.yanlisTekrar.entries) {
+    if (!e.value.tamam && e.value.vade <= bugun && !yapilan.contains(e.key) && acilir(e.key)) l.add((e.value.vade, sira++, e.key));
+  }
+  l.sort((a, b) => a.$1 != b.$1 ? a.$1.compareTo(b.$1) : a.$2.compareTo(b.$2));
+  return [for (final e in l) e.$3];
 }
 
 /// C aşamasından önce birikmiş yanlışlar, sırayla: hazır sınavlar (sınav sırasıyla, "öğrendim" denenler hariç),
-/// sonra madde testi/deneme yanlışları ('t:' kimliğiyle).
-List<String> eskiYanlisKimlikleri(Store s, KonuAgaci agac) {
+/// sonra madde testi/deneme yanlışları ('t:' kimliğiyle; soru listesi verilirse yalnızca bugün bankada olanlar,
+/// yani Yanlışlarım'da görünenler).
+List<String> eskiYanlisKimlikleri(Store s, KonuAgaci agac, {List<Question> testSorulari = const []}) {
+  final acilir = tekrarAcilabilir(testSorulari);
   final out = <String>[];
   final nolar = s.sinav.keys.toList()..sort();
   for (final n in nolar) {
@@ -736,16 +749,16 @@ List<String> eskiYanlisKimlikleri(Store s, KonuAgaci agac) {
     }
   }
   for (final k in s.quizWrong.keys) {
-    out.add('t:$k');
+    if (acilir('t:$k')) out.add('t:$k');
   }
   return out;
 }
 
 /// Birikmiş yanlışları bir kez tekrar planına alır (günde en fazla [eskiYanlisGunluk]); planı olana dokunmaz.
 /// Kaç soru eklendiğini döndürür.
-int eskiYanlislariPlanla(Store s, KonuAgaci agac, int bugun) {
+int eskiYanlislariPlanla(Store s, KonuAgaci agac, int bugun, {List<Question> testSorulari = const []}) {
   if (s.eskiYanlislarPlanlandi) return 0;
-  final yeni = eskiYanlislariSirala(eskiYanlisKimlikleri(s, agac), s.yanlisTekrar, bugun);
+  final yeni = eskiYanlislariSirala(eskiYanlisKimlikleri(s, agac, testSorulari: testSorulari), s.yanlisTekrar, bugun);
   s.yanlisTekrar.addAll(yeni);
   s.eskiYanlislarPlanlandi = true;
   s.save();
