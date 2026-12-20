@@ -2594,11 +2594,12 @@ void konuSorusuVeTekrarTestleri() {
     store.dir = tmp;
     store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
     final ana = File('${tmp.path}/rehber_veri.json');
+    store.kayitSirasiniSifirla(); // önceki ekran testlerinden yarım kalmış yazım zinciri beklenmesin
     store.replaceAllSync({
       'v': 1,
       'read': ['abdest-gusul-farzlari']
     });
-    await tester.runAsync(() => store.save());
+    ana.writeAsStringSync(jsonEncode(store.toJson()));
     store.dosyadanYukle(DateTime(2026, 12, 19, 9));
     ana.writeAsStringSync('{bozuk');
     store.dosyadanYukle(DateTime(2026, 12, 20, 9, 30));

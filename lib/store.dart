@@ -507,6 +507,10 @@ class Store extends ChangeNotifier {
 
   Future<void> _sonYazma = Future.value();
 
+  /// Testler için: önceki bir test bölgesinde yarım kalmış yazma zinciri yeni kayıtları bekletmesin.
+  @visibleForTesting
+  void kayitSirasiniSifirla() => _sonYazma = Future.value();
+
   /// Kayıtlar sırayla yazılır: üst üste gelen iki kayıt aynı geçici dosyaya aynı anda yazıp
   /// veri dosyasını bozmasın. Her yazım o anki son durumu yazar.
   Future<void> save() {
