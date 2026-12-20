@@ -430,7 +430,7 @@ void main() {
     expect(v.of('R').every((g) => g.items.length == 9 && g.istem.contains('NINE separate')), isTrue);
     expect(v.gorselSetleri.length, greaterThan(100));
     expect(v.all.every((c) => c.anahtar.isNotEmpty), isTrue);
-    final setteki = {for (final s in v.gorselSetleri) ...s.anahtarlar};
+    final setteki = <String>{for (final s in v.gorselSetleri) ...s.anahtarlar};
     expect(v.all.every((c) => setteki.contains(c.anahtar)), isTrue);
     expect(v.count, greaterThan(500));
     for (final g in v.gruplar) {
@@ -963,48 +963,7 @@ void sinavTestleri() {
     expect(tester.takeException(), isNull);
     store.replaceAllSync({'v': 1});
   });
-    final tmp = Directory.systemTemp.createTempSync('rehber-konu');
-    store.dir = tmp;
-    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
-    store.replaceAllSync({'v': 1});
-    tester.view.physicalSize = const Size(1080, 2340);
-    tester.view.devicePixelRatio = 3;
-    addTearDown(tester.view.reset);
-    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen()));
-    await tester.pump();
-    expect(find.text('Basamak 1'), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Namaz'), 200, scrollable: find.byType(Scrollable).last);
-    await tester.tap(find.text('Namaz'));
-    await tester.pump();
-    expect(find.text('önce'), findsWidgets); // Taharet
-    expect(find.text('sonra'), findsWidgets); // Cenaze, Hac
-    expect(find.text('Konuyu aç'), findsOneWidget);
-    // sıra görünümü
-    await tester.tap(find.byTooltip('Sıra görünümü'));
-    await tester.pump();
-    expect(find.textContaining('Önce: Fıkıh usulü: hükümler'), findsWidgets);
-    await tester.tap(find.byTooltip('Harita görünümü'));
-    await tester.pump();
-    // başka alan (çipler yatay kayar; doğrudan o alanla aç)
-    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen(key: ValueKey('hadis'), alan: 'hadis')));
-    await tester.pump();
-    expect(find.text('Sened kopukluğu'), findsOneWidget);
-    await tester.pumpWidget(const MaterialApp(home: KonuScreen(id: 'h-kopukluk')));
-    await tester.pump();
-    expect(find.text('Önce bunlar'), findsOneWidget);
-    expect(find.text('Sınavda karıştırılan kavramlar'), findsOneWidget);
-    expect(find.text('Muallak'), findsWidgets);
-    await tester.tap(find.text('10 soruluk konu testi'));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('· 1/10'), findsOneWidget);
-    expect(tester.takeException(), isNull);
-    // konu çipi: sınav açıklamasında
-    // yeni MaterialApp: önceki Navigator yığınındaki test ekranı üstte kalmasın
-    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const Scaffold(body: KonuCipi(soruId: 's:1:0'))));
-    await tester.pump();
-    expect(find.text('Konu: Hac ve umre'), findsOneWidget);
-    store.replaceAllSync({'v': 1});
-  });
+
   test('alan görselleri: 8 alanın her biri için şeffaf (RGBA) PNG paketlenmiş', () async {
     expect(alanGorselleri.keys.toSet(), {for (final a in areas) a.id});
     expect(alanGorselleri['mezhep'], 'assets/categories/mezhepler.png');

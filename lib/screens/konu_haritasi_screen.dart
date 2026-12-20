@@ -73,7 +73,7 @@ class KonuHaritasiScreen extends StatefulWidget {
 class _KonuHaritasiScreenState extends State<KonuHaritasiScreen> {
   late String _alanId = widget.alan;
   late String? _secili = widget.secili;
-  String? _odak = widget.secili; // bir sonraki çizimde ortalanacak konu
+  late String? _odak = widget.secili; // bir sonraki çizimde ortalanacak konu
   bool _liste = false;
   KonuDurum? _filtre;
   final Set<String> _baglar = {'on'}; // ilk açılışta yalnız ön koşul çizgileri: sade görünüm
