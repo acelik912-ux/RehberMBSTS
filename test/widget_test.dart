@@ -863,8 +863,10 @@ void sinavTestleri() {
       await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: w));
       await tester.pump(const Duration(milliseconds: 100));
       // Alana göre test listesi sayfanın altında: tembel liste, kaydırınca kurulur
-      if (find.byType(AlanGorseli).evaluate().isEmpty) {
-        await tester.scrollUntilVisible(find.byType(AlanGorseli).first, 300, scrollable: find.byType(Scrollable).first);
+      if (w is QuizMenuScreen) {
+        await tester.scrollUntilVisible(find.text('Alana göre test'), 300, scrollable: find.byType(Scrollable).first);
+        await tester.drag(find.byType(Scrollable).first, const Offset(0, -300));
+        await tester.pump();
       }
       expect(find.byType(AlanGorseli), findsWidgets);
       expect(tester.takeException(), isNull);
