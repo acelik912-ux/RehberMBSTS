@@ -2349,7 +2349,6 @@ void konuSorusuVeTekrarTestleri() {
       }
       expect({for (final id in yeniler) (s.yanlisTekrar[id]!.basamak, s.yanlisTekrar[id]!.vade)}, {beklenen});
     }
-    expect([for (final id in yeniler) [s.yanlisTekrar[id]!.basamak, s.yanlisTekrar[id]!.vade]].toSet().length, 1);
     eskiYanlislariPlanla(s, agac, d0 + 18, testSorulari: c.questions);
     for (final id in bugunTekrarSorulari(s, d0 + 18)) {
       s.yanlisTekrarIsle(id, true, d0 + 18);
@@ -2612,6 +2611,8 @@ void konuSorusuVeTekrarTestleri() {
     expect(find.textContaining('“rehber_veri.bozuk-20261220-093000.json” adıyla saklandı'), findsOneWidget);
     expect(find.text('1 madde okundu · 0 sınav · 0 kart · 0 not'), findsOneWidget);
     expect(tester.takeException(), isNull);
+    await tester.ensureVisible(find.text('Bu yedekten geri yükle')); // küçük ekranda pencere içinde kaydırılır
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Bu yedekten geri yükle'));
     for (var k = 0; k < 30 && find.text('Kayıtlı veriler açılamadı').evaluate().isNotEmpty; k++) {
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
