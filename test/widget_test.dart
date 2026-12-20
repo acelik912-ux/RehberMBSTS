@@ -1740,7 +1740,8 @@ void gunlukEkranTestleri() {
   });
 
   testWidgets('Bugün kartı: yüzde, sıradaki adım; Devam et sırayla konuya, maddeye, konu sorularına ve sınava götürür; telafi süresi görünür', (tester) async {
-    final gp = await kur(tester, boyut: const Size(420, 2400));
+    // var olan madde/konu/sınav ekranlarına da geçildiği için geniş ekran (dar ekran ayrı testte)
+    final gp = await kur(tester, boyut: const Size(1000, 2400));
     final g0 = gp.hafta(gp.plan[2]).gunler[0];
     Future<void> kart(int gun) async {
       await tester.pumpWidget(uyg(Scaffold(body: ListView(padding: const EdgeInsets.all(16), children: [GunlukRotaKarti(gun: gun)]))));

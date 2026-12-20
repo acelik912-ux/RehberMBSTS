@@ -286,6 +286,33 @@ Widget _bolumBasligi(String s, {String? alt}) => Padding(
       ]),
     );
 
+/// Beyaz kart: içindeki liste satırlarının dokunma efekti görünsün diye Material üzerinde.
+class _Kart extends StatelessWidget {
+  final Widget child;
+  final Color? kenar;
+  final EdgeInsetsGeometry? padding;
+  final EdgeInsetsGeometry? margin;
+  const _Kart({super.key, required this.child, this.kenar, this.padding, this.margin});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: margin ?? EdgeInsets.zero,
+      child: Material(
+        color: Colors.white,
+        elevation: 1,
+        shadowColor: const Color(0x33173F33),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: BorderSide(color: kenar ?? const Color(0x1A173F33), width: kenar == null ? 1 : 2),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: padding == null ? child : Padding(padding: padding!, child: child),
+      ),
+    );
+  }
+}
+
 BoxDecoration _kartSusu({Color? kenar}) => BoxDecoration(
       color: Colors.white,
       borderRadius: BorderRadius.circular(18),
@@ -549,10 +576,10 @@ class _GunlukScreenState extends State<GunlukScreen> {
       else ...[
         if (geciken.isNotEmpty) ...[
           _bolumBasligi('Geciken işler (telafi)', alt: 'Bu haftanın önceki günlerinden, bugünün telafi payına sığanlar'),
-          Container(
+          _Kart(
             key: const ValueKey('gunluk-telafi'),
             padding: const EdgeInsets.symmetric(vertical: 6),
-            decoration: _kartSusu(kenar: _altin),
+            kenar: _altin,
             child: Column(children: [for (final i in geciken) _isSatiri(gp, i, alt: '${gunAdlari[i.gelinenGun!]} gününden')]),
           ),
         ],
@@ -615,11 +642,11 @@ class _GunlukScreenState extends State<GunlukScreen> {
     final ilk = l.where((i) => !i.bitti).firstOrNullIs;
     final satirli = a == RotaAdim.yeniKonu || a == RotaAdim.konuOgrenme || a == RotaAdim.soruCozumu;
     final renk = _durumRengi[d]!;
-    return Container(
+    return _Kart(
       key: ValueKey('adim-${a.index + 1}'),
       margin: const EdgeInsets.only(bottom: 10),
       padding: const EdgeInsets.fromLTRB(14, 14, 14, 10),
-      decoration: _kartSusu(kenar: d == _Durum.suruyor ? _mavi : null),
+      kenar: d == _Durum.suruyor ? _mavi : null,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
           CircleAvatar(
@@ -691,9 +718,8 @@ class _GunlukScreenState extends State<GunlukScreen> {
     );
   }
 
-  Widget _gorevKarti(GunlukRota r) => Container(
+  Widget _gorevKarti(GunlukRota r) => _Kart(
         padding: const EdgeInsets.symmetric(vertical: 4),
-        decoration: _kartSusu(),
         child: Column(children: [
           for (final g in r.gorevler)
             CheckboxListTile(
@@ -713,10 +739,9 @@ class _GunlukScreenState extends State<GunlukScreen> {
           ErtelemeNedeni.telafiPayi => 'Telafi payına sığmadı · pazara kaldı',
           ErtelemeNedeni.pazarSiniri => 'Bu haftaya sığmadı · listede duruyor',
         };
-    return Container(
+    return _Kart(
       key: const ValueKey('gunluk-ertelenen'),
       padding: const EdgeInsets.symmetric(vertical: 6),
-      decoration: _kartSusu(),
       child: Column(children: [
         for (final e in r.ertelenen)
           _isSatiri(gp, e.isi, alt: '${e.isi.gelinenGun != null ? '${gunAdlari[e.isi.gelinenGun!]} gününden · ' : ''}${neden(e.neden)}'),
@@ -757,9 +782,9 @@ class _GunlukScreenState extends State<GunlukScreen> {
         _not(Icons.check_circle_outline, 'Bu hafta geciken iş yok.')
       else ...[
         if (geciken.isNotEmpty)
-          Container(
+          _Kart(
             padding: const EdgeInsets.symmetric(vertical: 6),
-            decoration: _kartSusu(kenar: _altin),
+            kenar: _altin,
             child: Column(children: [for (final i in geciken) _isSatiri(gp, i, alt: '${gunAdlari[i.gelinenGun!]} gününden · bugün telafide')]),
           ),
         if (r.ertelenen.isNotEmpty) ...[const SizedBox(height: 8), _ertelenenKarti(gp, r)],
@@ -768,9 +793,8 @@ class _GunlukScreenState extends State<GunlukScreen> {
       if (kalan.maddeler.isEmpty && kalan.sinavlar.isEmpty)
         _not(Icons.check_circle_outline, 'Önceki haftalardan kalan iş yok.')
       else
-        Container(
+        _Kart(
           key: const ValueKey('gunluk-onceki'),
-          decoration: _kartSusu(),
           child: Theme(
             data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
             child: ExpansionTile(
@@ -806,11 +830,11 @@ class _GunlukScreenState extends State<GunlukScreen> {
             ? (p.soruKonulari.isEmpty ? (p.sinav != null ? 'Deneme günü' : 'Tekrar günü') : 'Haftanın tekrarı: konulardan karışık soru')
             : (sonHafta ? 'Sınav günü' : 'Telafi ve haftalık değerlendirme');
     final renk = oran == null ? _gri : (oran >= 1 ? _yesil : (oran > 0 ? _mavi : _gri));
-    return Container(
+    return _Kart(
       key: ValueKey('hafta-gun-$g'),
       margin: const EdgeInsets.only(bottom: 8),
       padding: const EdgeInsets.all(12),
-      decoration: _kartSusu(kenar: bugun ? _altin : null),
+      kenar: bugun ? _altin : null,
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
           Expanded(
@@ -967,9 +991,9 @@ class _BugununYanlislariScreenState extends State<BugununYanlislariScreen> {
     final p = y.id.split(':');
     final kaynak = y.id.startsWith('s:') && p.length == 3 ? 'Hazır sınav ${p[1]}, soru ${(int.tryParse(p[2]) ?? 0) + 1}' : 'Madde testi';
     final bakildi = _bakildi(y.id);
-    return Container(
+    return _Kart(
       margin: const EdgeInsets.only(bottom: 8),
-      decoration: _kartSusu(kenar: bakildi ? null : _turuncu),
+      kenar: bakildi ? null : _turuncu,
       child: Theme(
         data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
         child: ExpansionTile(
