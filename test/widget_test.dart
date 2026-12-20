@@ -2614,9 +2614,10 @@ void konuSorusuVeTekrarTestleri() {
     await tester.ensureVisible(find.text('Bu yedekten geri yükle')); // küçük ekranda pencere içinde kaydırılır
     await tester.pumpAndSettle();
     await tester.tap(find.text('Bu yedekten geri yükle'));
-    for (var k = 0; k < 30 && find.text('Kayıtlı veriler açılamadı').evaluate().isNotEmpty; k++) {
+    // dosya yazımı gerçek giriş/çıkışla biter: araya gerçek bekleme koyarak ilerlet
+    for (var k = 0; k < 40 && find.textContaining('yedeğinden geri yüklendi').evaluate().isEmpty; k++) {
       await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
-      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 50));
     }
     await tester.pumpAndSettle();
     expect(find.text('Kayıtlı veriler açılamadı'), findsNothing);

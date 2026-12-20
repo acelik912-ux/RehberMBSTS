@@ -31,6 +31,8 @@ class VeriKurtarmaPenceresi extends StatefulWidget {
 }
 
 class _VeriKurtarmaPenceresiState extends State<VeriKurtarmaPenceresi> {
+  // Pencere açıldığındaki durum: geri yükleme sürerken (kayıt bitene kadar) içerik boşalmasın.
+  final _sorun = store.veriSorunu;
   bool _mesgul = false;
   String? _hata;
 
@@ -50,7 +52,7 @@ class _VeriKurtarmaPenceresiState extends State<VeriKurtarmaPenceresi> {
 
   @override
   Widget build(BuildContext context) {
-    final s = store.veriSorunu;
+    final s = _sorun;
     if (s == null) return const SizedBox.shrink();
     final ad = s.bozukKopya?.split('/').last;
     return AlertDialog(
