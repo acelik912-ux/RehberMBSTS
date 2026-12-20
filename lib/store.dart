@@ -55,6 +55,105 @@ class CardState {
 
 const boxDays = [0, 1, 3, 7, 21, 45]; // kutu -> sonraki tekrar aralığı (gün)
 
+// ---------------- akıllı günlük çalışma: veri ----------------
+// İşin bitip bitmediği eski alanlardan (read, sinav, cards, visual) okunur; aşağıdakiler yalnızca
+// "hangi gün" bilgisini ve günlük çalışmaya özgü kayıtları ekler. Hepsi rehber_veri.json içinde yeni
+// anahtarlar (gl, ks, yt, ga); eski dosyalarda yoktur, boş kabul edilir.
+
+/// Bir günde yapılanlar. Soru kimlikleri: 's:<sınav>:<sıra>' hazır sınav, 't:<metin anahtarı>' madde testi/deneme sorusu.
+class GunKaydi {
+  final Set<String> maddeler; // açılan maddeler
+  final Set<String> konular; // açılan konu sayfaları
+  int kart; // değerlendirilen tekrar kartı sayısı
+  final Map<String, bool> sinavCevap; // hazır sınav ekranında cevaplanan soru → doğru mu
+  final Map<String, bool> soruCevap; // konu testi, madde testi, deneme, yanlış tekrarı → doğru mu
+  final Set<String> bakilan; // yanlış analizinde açıklamasına bakılan ya da "öğrendim" denen soru
+  final Set<String> tekrarEdilen; // zamanı gelmiş yanlış tekrarlarından bugün çözülenler
+  final List<String> secilen; // günün konu soruları (seçildiği gibi saklanır)
+  int saniye;
+  bool kapandi;
+  String not;
+
+  GunKaydi({
+    Set<String>? maddeler,
+    Set<String>? konular,
+    this.kart = 0,
+    Map<String, bool>? sinavCevap,
+    Map<String, bool>? soruCevap,
+    Set<String>? bakilan,
+    Set<String>? tekrarEdilen,
+    List<String>? secilen,
+    this.saniye = 0,
+    this.kapandi = false,
+    this.not = '',
+  })  : maddeler = maddeler ?? {},
+        konular = konular ?? {},
+        sinavCevap = sinavCevap ?? {},
+        soruCevap = soruCevap ?? {},
+        bakilan = bakilan ?? {},
+        tekrarEdilen = tekrarEdilen ?? {},
+        secilen = secilen ?? [];
+
+  static Map<String, bool> _cevaplar(Object? v) =>
+      ((v as Map?) ?? const {}).map((k, x) => MapEntry(k as String, x == 1 || x == true));
+
+  factory GunKaydi.fromJson(Map<String, dynamic> j) => GunKaydi(
+        maddeler: Set<String>.from(j['m'] ?? const []),
+        konular: Set<String>.from(j['kn'] ?? const []),
+        kart: (j['kr'] as num?)?.toInt() ?? 0,
+        sinavCevap: _cevaplar(j['s']),
+        soruCevap: _cevaplar(j['q']),
+        bakilan: Set<String>.from(j['y'] ?? const []),
+        tekrarEdilen: Set<String>.from(j['te'] ?? const []),
+        secilen: List<String>.from(j['sec'] ?? const []),
+        saniye: (j['sn'] as num?)?.toInt() ?? 0,
+        kapandi: j['kp'] == true,
+        not: (j['n'] ?? '') as String,
+      );
+
+  Map<String, dynamic> toJson() => {
+        if (maddeler.isNotEmpty) 'm': maddeler.toList(),
+        if (konular.isNotEmpty) 'kn': konular.toList(),
+        if (kart > 0) 'kr': kart,
+        if (sinavCevap.isNotEmpty) 's': sinavCevap.map((k, v) => MapEntry(k, v ? 1 : 0)),
+        if (soruCevap.isNotEmpty) 'q': soruCevap.map((k, v) => MapEntry(k, v ? 1 : 0)),
+        if (bakilan.isNotEmpty) 'y': bakilan.toList(),
+        if (tekrarEdilen.isNotEmpty) 'te': tekrarEdilen.toList(),
+        if (secilen.isNotEmpty) 'sec': secilen,
+        if (saniye > 0) 'sn': saniye,
+        if (kapandi) 'kp': true,
+        if (not.isNotEmpty) 'n': not,
+      };
+}
+
+/// Madde testi/deneme sorusunun günlük kayıttaki kimliği (Yanlışlarım'daki metin anahtarıyla aynı).
+String testSoruKimligi(Question q) => 't:${qKey(q)}';
+
+/// Konu testinde çözülen hazır sınav sorusu. Sınav cevaplarına (Store.sinav) yazılmaz: sınav yarım başlanmış görünmesin.
+class KonuCevap {
+  final int cevap, gun;
+  const KonuCevap(this.cevap, this.gun);
+}
+
+/// Yanlış sorunun aralıklı tekrarı: yanlıştan 1 gün, sonra 3, sonra 7 gün sonra yeniden sorulur.
+const yanlisAraliklari = [1, 3, 7];
+
+class YanlisTekrar {
+  final int basamak; // 0..2; 3 = üç aralığı da doğru geçti
+  final int vade; // gün numarası
+  const YanlisTekrar(this.basamak, this.vade);
+  bool get tamam => basamak >= yanlisAraliklari.length;
+}
+
+/// Cevaptan sonra tekrar durumunun yeni hâli. Yanlışta başa döner; doğruda (zamanı gelmişse) bir basamak ilerler.
+/// Zamanından önce doğru çözmek basamağı ilerletmez. null: tekrar kaydı gerekmez.
+YanlisTekrar? yanlisTekrarSonraki(YanlisTekrar? eski, bool dogru, int bugun) {
+  if (!dogru) return YanlisTekrar(0, bugun + yanlisAraliklari[0]);
+  if (eski == null || eski.tamam || eski.vade > bugun) return eski;
+  final b = eski.basamak + 1;
+  return b >= yanlisAraliklari.length ? YanlisTekrar(b, eski.vade) : YanlisTekrar(b, bugun + yanlisAraliklari[b]);
+}
+
 String qKey(Question q) => q.text.length > 70 ? q.text.substring(0, 70) : q.text;
 
 int today() => DateTime.now().difference(DateTime(2024)).inDays;
@@ -81,6 +180,12 @@ class Store extends ChangeNotifier {
   final Map<String, List<Bubble>> bubbles = {}; // sayfa anahtarı (ör. e:abdest, home) -> baloncuk notlar
   final Map<String, CardState> dilCards = {}; // 'satırId|dilNo' -> aralıklı tekrar kartı
   final Map<String, bool> visual = {}; // kapalı şema kutusu / saray durağı -> bildim mi
+  // akıllı günlük çalışma (yeni alanlar; eski dosyalarda yok)
+  final Map<int, GunKaydi> gunluk = {}; // gün numarası -> o gün yapılanlar
+  final Map<String, KonuCevap> konuCevap = {}; // konu testinde çözülen hazır sınav sorusu -> son cevap
+  final Map<String, YanlisTekrar> yanlisTekrar = {}; // yanlış soru -> 1-3-7 gün tekrar basamağı
+  int gunlukHedef = 180; // dakika
+  int? gunlukBaslangic; // günlük rotanın ilk açıldığı gün (öncesi "kayıt yok", geciken sayılmaz)
 
   File get _file => File('${dir.path}/rehber_veri.json');
 
@@ -149,6 +254,35 @@ class Store extends ChangeNotifier {
     visual
       ..clear()
       ..addAll(((j['vk'] as Map?) ?? const {}).map((k, v) => MapEntry(k as String, v == true)));
+    // Yeni alanlar: biri bozuk olsa bile eski veriler ve öteki alanlar yüklenir.
+    gunluk.clear();
+    konuCevap.clear();
+    yanlisTekrar.clear();
+    gunlukHedef = 180;
+    gunlukBaslangic = null;
+    _guvenli(() => gunluk.addAll(((j['gl'] as Map?) ?? const {})
+        .map((k, v) => MapEntry(int.parse(k as String), GunKaydi.fromJson(Map<String, dynamic>.from(v as Map))))));
+    _guvenli(() => konuCevap.addAll(((j['ks'] as Map?) ?? const {}).map((k, v) {
+          final l = v as List;
+          return MapEntry(k as String, KonuCevap((l[0] as num).toInt(), (l[1] as num).toInt()));
+        })));
+    _guvenli(() => yanlisTekrar.addAll(((j['yt'] as Map?) ?? const {}).map((k, v) {
+          final l = v as List;
+          return MapEntry(k as String, YanlisTekrar((l[0] as num).toInt(), (l[1] as num).toInt()));
+        })));
+    _guvenli(() {
+      final ga = (j['ga'] as Map?) ?? const {};
+      gunlukHedef = (ga['h'] as num?)?.toInt() ?? 180;
+      gunlukBaslangic = (ga['b'] as num?)?.toInt();
+    });
+  }
+
+  static void _guvenli(void Function() f) {
+    try {
+      f();
+    } catch (e) {
+      debugPrint('günlük çalışma verisi okunamadı: $e');
+    }
   }
 
   Map<String, dynamic> toJson() => {
@@ -170,6 +304,10 @@ class Store extends ChangeNotifier {
         'att': attach,
         'bb': bubbles.map((k, v) => MapEntry(k, v.map((b) => b.toJson()).toList())),
         'wc': dilCards.map((k, v) => MapEntry(k, v.toJson())),
+        if (gunluk.isNotEmpty) 'gl': {for (final e in gunluk.entries) '${e.key}': e.value.toJson()},
+        if (konuCevap.isNotEmpty) 'ks': konuCevap.map((k, v) => MapEntry(k, [v.cevap, v.gun])),
+        if (yanlisTekrar.isNotEmpty) 'yt': yanlisTekrar.map((k, v) => MapEntry(k, [v.basamak, v.vade])),
+        if (gunlukHedef != 180 || gunlukBaslangic != null) 'ga': {'h': gunlukHedef, if (gunlukBaslangic != null) 'b': gunlukBaslangic},
       };
 
   Future<void> save() async {
@@ -194,6 +332,7 @@ class Store extends ChangeNotifier {
 
   void visit(String id) {
     read.add(id);
+    gunKaydi().maddeler.add(id);
     history.remove(id);
     history.insert(0, id);
     if (history.length > 30) history.removeLast();
@@ -363,6 +502,7 @@ class Store extends ChangeNotifier {
     if (c == null) return;
     c.box = known ? (c.box + 1).clamp(1, 5) : 1;
     c.due = today() + (known ? boxDays[c.box] : 0);
+    gunKaydi().kart++;
     save();
   }
 
@@ -408,6 +548,7 @@ class Store extends ChangeNotifier {
 
   void markQuiz(Question q, bool right) {
     final k = qKey(q);
+    gunKaydi().soruCevap[testSoruKimligi(q)] = right;
     if (right) {
       if (quizWrong.containsKey(k)) quizWrong[k] = (quizWrong[k]! - 1).clamp(0, 99);
       if (quizWrong[k] == 0) quizWrong.remove(k);
@@ -422,6 +563,7 @@ class Store extends ChangeNotifier {
   bool sinavOgrenildi(int n, int i) => visual['sy:$n:$i'] == true;
   void sinavOgrendim(int n, int i) {
     visual['sy:$n:$i'] = true;
+    gunKaydi().bakilan.add('s:$n:$i');
     save();
   }
 
@@ -430,13 +572,16 @@ class Store extends ChangeNotifier {
   /// Yanlışlarım'da "öğrendim" denen test sorusu listeden çıkar.
   void testOgrendim(Question q) {
     quizWrong.remove(qKey(q));
+    gunKaydi().bakilan.add(testSoruKimligi(q));
     save();
   }
 
   /// Deneme sonucunu kaydeder; yanlış ve boş soruları "Yanlışlarım"a ekler.
   Future<void> addDeneme(DenemeResult d, List<Question> qs, List<int?> answers) async {
+    final g = gunKaydi();
     for (var i = 0; i < qs.length; i++) {
       final k = qKey(qs[i]);
+      g.soruCevap[testSoruKimligi(qs[i])] = answers[i] == qs[i].answer;
       if (answers[i] == qs[i].answer) {
         if (quizWrong.containsKey(k)) quizWrong[k] = (quizWrong[k]! - 1).clamp(0, 99);
         if (quizWrong[k] == 0) quizWrong.remove(k);
@@ -448,6 +593,66 @@ class Store extends ChangeNotifier {
     denemeler.insert(0, d);
     if (denemeler.length > 50) denemeler.removeLast();
     await save();
+  }
+
+  // ---------------- akıllı günlük çalışma ----------------
+  /// O günün kaydı (yoksa açılır).
+  GunKaydi gunKaydi([int? gun]) => gunluk.putIfAbsent(gun ?? today(), () => GunKaydi());
+
+  /// Günlük rota ilk açıldığında çağrılır; öncesindeki günler geciken sayılmaz.
+  void gunlukBaslat([int? gun]) {
+    if (gunlukBaslangic != null) return;
+    gunlukBaslangic = gun ?? today();
+    save();
+  }
+
+  void gunlukHedefKaydet(int dakika) {
+    gunlukHedef = dakika.clamp(30, 900);
+    notifyListeners();
+    save();
+  }
+
+  void gunlukKonuAcildi(String konuId) {
+    gunKaydi().konular.add(konuId);
+    save();
+  }
+
+  /// Hazır sınav ekranında cevaplanan soru (çağıran kaydeder).
+  void gunlukSinavCevap(int n, int i, bool dogru) => gunKaydi().sinavCevap['s:$n:$i'] = dogru;
+
+  void gunlukBakildi(String soruId) {
+    gunKaydi().bakilan.add(soruId);
+    save();
+  }
+
+  /// Konu testinde çözülen hazır sınav sorusu: yalnızca konuCevap ve günlük kayda yazılır, sınav cevaplarına yazılmaz.
+  void konuCevapKaydet(String soruId, int cevap, bool dogru) {
+    konuCevap[soruId] = KonuCevap(cevap, today());
+    gunKaydi().soruCevap[soruId] = dogru;
+    yanlisTekrarIsle(soruId, dogru);
+    notifyListeners();
+    save();
+  }
+
+  /// Yanlış sorunun 1-3-7 gün tekrarını cevaba göre ilerletir ya da başa alır (çağıran kaydeder).
+  void yanlisTekrarIsle(String soruId, bool dogru, [int? gun]) {
+    final g = gun ?? today();
+    final eski = yanlisTekrar[soruId];
+    if (eski != null && !eski.tamam && eski.vade <= g) gunKaydi(g).tekrarEdilen.add(soruId);
+    final yeni = yanlisTekrarSonraki(eski, dogru, g);
+    if (yeni == null) {
+      yanlisTekrar.remove(soruId);
+    } else {
+      yanlisTekrar[soruId] = yeni;
+    }
+  }
+
+  void gunuKapat(String not) {
+    final g = gunKaydi();
+    g.kapandi = true;
+    g.not = not;
+    notifyListeners();
+    save();
   }
 
   // ---------------- yedek ----------------

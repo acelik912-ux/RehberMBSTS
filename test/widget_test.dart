@@ -51,9 +51,11 @@ import 'package:rehber_mbsts/dil_hikaye.dart';
 import 'package:rehber_mbsts/konu.dart';
 import 'package:rehber_mbsts/konu_durum.dart';
 import 'package:rehber_mbsts/screens/konu_haritasi_screen.dart';
+import 'package:rehber_mbsts/gunluk.dart';
 
 void main() {
   sinavTestleri();
+  gunlukTestleri();
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('içerik yüklenir, bütün bağlantılar ve soru konuları var olan maddelere gider', () async {
@@ -1037,6 +1039,624 @@ void sinavTestleri() {
     await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: AreaScreen(area: areaById('fikih'))));
     await tester.pump(const Duration(milliseconds: 100));
     expect(find.text('Sınavda 20 soru'), findsOneWidget);
+    store.replaceAllSync({'v': 1});
+  });
+}
+
+// ---------------------------------------------------------------- akıllı günlük çalışma (A aşaması)
+
+void gunlukTestleri() {
+  Future<(GunlukPlan, Content)> kur() async {
+    final c = await Content.load();
+    final plan = await PlanHafta.yukle();
+    final agac = await KonuAgaci.yukle();
+    return (GunlukPlan(plan, agac, (m) => maddeDakikasi(c.entries[m])), c);
+  }
+
+  Store yeniStore() {
+    final s = Store();
+    s.dir = Directory.systemTemp.createTempSync('rehber-gunluk');
+    s.imgDir = Directory('${s.dir.path}/gorseller')..createSync();
+    return s;
+  }
+
+  // 3. hafta (21–27 Aralık 2026): pazartesi sınavı 13
+  final pzt = gunNo(DateTime(2026, 12, 21));
+
+  // eski sürümün yazdığı biçimde, bütün eski alanları dolu bir veri dosyası
+  Map<String, dynamic> eskiDosya() => jsonDecode(jsonEncode({
+        'v': 1,
+        'notes': [
+          {'id': 'n1', 'e': 'abdest-gusul-farzlari', 't': 'not', 'i': [], 'c': 5}
+        ],
+        'custom': [],
+        'overrides': {'teyemmum': 'düzenlenmiş metin'},
+        'cards': {
+          'abdest-gusul-farzlari': {'b': 2, 'd': 1000}
+        },
+        'fav': ['teyemmum'],
+        'read': ['abdest-gusul-farzlari'],
+        'qw': {'Soru metni': 2},
+        'hist': ['abdest-gusul-farzlari'],
+        'tts': 0.6,
+        'ttsv': '',
+        'rem': {'on': true, 'h': 21, 'm': 0},
+        'dnm': [
+          {
+            't': 1,
+            's': 3000,
+            'a': {
+              'fikih': [15, 3, 2]
+            }
+          }
+        ],
+        'snv': {'13': List.filled(60, 1)},
+        'vk': {'pl:3:0': true, 'sy:13:4': true, 'kd:f-namaz:o': true},
+        'att': {},
+        'bb': {},
+        'wc': {
+          'x|0': {'b': 1, 'd': 1}
+        },
+      })) as Map<String, dynamic>;
+
+  test('günlük çalışma 1: tarih → hafta ve gün; plandan önce/sonra rota yok, 4 Nisan sınav günü', () async {
+    final (gp, c) = await kur();
+    expect(gp.konum(gunNo(DateTime(2026, 12, 6))), isNull);
+    final k1 = gp.konum(gunNo(DateTime(2026, 12, 7)))!;
+    expect([k1.hafta.no, k1.gun], [1, 0]);
+    final k2 = gp.konum(gunNo(DateTime(2026, 12, 20)))!;
+    expect([k2.hafta.no, k2.gun], [2, 6]);
+    final k3 = gp.konum(pzt)!;
+    expect([k3.hafta.no, k3.gun, k3.haftaBasi], [3, 0, pzt]);
+    final k4 = gp.konum(gunNo(DateTime(2027, 3, 29)))!;
+    expect([k4.hafta.no, k4.gun, k4.sinavGunu], [17, 0, false]);
+    final k5 = gp.konum(gunNo(DateTime(2027, 4, 4)))!;
+    expect([k5.hafta.no, k5.gun, k5.sinavGunu], [17, 6, true]);
+    expect(gp.konum(gunNo(DateTime(2027, 4, 5))), isNull);
+    expect(gunTarihi(gunNo(DateTime(2027, 2, 28))), DateTime(2027, 2, 28));
+    expect(gunNo(DateTime(2026, 12, 20, 23, 59)), gunNo(DateTime(2026, 12, 20)));
+    expect(gunNo(DateTime.now()), today(), reason: 'tekrar kartlarıyla aynı gün sayımı');
+    final s = yeniStore();
+    expect(gunlukRota(gp, s, gunNo(DateTime(2026, 12, 6)), testSorulari: c.questions), isNull);
+    expect(gunlukRota(gp, s, gunNo(DateTime(2027, 4, 5)), testSorulari: c.questions), isNull);
+    final r = gunlukRota(gp, s, gunNo(DateTime(2027, 4, 4)), testSorulari: c.questions)!;
+    expect(r.sinavGunu, isTrue);
+    expect(r.hepsi, isEmpty);
+  });
+
+  test('günlük çalışma 2: her haftanın maddeleri günlere tam bir kez dağılır, ön koşul önce gelir, 9 ek konu onaylanan haftada', () async {
+    final (gp, c) = await kur();
+    final agac = gp.agac;
+    final plandaki = {for (final h in gp.plan) ...h.maddeler};
+    final ekTum = <String>[];
+    final tumKonular = <String>{};
+    for (final h in gp.plan) {
+      final b = gp.hafta(h);
+      expect(b.gunler.length, 7);
+      final gunMaddeleri = [for (final g in b.gunler) ...g.maddeler];
+      final ekBuHafta = [for (final e in ekKonular) if (e.hafta == h.no) ...gp.ekMaddeler[e.konu]!];
+      expect(gunMaddeleri.length, gunMaddeleri.toSet().length, reason: 'hafta ${h.no}: bir madde iki kez');
+      expect(gunMaddeleri.toSet(), {...h.maddeler, ...ekBuHafta}, reason: 'hafta ${h.no}: eksik ya da fazla madde');
+      expect(b.maddeler.toSet(), gunMaddeleri.toSet());
+      expect(b.gunler[5].maddeler, isEmpty);
+      expect(b.gunler[6].maddeler, isEmpty);
+      expect(b.gunler[5].soruKonulari, b.konular, reason: 'cumartesi haftanın konularından soru');
+      expect(b.gunler[6].konular, isEmpty);
+      expect(b.gunler[6].soruKonulari, isEmpty);
+      if (h.no >= 16) expect(gunMaddeleri, isEmpty);
+      if (h.maddeler.length >= 5) {
+        expect(b.gunler.take(5).every((g) => g.maddeler.isNotEmpty), isTrue, reason: 'hafta ${h.no}: boş iş günü');
+      }
+      for (final m in gunMaddeleri) {
+        expect(c.entries.containsKey(m), isTrue, reason: m);
+      }
+      ekTum.addAll(ekBuHafta);
+      tumKonular.addAll(b.konular);
+      int? ilkGun(String k) {
+        for (final g in b.gunler.take(5)) {
+          if (g.konular.contains(k)) return g.gun;
+        }
+        return null;
+      }
+
+      for (final k in b.konular) {
+        for (final o in agac.konu(k)!.onKosul) {
+          final go = ilkGun(o), gk = ilkGun(k);
+          if (go != null && gk != null) expect(go, lessThanOrEqualTo(gk), reason: 'hafta ${h.no}: ön koşul $o, $k konusundan sonra');
+        }
+      }
+      for (final e in ekKonular.where((e) => e.hafta == h.no)) {
+        expect(b.konular, contains(e.konu), reason: 'hafta ${h.no}: ek konu ${e.konu}');
+        if (e.sonra == null) {
+          expect(ilkGun(e.konu), 0, reason: e.konu);
+        } else {
+          expect(ilkGun(e.sonra!), isNotNull, reason: '${e.konu} bağlı konusu ${e.sonra} bu hafta yok');
+          expect(ilkGun(e.konu)!, greaterThanOrEqualTo(ilkGun(e.sonra!)!), reason: e.konu);
+        }
+      }
+    }
+    // ek maddeler: hiçbiri planda değil, her biri bir kez, 9 ek konunun plan dışı bütün maddeleri
+    expect(ekTum.where(plandaki.contains), isEmpty);
+    expect(ekTum.length, ekTum.toSet().length);
+    expect(ekTum.toSet(), {
+      for (final e in ekKonular)
+        for (final m in agac.konu(e.konu)!.maddeler)
+          if (!plandaki.contains(m)) m
+    });
+    // 57 plan konusu + 9 ek konu = 66 alt konunun hepsi bir haftada
+    expect(ekKonular.length, 9);
+    expect(tumKonular, agac.konular.keys.toSet());
+  });
+
+  test('günlük çalışma 3: 1–16. haftada pazartesi–cumartesi günde bir sınav, 17. haftada 97–100 ilk dört gün; 100 sınav bir kez', () async {
+    final (gp, _) = await kur();
+    final hepsi = <int>[];
+    for (final h in gp.plan) {
+      final b = gp.hafta(h);
+      for (var g = 0; g < 7; g++) {
+        expect(b.gunler[g].sinav, g < 6 && g < h.sinavlar.length ? h.sinavlar[g] : null, reason: 'hafta ${h.no} gün $g');
+      }
+      final l = [for (final g in b.gunler) if (g.sinav != null) g.sinav!];
+      expect(l, h.sinavlar);
+      hepsi.addAll(l);
+    }
+    expect(hepsi.length, 100);
+    expect(hepsi.toSet().length, 100);
+    expect([for (final g in gp.hafta(gp.plan[15]).gunler) g.sinav], [91, 92, 93, 94, 95, 96, null]);
+    expect([for (final g in gp.hafta(gp.plan.last).gunler) g.sinav], [97, 98, 99, 100, null, null, null]);
+  });
+
+  test('günlük çalışma 4: bitti bilgisi var olan kayıtlardan; konu sayfası maddeyi okunmuş saymaz, kart kendiliğinden eklenmez', () async {
+    final (gp, c) = await kur();
+    final s = yeniStore();
+    s.gunlukBaslangic = pzt;
+    GunlukRota rota() => gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    var r = rota();
+    final g0 = gp.hafta(r.konum.hafta).gunler[0];
+    expect(r.konum.hafta.no, 3);
+    expect(g0.sinav, 13);
+    expect(r.adimIsleri(RotaAdim.yeniKonu).map((i) => i.id), [for (final k in g0.konular) 'konu:$k']);
+    expect(r.adimIsleri(RotaAdim.konuOgrenme).map((i) => i.id), [for (final m in g0.maddeler) 'madde:$m']);
+    expect(r.isler.map((i) => i.id), containsAll(['konusoru', 'sinav:13:1', 'sinav:13:2', 'gunsonu']));
+    expect(r.isler.firstWhere((i) => i.id == 'konusoru').adet, konuSoruAdedi);
+    expect(r.yuzde, 0);
+    expect(r.hafifletildi, isFalse);
+    // adımlar sırasıyla
+    final sira = [for (final i in r.isler) i.adim.index];
+    expect(sira, [...sira]..sort());
+    // konu sayfasını açmak maddeyi okunmuş saymaz
+    s.gunKaydi(pzt).konular.addAll(g0.konular);
+    r = rota();
+    expect(r.adimIsleri(RotaAdim.yeniKonu).every((i) => i.bitti), isTrue);
+    expect(r.adimIsleri(RotaAdim.konuOgrenme).any((i) => i.bitti), isFalse);
+    // madde okununca (var olan read alanı) biter
+    s.read.addAll(g0.maddeler);
+    r = rota();
+    expect(r.adimIsleri(RotaAdim.konuOgrenme).every((i) => i.bitti), isTrue);
+    // özellikten önce çözülmüş sınav bitmiş sayılır; yarım sınav yarım
+    s.sinav[13] = List.filled(60, 0);
+    r = rota();
+    expect(r.isler.where((i) => i.id.startsWith('sinav:13:')).every((i) => i.bitti), isTrue);
+    s.sinav[13] = [...List.filled(45, 1), ...List.filled(15, -1)];
+    r = rota();
+    expect(r.isler.firstWhere((i) => i.id == 'sinav:13:1').bitti, isTrue);
+    expect(r.isler.firstWhere((i) => i.id == 'sinav:13:2').tamam, closeTo(0.5, 1e-9));
+    // tekrar kartı: zamanı gelen yoksa adım yok; varsa bekler, değerlendirilince biter
+    expect(r.isler.any((i) => i.id == 'kartlar'), isFalse);
+    s.cards['teyemmum'] = CardState(1, pzt);
+    r = rota();
+    expect([r.isler.firstWhere((i) => i.id == 'kartlar').adet, r.isler.firstWhere((i) => i.id == 'kartlar').tamam], [1, 0]);
+    s.cards['teyemmum']!.due = pzt + 3;
+    s.gunKaydi(pzt).kart = 1;
+    r = rota();
+    expect(r.isler.firstWhere((i) => i.id == 'kartlar').bitti, isTrue);
+    // maddeler tekrar kartlarına kendiliğinden eklenmedi
+    expect(s.cards.keys, ['teyemmum']);
+    // konu soruları: bugünün konularından cevaplananlar sayılır, başka konudan sayılmaz
+    final konuSorusu = gp.agac.konuSorulari(g0.konular.last).first;
+    final baskaKonu = gp.agac.konuSorulari('s-hicret').isNotEmpty ? gp.agac.konuSorulari('s-hicret').first : gp.agac.konuSorulari('s-medine').first;
+    s.gunKaydi(pzt).soruCevap[konuSorusu] = true;
+    s.gunKaydi(pzt).soruCevap[baskaKonu] = true;
+    r = rota();
+    expect(r.isler.firstWhere((i) => i.id == 'konusoru').tamam, closeTo(1 / konuSoruAdedi, 1e-9));
+    // sınav ekranındaki cevap konu sorusu sayılmaz
+    s.gunKaydi(pzt).sinavCevap['s:13:0'] = true;
+    r = rota();
+    expect(r.isler.firstWhere((i) => i.id == 'konusoru').tamam, closeTo(1 / konuSoruAdedi, 1e-9));
+    // gün sonu
+    s.gunKaydi(pzt).kapandi = true;
+    r = rota();
+    expect(r.isler.firstWhere((i) => i.id == 'gunsonu').bitti, isTrue);
+    // yüzde dakikaya göre
+    expect(r.yuzde, closeTo(r.biten / r.toplam, 1e-9));
+    expect(r.yuzde, inExclusiveRange(0, 1));
+  });
+
+  test('günlük çalışma 5: takvim kaymaz; geciken iş telafi payına (hedefin %30\'u), sığmayan pazara; geçen hafta ve başlangıç öncesi geciken sayılmaz', () async {
+    final (gp, c) = await kur();
+    final s = yeniStore();
+    s.gunlukBaslangic = pzt;
+    final sal = pzt + 1;
+    var r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
+    final b = gp.hafta(r.konum.hafta);
+    // bugünün kendi işleri yerinde
+    expect(r.isler.where((i) => i.adim == RotaAdim.konuOgrenme).map((i) => i.id), [for (final m in b.gunler[1].maddeler) 'madde:$m']);
+    expect(r.isler.map((i) => i.id), containsAll(['sinav:14:1', 'sinav:14:2']));
+    // dünün işleri ya telafide ya ertelenende: hiçbiri kaybolmaz
+    final dun = [for (final k in b.gunler[0].konular) 'konu:$k', for (final m in b.gunler[0].maddeler) 'madde:$m', 'sinav:13:1', 'sinav:13:2'];
+    final telafi = r.telafi.map((i) => i.id).toSet(), ert = r.ertelenen.map((e) => e.isi.id).toSet();
+    for (final id in dun) {
+      expect(telafi.contains(id) || ert.contains(id), isTrue, reason: id);
+    }
+    expect(telafi.length + ert.length, dun.length);
+    expect(r.telafi.fold(0.0, (a, i) => a + i.kalan), lessThanOrEqualTo(180 * telafiPayi + 1e-9));
+    expect(r.telafi.every((i) => i.gelinenGun == 0), isTrue);
+    // maddeler sınavdan önce gelir; 45 dakikalık sınav yarısı payı aşar, pazara kalır
+    expect(telafi, containsAll([for (final m in b.gunler[0].maddeler) 'madde:$m']));
+    expect(r.ertelenen.map((e) => (e.isi.id, e.neden)), containsAll([('sinav:13:1', ErtelemeNedeni.telafiPayi), ('sinav:13:2', ErtelemeNedeni.telafiPayi)]));
+    // bugün bitirilen geciken iş bugünün emeği: rotada bitti görünür
+    final ilk = b.gunler[0].maddeler.first;
+    s.read.add(ilk);
+    s.gunKaydi(sal).maddeler.add(ilk);
+    r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
+    expect(r.telafi.firstWhere((i) => i.id == 'madde:$ilk').bitti, isTrue);
+    // daha önce (bugün değil) bitirilen geciken sayılmaz
+    final ikinci = b.gunler[0].maddeler[1];
+    s.read.add(ikinci);
+    r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
+    expect(r.hepsi.any((i) => i.id == 'madde:$ikinci'), isFalse);
+    // başlangıç bugünse ya da hiç başlamadıysa geciken yok
+    s.gunlukBaslangic = sal;
+    r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
+    expect([r.telafi, r.ertelenen], [isEmpty, isEmpty]);
+    s.gunlukBaslangic = null;
+    r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
+    expect([r.telafi, r.ertelenen], [isEmpty, isEmpty]);
+    // geçen haftadan başlansa da geçen haftanın işleri rotaya girmez
+    s.gunlukBaslangic = pzt - 7;
+    r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
+    expect([...r.telafi.map((i) => i.id), ...r.ertelenen.map((e) => e.isi.id)].toSet().difference(dun.toSet()), isEmpty);
+    final kalan = oncekiHaftalardanKalan(gp, s, sal);
+    expect(kalan.sinavlar, [for (var n = 1; n <= 12; n++) n]);
+    expect(kalan.maddeler.toSet(), {...gp.plan[0].maddeler, ...gp.plan[1].maddeler});
+    // pazar: haftanın geciken işleri bir günlük hedefe kadar; fazlası listede (pazarSiniri)
+    s.gunlukBaslangic = pzt;
+    r = gunlukRota(gp, s, pzt + 6, testSorulari: c.questions)!;
+    expect(r.telafi.fold(0.0, (a, i) => a + i.kalan), lessThanOrEqualTo(180 + 1e-9));
+    expect(r.ertelenen, isNotEmpty);
+    expect(r.ertelenen.every((e) => e.neden == ErtelemeNedeni.pazarSiniri), isTrue);
+    final hafta = <String>{
+      for (var g = 0; g < 6; g++) ...[
+        for (final k in b.gunler[g].konular) 'konu:$k',
+        for (final m in b.gunler[g].maddeler) if (m != ilk && m != ikinci) 'madde:$m',
+        if (b.gunler[g].sinav != null) ...['sinav:${b.gunler[g].sinav}:1', 'sinav:${b.gunler[g].sinav}:2'],
+      ]
+    };
+    expect({...r.telafi.map((i) => i.id), ...r.ertelenen.map((e) => e.isi.id)}, hafta);
+    expect(r.isler.where((i) => i.adim == RotaAdim.konuOgrenme || i.id.startsWith('sinav:')), isEmpty, reason: 'pazar yeni iş yok');
+  });
+
+  test('günlük çalışma 6: hedef aşılınca önce konu soruları 5\'e iner, sonra başlanmamış sınav yarıları ertelenir; yeni konu, madde, kart ve yanlış düşmez', () async {
+    final (gp, c) = await kur();
+    final s = yeniStore();
+    s.gunlukBaslangic = pzt;
+    s.cards['teyemmum'] = CardState(1, pzt);
+    s.gunKaydi(pzt).sinavCevap['s:5:5'] = false; // bugünün bir yanlışı
+    final tam = gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    expect(tam.hafifletildi, isFalse);
+    expect(tam.toplam, lessThanOrEqualTo(180));
+    s.gunlukHedefKaydet(60);
+    expect(s.gunlukHedef, 60);
+    var r = gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    expect(r.hafifletildi, isTrue);
+    expect(r.isler.firstWhere((i) => i.id == 'konusoru').adet, hafifKonuSoruAdedi);
+    expect(r.ertelenen.map((e) => (e.isi.id, e.neden)).toSet(), {('sinav:13:2', ErtelemeNedeni.hedef), ('sinav:13:1', ErtelemeNedeni.hedef)});
+    // hiçbir iş silinmedi: bugünün işleri + ertelenenler = hafifletilmemiş rota
+    expect({...r.isler.map((i) => i.id), ...r.ertelenen.map((e) => e.isi.id)}, tam.isler.map((i) => i.id).toSet());
+    for (final a in [RotaAdim.yeniKonu, RotaAdim.konuOgrenme, RotaAdim.yanlisAnalizi, RotaAdim.tekrar, RotaAdim.gunSonu]) {
+      expect(r.adimIsleri(a).map((i) => i.id), tam.adimIsleri(a).map((i) => i.id), reason: '$a');
+    }
+    expect(r.adimIsleri(RotaAdim.yanlisAnalizi).map((i) => i.id), ['yanlis:s:5:5']);
+    // başlanmış yarı ertelenmez
+    s.sinav[13] = List.filled(60, -1)..[0] = 2;
+    r = gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    expect(r.isler.map((i) => i.id), contains('sinav:13:1'));
+    expect(r.ertelenen.map((e) => e.isi.id), ['sinav:13:2']);
+    // yüzde dakikaya göre: 60 soruluk sınav (90 dk) bir maddeden ağır basar
+    s.gunlukHedefKaydet(180);
+    s.sinav.remove(13);
+    r = gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    expect(r.isler.where((i) => i.id.startsWith('sinav:13:')).fold(0.0, (a, i) => a + i.dakika), 90);
+    s.read.addAll(gp.hafta(r.konum.hafta).gunler[0].maddeler);
+    r = gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    final maddeDk = r.adimIsleri(RotaAdim.konuOgrenme).fold(0.0, (a, i) => a + i.dakika);
+    expect(r.yuzde, closeTo(maddeDk / r.toplam, 1e-9));
+  });
+
+  test('günlük çalışma 7: yanlış soru 1-3-7 gün sonra yeniden gelir, yanlışta başa döner; ikiz soru önce; eski yanlışlar günde 15', () async {
+    var t = yanlisTekrarSonraki(null, false, 1000)!;
+    expect([t.basamak, t.vade, t.tamam], [0, 1001, false]);
+    expect(identical(yanlisTekrarSonraki(t, true, 1000), t), isTrue, reason: 'zamanından önce doğru: ilerlemez');
+    t = yanlisTekrarSonraki(t, true, 1001)!;
+    expect([t.basamak, t.vade], [1, 1004]);
+    t = yanlisTekrarSonraki(t, true, 1004)!;
+    expect([t.basamak, t.vade], [2, 1011]);
+    t = yanlisTekrarSonraki(t, true, 1011)!;
+    expect(t.tamam, isTrue);
+    final u = yanlisTekrarSonraki(const YanlisTekrar(2, 1011), false, 1011)!;
+    expect([u.basamak, u.vade], [0, 1012]);
+    expect(yanlisTekrarSonraki(null, true, 5), isNull);
+    // Store üzerinden: zamanı gelen tekrar çözülünce günün kaydına geçer
+    final s = yeniStore();
+    s.yanlisTekrarIsle('s:5:3', false, 1000);
+    expect(s.yanlisTekrar['s:5:3']!.vade, 1001);
+    s.yanlisTekrarIsle('s:5:3', true, 1001);
+    expect(s.gunKaydi(1001).tekrarEdilen, {'s:5:3'});
+    expect(s.yanlisTekrar['s:5:3']!.basamak, 1);
+    s.yanlisTekrarIsle('s:5:3', false, 1002);
+    expect([s.yanlisTekrar['s:5:3']!.basamak, s.yanlisTekrar['s:5:3']!.vade], [0, 1003]);
+    // rota: zamanı gelen yanlış tekrarları 5. adımda
+    final (gp, c) = await kur();
+    final s2 = yeniStore();
+    s2.yanlisTekrar['s:5:4'] = YanlisTekrar(0, pzt);
+    s2.yanlisTekrar['s:5:6'] = YanlisTekrar(1, pzt + 2);
+    var r = gunlukRota(gp, s2, pzt, testSorulari: c.questions)!;
+    final yt = r.isler.firstWhere((i) => i.id == 'ytekrar');
+    expect([yt.adet, yt.tamam], [1, 0]);
+    s2.yanlisTekrarIsle('s:5:4', true, pzt);
+    r = gunlukRota(gp, s2, pzt, testSorulari: c.questions)!;
+    expect(r.isler.firstWhere((i) => i.id == 'ytekrar').bitti, isTrue);
+    // ikiz soru: aynı bilgiyi soran, cevaplanmamış ve saklı olmayan soru önce
+    final agac = gp.agac;
+    bool sakli(String x) => x.startsWith('s:') && int.parse(x.split(':')[1]) >= sakliSinavIlk;
+    final kume = agac.kumeler.firstWhere((k) => k.length >= 2 && !k.any(sakli));
+    expect(tekrarSorusu(kume[0], agac, {}), kume[1]);
+    expect(tekrarSorusu(kume[0], agac, {...kume.skip(1)}), kume[0], reason: 'ikizleri cevaplanmış');
+    final sakliKume = agac.kumeler.where((k) => k.length == 2 && sakli(k[1]) && !sakli(k[0]));
+    if (sakliKume.isNotEmpty) expect(tekrarSorusu(sakliKume.first[0], agac, {}), sakliKume.first[0], reason: '91–100 saklı');
+    // eski yanlışlar: günde en fazla 15, sırada olana dokunulmaz
+    final ids = [for (var i = 0; i < 40; i++) 's:1:$i'];
+    final m = eskiYanlislariSirala(ids, {'s:1:0': const YanlisTekrar(1, 5)}, 2000);
+    expect(m.length, 39);
+    expect(m.containsKey('s:1:0'), isFalse);
+    expect(m['s:1:1']!.vade, 2001);
+    final gunler = <int, int>{};
+    for (final v in m.values) {
+      gunler[v.vade] = (gunler[v.vade] ?? 0) + 1;
+    }
+    expect(gunler, {2001: 15, 2002: 15, 2003: 9});
+  });
+
+  test('günlük çalışma 7b: konu soruları cevaplanmamış, 1–90. sınavlardan (bu hafta ve yarım sınav hariç), sınav başına en fazla 8; aynı gün aynı sonuç', () async {
+    final (gp, c) = await kur();
+    final s = yeniStore();
+    final konular = gp.hafta(gp.plan[2]).gunler[0].soruKonulari;
+    final l = gununKonuSorulari(gp, s, pzt, c.questions);
+    expect(l.length, konuSoruAdedi);
+    expect(gununKonuSorulari(gp, s, pzt, c.questions), l, reason: 'aynı gün aynı sonuç');
+    expect(l.toSet().length, l.length);
+    for (final id in l) {
+      expect(konular, contains(gp.agac.soruKonusu(id)), reason: id);
+      if (id.startsWith('s:')) {
+        final n = int.parse(id.split(':')[1]);
+        expect(n, lessThan(sakliSinavIlk));
+        expect(gp.plan[2].sinavlar, isNot(contains(n)), reason: 'bu haftanın sınavı');
+      }
+    }
+    // cevaplanan sorular yeniden verilmez (konu testi, madde testi ve sınav ekranı)
+    for (final id in l) {
+      if (id.startsWith('s:')) {
+        s.konuCevapKaydet(id, 0, false);
+      } else {
+        s.markQuiz(c.questions[int.parse(id.split(':')[1])], true);
+      }
+    }
+    final l2 = gununKonuSorulari(gp, s, pzt, c.questions);
+    expect(l2.toSet().intersection(l.toSet()), isEmpty);
+    expect(cevaplananSorular(s, c.questions), containsAll(l));
+    final sinavdan = l2.firstWhere((x) => x.startsWith('s:'), orElse: () => '');
+    if (sinavdan.isNotEmpty) {
+      final p = sinavdan.split(':');
+      final n = int.parse(p[1]);
+      s.sinav[n] = List.filled(60, -1)..[int.parse(p[2])] = 1; // yarım sınav
+      final l3 = gununKonuSorulari(gp, s, pzt, c.questions);
+      expect(l3.where((x) => x.startsWith('s:$n:')), isEmpty, reason: 'yarım bırakılan sınavdan konu sorusu verilmez');
+    }
+    // sınav başına sınır ve saklı sınavlar
+    final cok = konuSorulariSec(agac: gp.agac, konular: gp.agac.konular.keys.toList(), adet: 3000, cevaplanan: const {});
+    final say = <int, int>{};
+    for (final id in cok.where((x) => x.startsWith('s:'))) {
+      final n = int.parse(id.split(':')[1]);
+      say[n] = (say[n] ?? 0) + 1;
+    }
+    expect(say.keys.where((n) => n >= sakliSinavIlk), isEmpty);
+    expect(say.values.every((v) => v <= sinavBasinaKonuSorusu), isTrue);
+    expect(cok.where((x) => x.startsWith('q:')).length, greaterThan(200), reason: 'madde testi soruları da kullanılır');
+    // önce madde testi soruları
+    final tek = konuSorulariSec(agac: gp.agac, konular: ['f-namaz'], adet: 3, cevaplanan: const {});
+    if (gp.agac.konuSorulari('f-namaz').any((x) => x.startsWith('q:'))) expect(tek.first, startsWith('q:'));
+  });
+
+  test('günlük çalışma 8: eski veri dosyası okunur, eski alanlar aynen kalır, yeni alan yazılmaz; bozuk yeni alan eski veriyi bozmaz', () {
+    final eski = eskiDosya();
+    final s = Store()..replaceAllSync(eskiDosya());
+    expect([s.gunluk, s.konuCevap, s.yanlisTekrar], [isEmpty, isEmpty, isEmpty]);
+    expect([s.gunlukHedef, s.gunlukBaslangic], [180, null]);
+    final j1 = jsonEncode(s.toJson());
+    final out = jsonDecode(j1) as Map<String, dynamic>;
+    for (final k in eski.keys) {
+      expect(out[k], eski[k], reason: k);
+    }
+    expect(out.keys.toSet().difference(eski.keys.toSet()), isEmpty, reason: 'boşken yeni anahtar yazılmaz');
+    final t = Store()..replaceAllSync(out);
+    expect(jsonEncode(t.toJson()), j1, reason: 'gidiş-dönüş birebir');
+    // bozuk yeni alanlar: eski veriler yine yüklenir
+    final bozuk = eskiDosya()
+      ..['gl'] = {'x': 5}
+      ..['yt'] = 'bozuk'
+      ..['ks'] = {'s:1:1': 'a'}
+      ..['ga'] = 'b';
+    final u = Store()..replaceAllSync(bozuk);
+    expect(u.read, {'abdest-gusul-farzlari'});
+    expect(u.sinav[13]!.length, 60);
+    expect(u.cards['abdest-gusul-farzlari']!.box, 2);
+    expect([u.gunluk, u.konuCevap, u.yanlisTekrar], [isEmpty, isEmpty, isEmpty]);
+    expect(u.gunlukHedef, 180);
+  });
+
+  test('günlük çalışma 9: yeni alanlar kaydedilip geri okunur; eski yedek geri yüklenince yeni alanlar boş gelir', () {
+    final s = yeniStore();
+    s.gunKaydi(1000)
+      ..maddeler.add('abdest-gusul-farzlari')
+      ..konular.add('f-namaz')
+      ..kart = 3
+      ..sinavCevap['s:1:2'] = false
+      ..soruCevap['t:abc'] = true
+      ..bakilan.add('s:1:2')
+      ..tekrarEdilen.add('s:1:9')
+      ..secilen.addAll(['q:1', 's:2:3'])
+      ..saniye = 120
+      ..kapandi = true
+      ..not = 'iyi gün';
+    s.konuCevap['s:4:5'] = const KonuCevap(2, 1000);
+    s.yanlisTekrar['s:1:2'] = const YanlisTekrar(1, 1004);
+    s.gunlukHedef = 150;
+    s.gunlukBaslangic = 990;
+    final j = jsonDecode(jsonEncode(s.toJson())) as Map<String, dynamic>;
+    expect(j.keys, containsAll(['gl', 'ks', 'yt', 'ga']));
+    final t = Store()..replaceAllSync(j);
+    expect(jsonEncode(t.toJson()), jsonEncode(s.toJson()));
+    final g = t.gunluk[1000]!;
+    expect(g.maddeler, {'abdest-gusul-farzlari'});
+    expect(g.konular, {'f-namaz'});
+    expect(g.kart, 3);
+    expect(g.sinavCevap, {'s:1:2': false});
+    expect(g.soruCevap, {'t:abc': true});
+    expect([g.bakilan, g.tekrarEdilen], [
+      {'s:1:2'},
+      {'s:1:9'}
+    ]);
+    expect(g.secilen, ['q:1', 's:2:3']);
+    expect([g.saniye, g.kapandi, g.not], [120, true, 'iyi gün']);
+    expect([t.konuCevap['s:4:5']!.cevap, t.konuCevap['s:4:5']!.gun], [2, 1000]);
+    expect([t.yanlisTekrar['s:1:2']!.basamak, t.yanlisTekrar['s:1:2']!.vade], [1, 1004]);
+    expect([t.gunlukHedef, t.gunlukBaslangic], [150, 990]);
+    // eski yedek
+    t.replaceAllSync(eskiDosya());
+    expect([t.gunluk, t.konuCevap, t.yanlisTekrar], [isEmpty, isEmpty, isEmpty]);
+    expect([t.gunlukHedef, t.gunlukBaslangic], [180, null]);
+    expect(t.read, {'abdest-gusul-farzlari'});
+  });
+
+  test('günlük çalışma 10: rota hesabı ve günlük kayıt eski kayıtlara dokunmaz; konu sorusu cevabı sınav cevaplarına yazılmaz', () async {
+    final (gp, c) = await kur();
+    String planIzi() => jsonEncode([
+          for (final h in gp.plan) [h.no, h.bas.toIso8601String(), h.baslik, h.gorevler, h.maddeler, h.sinavlar]
+        ]);
+    final planOnce = planIzi();
+    final s = yeniStore();
+    s.replaceAllSync(eskiDosya());
+    Map<String, dynamic> eskiAlanlar() =>
+        (jsonDecode(jsonEncode(s.toJson())) as Map<String, dynamic>)..removeWhere((k, _) => const {'gl', 'ks', 'yt', 'ga'}.contains(k));
+    Set<String> degisen(Map<String, dynamic> a, Map<String, dynamic> b) => {
+          for (final k in {...a.keys, ...b.keys})
+            if (jsonEncode(a[k]) != jsonEncode(b[k])) k
+        };
+    final once = eskiAlanlar();
+    // planın her günü için hesap: yalnızca okur, kayıt açmaz
+    for (var g = gunNo(DateTime(2026, 12, 6)); g <= gunNo(DateTime(2027, 4, 5)); g++) {
+      gunlukRota(gp, s, g, testSorulari: c.questions);
+      gununKonuSorulari(gp, s, g, c.questions);
+    }
+    for (final h in gp.plan) {
+      for (var g = 0; g < 7; g++) {
+        gunIlerlemesi(gp, s, h, g);
+      }
+    }
+    oncekiHaftalardanKalan(gp, s, gunNo(DateTime(2027, 3, 1)));
+    expect(degisen(once, eskiAlanlar()), isEmpty);
+    expect(s.gunluk, isEmpty);
+    expect(planIzi(), planOnce, reason: 'plan değişmedi');
+    // yalnızca günlük alanlara yazan işlemler
+    s.gunlukKonuAcildi('f-namaz');
+    s.gunlukBakildi('s:13:4');
+    s.konuCevapKaydet('s:20:5', 1, false);
+    s.yanlisTekrarIsle('s:20:6', false);
+    s.gunlukHedefKaydet(150);
+    s.gunlukBaslat();
+    s.gunlukSinavCevap(13, 7, true);
+    s.gunuKapat('not');
+    expect(degisen(once, eskiAlanlar()), isEmpty);
+    expect(s.sinav.containsKey(20), isFalse, reason: 'konu sorusu sınav cevaplarına yazılmaz');
+    expect(s.konuCevap['s:20:5']!.cevap, 1);
+    expect(s.yanlisTekrar.keys, containsAll(['s:20:5', 's:20:6']));
+    expect(s.gunlukBaslangic, today());
+    final bugun = s.gunKaydi();
+    expect(bugun.konular, {'f-namaz'});
+    expect(bugun.soruCevap, {'s:20:5': false});
+    expect(bugun.sinavCevap, {'s:13:7': true});
+    expect(bugun.kapandi, isTrue);
+    // var olan işlemler yalnızca kendi alanlarını değiştirir, günü de kaydeder
+    var a = eskiAlanlar();
+    s.visit('teyemmum');
+    expect(degisen(a, eskiAlanlar()), {'read', 'hist'});
+    expect(s.gunKaydi().maddeler, contains('teyemmum'));
+    a = eskiAlanlar();
+    s.grade('abdest-gusul-farzlari', true);
+    expect(degisen(a, eskiAlanlar()), {'cards'});
+    expect(s.gunKaydi().kart, 1);
+    a = eskiAlanlar();
+    final q = c.questions.firstWhere((x) => !s.quizWrong.containsKey(qKey(x)));
+    s.markQuiz(q, true);
+    expect(degisen(a, eskiAlanlar()), isEmpty);
+    expect(s.gunKaydi().soruCevap[testSoruKimligi(q)], isTrue);
+    a = eskiAlanlar();
+    s.sinavOgrendim(13, 5);
+    expect(degisen(a, eskiAlanlar()), {'vk'});
+    expect(s.gunKaydi().bakilan, containsAll(['s:13:4', 's:13:5']));
+    expect(planIzi(), planOnce);
+  });
+
+  testWidgets('günlük çalışma 11: plan görevi rotada ve plan ekranında aynı kutu; hazır sınav cevabı günlük kayda geçer', (tester) async {
+    tester.view.physicalSize = const Size(1200, 3000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    content = (await tester.runAsync(() => Content.load()))!;
+    final plan = (await tester.runAsync(() => PlanHafta.yukle()))!;
+    await tester.runAsync(() async {
+      await Baglanti.yukle();
+      await sinavYukle(1);
+    });
+    final tmp = Directory.systemTemp.createTempSync('rehber-gunluk-ekran');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    final h = plan[2];
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: SingleChildScrollView(child: HaftaKart(h: h, acik: true, vurgu: false)))));
+    await tester.pump();
+    expect(planGorevleri(h, store).any((g) => g.yapildi), isFalse);
+    await tester.tap(find.byType(CheckboxListTile).first);
+    await tester.pump();
+    expect(planGorevleri(h, store).first.yapildi, isTrue, reason: 'plan ekranında işaretlenen rotada görünür');
+    planGoreviIsaretle(store, h, 1, true);
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: Scaffold(body: SingleChildScrollView(child: HaftaKart(h: h, acik: true, vurgu: false)))));
+    await tester.pump();
+    expect(tester.widget<CheckboxListTile>(find.byType(CheckboxListTile).at(1)).value, isTrue, reason: 'rotada işaretlenen plan ekranında görünür');
+    planGoreviIsaretle(store, h, 1, false);
+    expect(store.visual.containsKey('pl:${h.no}:1'), isFalse);
+    final sinavGorevi = planGorevleri(h, store).firstWhere((g) => g.metin.startsWith('Sınav'));
+    expect(sinavGorevi.ipucu, 'Biten sınav: 0 / 6');
+    store.sinav[13] = List.filled(60, 0);
+    expect(planGorevleri(h, store).firstWhere((g) => g.metin.startsWith('Sınav')).ipucu, 'Biten sınav: 1 / 6');
+    // hazır sınav ekranında cevap → günlük kayıt ('s:<sınav>:<sıra>')
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const SinavTestScreen(n: 1)));
+    await tester.pump();
+    await tester.pump();
+    await tester.tap(find.text('Boş bırak, cevabı göster'));
+    await tester.pump();
+    expect(store.sinav[1]![0], 9);
+    expect(store.gunKaydi().sinavCevap, {'s:1:0': false});
+    expect(tester.takeException(), isNull);
     store.replaceAllSync({'v': 1});
   });
 }

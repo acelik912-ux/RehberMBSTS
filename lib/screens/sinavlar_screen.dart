@@ -196,6 +196,7 @@ class _SinavTestScreenState extends State<SinavTestScreen> {
     final q = _qs![_i];
     setState(() => _ans[_i] = k);
     store.sinav[widget.n] = List.of(_ans);
+    store.gunlukSinavCevap(widget.n, _i, k == q.answer);
     if (k != q.answer) {
       // yanlış ya da boş: Yanlışlarım'a düşer, konusu tekrar kartına girer
       store.visual.remove('sy:${widget.n}:$_i');
