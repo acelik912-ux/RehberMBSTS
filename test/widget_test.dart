@@ -862,6 +862,10 @@ void sinavTestleri() {
     for (final w in <Widget>[AreaScreen(area: areaById('fikih')), const QuizMenuScreen(), const KapaliSemaListScreen()]) {
       await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: w));
       await tester.pump(const Duration(milliseconds: 100));
+      // Alana göre test listesi sayfanın altında: tembel liste, kaydırınca kurulur
+      if (find.byType(AlanGorseli).evaluate().isEmpty) {
+        await tester.scrollUntilVisible(find.byType(AlanGorseli).first, 300, scrollable: find.byType(Scrollable).first);
+      }
       expect(find.byType(AlanGorseli), findsWidgets);
       expect(tester.takeException(), isNull);
     }
