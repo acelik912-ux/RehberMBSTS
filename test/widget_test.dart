@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -48,6 +49,7 @@ import 'package:rehber_mbsts/screens/yanlislar_screen.dart';
 import 'package:rehber_mbsts/screens/hikaye_screen.dart';
 import 'package:rehber_mbsts/dil_hikaye.dart';
 import 'package:rehber_mbsts/konu.dart';
+import 'package:rehber_mbsts/konu_durum.dart';
 import 'package:rehber_mbsts/screens/konu_haritasi_screen.dart';
 
 void main() {
@@ -764,14 +766,203 @@ void sinavTestleri() {
     expect(a.konu('m-fikhi')!.maddeler, contains('hanefi'));
   });
 
-  testWidgets('konu haritası: konuya dokununca bağları vurgulanır; konu sayfası ve aynı bilgiden tek soru alan konu testi açılır', (tester) async {
+  Future<void> haritaKur(WidgetTester tester, Size fiziksel) async {
     content = (await tester.runAsync(() => Content.load()))!;
     await tester.runAsync(() async {
       await KonuAgaci.yukle();
+      await Baglanti.yukle();
       for (var n = 1; n <= 100; n++) {
         await sinavYukle(n);
       }
     });
+    final tmp = Directory.systemTemp.createTempSync('rehber-konu');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    tester.view.physicalSize = fiziksel;
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+  }
+
+  testWidgets('konu haritası: 8 alanın haritası açılır, 66 düğüm ve 92 bağ çizilir; küçük telefonda ve tablette taşma yok', (tester) async {
+    await haritaKur(tester, const Size(960, 1920)); // 320×640: küçük telefon
+    final agac = KonuAgaci.hazir!;
+    var dugum = 0;
+    final tur = <String, int>{};
+    for (final alan in agac.alanSirasi.keys) {
+      await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: KonuHaritasiScreen(alan: alan)));
+      await tester.pump();
+      for (final k in agac.alanKonulari(alan)) {
+        expect(find.text(k.ad), findsWidgets, reason: '$alan › ${k.id}');
+      }
+      dugum += agac.alanKonulari(alan).length;
+      for (final b in haritaBaglari(agac, alan)) {
+        tur[b.tur] = (tur[b.tur] ?? 0) + 1;
+        expect(agac.konu(b.a)!.alan, alan);
+        expect(agac.konu(b.b)!.alan, alan);
+        if (b.tur == 'on') expect(agac.konu(b.b)!.onKosul, contains(b.a)); // ok önceki konudan sonrakine
+        if (b.tur == 'ilg') expect(agac.konu(b.a)!.ilgili.contains(b.b) || agac.konu(b.b)!.ilgili.contains(b.a), isTrue);
+        if (b.tur == 'kars') expect(agac.konu(b.a)!.karsilastir.contains(b.b) || agac.konu(b.b)!.karsilastir.contains(b.a), isTrue);
+      }
+      // yakınlaştır, uzaklaştır, tümünü göster
+      await tester.tap(find.byTooltip('Yakınlaştır'));
+      await tester.tap(find.byTooltip('Uzaklaştır'));
+      await tester.tap(find.byTooltip('Tümünü göster'));
+      await tester.pump();
+      expect(tester.takeException(), isNull, reason: alan);
+    }
+    expect(dugum, 66);
+    expect(tur, {'on': 60, 'ilg': 26, 'kars': 6});
+    // tablet
+    tester.view.physicalSize = const Size(2400, 3600);
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuHaritasiScreen(alan: 'fikih')));
+    await tester.pump();
+    expect(find.text('Namaz'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('konu haritası: düğüme dokununca bağlar ve ön koşul önerisi; konu sayfası bağlı konuları ve testi açar', (tester) async {
+    await haritaKur(tester, const Size(1170, 2532));
+    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen(alan: 'hadis')));
+    await tester.pump();
+    await tester.tap(find.text('Sened kopukluğu'));
+    await tester.pump();
+    expect(find.text('önce öğren'), findsOneWidget); // Sıhhatine göre hadisler
+    expect(find.text('karşılaştır'), findsOneWidget); // Râvide kusur
+    expect(find.text('Önce şu konuyu çalışman yararlı olur:'), findsOneWidget);
+    await tester.tap(find.text('Yine de konuyu aç')); // engel yok
+    await tester.pumpAndSettle();
+    expect(find.text('Önce şu konuyu çalışman yararlı olur'), findsOneWidget);
+    expect(find.text('Sıhhatine göre hadisler'), findsWidgets);
+    await tester.scrollUntilVisible(find.text('İlgili kavramlar'), 300, scrollable: find.byType(Scrollable).first);
+    expect(find.text('Ön koşul konuları'), findsOneWidget);
+    expect(find.text('Karşılaştırılacak konular'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Sınavda karıştırılan kavramlar'), 300, scrollable: find.byType(Scrollable).first);
+    expect(find.text('Muallak'), findsWidgets);
+    // ön koşul çipi o konuyu açar
+    await tester.scrollUntilVisible(find.text('Ön koşul konuları'), -300, scrollable: find.byType(Scrollable).first);
+    await tester.tap(find.widgetWithText(ActionChip, 'Sıhhatine göre hadisler').last);
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(AppBar, 'Sıhhatine göre hadisler'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Bu konudan sonra'), 300, scrollable: find.byType(Scrollable).first);
+    expect(find.widgetWithText(ActionChip, 'Sened kopukluğu'), findsOneWidget);
+    // konu testi
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuScreen(id: 'h-kopukluk')));
+    await tester.pump();
+    await tester.tap(find.text('10 soruluk konu testi'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('· 1/10'), findsOneWidget);
+    // soruları listele
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuSorulariScreen(konuId: 'h-kopukluk')));
+    await tester.pump();
+    expect(find.textContaining('Hazır sınav'), findsWidgets);
+    expect(tester.takeException(), isNull);
+    // konu çipi: sınav açıklamasında
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const Scaffold(body: KonuCipi(soruId: 's:1:0'))));
+    await tester.pump();
+    expect(find.text('Konu: Hac ve umre'), findsOneWidget);
+    store.replaceAllSync({'v': 1});
+  });
+
+  testWidgets('konu haritası: konu ve kavram araması, durum filtreleri, bağ türü seçimi', (tester) async {
+    await haritaKur(tester, const Size(1170, 2532));
+    await tester.pumpWidget(const MaterialApp(home: KonuHaritasiScreen(alan: 'fikih')));
+    await tester.pump();
+    // konu adıyla
+    await tester.enterText(find.byType(TextField), 'namaz');
+    await tester.pump();
+    expect(find.text('Konu · Fıkıh ve İlmihal › Namaz'), findsOneWidget);
+    // kavram adıyla (bağlantı haritası varlığı)
+    await tester.enterText(find.byType(TextField), 'Ebû Hanîfe');
+    await tester.pump();
+    expect(find.textContaining('Kavram · '), findsWidgets);
+    // madde/kavram → konu: haritada seçilir
+    await tester.enterText(find.byType(TextField), 'muallak');
+    await tester.pump();
+    expect(find.textContaining('Hadis › Sened kopukluğu'), findsWidgets);
+    await tester.tap(find.textContaining('Hadis › Sened kopukluğu').first);
+    await tester.pump();
+    await tester.pump();
+    expect(find.text('Yine de konuyu aç'), findsOneWidget); // Sened kopukluğu seçili, paneli açık
+    // filtreler
+    store.konuDurumKaydet('h-sihhat', 'o');
+    store.konuDurumKaydet('h-kusur', 't');
+    await tester.tap(find.byTooltip('Kapat'));
+    await tester.pump();
+    expect(find.text('10/10 konu'), findsOneWidget);
+    // süzgeç çipleri yatay kayan satırda: önce görünür yap
+    final suzgec = find.ancestor(of: find.text('Tümü'), matching: find.byType(Scrollable));
+    Future<void> dokun(String t) async {
+      await tester.scrollUntilVisible(find.text(t), 120, scrollable: suzgec);
+      await tester.tap(find.text(t));
+    }
+    await dokun('Öğrenilen');
+    await tester.pump();
+    expect(find.text('1/10 konu'), findsOneWidget);
+    await dokun('Tekrar gereken');
+    await tester.pump();
+    expect(find.text('1/10 konu'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Çalışılmadı'), -120, scrollable: suzgec);
+    await tester.tap(find.text('Çalışılmadı'));
+    await tester.pump();
+    expect(find.text('8/10 konu'), findsOneWidget);
+    // bağ türleri
+    await dokun('İlişkili');
+    await dokun('Karşılaştırma');
+    await tester.pump();
+    await tester.tap(find.byTooltip('Sıra görünümü'));
+    await tester.pump();
+    expect(find.textContaining('Öğrenildi · '), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
+
+  testWidgets('konu durumu: elle işaret kaydedilir ve dosyadan geri okunur; otomatik durum cevap ve kartlardan gelir', (tester) async {
+    await haritaKur(tester, const Size(1170, 2532));
+    final agac = KonuAgaci.hazir!;
+    var d = konuDurumlari(agac, store, content.questions);
+    expect(d.length, 66);
+    expect(d.values.every((b) => b.durum == KonuDurum.calisilmadi), isTrue);
+    // hazır sınavda yanlış → tekrar gerekiyor; "öğrendim" denince çalışılıyor
+    final dogru = agac.sinavDogru(1, 0)!;
+    store.sinav[1] = List.filled(60, -1)..[0] = (dogru + 1) % 5;
+    d = konuDurumlari(agac, store, content.questions);
+    expect(d['f-hac']!.durum, KonuDurum.tekrar);
+    expect([d['f-hac']!.cozulen, d['f-hac']!.yanlis], [1, 1]);
+    store.sinavOgrendim(1, 0);
+    expect(konuDurumlari(agac, store, content.questions)['f-hac']!.durum, KonuDurum.calisiliyor);
+    // zamanı gelen tekrar kartı → tekrar gerekiyor (elle "öğrendim" olsa da)
+    final m = agac.konu('f-oruc')!.maddeler.first;
+    store.cards[m] = CardState(1, today());
+    store.konuDurumKaydet('f-oruc', 'o');
+    expect(konuDurumlari(agac, store, content.questions)['f-oruc']!.durum, KonuDurum.tekrar);
+    // ekrandan işaretle
+    await tester.pumpWidget(const MaterialApp(home: KonuScreen(id: 'h-sihhat')));
+    await tester.pump();
+    await tester.tap(find.widgetWithText(ChoiceChip, 'Öğrendim'));
+    await tester.pump();
+    expect(store.konuDurumKaydi('h-sihhat'), 'o');
+    expect(find.text('Öğrenildi'), findsOneWidget);
+    await tester.tap(find.widgetWithText(ChoiceChip, 'Tekrar gerekiyor'));
+    await tester.pump();
+    expect(store.konuDurumKaydi('h-sihhat'), 't');
+    // kalıcılık: dosya biçimine yazılıp yeniden okunur
+    final j = jsonDecode(jsonEncode(store.toJson())) as Map<String, dynamic>;
+    store.replaceAllSync({'v': 1});
+    expect(store.konuDurumKaydi('h-sihhat'), isNull);
+    store.replaceAllSync(j);
+    expect(store.konuDurumKaydi('h-sihhat'), 't');
+    expect(store.konuDurumKaydi('f-oruc'), 'o');
+    expect(store.sinavOgrenildi(1, 0), isTrue);
+    // otomatik'e dön
+    await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuScreen(id: 'h-sihhat')));
+    await tester.pump();
+    await tester.tap(find.widgetWithText(ChoiceChip, 'Otomatik'));
+    await tester.pump();
+    expect(store.konuDurumKaydi('h-sihhat'), isNull);
+    expect(tester.takeException(), isNull);
+    store.replaceAllSync({'v': 1});
+  });
     final tmp = Directory.systemTemp.createTempSync('rehber-konu');
     store.dir = tmp;
     store.imgDir = Directory('${tmp.path}/gorseller')..createSync();

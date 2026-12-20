@@ -40,11 +40,12 @@ class KonuAgaci {
   final List<String> _dizin; // soru_konu.json'daki sayı → konu kimliği
   final Map<int, List<int>> _sinav; // sınav no → 60 sorunun konu numarası (-1 eşleşmedi)
   final List<int> _test; // madde testi sorusu → konu numarası
+  final Map<int, String> _dogru; // sınav no → 60 sorunun doğru şıkkı ("0".."4")
   final List<List<String>> kumeler; // aynı bilgiyi ölçen sorular
   final Map<String, int> _kumeNo; // soru kimliği → küme numarası
   final List<KarisanKume> karisanlar;
 
-  KonuAgaci._(this.konular, this.alanSirasi, this._dizin, this._sinav, this._test, this.kumeler, this._kumeNo, this.karisanlar);
+  KonuAgaci._(this.konular, this.alanSirasi, this._dizin, this._sinav, this._test, this._dogru, this.kumeler, this._kumeNo, this.karisanlar);
 
   static KonuAgaci? _onbellek;
   static KonuAgaci? get hazir => _onbellek;
@@ -78,6 +79,8 @@ class KonuAgaci {
       for (var i = 0; i < nolar.length; i++) nolar[i]: [for (final v in sl[i] as List) (v as num).toInt()],
     };
     final test = [for (final v in sk['q'] as List) (v as num).toInt()];
+    final dl = (sk['c'] as List?) ?? const [];
+    final dogru = <int, String>{for (var i = 0; i < nolar.length && i < dl.length; i++) nolar[i]: dl[i] as String};
     final kumeler = [for (final k in await _liste('soru_kume.json')) List<String>.from(k as List)];
     final kumeNo = <String, int>{};
     for (var i = 0; i < kumeler.length; i++) {
@@ -89,7 +92,7 @@ class KonuAgaci {
       for (final k in await _liste('karisan.json'))
         KarisanKume(k['a'] as String, k['konu'] as String?, (k['w'] as num).toInt(), List<String>.from(k['k'] as List)),
     ];
-    return _onbellek = KonuAgaci._(konular, sira, konular.keys.toList(), sinav, test, kumeler, kumeNo, kar);
+    return _onbellek = KonuAgaci._(konular, sira, konular.keys.toList(), sinav, test, dogru, kumeler, kumeNo, kar);
   }
 
   Konu? konu(String id) => konular[id];
@@ -113,6 +116,21 @@ class KonuAgaci {
     }
     return null;
   }
+
+  /// Hazır sınav sorusunun doğru şıkkı (0–4); bilinmiyorsa null.
+  int? sinavDogru(int n, int i) {
+    final d = _dogru[n];
+    return d != null && i >= 0 && i < d.length ? int.tryParse(d[i]) : null;
+  }
+
+  /// Hazır sınav sorusunun konusu (dizgi ayrıştırmadan, toplu hesap için).
+  String? sinavKonusu(int n, int i) {
+    final l = _sinav[n];
+    return l != null && i >= 0 && i < l.length ? _kimlik(l[i]) : null;
+  }
+
+  /// Madde testi sorusunun konusu.
+  String? testKonusu(int i) => i >= 0 && i < _test.length ? _kimlik(_test[i]) : null;
 
   /// Bir alt konuya bağlı bütün soru kimlikleri (önce hazır sınavlar, sonra madde testleri).
   List<String> konuSorulari(String konuId) {

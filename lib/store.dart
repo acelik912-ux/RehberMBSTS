@@ -379,6 +379,25 @@ class Store extends ChangeNotifier {
     save();
   }
 
+  // ---------------- konu haritası ----------------
+  /// Kullanıcının konuya elle verdiği durum: 'c' çalışılıyor, 'o' öğrenildi, 't' tekrar gerekiyor; null = otomatik.
+  /// Ayrı alan yerine visual içinde (kd:<konu>:<durum>): veri biçimi değişmez, eski sürümler yok sayar.
+  String? konuDurumKaydi(String konuId) {
+    for (final d in const ['t', 'o', 'c']) {
+      if (visual['kd:$konuId:$d'] == true) return d;
+    }
+    return null;
+  }
+
+  void konuDurumKaydet(String konuId, String? d) {
+    for (final x in const ['c', 'o', 't']) {
+      visual.remove('kd:$konuId:$x');
+    }
+    if (d != null) visual['kd:$konuId:$d'] = true;
+    notifyListeners(); // ekran dosya yazımını beklemeden güncellensin
+    save();
+  }
+
   // ---------------- test ----------------
   /// Yanlış (ya da bilinmeyen) sorunun konusu tekrar kartlarına girer; true: yeni eklendi.
   bool yanlisKonu(String entryId) {

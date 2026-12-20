@@ -6,6 +6,7 @@ Benzer soru kümeleri için scikit-learn gerekir; yoksa önceki soru_kume.json k
 """
 import collections
 import json
+import os
 import pathlib
 import re
 
@@ -92,9 +93,16 @@ def _karisan(qs, q_konu):
         if not k:
             lem = {n for _, n in dugum}
             kc = collections.Counter(q_konu[kid] for kid, q in qs if q['a'] == ar and q_konu.get(kid) and _lemma(q['s'][int(q['c'])]) in lem)
-            k = kc.most_common(1)[0][0] if kc else None
+            k = min(kc.items(), key=lambda kv: (-kv[1], kv[0]))[0] if kc else None  # eşitlikte sabit seçim
         out.append({'a': ar, 'w': w, 'k': adlar[:9], 'konu': k})
-    out.sort(key=lambda x: -x['w'])
+    # Kararlılık: önceki derlemede aynı kavram kümesinin konusu neyse o korunur (yeniden derleme bağları oynatmasın).
+    eski = {}
+    if (OUT / 'karisan.json').exists():
+        for x in json.loads((OUT / 'karisan.json').read_text(encoding='utf-8')):
+            eski[(x['a'], frozenset(x['k']))] = x['konu']
+    for x in out:
+        x['konu'] = eski.get((x['a'], frozenset(x['k'])), x['konu'])
+    out.sort(key=lambda x: (-x['w'], x['a'], x['k']))
     return out
 
 
@@ -160,6 +168,7 @@ def build(allent, errors):
     q_konu = {}
     sk = {'s': [], 'q': []}
     sinav = collections.defaultdict(list)
+    dogru = collections.defaultdict(str)  # sınav no → 60 sorunun doğru şıkkı ("0".."4"); konu durumu için
     for kid, q in qs:
         k, _, _ = K.sinifla(q['a'], q['q'], q['s'], int(q['c']), q.get('x', ''))
         v = idx[k] if k else -1
@@ -169,11 +178,13 @@ def build(allent, errors):
         if kid.startswith('s:'):
             _, n, i = kid.split(':')
             sinav[int(n)].append(v)
+            dogru[int(n)] += str(int(q['c']))
         else:
             sk['q'].append(v)
     nolar = sorted(sinav)
     sk['n'] = nolar
     sk['s'] = [sinav[n] for n in nolar]
+    sk['c'] = [dogru[n] for n in nolar]
 
     # maddeler → konu
     madde = collections.defaultdict(list)
@@ -217,12 +228,21 @@ def build(allent, errors):
     except ImportError:
         print('uyarı: scikit-learn yok, soru_kume.json güncellenmedi')
         kume = json.loads((OUT / 'soru_kume.json').read_text(encoding='utf-8')) if (OUT / 'soru_kume.json').exists() else []
-    try:
-        kar = _karisan(qs, q_konu)
-        (OUT / 'karisan.json').write_text(json.dumps(kar, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    except ImportError:
-        print('uyarı: networkx yok, karisan.json güncellenmedi')
-        kar = []
+    # Karışan kavram kümeleri: topluluk bulma, Python'un rastgele dize karması yüzünden her çalıştırmada
+    # eşitlikleri farklı bozabiliyor. Bu yüzden dosya varsa korunur; yalnız KARISAN_YENILE=1 ile yeniden üretilir.
+    kf = OUT / 'karisan.json'
+    if kf.exists() and os.environ.get('KARISAN_YENILE') != '1':
+        kar = json.loads(kf.read_text(encoding='utf-8'))
+    else:
+        try:
+            kar = _karisan(qs, q_konu)
+            kf.write_text(json.dumps(kar, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        except ImportError:
+            print('uyarı: networkx yok, karisan.json güncellenmedi')
+            kar = []
+    for x in kar:
+        if x.get('konu') and x['konu'] not in idx:
+            errors.append(f'karışan kümede bilinmeyen konu: {x["konu"]}')
 
     gecerli = {kid for kid, _ in qs}
     for v in kume:

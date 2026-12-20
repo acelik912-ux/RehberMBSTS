@@ -31,6 +31,9 @@ class Baglanti {
       );
 
   static List<Baglanti>? _liste;
+
+  /// Yüklendiyse liste (ekranlar ilk karede beklemeden çizsin).
+  static List<Baglanti>? get hazir => _liste;
   static final Map<String, Baglanti> _id = {};
   static final Map<String, List<Baglanti>> _yer = {};
 
