@@ -844,7 +844,9 @@ void sinavTestleri() {
     await tester.tap(find.widgetWithText(ActionChip, 'Sıhhatine göre hadisler').last);
     await tester.pumpAndSettle();
     expect(find.widgetWithText(AppBar, 'Sıhhatine göre hadisler'), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Bu konudan sonra'), 300, scrollable: find.byType(Scrollable).first);
+    // görünür alanın dışındaki çipler bulunmaz: çipin kendisine kaydır
+    await tester.scrollUntilVisible(find.widgetWithText(ActionChip, 'Sened kopukluğu'), 200, scrollable: find.byType(Scrollable).first);
+    expect(find.text('Bu konudan sonra'), findsOneWidget);
     expect(find.widgetWithText(ActionChip, 'Sened kopukluğu'), findsOneWidget);
     // konu testi
     await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuScreen(id: 'h-kopukluk')));
@@ -894,6 +896,8 @@ void sinavTestleri() {
     final suzgec = find.ancestor(of: find.text('Tümü'), matching: find.byType(Scrollable));
     Future<void> dokun(String t) async {
       await tester.scrollUntilVisible(find.text(t), 120, scrollable: suzgec);
+      await tester.ensureVisible(find.text(t)); // yarım görünen çipe dokunulamaz
+      await tester.pump();
       await tester.tap(find.text(t));
     }
     await dokun('Öğrenilen');
@@ -903,6 +907,8 @@ void sinavTestleri() {
     await tester.pump();
     expect(find.text('1/10 konu'), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Çalışılmadı'), -120, scrollable: suzgec);
+    await tester.ensureVisible(find.text('Çalışılmadı'));
+    await tester.pump();
     await tester.tap(find.text('Çalışılmadı'));
     await tester.pump();
     expect(find.text('8/10 konu'), findsOneWidget);

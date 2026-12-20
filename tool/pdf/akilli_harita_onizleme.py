@@ -17,7 +17,7 @@ DR = {'g': '#8C9399', 'm': '#2F6FD0', 'y': '#2E7D4F', 't': '#E07B00'}
 DAD = {'g': 'Henüz çalışılmadı', 'm': 'Çalışılıyor', 'y': 'Öğrenildi', 't': 'Tekrar gerekiyor'}
 YESIL, KREM, ALTIN, KARS, ILG = '#173F33', '#F7F1E3', '#C59A2E', '#7B4BA8', '#4F7A8C'
 GORSEL = {a: (root / f'assets/categories/{"mezhepler" if a == "mezhep" else a}.png').as_uri() for a in SIRA}
-ORNEK = {'h-kavram': 'y', 'h-sayi': 'y', 'h-sihhat': 'm', 'h-ricâl': 'm', 'h-tarih': 't', 'h-metin': 'm', 'f-giris': 'y', 'f-hukum': 'y', 'f-delil': 'm', 'f-taharet': 't', 'f-namaz': 'm'}
+ORNEK = {'h-kavram': 'y', 'h-sayi': 'y', 'h-sihhat': 'm', 'h-ricâl': 'm', 'h-tarih': 't', 'h-metin': 'm', 'h-kopukluk': 'm', 'f-giris': 'y', 'f-hukum': 'y', 'f-delil': 'm', 'f-taharet': 't', 'f-namaz': 'm'}
 ent = {}
 for f in ['fikih', 'hadis', 'kelam', 'kuran', 'siyer']:
     for x in json.loads((C / f'{f}.json').read_text(encoding='utf-8')):
