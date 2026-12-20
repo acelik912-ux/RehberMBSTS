@@ -894,25 +894,30 @@ void sinavTestleri() {
     await tester.pump();
     expect(find.text('10/10 konu'), findsOneWidget);
     // süzgeç çipleri yatay kayan satırda: önce görünür yap
-    final suzgec = find.ancestor(of: find.text('Tümü'), matching: find.byType(Scrollable));
+    final suzgec = find.descendant(of: find.byKey(const ValueKey('konu-suzgec')), matching: find.byType(Scrollable)).first;
     Future<void> dokun(String t) async {
       await tester.scrollUntilVisible(find.text(t), 120, scrollable: suzgec);
       await tester.ensureVisible(find.text(t)); // yarım görünen çipe dokunulamaz
       await tester.pump();
       await tester.tap(find.text(t));
     }
+
+    // sayaç satırın başında: çipler kaydırılınca kurulmamış olabilir, başa dönüp bak
+    Future<void> sayac(String beklenen) async {
+      await tester.pump();
+      await tester.drag(suzgec, const Offset(3000, 0));
+      await tester.pumpAndSettle();
+      expect(find.text(beklenen), findsOneWidget);
+    }
     await dokun('Öğrenilen');
-    await tester.pump();
-    expect(find.text('1/10 konu', skipOffstage: false), findsOneWidget);
+    await sayac('1/10 konu');
     await dokun('Tekrar gereken');
-    await tester.pump();
-    expect(find.text('1/10 konu', skipOffstage: false), findsOneWidget);
+    await sayac('1/10 konu');
     await tester.scrollUntilVisible(find.text('Çalışılmadı'), -120, scrollable: suzgec);
     await tester.ensureVisible(find.text('Çalışılmadı'));
     await tester.pump();
     await tester.tap(find.text('Çalışılmadı'));
-    await tester.pump();
-    expect(find.text('8/10 konu', skipOffstage: false), findsOneWidget);
+    await sayac('8/10 konu');
     // bağ türleri
     await dokun('İlişkili');
     await dokun('Karşılaştırma');

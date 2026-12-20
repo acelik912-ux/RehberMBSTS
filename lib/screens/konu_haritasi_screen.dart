@@ -265,6 +265,7 @@ class _KonuHaritasiScreenState extends State<KonuHaritasiScreen> {
     return SizedBox(
       height: 44,
       child: ListView(
+        key: const ValueKey('konu-suzgec'),
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.fromLTRB(10, 2, 10, 4),
         children: [
