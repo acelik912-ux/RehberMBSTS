@@ -777,6 +777,12 @@ class _KonuScreenState extends State<KonuScreen> {
   bool _tumKavramlar = false;
 
   @override
+  void initState() {
+    super.initState();
+    store.gunlukKonuAcildi(widget.id); // günlük rota: konu sayfası açıldı (maddeyi okunmuş saymaz)
+  }
+
+  @override
   Widget build(BuildContext context) {
     final hazir = KonuAgaci.hazir != null && Baglanti.hazir != null ? (KonuAgaci.hazir!, Baglanti.hazir!) : null;
     return FutureBuilder<(KonuAgaci, List<Baglanti>)>(

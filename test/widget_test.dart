@@ -52,10 +52,12 @@ import 'package:rehber_mbsts/konu.dart';
 import 'package:rehber_mbsts/konu_durum.dart';
 import 'package:rehber_mbsts/screens/konu_haritasi_screen.dart';
 import 'package:rehber_mbsts/gunluk.dart';
+import 'package:rehber_mbsts/screens/gunluk_screen.dart';
 
 void main() {
   sinavTestleri();
   gunlukTestleri();
+  gunlukEkranTestleri();
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test('içerik yüklenir, bütün bağlantılar ve soru konuları var olan maddelere gider', () async {
@@ -1315,7 +1317,7 @@ void gunlukTestleri() {
     // geçen haftadan başlansa da geçen haftanın işleri rotaya girmez
     s.gunlukBaslangic = pzt - 7;
     r = gunlukRota(gp, s, sal, testSorulari: c.questions)!;
-    expect([...r.telafi.map((i) => i.id), ...r.ertelenen.map((e) => e.isi.id)].toSet().difference(dun.toSet()), isEmpty);
+    expect({...r.telafi.map((i) => i.id), ...r.ertelenen.map((e) => e.isi.id)}.difference(dun.toSet()), isEmpty);
     final kalan = oncekiHaftalardanKalan(gp, s, sal);
     expect(kalan.sinavlar, [for (var n = 1; n <= 12; n++) n]);
     expect(kalan.maddeler.toSet(), {...gp.plan[0].maddeler, ...gp.plan[1].maddeler});
@@ -1658,5 +1660,286 @@ void gunlukTestleri() {
     expect(store.gunKaydi().sinavCevap, {'s:1:0': false});
     expect(tester.takeException(), isNull);
     store.replaceAllSync({'v': 1});
+  });
+}
+
+// ---------------------------------------------------------------- akıllı günlük çalışma: ekranlar (B aşaması)
+
+void gunlukEkranTestleri() {
+  final pzt = gunNo(DateTime(2026, 12, 21)); // 3. hafta pazartesi, sınav 13
+
+  Future<GunlukPlan> kur(WidgetTester tester, {Size boyut = const Size(1000, 6000)}) async {
+    content = (await tester.runAsync(() => Content.load()))!;
+    final gp = (await tester.runAsync(() async {
+      await Baglanti.yukle();
+      for (final n in [13, 14, 15]) {
+        await sinavYukle(n);
+      }
+      return GunlukVeri.yukle();
+    }))!;
+    tester.view.physicalSize = boyut;
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final tmp = Directory.systemTemp.createTempSync('rehber-gunluk-ekran');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.replaceAllSync({'v': 1});
+    store.gunlukBaslangic = pzt;
+    return gp;
+  }
+
+  Widget uyg(Widget w, {double yazi = 1}) => MaterialApp(
+        key: UniqueKey(),
+        builder: (c, child) => MediaQuery(data: MediaQuery.of(c).copyWith(textScaler: TextScaler.linear(yazi)), child: child!),
+        home: w,
+      );
+
+  Finder adimda(int no, Finder f) => find.descendant(of: find.byKey(ValueKey('adim-$no')), matching: f);
+
+  Future<void> bekle(WidgetTester tester) async {
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 400));
+  }
+
+  testWidgets('günlük rota ekranı: 6 adım kartı; madde okununca ve sınav başlayınca kart kendiliğinden güncellenir', (tester) async {
+    final gp = await kur(tester);
+    final g0 = gp.hafta(gp.plan[2]).gunler[0];
+    await tester.pumpWidget(uyg(GunlukScreen(gun: pzt)));
+    await tester.pump();
+    for (final a in ['Yeni konu', 'Konu öğrenme', 'Soru çözümü', 'Yanlış analizi', 'Akıllı tekrar', 'Gün sonu değerlendirmesi']) {
+      expect(find.text(a), findsOneWidget, reason: a);
+    }
+    for (var no = 1; no <= 6; no++) {
+      expect(find.byKey(ValueKey('adim-$no')), findsOneWidget);
+    }
+    expect(find.text('%0'), findsOneWidget);
+    expect(adimda(2, find.text('Bekliyor')), findsOneWidget);
+    expect(adimda(2, find.textContaining('dk')), findsWidgets, reason: 'tahmini süre');
+    // bir maddeye dokun: madde ekranı açılır, dönünce adım "Sürüyor"
+    final ilk = store.resolve(content, g0.maddeler.first)!.title;
+    await tester.tap(adimda(2, find.text(ilk)));
+    await bekle(tester);
+    expect(find.byType(EntryScreen), findsOneWidget);
+    expect(store.read, contains(g0.maddeler.first));
+    await tester.pageBack();
+    await bekle(tester);
+    expect(adimda(2, find.text('Sürüyor')), findsOneWidget);
+    // hepsi okununca "Tamamlandı" (kullanıcı ayrıca işaretlemez)
+    store.read.addAll(g0.maddeler);
+    store.gunlukHedefKaydet(180);
+    await tester.pump();
+    expect(adimda(2, find.text('Tamamlandı')), findsOneWidget);
+    // sınav başlayınca soru çözümü sürer; yüzde artar
+    expect(adimda(3, find.text('Bekliyor')), findsOneWidget);
+    store.sinav[13] = List.filled(60, -1)..[0] = 1;
+    store.gunlukHedefKaydet(180);
+    await tester.pump();
+    expect(adimda(3, find.text('Sürüyor')), findsOneWidget);
+    expect(find.text('%0'), findsNothing);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Bugün kartı: yüzde, sıradaki adım; Devam et sırayla konuya, maddeye, konu sorularına ve sınava götürür; telafi süresi görünür', (tester) async {
+    final gp = await kur(tester, boyut: const Size(420, 2400));
+    final g0 = gp.hafta(gp.plan[2]).gunler[0];
+    Future<void> kart(int gun) async {
+      await tester.pumpWidget(uyg(Scaffold(body: ListView(padding: const EdgeInsets.all(16), children: [GunlukRotaKarti(gun: gun)]))));
+      await tester.pump();
+    }
+
+    await kart(pzt);
+    expect(find.byKey(const ValueKey('gunluk-rota-karti')), findsOneWidget);
+    expect(find.text('%0'), findsOneWidget);
+    expect(find.textContaining('Sıradaki'), findsOneWidget);
+    expect(find.textContaining('kaldı'), findsOneWidget);
+    // 1) yeni konu sayfası
+    await tester.tap(find.text('Devam et'));
+    await bekle(tester);
+    expect(tester.widget<KonuScreen>(find.byType(KonuScreen)).id, g0.konular.first);
+    await tester.pageBack();
+    await bekle(tester);
+    // 2) konular açıldıktan sonra madde
+    store.gunKaydi(pzt).konular.addAll(g0.konular);
+    await kart(pzt);
+    await tester.tap(find.text('Devam et'));
+    await bekle(tester);
+    expect(tester.widget<EntryScreen>(find.byType(EntryScreen)).id, g0.maddeler.first);
+    await tester.pageBack();
+    await bekle(tester);
+    // 3) maddeler okununca günün konu soruları (seçim günlük kayıtta saklanır)
+    store.read.addAll(g0.maddeler);
+    await kart(pzt);
+    await tester.tap(find.text('Devam et'));
+    await bekle(tester);
+    final test = tester.widget<KonuTestScreen>(find.byType(KonuTestScreen));
+    expect(test.soruIdleri.length, konuSoruAdedi);
+    expect(store.gunluk[pzt]!.secilen, test.soruIdleri);
+    await tester.pageBack();
+    await bekle(tester);
+    // 4) konu soruları çözülünce günün sınavı
+    for (final id in store.gunluk[pzt]!.secilen) {
+      store.gunKaydi(pzt).soruCevap[id] = true;
+    }
+    await kart(pzt);
+    await tester.tap(find.text('Devam et'));
+    await bekle(tester);
+    expect(tester.widget<SinavTestScreen>(find.byType(SinavTestScreen)).n, 13);
+    await tester.pageBack();
+    await bekle(tester);
+    // salı: pazartesinin sınavı geciken iş; telafi süresi kartta
+    await kart(pzt + 1);
+    expect(find.textContaining('geciken iş'), findsOneWidget);
+    expect(find.textContaining('telafi'), findsOneWidget);
+    final r = gunlukRotaHesapla(gp, pzt + 1)!;
+    expect(r.telafi.map((i) => i.id), contains('sinav:13:1'));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('haftalık görünüm: yedi gün, konular, yüzdeler, sınavlar, plan görevleri, geciken ve önceki haftalardan kalanlar', (tester) async {
+    final gp = await kur(tester);
+    final h = gp.plan[2];
+    await tester.pumpWidget(uyg(GunlukScreen(gun: pzt + 1)));
+    await tester.pump();
+    await tester.tap(find.text('Hafta'));
+    await tester.pump();
+    for (var g = 0; g < 7; g++) {
+      expect(find.byKey(ValueKey('hafta-gun-$g')), findsOneWidget);
+      expect(find.descendant(of: find.byKey(ValueKey('hafta-gun-$g')), matching: find.textContaining(gunAdlari[g])), findsOneWidget);
+    }
+    expect(find.descendant(of: find.byKey(const ValueKey('hafta-gun-1')), matching: find.textContaining('bugün')), findsOneWidget);
+    final konu0 = gp.agac.konu(gp.hafta(h).gunler[0].konular.last)!.ad;
+    expect(find.descendant(of: find.byKey(const ValueKey('hafta-gun-0')), matching: find.textContaining(konu0)), findsOneWidget);
+    for (final n in h.sinavlar) {
+      expect(find.text('Sınav $n'), findsWidgets, reason: 'sınav $n');
+    }
+    for (final g in h.gorevler) {
+      expect(find.text(g), findsOneWidget, reason: g);
+    }
+    expect(find.textContaining('Pazartesi gününden'), findsWidgets, reason: 'geciken işler');
+    final kalan = oncekiHaftalardanKalan(gp, store, pzt + 1);
+    expect(find.text('${kalan.maddeler.length} madde okunmadı · ${kalan.sinavlar.length} sınav bitmedi'), findsOneWidget);
+    // pazartesi bitince yüzdesi %100
+    expect(find.descendant(of: find.byKey(const ValueKey('hafta-gun-0')), matching: find.text('%0')), findsOneWidget);
+    final g0 = gp.hafta(h).gunler[0];
+    store.read.addAll(g0.maddeler);
+    store.gunKaydi(pzt).konular.addAll(g0.konular);
+    store.sinav[13] = List.filled(60, 0);
+    store.gunlukHedefKaydet(180);
+    await tester.pump();
+    expect(find.descendant(of: find.byKey(const ValueKey('hafta-gun-0')), matching: find.text('%100')), findsOneWidget);
+    // plan görevi kutusu plan ekranındakiyle aynı
+    await tester.tap(find.byType(CheckboxListTile).first);
+    await tester.pump();
+    expect(store.visual['pl:${h.no}:0'], isTrue);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('yanlış analizi ve gün sonu: doğru cevap ve açıklama görünür, bakılınca adım biter; gün kapatılır', (tester) async {
+    await kur(tester);
+    store.sinav[13] = List.filled(60, -1)..[0] = 9;
+    store.gunKaydi(pzt).sinavCevap['s:13:0'] = false;
+    final q = (await tester.runAsync(() => sinavYukle(13)))![0];
+    await tester.pumpWidget(uyg(GunlukScreen(gun: pzt)));
+    await tester.pump();
+    expect(adimda(4, find.text('Bekliyor')), findsOneWidget);
+    await tester.tap(adimda(4, find.text('Başla')));
+    await bekle(tester);
+    expect(find.byType(BugununYanlislariScreen), findsOneWidget);
+    await bekle(tester);
+    expect(find.text(q.text), findsOneWidget);
+    await tester.tap(find.text(q.text));
+    await bekle(tester);
+    expect(store.gunluk.values.any((g) => g.bakilan.contains('s:13:0')), isTrue);
+    expect(find.textContaining('Doğru cevap:'), findsOneWidget);
+    expect(find.text(q.explanation.isEmpty ? 'Bu sorunun açıklaması yok.' : 'Açıklama: ${q.explanation}'), findsOneWidget);
+    expect(find.text('Bu soruyu boş bıraktın.'), findsOneWidget);
+    await tester.pageBack();
+    await bekle(tester);
+    expect(adimda(4, find.text('Tamamlandı')), findsOneWidget);
+    // gün sonu
+    await tester.tap(adimda(6, find.text('Başla')));
+    await bekle(tester);
+    expect(find.byType(GunSonuScreen), findsOneWidget);
+    expect(find.text('Yarına kalanlar'), findsOneWidget);
+    await tester.enterText(find.byType(TextField), 'Cenaze namazını yarın tekrar et');
+    await tester.ensureVisible(find.text('Günü kapat'));
+    await tester.tap(find.text('Günü kapat'));
+    await bekle(tester);
+    expect(store.gunluk[pzt]!.kapandi, isTrue);
+    expect(store.gunluk[pzt]!.not, 'Cenaze namazını yarın tekrar et');
+    expect(adimda(6, find.text('Tamamlandı')), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('günlük rota: 320×640, 2 kat yazı ve tablette taşma yok (Gün, Hafta, Bugün kartı, yanlışlar, gün sonu)', (tester) async {
+    await kur(tester, boyut: const Size(320, 640));
+    store.sinav[14] = List.filled(60, -1)..[0] = 9;
+    store.gunKaydi(pzt + 1).sinavCevap['s:14:0'] = false;
+    store.cards['teyemmum'] = CardState(1, pzt);
+    for (final boyut in const [Size(320, 640), Size(320, 7000), Size(1280, 800)]) {
+      tester.view.physicalSize = boyut;
+      for (final yazi in const [1.0, 2.0]) {
+        for (final gun in [pzt + 1, pzt + 5, pzt + 6]) {
+          await tester.pumpWidget(uyg(GunlukScreen(gun: gun), yazi: yazi));
+          await tester.pump();
+          expect(tester.takeException(), isNull, reason: 'Gün $boyut × $yazi, gün ${gun - pzt}');
+          await tester.tap(find.text('Hafta'));
+          await tester.pump();
+          expect(tester.takeException(), isNull, reason: 'Hafta $boyut × $yazi, gün ${gun - pzt}');
+        }
+        await tester.pumpWidget(uyg(Scaffold(body: ListView(padding: const EdgeInsets.all(16), children: [GunlukRotaKarti(gun: pzt + 1)])), yazi: yazi));
+        await tester.pump();
+        expect(tester.takeException(), isNull, reason: 'kart $boyut × $yazi');
+        await tester.pumpWidget(uyg(BugununYanlislariScreen(gun: pzt + 1), yazi: yazi));
+        await bekle(tester);
+        if (find.byType(ExpansionTile).evaluate().isNotEmpty) {
+          await tester.tap(find.byType(ExpansionTile).first);
+          await bekle(tester);
+        }
+        expect(tester.takeException(), isNull, reason: 'yanlışlar $boyut × $yazi');
+        await tester.pumpWidget(uyg(GunSonuScreen(gun: pzt + 6), yazi: yazi));
+        await bekle(tester);
+        expect(tester.takeException(), isNull, reason: 'gün sonu $boyut × $yazi');
+      }
+    }
+  });
+
+  test('günlük rota: uygulamadan çıkıp dönünce ilerleme ve günlük kayıt korunur (dosyaya yazılıp yeniden okunur)', () async {
+    final c = await Content.load();
+    final plan = await PlanHafta.yukle();
+    final agac = await KonuAgaci.yukle();
+    final gp = GunlukPlan(plan, agac, (m) => maddeDakikasi(c.entries[m]));
+    final tmp = Directory.systemTemp.createTempSync('rehber-gunluk-kalici');
+    final s = Store();
+    s.dir = tmp;
+    s.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    s.gunlukBaslangic = pzt;
+    final g0 = gp.hafta(plan[2]).gunler[0];
+    for (final m in g0.maddeler.take(2)) {
+      s.read.add(m);
+      s.gunKaydi(pzt).maddeler.add(m);
+    }
+    s.gunKaydi(pzt).konular.add(g0.konular.first);
+    s.sinav[13] = List.filled(60, -1)
+      ..[0] = 1
+      ..[1] = 2;
+    s.gunKaydi(pzt).sinavCevap
+      ..['s:13:0'] = true
+      ..['s:13:1'] = false;
+    s.cards['teyemmum'] = CardState(1, pzt);
+    s.gunKaydi(pzt)
+      ..kart = 2
+      ..secilen.add('q:1');
+    s.gunlukHedef = 150;
+    await s.save();
+    final once = gunlukRota(gp, s, pzt, testSorulari: c.questions)!;
+    expect(once.yuzde, greaterThan(0));
+    // uygulama kapandı: veri dosyasından yeniden okunur
+    final t = Store()..replaceAllSync(jsonDecode(File('${tmp.path}/rehber_veri.json').readAsStringSync()) as Map<String, dynamic>);
+    final sonra = gunlukRota(gp, t, pzt, testSorulari: c.questions)!;
+    expect(sonra.yuzde, closeTo(once.yuzde, 1e-12));
+    expect([for (final i in sonra.hepsi) '${i.id}=${i.tamam}'], [for (final i in once.hepsi) '${i.id}=${i.tamam}']);
+    expect(jsonEncode(t.toJson()), jsonEncode(s.toJson()));
+    expect([t.gunlukBaslangic, t.gunlukHedef, t.gunluk[pzt]!.secilen], [pzt, 150, ['q:1']]);
   });
 }

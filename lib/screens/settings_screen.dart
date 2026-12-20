@@ -5,6 +5,7 @@ import '../reminder.dart';
 import '../tts.dart';
 import '../widgets/read_bar.dart';
 import 'backup_screen.dart';
+import 'gunluk_screen.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -117,6 +118,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
             subtitle: Text(_time),
             enabled: !_busy,
             onTap: _pickTime,
+          ),
+          ListTile(
+            leading: const Icon(Icons.route),
+            title: const Text('Günlük çalışma hedefi'),
+            subtitle: Text('${sureYaz(store.gunlukHedef.toDouble())} · hedef aşılırsa işler silinmez, sonraya kalır'),
+            onTap: () async {
+              await gunlukHedefSec(context);
+              if (mounted) setState(() {});
+            },
           ),
           const Divider(),
           ListTile(

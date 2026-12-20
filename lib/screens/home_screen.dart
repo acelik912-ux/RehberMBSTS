@@ -12,6 +12,7 @@ import 'baglanti_screen.dart';
 import 'bilgi_bahce_screen.dart';
 import 'cards_screen.dart';
 import 'dil_screen.dart';
+import 'gunluk_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'kaynaklar_screen.dart';
 import 'konu_haritasi_screen.dart';
@@ -140,6 +141,7 @@ class _BugunSekme extends StatelessWidget {
       key: const PageStorageKey('sekme-bugun'),
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 32),
       children: [
+        const GunlukRotaKarti(),
         if (store.bubbles.isEmpty)
           const Padding(
             padding: EdgeInsets.only(bottom: 10),
