@@ -127,8 +127,8 @@ class _YanlislarScreenState extends State<YanlislarScreen> {
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text(
           toplam == 0
-              ? 'Şu an yanlışın yok. Testte, denemede, konu testinde ya da ÖSYM tarzı sınavlarda yanlış yaptığın veya boş bıraktığın sorular buraya düşer.'
-              : 'Testte, denemede, konu testinde ve ÖSYM tarzı sınavlarda yanlış yaptığın ya da boş bıraktığın sorular. Yeniden çözüp doğru bilince listeden çıkar. Her yanlış ayrıca 1–3–7 gün kuralıyla günlük rotada yeniden sorulur.',
+              ? 'Şu an yanlışın yok. Testte, denemede ya da ÖSYM tarzı sınavlarda yanlış yaptığın veya boş bıraktığın sorular buraya düşer.'
+              : 'Testte, denemede ve ÖSYM tarzı sınavlarda yanlış yaptığın ya da boş bıraktığın sorular. Yeniden çözüp doğru bilince listeden çıkar.',
           style: const TextStyle(fontSize: 14, height: 1.4),
         ),
         const SizedBox(height: 8),
@@ -180,15 +180,6 @@ class _YanlisKart extends StatelessWidget {
             ),
           Text('Doğru: ${_harf[q.answer]}) ${q.options[q.answer]}', style: const TextStyle(fontSize: 14, color: Color(0xFF2E7D32), fontWeight: FontWeight.w700)),
           if (q.explanation.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text(q.explanation, style: const TextStyle(fontSize: 13.5, height: 1.4))),
-          if (tekrarDurumu(y.kimlik) != null)
-            Padding(
-              padding: const EdgeInsets.only(top: 6),
-              child: Row(children: [
-                const Icon(Icons.event_repeat, size: 16, color: Color(0xFF173F33)),
-                const SizedBox(width: 6),
-                Expanded(child: Text(tekrarDurumu(y.kimlik)!, style: const TextStyle(fontSize: 12.5, color: Color(0xFF173F33), fontWeight: FontWeight.w600))),
-              ]),
-            ),
           if (s != null) SoruBaglantilari(yer: 's:${s.n}:${s.i}'),
           Wrap(alignment: WrapAlignment.end, children: [
             if (entryExists(q.entryId))
@@ -316,6 +307,15 @@ class _YanlisTekrarScreenState extends State<YanlisTekrarScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(_secim == q.answer ? 'Doğru! Listeden çıktı.' : 'Doğru cevap: ${_harf[q.answer]} · listede kalıyor', style: const TextStyle(fontWeight: FontWeight.w800)),
               if (q.explanation.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text(q.explanation)),
+              if (tekrarDurumu(y.kimlik) != null)
+                Padding(
+                  padding: const EdgeInsets.only(top: 6),
+                  child: Row(children: [
+                    const Icon(Icons.event_repeat, size: 18),
+                    const SizedBox(width: 6),
+                    Expanded(child: Text(tekrarDurumu(y.kimlik)!, style: const TextStyle(fontWeight: FontWeight.w600))),
+                  ]),
+                ),
               if (entryExists(q.entryId))
                 TextButton.icon(
                   onPressed: () => openEntry(context, q.entryId),

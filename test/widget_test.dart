@@ -2092,7 +2092,7 @@ void konuSorusuVeTekrarTestleri() {
     expect(find.textContaining('Konu testi · Sınav 20'), findsOneWidget);
     expect(find.text('Doğru: ${harf[q.answer]}) ${q.options[q.answer]}'), findsOneWidget);
     if (q.explanation.isNotEmpty) expect(find.text(q.explanation), findsOneWidget);
-    expect(find.textContaining('Sonraki tekrar 1 gün sonra'), findsOneWidget);
+    expect(tekrarDurumu(id), 'Sonraki tekrar 1 gün sonra · 1 günlük aralık');
     // konu testinde doğru çözülünce listeden çıkar
     store.konuCevapKaydet(id, q.answer, true);
     l = (await tester.runAsync(() => tumYanlislar()))!;
