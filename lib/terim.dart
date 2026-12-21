@@ -53,7 +53,6 @@ class TerimSozluk {
       'cuma', 'kasrcem', 'cenazenamazi', 'nafile', 'suruk', 'istiva', 'gurub',
       'isfar', 'taglis', 'ibrad', 'teharri', 'tadilierkan', 'kunut',
       'tilavetsecdesi', 'subhaneke', 'amelikesir', 'tenahnuh', 'kahkaha',
-      'kamis', 'izar', 'lifafe', 'techizvetekfin',
       'itimad', 'kavme', 'celse', 'teverruk', 'mufteriz', 'muteneffil',
       'istihlaf', 'istinaf', 'muhazat', 'faite', 'sahibitertib', 'tertip',
       'mudrik', 'mesbuk', 'lahik', 'cemitakdim', 'cemitehir', 'takdim', 'tehir',
@@ -69,7 +68,7 @@ class TerimSozluk {
       'ihram', 'tavaf', 'say', 'vakfe', 'ifradtemettukiran', 'tahallul',
       'ihsarfevat', 'ifrad', 'temettu', 'kiran', 'muzdelife', 'arafat',
       'hedy', 'ihsar', 'fevat', 'ilktahallul', 'buyukikincitahallul',
-      'udhiyye', 'akika', 'adakyemin',
+      'udhiyye', 'akika', 'kamis', 'izar', 'lifafe', 'techizvetekfin',
       'buyuktahallul', 'niyet',
     };
     const muamelat = {
@@ -87,7 +86,7 @@ class TerimSozluk {
       'ine', 'mutekavvimgayrimutekavvim', 'mislikiyemi', 'menkulgayrimenkul',
       'sirb', 'mecra', 'mesil', 'murur', 'tealli', 'ikrar', 'sehadet', 'nukul',
       'kitabet', 'karineemare', 'karine', 'icapvekabul', 'iradebeyani',
-      'fasidsart', 'ehliyet', 'velayet', 'vesayet', 'techizvetekfin',
+      'fasidsart', 'ehliyet', 'velayet', 'vesayet',
     };
     const mezhepler = {
       'hanefi', 'maliki', 'safii', 'hanbeli', 'mebsut', 'minhac',
@@ -106,7 +105,7 @@ class TerimSozluk {
       'muhaddedgayrimuhadded', 'sunnetimuekkede', 'muekkede',
       'gayrimuekkede', 'tahrimenmekruh', 'tenzihenmekruh', 'mendup',
       'mendupmustehapadab', 'ibadat',
-      'muamelat', 'ukubat', 'hakkullah', 'hakkulibad',
+      'muamelat', 'ukubat', 'hakkullah', 'hakkulibad', 'adakyemin',
     };
     const vazi = {
       'rukun', 'sihhatfesadbutlan', 'sahih', 'fasid', 'batil', 'sebep',
