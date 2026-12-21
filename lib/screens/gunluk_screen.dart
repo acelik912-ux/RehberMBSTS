@@ -79,6 +79,35 @@ String _yuzde(double o) => '%${(o * 100).round()}';
 
 String _tarihYaz(DateTime t) => '${t.day} ${_aylar[t.month - 1]}';
 
+/// Ezber onayları mevcut kişisel veri dosyasındaki visual alanında tutulur.
+/// Okuma kaydından ayrıdır: maddeyi açmak ezberlendi sayılmaz.
+String ezberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+
+bool ezberTamamlandi(Store s, int gun, String madde) => s.visual[ezberTakipAnahtari(gun, madde)] == true;
+
+void ezberDurumunuKaydet(Store s, int gun, String madde, bool tamam) {
+  final anahtar = ezberTakipAnahtari(gun, madde);
+  if (tamam) {
+    s.visual[anahtar] = true;
+  } else {
+    s.visual.remove(anahtar);
+  }
+  s.save();
+}
+
+/// Hafta içi o günün yeni maddeleri; cumartesi haftanın tüm maddeleri;
+/// pazar ise hafta içinde henüz ezber onayı verilmemiş maddeler.
+List<String> gununEzberHedefleri(GunlukPlan gp, GunlukRota r, Store s) {
+  final bolum = gp.hafta(r.konum.hafta);
+  final gun = r.konum.gun;
+  if (gun < 5) return bolum.gunler[gun].maddeler;
+  if (gun == 5) return bolum.maddeler;
+  return [
+    for (final m in bolum.maddeler)
+      if (!List.generate(6, (d) => ezberTamamlandi(s, r.konum.haftaBasi + d, m)).any((x) => x)) m,
+  ];
+}
+
 /// Rotadaki işin okunur adı.
 String isBasligi(GunlukPlan gp, RotaIs i) {
   final p = i.id.split(':');
@@ -614,6 +643,9 @@ class _GunlukScreenState extends State<GunlukScreen> {
             child: Column(children: [for (final i in geciken) _isSatiri(gp, i, alt: '${gunAdlari[i.gelinenGun!]} gününden')]),
           ),
         ],
+        _bolumBasligi('Ezber kontrol listem', alt: 'Bir maddeyi gerçekten ezberlediğinde kendin onayla. Okuma kaydıyla karıştırılmaz.'),
+        _ezberTakipKarti(gp, r),
+        const SizedBox(height: 10),
         _bolumBasligi('Bugünün adımları', alt: 'Bitirdiğin işler kendiliğinden işaretlenir'),
         for (final a in RotaAdim.values) _adimKarti(context, gp, r, a),
         if (r.gorevGunu && r.gorevler.isNotEmpty) ...[
@@ -626,6 +658,66 @@ class _GunlukScreenState extends State<GunlukScreen> {
         ],
       ],
     ];
+  }
+
+
+  Widget _ezberTakipKarti(GunlukPlan gp, GunlukRota r) {
+    final hedefler = gununEzberHedefleri(gp, r, store).where(entryExists).toList();
+    final tamam = hedefler.where((m) => ezberTamamlandi(store, r.bugun, m)).length;
+    final oran = hedefler.isEmpty ? 0.0 : tamam / hedefler.length;
+    return _Kart(
+      key: const ValueKey('gunluk-ezber-karti'),
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 8),
+      kenar: _altin,
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Row(children: [
+          const Icon(Icons.psychology_alt_outlined, color: _koyuYesil, size: 21),
+          const SizedBox(width: 8),
+          const Expanded(child: Text('Bugünün ezber hedefleri', style: TextStyle(fontWeight: FontWeight.w800, color: _yazi, fontSize: 15))),
+          Text('$tamam/${hedefler.length}', style: const TextStyle(fontWeight: FontWeight.w900, color: _koyuYesil)),
+        ]),
+        const SizedBox(height: 8),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(6),
+          child: LinearProgressIndicator(value: hedefler.isEmpty ? 0 : oran, minHeight: 7, color: _yesil, backgroundColor: const Color(0x1A173F33)),
+        ),
+        if (hedefler.isEmpty)
+          const Padding(
+            padding: EdgeInsets.symmetric(vertical: 12),
+            child: Text('Bugün için yeni ezber maddesi yok. Haftalık tekrar hedeflerini kontrol edebilirsin.', style: TextStyle(color: _soluk, fontSize: 13)),
+          )
+        else ...[
+          const SizedBox(height: 5),
+          for (final id in hedefler)
+            if (store.resolve(content, id) case final e?)
+              CheckboxListTile(
+                key: ValueKey('ezber-$id'),
+                dense: true,
+                contentPadding: EdgeInsets.zero,
+                controlAffinity: ListTileControlAffinity.leading,
+                activeColor: _yesil,
+                value: ezberTamamlandi(store, r.bugun, id),
+                title: Text(e.title, style: const TextStyle(fontSize: 13.5, color: _yazi, fontWeight: FontWeight.w600)),
+                subtitle: Text(
+                  ezberTamamlandi(store, r.bugun, id)
+                      ? 'Ezberlendi olarak onaylandı'
+                      : (store.read.contains(id) ? 'Okundu · şimdi ezberini kontrol et' : 'Önce maddeyi oku, sonra kendini dene'),
+                  style: const TextStyle(fontSize: 11.5, color: _soluk),
+                ),
+                secondary: IconButton(
+                  tooltip: 'Maddeyi aç',
+                  visualDensity: VisualDensity.compact,
+                  icon: const Icon(Icons.open_in_new, size: 19),
+                  onPressed: () => openEntry(context, id),
+                ),
+                onChanged: (v) {
+                  ezberDurumunuKaydet(store, r.bugun, id, v == true);
+                  setState(() {});
+                },
+              ),
+        ],
+      ]),
+    );
   }
 
   Widget _not(IconData ikon, String s) => Container(
