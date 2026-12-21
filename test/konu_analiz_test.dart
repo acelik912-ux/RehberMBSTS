@@ -147,5 +147,14 @@ void main() {
       expect(rapor.yeterliVeriliKonular.single.konuId, 'yeterli');
       expect(rapor.yetersizVeriliKonular.single.konuId, 'yetersiz');
     });
+    test('rapor haritası dışarıdan değiştirilemez', () {
+      final rapor = KonuAnaliz.hesapla(
+        konular: [konu('a')],
+        soruKonulari: const {},
+        cevaplar: const {},
+      );
+
+      expect(() => rapor.konular.clear(), throwsUnsupportedError);
+    });
   });
 }
