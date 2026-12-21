@@ -118,7 +118,7 @@ void main() {
     expect(find.text('Yanlışlarım'), findsOneWidget);
     expect(notRegistry.homeTab, 'bugun');
     // Konular sekmesi: alanlar ve toplu bakış
-    await tester.tap(find.text('Konular'));
+    await tester.tap(find.text('Konular').first);
     await tester.pump();
     expect(notRegistry.homeTab, 'konular');
     expect(find.text('Hadis', skipOffstage: false), findsWidgets);
