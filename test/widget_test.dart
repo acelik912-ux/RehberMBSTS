@@ -1701,6 +1701,33 @@ void gunlukEkranTestleri() {
     await tester.pump(const Duration(milliseconds: 400));
   }
 
+  testWidgets('günlük ezber listesi: onay elle verilir, kaydedilir ve hafta sonu eksikler tekrar gösterilir', (tester) async {
+    final gp = await kur(tester);
+    final h = gp.plan[2];
+    final hedef = gp.hafta(h).gunler[0].maddeler.first;
+    await tester.pumpWidget(uyg(GunlukScreen(gun: pzt)));
+    await tester.pump();
+    final kutu = find.byKey(ValueKey('ezber-$hedef'));
+    expect(find.byKey(const ValueKey('gunluk-ezber-karti')), findsOneWidget);
+    expect(kutu, findsOneWidget);
+    expect(store.read.contains(hedef), isFalse, reason: 'ezber onayı okuma kaydından bağımsız olmalı');
+    await tester.tap(kutu);
+    await tester.pump();
+    expect(store.visual['ez:$pzt:$hedef'], isTrue);
+    expect(tester.widget<CheckboxListTile>(kutu).value, isTrue);
+    // Checkbox callback'i Store.save() işlemini zaten başlatır. Fake-async widget
+    // testinde aynı yazma zincirini runAsync ile ikinci kez beklemek deadlock
+    // oluşturabilir; burada kalıcı veri şemasına girdiğini ve geri okunabildiğini doğrula.
+    final kayit = Store()..replaceAllSync(store.toJson());
+    expect(kayit.visual['ez:$pzt:$hedef'], isTrue);
+
+    final cumartesi = gunlukRotaHesapla(gp, pzt + 5)!;
+    expect(gununEzberHedefleri(gp, cumartesi, store), gp.hafta(h).maddeler);
+    final pazar = gunlukRotaHesapla(gp, pzt + 6)!;
+    expect(gununEzberHedefleri(gp, pazar, store), isNot(contains(hedef)));
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets('günlük rota ekranı: 6 adım kartı; madde okununca ve sınav başlayınca kart kendiliğinden güncellenir', (tester) async {
     final gp = await kur(tester);
     final g0 = gp.hafta(gp.plan[2]).gunler[0];
