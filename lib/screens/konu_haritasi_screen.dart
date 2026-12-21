@@ -17,6 +17,7 @@ import '../store.dart' show KonuCevap;
 import '../widgets/alan_gorseli.dart';
 import 'baglanti_screen.dart' show baglantiAc;
 import 'sinavlar_screen.dart' show sinavYukle;
+import 'konu_analiz_screen.dart';
 
 void konuAc(BuildContext context, String id) => Navigator.push(
       context,
@@ -120,6 +121,11 @@ class _KonuHaritasiScreenState extends State<KonuHaritasiScreen> {
         foregroundColor: _krem,
         title: const Text('Konu haritası', style: TextStyle(fontWeight: FontWeight.w800)),
         actions: [
+          IconButton(
+            tooltip: 'Konu başarı analizi',
+            icon: const Icon(Icons.insights_outlined),
+            onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const KonuAnalizScreen())),
+          ),
           IconButton(
             tooltip: _liste ? 'Harita görünümü' : 'Sıra görünümü',
             icon: Icon(_liste ? Icons.account_tree_outlined : Icons.format_list_numbered),

@@ -490,7 +490,8 @@ class GunlukScreen extends StatefulWidget {
 
 class _GunlukScreenState extends State<GunlukScreen> {
   bool _hafta = false;
-  int get _gun => widget.gun ?? today();
+  int? _seciliGun;
+  int get _gun => _seciliGun ?? widget.gun ?? today();
 
   @override
   void initState() {
@@ -803,6 +804,9 @@ class _GunlukScreenState extends State<GunlukScreen> {
     final bas = gunTarihi(r.konum.haftaBasi), son = gunTarihi(r.konum.haftaBasi + 6);
     final kalan = oncekiHaftalardanKalan(gp, store, _gun);
     final geciken = [for (final i in r.telafi) if (!i.bitti) i];
+    final ilerlemeler = [for (var g = 0; g < 7; g++) gunIlerlemesi(gp, store, h, g, maddeVar: entryExists)].whereType<double>().toList();
+    final tamamlananGun = ilerlemeler.where((x) => x >= 1).length;
+    final haftaOrani = ilerlemeler.isEmpty ? 0.0 : ilerlemeler.reduce((a, b) => a + b) / ilerlemeler.length;
     return [
       Container(
         padding: const EdgeInsets.all(14),
@@ -811,6 +815,27 @@ class _GunlukScreenState extends State<GunlukScreen> {
           Text('${h.no}. hafta · ${_tarihYaz(bas)} – ${_tarihYaz(son)}', style: const TextStyle(color: _krem, fontWeight: FontWeight.w800, fontSize: 16)),
           const SizedBox(height: 2),
           Text(h.baslik, style: const TextStyle(color: Color(0xCCF7F1E3), fontSize: 13)),
+        ]),
+      ),
+      const SizedBox(height: 10),
+      _Kart(
+        padding: const EdgeInsets.all(14),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const Icon(Icons.insights_outlined, color: _koyuYesil),
+            const SizedBox(width: 8),
+            const Expanded(child: Text('Haftalık ilerleme', style: TextStyle(fontWeight: FontWeight.w800, color: _yazi))),
+            Text(_yuzde(haftaOrani), style: const TextStyle(fontWeight: FontWeight.w900, color: _koyuYesil)),
+          ]),
+          const SizedBox(height: 8),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(6),
+            child: LinearProgressIndicator(value: haftaOrani, minHeight: 9, color: _yesil, backgroundColor: const Color(0x1A173F33)),
+          ),
+          const SizedBox(height: 8),
+          Text('$tamamlananGun/${ilerlemeler.length} takip edilen gün tamamlandı · ' + b.konular.length.toString() + ' konu · ' + b.maddeler.length.toString() + ' okunacak madde', style: const TextStyle(color: _soluk, fontSize: 12.5)),
+          const SizedBox(height: 4),
+          const Text('Bir güne dokunarak o günün görevlerine geçebilirsin.', style: TextStyle(color: _soluk, fontSize: 12)),
         ]),
       ),
       const SizedBox(height: 10),
@@ -881,7 +906,13 @@ class _GunlukScreenState extends State<GunlukScreen> {
       margin: const EdgeInsets.only(bottom: 8),
       padding: const EdgeInsets.all(12),
       kenar: bugun ? _altin : null,
-      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      child: InkWell(
+        borderRadius: BorderRadius.circular(12),
+        onTap: () => setState(() {
+          _seciliGun = gunNo(gunTarihi(r.konum.haftaBasi + g));
+          _hafta = false;
+        }),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Row(children: [
           Expanded(
             child: Text(
@@ -900,6 +931,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
           child: LinearProgressIndicator(value: oran ?? 0, minHeight: 8, color: renk, backgroundColor: const Color(0x1A173F33)),
         ),
       ]),
+      ),
     );
   }
 
