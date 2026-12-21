@@ -840,13 +840,16 @@ void sinavTestleri() {
     await tester.pumpAndSettle();
     expect(find.text('Önce şu konuyu çalışman yararlı olur'), findsOneWidget);
     expect(find.text('Sıhhatine göre hadisler'), findsWidgets);
+    // Ön koşul bağlantısı artık çalışma rotasının içinde, "Bu konudan önce" başlığıyla gösterilir.
+    await tester.scrollUntilVisible(find.text('Bu konudan önce'), 300, scrollable: find.byType(Scrollable).first);
+    expect(find.text('Bu konudan önce'), findsOneWidget);
+    // İlişkili kavramlar bölümünde karşılaştırma bağlantıları da görünür.
     await tester.scrollUntilVisible(find.text('İlgili kavramlar'), 300, scrollable: find.byType(Scrollable).first);
-    expect(find.text('Ön koşul konuları'), findsOneWidget);
     expect(find.text('Karşılaştırılacak konular'), findsOneWidget);
     await tester.scrollUntilVisible(find.text('Sınavda karıştırılan kavramlar'), 300, scrollable: find.byType(Scrollable).first);
     expect(find.text('Muallak'), findsWidgets);
-    // ön koşul çipi o konuyu açar
-    await tester.scrollUntilVisible(find.text('Ön koşul konuları'), -300, scrollable: find.byType(Scrollable).first);
+    // Ön koşul çipine geri dön ve ilgili konuyu aç.
+    await tester.scrollUntilVisible(find.text('Bu konudan önce'), -300, scrollable: find.byType(Scrollable).first);
     await tester.tap(find.widgetWithText(ActionChip, 'Sıhhatine göre hadisler').last);
     await tester.pumpAndSettle();
     expect(find.widgetWithText(AppBar, 'Sıhhatine göre hadisler'), findsOneWidget);
