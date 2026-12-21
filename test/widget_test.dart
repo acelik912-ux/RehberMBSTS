@@ -1715,7 +1715,11 @@ void gunlukEkranTestleri() {
     await tester.pump();
     expect(store.visual['ez:$pzt:$hedef'], isTrue);
     expect(tester.widget<CheckboxListTile>(kutu).value, isTrue);
-    await tester.runAsync(() => store.save());
+    // Checkbox callback'i Store.save() işlemini zaten başlatır. Fake-async widget
+    // testinde aynı yazma zincirini runAsync ile ikinci kez beklemek deadlock
+    // oluşturabilir; burada kalıcı veri şemasına girdiğini ve geri okunabildiğini doğrula.
+    final kayit = Store()..replaceAllSync(store.toJson());
+    expect(kayit.visual['ez:$pzt:$hedef'], isTrue);
 
     final cumartesi = gunlukRotaHesapla(gp, pzt + 5)!;
     expect(gununEzberHedefleri(gp, cumartesi, store), gp.hafta(h).maddeler);
