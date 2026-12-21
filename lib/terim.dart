@@ -37,12 +37,93 @@ class TerimSozluk {
 
   static String _gorselYolu(String ad) {
     final k = norm(ad);
-    const hadis = {'sunnet', 'metin', 'sahabe', 'tabiun', 'itibar', 'mutabi', 'sahid', 'ricalulhadis', 'garibulhadis', 'muhtelifulhadis', 'esbabivurud', 'buhari', 'muslim', 'ebudavud', 'tirmizi', 'nesai', 'ibnmace', 'muvatta', 'ahmedbhanbel', 'tahric', 'mustedrek', 'mustahrec', 'zevaid', 'etraf', 'erbaun', 'serh'};
-    const kelam = {'tevhid', 'adl', 'vadvaid', 'kesb', 'illiyet', 'murcie', 'haricilik', 'kaderiyye', 'cehmiyye', 'imamet', 'beda', 'takiye', 'vasilbata', 'gazali'};
-    const kuran = {'vahiy', 'mekkimedeni', 'kuranisimleri', 'harfsifatlari', 'tilavetadab', 'icazkissa', 'tefsireserleri', 'israiliyat', 'ibnabbas', 'kavimler'};
-    if (hadis.contains(k)) return 'assets/sema/hadis_rivayet_ve_kaynaklar.svg';
-    if (kelam.contains(k)) return 'assets/sema/kelam_firkalar_ve_tarih.svg';
-    if (kuran.contains(k)) return 'assets/sema/kuran_kissalar_ve_tilavet.svg';
+
+    // Her terimi en yakın konu haritasına yönlendir. Terim sözlüğü Fıkıh
+    // odaklı olduğu için kartlarda Hadis/Kelâm/Kur'an haritası kullanılmaz.
+    const taharet = {
+      'mutlaksu', 'mustemelsu', 'mukayyetsu', 'mukayyet', 'hades', 'necaset',
+      'abdest', 'gusul', 'teyemmum', 'mest', 'hayiz', 'nifas', 'sahibiozur',
+      'necasetigaliza', 'necasetihafife', 'istinca', 'mustemel', 'mazmaza',
+      'istinsak', 'hayizadet', 'nifaslohusalik', 'mestuzerinemesh', 'istihaze',
+      'mustehaza', 'kuru', 'istibra', 'muvalat', 'delk',
+    };
+    const namaz = {
+      'fecrisadik', 'feyizeval', 'surukistivagurub', 'altisart', 'altifarz',
+      'vacipler', 'tumaninet', 'sehivsecdesi', 'kazanamazi', 'mesbuklahik',
+      'cuma', 'kasrcem', 'cenazenamazi', 'nafile', 'suruk', 'istiva', 'gurub',
+      'isfar', 'taglis', 'ibrad', 'teharri', 'tadilierkan', 'kunut',
+      'tilavetsecdesi', 'subhaneke', 'amelikesir', 'tenahnuh', 'kahkaha',
+      'kamis', 'izar', 'lifafe', 'techizvetekfin',
+      'itimad', 'kavme', 'celse', 'teverruk', 'mufteriz', 'muteneffil',
+      'istihlaf', 'istinaf', 'muhazat', 'faite', 'sahibitertib', 'tertip',
+      'mudrik', 'mesbuk', 'lahik', 'cemitakdim', 'cemitehir', 'takdim', 'tehir',
+    };
+    const oruc = {
+      'niyetvakti', 'fidye', 'keffaret',
+    };
+    const zekat = {
+      'fitirsadakasi', 'nisap', 'havelanihavl', 'osur', 'sekizsinif',
+      'nami', 'havl', 'zekatiseriyye',
+    };
+    const ibadet = {
+      'ihram', 'tavaf', 'say', 'vakfe', 'ifradtemettukiran', 'tahallul',
+      'ihsarfevat', 'ifrad', 'temettu', 'kiran', 'muzdelife', 'arafat',
+      'hedy', 'ihsar', 'fevat', 'ilktahallul', 'buyukikincitahallul',
+      'udhiyye', 'akika', 'adakyemin',
+      'buyuktahallul', 'niyet',
+    };
+    const muamelat = {
+      'nikah', 'mehir', 'talak', 'hul', 'iddet', 'hidane', 'ashabulferaiz',
+      'asabe', 'miras', 'bey', 'selem', 'istisna', 'icare', 'riba', 'garar',
+      'sirketler', 'muhayyerlik', 'rehinkefalethavale', 'had', 'kisas', 'diyet',
+      'tazir', 'siyer', 'gabin', 'tagrir', 'ihtikar', 'necs', 'hiyar', 'zebh',
+      'sahihhalvet', 'ricitalak', 'baintalak', 'ihdadyas', 'mehrimusemma',
+      'mehrimisil', 'hulle',
+      'nahr', 'carih', 'adakkurbani', 'kurban', 'veli', 'vasiyet', 'zevilerham',
+      'mirascilik', 'mirasci', 'nafaka', 'nesep', 'mesken', 'hibe', 'ariyet',
+      'karz', 'vedia', 'sarf', 'rehin', 'kefalet', 'havale', 'vekalet',
+      'mudarebe', 'muzaraa', 'musakat', 'inan', 'ebdan', 'amal', 'sanayi',
+      'vucuh', 'murabaha', 'tevliye', 'vazia', 'araya', 'muzabene', 'teati',
+      'ine', 'mutekavvimgayrimutekavvim', 'mislikiyemi', 'menkulgayrimenkul',
+      'sirb', 'mecra', 'mesil', 'murur', 'tealli', 'ikrar', 'sehadet', 'nukul',
+      'kitabet', 'karineemare', 'karine', 'icapvekabul', 'iradebeyani',
+      'fasidsart', 'ehliyet', 'velayet', 'vesayet', 'techizvetekfin',
+    };
+    const mezhepler = {
+      'hanefi', 'maliki', 'safii', 'hanbeli', 'mebsut', 'minhac',
+      'minhacuttalibin', 'errisale', 'cumhur',
+    };
+    const deliller = {
+      'icma', 'kiyas', 'istihsan', 'istislah', 'istishab', 'orf', 'asl', 'fer',
+      'zahir', 'munzabit', 'munasip', 'muteaddi', 'fethizerai', 'furuk',
+      'kavaid', 'edebulkadi', 'harac', 'ahkamussultaniyye', 'sarihicma',
+      'sarih', 'sukutiicma', 'sukuti', 'inkirazulasr', 'muvakkat', 'mukayyed', 'umumibelva',
+    };
+    const hukumler = {
+      'farz', 'vacip', 'sunnet', 'mustehap', 'mubah', 'mekruh', 'haram',
+      'azimetruhsat', 'azimet', 'ruhsat', 'farziayin', 'farzikifaye',
+      'aynikifai', 'muayyenmuhayyer', 'mutlakmukayyedmuvakkat',
+      'muhaddedgayrimuhadded', 'sunnetimuekkede', 'muekkede',
+      'gayrimuekkede', 'tahrimenmekruh', 'tenzihenmekruh', 'mendup',
+      'mendupmustehapadab', 'ibadat',
+      'muamelat', 'ukubat', 'hakkullah', 'hakkulibad',
+    };
+    const vazi = {
+      'rukun', 'sihhatfesadbutlan', 'sahih', 'fasid', 'batil', 'sebep',
+      'sart', 'mani', 'hukum', 'illet', 'munakit', 'gamus', 'lagv', 'zihar',
+      'ila', 'lian', 'bidi', 'ahsen', 'hasen',
+    };
+
+    if (taharet.contains(k)) return 'assets/sema/taharet_akis.svg';
+    if (namaz.contains(k)) return 'assets/sema/namaz_haritasi.svg';
+    if (oruc.contains(k)) return 'assets/sema/oruc_haritasi.svg';
+    if (zekat.contains(k)) return 'assets/sema/zekat_haritasi.svg';
+    if (ibadet.contains(k)) return 'assets/sema/fikih_ibadet_ozet.svg';
+    if (muamelat.contains(k)) return 'assets/sema/fikih_muamelat.svg';
+    if (mezhepler.contains(k)) return 'assets/sema/fikhi_mezhepler.svg';
+    if (deliller.contains(k)) return 'assets/sema/fikih_deliller_haritasi.svg';
+    if (hukumler.contains(k)) return 'assets/sema/fikih_hukumler.svg';
+    if (vazi.contains(k)) return 'assets/sema/vazi_hukum_iliski.svg';
     return 'assets/sema/fikih_hayat_ve_muamelat.svg';
   }
 
