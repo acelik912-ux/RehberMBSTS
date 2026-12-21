@@ -113,9 +113,9 @@ void main() {
     await tester.pump(const Duration(milliseconds: 100));
     // Bugün sekmesi: haftanın planı, tekrar kartları, yanlışlar sırayla
     expect(find.text('Rehber MBSTS'), findsOneWidget);
-    expect(find.text('Bu haftanın planı'), findsOneWidget);
+    expect(find.text('Bugünün rotası'), findsOneWidget);
     expect(find.text('Tekrar kartları'), findsOneWidget);
-    expect(find.text('Yanlışlar'), findsOneWidget);
+    expect(find.text('Yanlışlarım'), findsOneWidget);
     expect(notRegistry.homeTab, 'bugun');
     // Konular sekmesi: alanlar ve toplu bakış
     await tester.tap(find.text('Konular'));
