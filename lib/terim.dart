@@ -86,7 +86,7 @@ class TerimSozluk {
       'ine', 'mutekavvimgayrimutekavvim', 'mislikiyemi', 'menkulgayrimenkul',
       'sirb', 'mecra', 'mesil', 'murur', 'tealli', 'ikrar', 'sehadet', 'nukul',
       'kitabet', 'karineemare', 'karine', 'icapvekabul', 'iradebeyani',
-      'fasidsart', 'ehliyet', 'velayet', 'vesayet', 'techizvetekfin',
+      'fasidsart', 'ehliyet', 'velayet', 'vesayet',
     };
     const mezhepler = {
       'hanefi', 'maliki', 'safii', 'hanbeli', 'mebsut', 'minhac',
