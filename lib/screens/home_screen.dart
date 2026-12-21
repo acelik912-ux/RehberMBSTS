@@ -17,6 +17,7 @@ import 'gunluk_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'kaynaklar_screen.dart';
 import 'konu_haritasi_screen.dart';
+import 'konu_analiz_screen.dart';
 import 'notebook_screen.dart';
 import 'plan_screen.dart';
 import 'quiz_screen.dart';
@@ -267,6 +268,13 @@ class _KonularSekme extends StatelessWidget {
           baslik: 'Konu haritası',
           alt: '66 alt konu, öğrenme sırası ve bağları; her konunun sınav soruları ve konu testi',
           onTap: () => ac('konu-haritasi', const KonuHaritasiScreen()),
+        ),
+        _Kapi(
+          ikon: Icons.insights_outlined,
+          renk: const Color(0xFF2B6D56),
+          baslik: 'Konu başarı analizi',
+          alt: 'Güçlü ve eksik konularını gör; hangi konuyu önce çalışacağını belirle',
+          onTap: () => ac('konu-analiz', const KonuAnalizScreen()),
         ),
         const SizedBox(height: 8),
         Text('Alanlar', style: tt.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
