@@ -1,6 +1,7 @@
 name: Kod kontrolü ve testler
 
 on:
+  workflow_dispatch:
   push:
     branches: [feature/konu-analiz-ilk-asama]
   pull_request:
