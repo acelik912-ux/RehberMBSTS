@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../plan.dart';
 import '../reminder.dart';
 import 'sinavlar_screen.dart';
+import 'konu_haritasi_screen.dart';
 
 const _aylar = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
 String _tarih(DateTime d) => '${d.day} ${_aylar[d.month - 1]}';
@@ -18,7 +19,16 @@ class PlanScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: const Text('Çalışma planı')),
+        appBar: AppBar(
+          title: const Text('Çalışma planı'),
+          actions: [
+            IconButton(
+              tooltip: 'Konu haritasını aç',
+              icon: const Icon(Icons.account_tree_outlined),
+              onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const KonuHaritasiScreen())),
+            ),
+          ],
+        ),
         body: FutureBuilder<List<PlanHafta>>(
           future: PlanHafta.yukle(),
           builder: (context, snap) {
