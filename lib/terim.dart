@@ -59,7 +59,7 @@ class TerimSozluk {
       'mudrik', 'mesbuk', 'lahik', 'cemitakdim', 'cemitehir', 'takdim', 'tehir',
     };
     const oruc = {
-      'niyetvakti', 'fidye', 'keffaret', 'niyet', 'mendup', 'mendupmustehapadab', 'umumibelva',
+      'niyetvakti', 'fidye', 'keffaret',
     };
     const zekat = {
       'fitirsadakasi', 'nisap', 'havelanihavl', 'osur', 'sekizsinif',
@@ -97,14 +97,15 @@ class TerimSozluk {
       'icma', 'kiyas', 'istihsan', 'istislah', 'istishab', 'orf', 'asl', 'fer',
       'zahir', 'munzabit', 'munasip', 'muteaddi', 'fethizerai', 'furuk',
       'kavaid', 'edebulkadi', 'harac', 'ahkamussultaniyye', 'sarihicma',
-      'sarih', 'sukutiicma', 'sukuti', 'inkirazulasr', 'muvakkat', 'mukayyed',
+      'sarih', 'sukutiicma', 'sukuti', 'inkirazulasr', 'muvakkat', 'mukayyed', 'umumibelva',
     };
     const hukumler = {
       'farz', 'vacip', 'sunnet', 'mustehap', 'mubah', 'mekruh', 'haram',
       'azimetruhsat', 'azimet', 'ruhsat', 'farziayin', 'farzikifaye',
       'aynikifai', 'muayyenmuhayyer', 'mutlakmukayyedmuvakkat',
       'muhaddedgayrimuhadded', 'sunnetimuekkede', 'muekkede',
-      'gayrimuekkede', 'tahrimenmekruh', 'tenzihenmekruh', 'ibadat',
+      'gayrimuekkede', 'tahrimenmekruh', 'tenzihenmekruh', 'mendup',
+      'mendupmustehapadab', 'ibadat',
       'muamelat', 'ukubat', 'hakkullah', 'hakkulibad',
     };
     const vazi = {
