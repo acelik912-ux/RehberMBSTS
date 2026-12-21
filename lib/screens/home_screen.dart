@@ -139,7 +139,6 @@ class _BugunSekme extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final due = store.dueCards().where(entryExists).length;
     final tt = Theme.of(context).textTheme;
     return ListView(
       key: const PageStorageKey('sekme-bugun'),
@@ -155,11 +154,6 @@ class _BugunSekme extends StatelessWidget {
         const SizedBox(height: 10),
         _Countdown(days: daysToExam()),
         const SizedBox(height: 14),
-        Text('Bugün sırayla', style: tt.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
-        const SizedBox(height: 2),
-        const Text('Yukarıdan aşağı yap: haftanın konuları ve sınavı, sonra tekrar kartları, sonra yanlışlar.', style: TextStyle(fontSize: 12.5, color: Colors.black54)),
-        const SizedBox(height: 8),
-        const SizedBox(height: 8),
         Text('Hızlı erişim', style: tt.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
         const SizedBox(height: 6),
         Wrap(
