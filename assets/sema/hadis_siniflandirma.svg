@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1700" viewBox="0 0 1200 1700">
+<defs><style>
+.bg{fill:#101b2b}.panel{fill:#1b2c43;stroke:#6b91b8;stroke-width:3}.head{fill:#f3c969;font:700 42px sans-serif}.sub{fill:#f3c969;font:700 31px sans-serif}.txt{fill:#eaf1f8;font:27px sans-serif}.small{fill:#b8c9da;font:23px sans-serif}.line{stroke:#86a9cc;stroke-width:3;fill:none}
+</style></defs>
+<rect class="bg" width="1200" height="1700"/>
+<text x="600" y="70" text-anchor="middle" class="head">HADİSİN ÜÇ AYRI SINIFLANDIRMA ÖLÇÜSÜ</text>
+<text x="600" y="115" text-anchor="middle" class="small">Bir hadis aynı anda üç başlıkta da sınıflandırılabilir.</text>
+<rect x="65" y="155" width="1070" height="400" rx="24" class="panel"/>
+<text x="600" y="210" text-anchor="middle" class="sub">1 · KİME AİT OLDUĞUNA GÖRE</text>
+<rect x="115" y="245" width="970" height="65" rx="14" fill="#304965"/>
+<text x="600" y="288" text-anchor="middle" class="txt">Kudsî · Manası Allah'a, lafzı Hz. Peygamber'e</text>
+<path class="line" d="M600 310 V340"/>
+<rect x="115" y="340" width="970" height="65" rx="14" fill="#304965"/>
+<text x="600" y="383" text-anchor="middle" class="txt">Merfû · Hz. Peygamber'e nispet edilen söz, fiil veya takrir</text>
+<path class="line" d="M600 405 V435"/>
+<rect x="115" y="435" width="465" height="75" rx="14" fill="#304965"/>
+<rect x="620" y="435" width="465" height="75" rx="14" fill="#304965"/>
+<text x="347" y="480" text-anchor="middle" class="txt">Mevkûf · Sahâbî</text>
+<text x="852" y="480" text-anchor="middle" class="txt">Maktû · Tâbiî</text>
+<text x="600" y="535" text-anchor="middle" class="small">Not: Kudsî ve merfû aynı türden iki ayrı kategori değildir; kudsî hadis aynı zamanda merfûdur.</text>
+<rect x="65" y="590" width="1070" height="430" rx="24" class="panel"/>
+<text x="600" y="645" text-anchor="middle" class="sub">2 · RÂVİ SAYISINA GÖRE</text>
+<rect x="115" y="680" width="970" height="82" rx="14" fill="#304965"/>
+<text x="600" y="715" text-anchor="middle" class="txt">Mütevâtir</text>
+<text x="600" y="748" text-anchor="middle" class="small">Her tabakada yalan üzerinde birleşmeleri imkânsız kalabalık</text>
+<path class="line" d="M600 762 V800"/>
+<rect x="115" y="800" width="970" height="175" rx="14" fill="#243b56"/>
+<text x="600" y="845" text-anchor="middle" class="txt">Âhâd · Mütevâtir derecesine ulaşmayan haber</text>
+<path class="line" d="M600 860 V885 M600 885 H270 V910 M600 885 V910 M600 885 H930 V910"/>
+<rect x="150" y="910" width="240" height="52" rx="12" fill="#304965"/>
+<rect x="480" y="910" width="240" height="52" rx="12" fill="#304965"/>
+<rect x="810" y="910" width="240" height="52" rx="12" fill="#304965"/>
+<text x="270" y="946" text-anchor="middle" class="txt">Meşhur · 3+</text>
+<text x="600" y="946" text-anchor="middle" class="txt">Azîz · 2+</text>
+<text x="930" y="946" text-anchor="middle" class="txt">Garîb · 1</text>
+<text x="600" y="995" text-anchor="middle" class="small">Sayı, senedin her tabakasındaki en az râvi sayısına göre değerlendirilir.</text>
+<rect x="65" y="1055" width="1070" height="470" rx="24" class="panel"/>
+<text x="600" y="1110" text-anchor="middle" class="sub">3 · SIHHAT DERECESİNE GÖRE</text>
+<rect x="115" y="1150" width="970" height="90" rx="14" fill="#285344"/>
+<text x="600" y="1190" text-anchor="middle" class="txt">Sahih</text>
+<text x="600" y="1222" text-anchor="middle" class="small">İttisâl · Adalet · Zabt · Şâz olmama · İllet olmama</text>
+<rect x="115" y="1260" width="970" height="80" rx="14" fill="#38566b"/>
+<text x="600" y="1310" text-anchor="middle" class="txt">Hasen · Sahih şartları; râvinin zabtı biraz daha hafif</text>
+<rect x="115" y="1360" width="970" height="80" rx="14" fill="#654b36"/>
+<text x="600" y="1410" text-anchor="middle" class="txt">Zayıf · Sahih veya hasen şartlarından biri eksik</text>
+<text x="600" y="1485" text-anchor="middle" class="small">Mevzû: Uydurma rivayet; zayıfın sıradan bir alt derecesi gibi düşünülmemelidir.</text>
+<rect x="65" y="1550" width="1070" height="100" rx="20" fill="#263d55" stroke="#f3c969" stroke-width="3"/>
+<text x="600" y="1595" text-anchor="middle" class="txt">ÖRNEK: Bir hadis hem MERFÛ, hem ÂHÂD, hem SAHİH olabilir.</text>
+<text x="600" y="1630" text-anchor="middle" class="small">Üç ölçü birbirinin alternatifi değil, birbirinden bağımsızdır.</text>
+<text x="600" y="1680" text-anchor="middle" class="small">MBSTS hızlı tekrar şeması · Ayrıntılar konu anlatımındadır.</text>
+</svg>
