@@ -24,6 +24,9 @@ class RehberApp extends StatelessWidget {
     return MaterialApp(
       title: 'Rehber MBSTS',
       debugShowCheckedModeBanner: false,
+      // Açık zeminli özel kartlarla koyu tema metin renklerinin çakışmasını önle.
+      // Uygulama genelinde tek ve tutarlı, yüksek kontrastlı açık tema kullanılır.
+      themeMode: ThemeMode.light,
       navigatorKey: navKey,
       navigatorObservers: [readRegistry, notRegistry],
       builder: (context, child) => AppFrame(player: const PlayerBar(), child: NotKatman(child: child ?? const SizedBox())),
