@@ -540,7 +540,10 @@
     "o": "Namazda bir vacibin terk edilmesi veya geciktirilmesi gibi yanılmalarda namazın sonunda yapılan iki secde.",
     "b": "## Hanefî'de yapılışı\nSon oturuşta Tahiyyât okunur → **sağa selam** verilir → iki secde yapılır → tekrar oturulup **Tahiyyât, Salli-Bârik ve dualar** okunur → selam verilir.\n## 2026 sorusu\n- ✔ İmama uyan kişi **kendi** yanılmasından dolayı secde yapmaz.\n- ✔ Cuma ve bayram namazlarında kalabalık sebebiyle imam terk edebilir.\n- ✘ \"Secdelerden sonra Tahiyyât okunmaz\" → yanlış, okunur.\n&& ➡️⬇️⬇️🔁 | Namazın sonunda şaşıran adam önce yalnız **sağına** selam veriyor, sonra **iki kez** yere kapanıyor, yeniden oturup **Tahiyyât ve duaları baştan** okuyor ve selam veriyor. Arkasındaki cemaat kendi yanılması için kımıldamıyor: imama uyan, kendi hatasından secde yapmaz.",
     "ic": "🔄",
-    "ih": "Yanılgıya iki secde"
+    "ih": "Yanılgıya iki secde",
+    "img": [
+      "assets/sema/namaz_haritasi.svg"
+    ]
   },
   {
     "id": "kaza-namazi",
@@ -1255,7 +1258,10 @@
     "o": "Namazın dışında hazır olması gereken altı şart ve içinde yapılması gereken altı farz.",
     "b": "## Dışarıdaki altı şart\n**H**adesten taharet · **N**ecasetten taharet · **S**etr-i avret · **K**ıbleye yönelmek (istikbâl) · **V**akit · **N**iyet.\n## İçerideki altı farz (rükün)\n**İ**ftitah tekbiri (tahrîme) · **K**ıyam · **K**ıraat · **R**ükû · **S**ecde · **K**a'de-i âhîre.\n> Namazın vâcip olma şartları: Müslüman, akıllı ve ergen olmak.\n> Mâlikî: setr-i avreti namaza özgü değil genel bir emir sayar; namazın sünneti olarak sayar.\n%% Şartlar: \"**H**ocam **N**e **S**abah **K**ıldın **V**ardın **N**iyet?\" · Farzlar: \"**İ**yi **K**ıl **K**ardeş, **R**ükû-**S**ecde-**K**a'de\".\n&& 🏠🧱🪟 | Namaz bir ev gibi: dış duvarın altı taşı (**şartlar**) kapıdan girmeden önce yerinde olmalı: temizlik, örtü, yön, saat, niyet. İçeride altı kat merdiven var (**farzlar**): tekbir kapısı, ayakta bekleme, okuma, eğilme, secde ve son oturuş. Merdivenin bir basamağı eksikse ev yıkılır.",
     "ic": "🏠",
-    "ih": "Dış 6 şart, iç 6 rükün"
+    "ih": "Dış 6 şart, iç 6 rükün",
+    "img": [
+      "assets/sema/namaz_haritasi.svg"
+    ]
   },
   {
     "id": "namaz-vacipleri",
@@ -1272,7 +1278,10 @@
     "o": "Farzdan sonra gelen, unutulursa sehiv secdesi gerektiren vâcipler ve tamamlayıcı sünnetler.",
     "b": "## Başlıca vâcipler\n- Namaza \"Allâhu ekber\" ile başlamak; **Fâtiha** ve **zamm-ı sûre** (farzın ilk iki rekâtı, nafile ve vitrin her rekâtı); Fâtiha'yı sureden önce okumak.\n- Secdede alınla birlikte **burnu** yere koymak; iki secdeyi art arda yapmak; **tâdîl-i erkân** (rükünlerde bir an durmak).\n- Üç-dört rekâtlıda **ilk oturuş** ve tahiyyat; tahiyyattan sonra gecikmeden kalkmak.\n- Vitirde **kunut**; bayram namazında fazla tekbirler; imamın açık/gizli okuma yerlerine uyması; cemaatte imamı dinleyip susmak.\n- Selâm vermek; gerekince **sehiv secdesi**; secde âyeti okunursa **tilâvet secdesi**.\n## Başlıca sünnetler\nEzan ve kâmet; tekbirde elleri kulak hizasına kaldırmak; kıyamda elleri bağlamak; ayaklar arası dört parmak; **Sübhâneke**; her rekâtta besmele; Fâtiha sonunda âmin; rükû ve secde tesbihleri; geçişlerde tekbir; selâmda başı önce sağa sonra sola çevirmek.\nBkz. [[sehiv-secdesi]].\n&& 🧮🧱📖 | Kasadaki on beş bozuk para (**vâcipler**): Fâtiha, sure, burun, art arda secde, ilk oturuş, kunut, bayram tekbirleri, selâm… Biri düşse tezgâhtar küçük bir \"sehiv\" kutusu açıp eksiği telafi ediyor. Yanında hediye paketleri (**sünnetler**) var; eksik olursa kimse ceza kesmiyor.",
     "ic": "🧮",
-    "ih": "Vâcip bozuk paralar, sehiv kutusu"
+    "ih": "Vâcip bozuk paralar, sehiv kutusu",
+    "img": [
+      "assets/sema/namaz_haritasi.svg"
+    ]
   },
   {
     "id": "namaz-bozanlar",
@@ -1288,7 +1297,10 @@
     "o": "Namazı geçersiz kılan işler ve geçersiz kılmayıp mekruh olanlar.",
     "b": "## Namazı bozanlar\n1. Konuşmak, selâm vermek/almak\n2. Yemek-içmek\n3. **Ameli kesîr** (uzun, peş peşe, namazla ilgisiz hareket)\n4. Göğsünü kıbleden çevirmek\n5. Özürsüz öksürüp boğaz temizlemek (**tenahnuh**), üflemek, inlemek, \"of-ah\" demek\n6. **Kahkaha** ile gülmek\n7. Ezberinde olmayanı Mushaf'tan bakarak okumak\n8. Anlamı bozacak biçimde Kur'an'ı yanlış okumak\n9. Avret yerlerinin açılması; üzerinde necâset bulunması\n10. Abdestin bozulması; mest süresinin dolması\n11. Teyemmümlünün suyu görmesi\n12. Sabah namazında güneşin doğması; cuma namazında ikindi vaktinin girmesi\n13. Kadınla erkeğin aynı hizada kılması (muhâzât); bayılmak; özrünün sona ermesi\n## Bozmayıp mekruh olanlar\nElbise ile oynamak, parmak çıtlatmak, esnemek/gerinmek, özürsüz bağdaş kurmak, bir yere dayanmak, gözleri kapamak, rükû-secdede tesbihleri terk, başkasının izinsiz yerinde kılmak, ön safta boşluk varken arkada durmak.\n&& 🚦🛑😅 | Namaz yolunda iki tür tabela: kırmızı çarpılı olanlar (**konuşma, yeme-içme, kahkaha, kıbleden dönme**) yolu kapatıyor, bütün trafik baştan başlıyor. Sarı uyarı levhaları (**çıtlatma, esneme, gözü kapama**) yalnızca yavaşlatıyor; yol açık kalıyor.",
     "ic": "🚦",
-    "ih": "Kırmızı çarpı ve sarı levha"
+    "ih": "Kırmızı çarpı ve sarı levha",
+    "img": [
+      "assets/sema/namaz_haritasi.svg"
+    ]
   },
   {
     "id": "namaz-kavramlari",
