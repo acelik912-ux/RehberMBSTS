@@ -502,7 +502,10 @@
     "o": "Namaz ve bazı ibadetler için şart olan temizlik.",
     "b": "## Abdest şart olan ibadetler (2023)\nNamaz, cenaze namazı, tilavet secdesi, Mushaf'a dokunmak, Kâbe'yi tavaf (Hanefî'de vacip). **Ezan için şart değildir.**\n## Kahkaha (Hanefî — 2023)\nRükû ve secdesi olan bir namazda, ergen birinin kahkahayla gülmesi hem **namazı** hem **abdesti** bozar. Sessiz gülümseme bozmaz; acı veya musibet nedeniyle sesli ağlamak namazı bozar, Allah korkusuyla ağlamak bozmaz.\nBkz. [[cebire]].\n&& 🤣🫗📢 | Namazda biri kahkahayı basınca hem seccadesi hem abdest ibriği aynı anda devriliyor (**namaz + abdest** bozulur). Minaredeki müezzin ise elleri kuru ezan okuyor: **ezan abdest istemez**.",
     "ic": "💧",
-    "ih": "Kahkaha: namaz + abdest bozulur"
+    "ih": "Kahkaha: namaz + abdest bozulur",
+    "img": [
+      "assets/sema/taharet_akis.svg"
+    ]
   },
   {
     "id": "cebire",
@@ -518,7 +521,10 @@
     "o": "Yaralı veya kırık bir uzvun üzerindeki sargıya abdest ve gusülde mesh etmek.",
     "b": "## Hanefî hükümleri (2026 sorusu)\n- ✔ Sargı **abdestsizken** sarılmış olsa da üzerine mesh edilebilir.\n- ✘ Sargının tamamını değil, **çoğunu** mesh etmek yeterlidir.\n- ✔ Yara iyileşip sargı düşerse mesh bozulur; o uzuv yıkanır.\n- ✘ Sargı değiştirilince yeniden mesh etmek gerekmez (müstehaptır).\n%% Kod: \"**A**bdestsiz **Ç**oğu **D**üşünce **D**eğişmez\".",
     "ic": "🩹",
-    "ih": "Sargının çoğunu meshet"
+    "ih": "Sargının çoğunu meshet",
+    "img": [
+      "assets/sema/taharet_akis.svg"
+    ]
   },
   {
     "id": "sehiv-secdesi",
@@ -1154,7 +1160,10 @@
     "o": "Temizliğin iki malzemesi: temizleyen su ve temizlenmesi gereken kirlilik.",
     "b": "## Su çeşitleri\n- **Mutlak su**: yaratılış hâlini koruyan su (yağmur, kar, deniz, nehir, kaynak, kuyu). Üç özelliği renk, koku, tat; iki tabiatı incelik ve akıcılık.\n- **Mukayyet su**: içine temiz bir şey karışıp inceliğini ve akıcılığını yitiren su (meyve suyu, çay gibi). Abdest ve gusle yaramaz.\n- **Müstemel su**: abdest veya gusülde kullanılıp akmış su; tekrar abdest için kullanılmaz.\n## Kirlilik\n- **Hades**: abdestsizlik ya da cünüplük hâli.\n- **Necâset-i galîza** (ağır kir): katı ise yaklaşık bir dirhem (≈3,5 g), sıvı ise avuç içi kadarı namaza engeldir. Şâfiî'de az da olsa engeldir.\n- **Necâset-i hafîfe** (hafif kir): bir uzvun veya giysinin dörtte birinden fazlasına bulaşırsa engeldir.\n- **İstibrâ**: küçük abdestten sonra sızıntı kalmadığından emin olmak. **İstincâ**: abdest bozduktan sonra yeri su ile temizlemek.\n- **Umûm-i belvâ**: kaçınması çok zor olduğu için bağışlanan hafif bulaşmalar.\n&& 🚰🍊🚿🪣 | Bir şehir çeşmesinin dört musluğu var. Mavi musluktan **mutlak su** akıyor: hem içilir hem abdest alınır. Turuncu musluk portakal suyu veriyor (**mukayyet**): içilir ama abdest bozmaz, kimseyi temizlemez. Altındaki leğende abdestten dökülen su duruyor (**müstemel**). Tezgâhta iki tartı: ağır kire bir dirhem ya da avuç içi, hafif kire dörtte bir.",
     "ic": "🚰",
-    "ih": "Dört musluk: mutlak, mukayyet, müstemel"
+    "ih": "Dört musluk: mutlak, mukayyet, müstemel",
+    "img": [
+      "assets/sema/taharet_akis.svg"
+    ]
   },
   {
     "id": "abdest-gusul-farzlari",
@@ -1173,7 +1182,10 @@
     "o": "Aynı abdest, dört mezhepte farklı sayıda farzla anlatılır; Hanefî en sade olanıdır.",
     "b": "## Abdestin farzları\n- **Hanefî**: yalnızca Mâide 6'daki dörtlü: yüzü yıkamak, kolları dirseklerle yıkamak, başı meshetmek, ayakları topuklarla yıkamak.\n- **Şâfiî**: dört + **niyet** + **tertip** (sırayla yapmak).\n- **Mâlikî**: dört + **niyet** + **muvâlât** (ara vermeden yıkamak).\n- **Hanbelî**: dört + niyet + besmele + tertip + muvâlât (en kalabalık liste).\n- **Delk**: yıkarken elle ovmak. **Muvâlât (vilâ)**: organları ara vermeden yıkamak.\n## Gusül (Hanefî)\nÜç farz: **mazmaza** (ağza su almak), **istinşak** (buruna su çekmek), bütün bedeni yıkamak. Niyet Hanefî'de sünnet, diğer mezheplerde farzdır. Mâlikî ve Şâfiî'de ağız-burun yıkamak sünnettir; Mâlikî'de ovmak ve ara vermemek de farza girer.\n%% Hanefî 4 · Şâfiî 4+2 (niyet, tertip) · Mâlikî 4+2 (niyet, muvâlât) · Hanbelî 4+4 (niyet, besmele, tertip, muvâlât).\n&& 💧🧍👨‍🍳 | Dört aşçı aynı sofraya abdest hazırlıyor. **Hanefî** aşçı yalnızca dört tabağı koyuyor. **Şâfiî** niyet defteri ile sıra cetvelini ekliyor. **Mâlikî** niyet defteri ile saat tutmayı ekliyor (ara vermeden). **Hanbelî** hepsini birden, üstüne besmeleyi de getiriyor.",
     "ic": "💧",
-    "ih": "Dört aşçı, dört sofra"
+    "ih": "Dört aşçı, dört sofra",
+    "img": [
+      "assets/sema/taharet_akis.svg"
+    ]
   },
   {
     "id": "hayiz-nifas-ozur",
@@ -1204,7 +1216,10 @@
     "o": "Su bulunmadığında ya da kullanılamadığında temiz toprakla yapılan temizlik.",
     "b": "## Sebepleri\nAbdest veya gusle yetecek su bulunmaması; suyu kullanmayı engelleyen hastalık, tehlike gibi fiilî bir durum.\n## Farzları\nİki tane: **niyet** ve **yüzü ile kolları** temiz toprakla meshetmek (Mâide 5/6).\n## Mezhep farkı\n- **Hanefî**: Vakit girmeden de yapılabilir; mazeret sürdüğü müddetçe bir teyemmümle dilediği kadar farz ve nafile kılınır.\n- Diğer üç mezhep: vakit girmeden olmaz, her farz için yenilenir. (Hanbelî birden çok kazâ namazına izin verir.)\n## Bozanlar\nAbdesti ve guslü bozan her şey; mazeretin kalkması; namazdayken suyu görmek ya da su bulunması. Teyemmümle kılınmış namaz, sonradan su bulunsa **iade edilmez** (Şâfiî vakit içinde iade der).\n&& 🏜️🤲🚰 | Çölde yol kenarında kuru bir kuyu. Yolcu avuçlarını toprağa vurup yüzüne ve kollarına sürüyor (**iki farz**: niyet + mesh). Namaz kılarken uzaktan bir su arabası görünce seccadesini toplayıp yeniden abdestine gidiyor: **su görünce teyemmüm biter**. Kıldığı namazın önceki bölümü ise geçerli sayılıyor.",
     "ic": "🏜️",
-    "ih": "Çöl, toprak, iki farz"
+    "ih": "Çöl, toprak, iki farz",
+    "img": [
+      "assets/sema/taharet_akis.svg"
+    ]
   },
   {
     "id": "namaz-vakitleri",
