@@ -263,7 +263,12 @@ class _AssetImage extends StatelessWidget {
   final String path;
   const _AssetImage({required this.path});
   Widget _gorsel() => path.toLowerCase().endsWith('.svg')
-      ? SvgPicture.asset(path, fit: BoxFit.fitWidth, width: double.infinity)
+      // SVG infografikler ListView içinde sınırsız yükseklik alıp Stack'i bozmasın.
+      // Şemalar dikey poster oranında sunulur; dokununca büyütülerek okunabilir.
+      ? AspectRatio(
+          aspectRatio: 3 / 4,
+          child: SvgPicture.asset(path, fit: BoxFit.contain, width: double.infinity),
+        )
       : Image.asset(path, fit: BoxFit.fitWidth, width: double.infinity);
 
   @override

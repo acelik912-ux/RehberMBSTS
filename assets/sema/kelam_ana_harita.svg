@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+<defs><style>
+.bg{fill:#101b2b}.panel{fill:#1b2c43;stroke:#6b91b8;stroke-width:3}.head{fill:#f3c969;font:700 38px sans-serif}.sub{fill:#eaf1f8;font:700 27px sans-serif}.txt{fill:#d5e2ef;font:24px sans-serif}.small{fill:#b8c9da;font:20px sans-serif}.line{stroke:#86a9cc;stroke-width:3;fill:none}
+</style></defs>
+<rect class="bg" width="1200" height="1600"/>
+<text x="600" y="68" text-anchor="middle" class="head">KELÂM İLMİ — ANA HARİTA</text>
+<text x="600" y="108" text-anchor="middle" class="small">İnanç esaslarını aklî ve naklî delillerle açıklama ve savunma</text>
+<rect x="70" y="145" width="1060" height="170" rx="22" class="panel"/>
+<text x="600" y="190" text-anchor="middle" class="sub">1 · KONULARIN SINIFLANDIRILMASI</text>
+<text x="320" y="245" text-anchor="middle" class="head">MESÂİL</text><text x="320" y="282" text-anchor="middle" class="txt">İlâhiyyât · Nübüvvât · Sem'iyyât / Meâd</text>
+<text x="850" y="245" text-anchor="middle" class="head">VESÂİL</text><text x="850" y="282" text-anchor="middle" class="txt">Bilgi · Varlık · Mantık · Delil yöntemleri</text>
+<path class="line" d="M600 315 V350"/>
+<rect x="70" y="355" width="1060" height="235" rx="22" class="panel"/>
+<text x="600" y="400" text-anchor="middle" class="sub">2 · ALLAH'IN VARLIĞI VE BİRLİĞİNE DELİLLER</text>
+<text x="125" y="460" class="txt">• Hudûs: Sonradan olanın bir var edicisi vardır.</text>
+<text x="125" y="505" class="txt">• İmkân: Mümkin varlık, Vâcibü'l-vücûd'a muhtaçtır.</text>
+<text x="125" y="550" class="txt">• Gaye-nizam / inâyet · İhtirâ · Fıtrat · Ahlak · Kabûl-i âmme</text>
+<text x="760" y="460" class="txt">• Temânu': Birden çok ilah olsaydı</text><text x="785" y="495" class="txt">irade çatışması ve düzen bozulurdu.</text>
+<path class="line" d="M600 590 V625"/>
+<rect x="70" y="630" width="1060" height="205" rx="22" class="panel"/>
+<text x="600" y="675" text-anchor="middle" class="sub">3 · ALLAH'IN SIFATLARI</text>
+<text x="320" y="730" text-anchor="middle" class="head">ZÂTÎ / SELBÎ</text><text x="320" y="770" text-anchor="middle" class="txt">Vücûd · Kıdem · Bekâ · Vahdâniyet</text><text x="320" y="805" text-anchor="middle" class="small">Muhâlefetün li'l-havâdis · Kıyâm bi-nefsihî</text>
+<text x="850" y="730" text-anchor="middle" class="head">SÜBÛTÎ</text><text x="850" y="770" text-anchor="middle" class="txt">Hayat · İlim · Semi' · Basar · İrade</text><text x="850" y="805" text-anchor="middle" class="small">Kudret · Kelâm · Tekvîn (Mâtürîdîlerde ayrı)</text>
+<path class="line" d="M600 835 V870"/>
+<rect x="70" y="875" width="1060" height="260" rx="22" class="panel"/>
+<text x="600" y="920" text-anchor="middle" class="sub">4 · BAŞLICA KELÂM EKOLLERİ</text>
+<text x="125" y="980" class="head">MÂTÜRÎDÎ</text><text x="125" y="1020" class="txt">Akıl–nakil dengesi · cüz'î irade</text><text x="125" y="1055" class="small">Tekvîn ayrı sıfat · iman tasdiktir</text>
+<text x="625" y="980" class="head">EŞ'ARÎ</text><text x="625" y="1020" class="txt">Nakil + aklî savunma · kesb</text><text x="625" y="1055" class="small">Tekvîn ayrı sıfat sayılmaz</text>
+<text x="125" y="1100" class="head">MU'TEZİLE</text><text x="430" y="1100" class="txt">Usûl-i hamse: Tevhid · Adl · Va'd-vaîd</text><text x="430" y="1128" class="small">Menzile beyne'l-menzileteyn · Emr bi'l-ma'rûf</text>
+<path class="line" d="M600 1135 V1170"/>
+<rect x="70" y="1175" width="1060" height="175" rx="22" class="panel"/>
+<text x="600" y="1220" text-anchor="middle" class="sub">5 · İMAN, KADER VE BÜYÜK GÜNAH</text>
+<text x="125" y="1275" class="txt">İman–amel: Ehl-i sünnette amel imanın parçası değildir.</text>
+<text x="125" y="1315" class="txt">Fiil: Eş'arî = kesb · Mâtürîdî = cüz'î irade · Mu'tezile = kul fiilini yaratır.</text>
+<path class="line" d="M600 1350 V1385"/>
+<rect x="70" y="1390" width="1060" height="145" rx="22" class="panel"/>
+<text x="600" y="1435" text-anchor="middle" class="sub">6 · SEM'İYYÂT / MEÂD</text>
+<text x="600" y="1485" text-anchor="middle" class="txt">Ölüm → Berzah → Sûr → Ba's → Haşr → Hesap → Mizan / Sırat → Cennet veya Cehennem</text>
+<text x="600" y="1570" text-anchor="middle" class="small">MBSTS hızlı tekrar şeması · Kavramların ayrıntısı konu anlatımındadır.</text>
+</svg>
