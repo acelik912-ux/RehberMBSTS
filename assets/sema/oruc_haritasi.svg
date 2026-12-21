@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+<defs><style>
+.bg{fill:#101b2b}.panel{fill:#1b2c43;stroke:#6b91b8;stroke-width:3}.gold{fill:#f3c969}.white{fill:#eef4fa}.muted{fill:#c4d3e2}.green{fill:#8bd5a5}.red{fill:#ff9b91}.blue{fill:#91c7f4}.h{font:700 42px sans-serif}.sh{font:700 30px sans-serif}.tx{font:25px sans-serif}.sm{font:21px sans-serif}
+</style></defs>
+<rect class="bg" width="1200" height="1600"/>
+<text x="600" y="68" text-anchor="middle" class="h gold">ORUÇ — VAKİT, NİYET, HÜKÜMLER</text>
+<text x="600" y="112" text-anchor="middle" class="sm muted">Savm: fecr-i sâdıktan güneş batıncaya kadar imsâk</text>
+<rect class="panel" x="60" y="155" width="1080" height="300" rx="26"/>
+<text x="600" y="210" text-anchor="middle" class="sh gold">1 · ORUCUN ZAMAN ÇİZGİSİ</text>
+<circle cx="180" cy="315" r="54" fill="#273e5a" stroke="#91c7f4" stroke-width="4"/><text x="180" y="325" text-anchor="middle" class="sh white">Fecr</text>
+<path d="M240 315 H950" stroke="#8bd5a5" stroke-width="8" stroke-linecap="round"/>
+<path d="M930 295 L965 315 L930 335" fill="none" stroke="#8bd5a5" stroke-width="8"/>
+<circle cx="1010" cy="315" r="54" fill="#273e5a" stroke="#f3c969" stroke-width="4"/><text x="1010" y="325" text-anchor="middle" class="sh white">Akşam</text>
+<text x="600" y="390" text-anchor="middle" class="tx white">Yemek · içmek · cinsel ilişki: oruç süresince terk edilir</text>
+<rect class="panel" x="60" y="490" width="1080" height="360" rx="26"/>
+<text x="600" y="545" text-anchor="middle" class="sh gold">2 · NİYET VAKTİ — MEZHEP FARKI</text>
+<rect x="105" y="590" width="460" height="180" rx="20" fill="#263b55" stroke="#91c7f4" stroke-width="3"/>
+<text x="335" y="640" text-anchor="middle" class="sh blue">Hanefî</text>
+<text x="335" y="695" text-anchor="middle" class="tx white">Ramazan ve belirli adak</text>
+<text x="335" y="735" text-anchor="middle" class="tx green">Zevalden önce niyet mümkün*</text>
+<rect x="635" y="590" width="460" height="180" rx="20" fill="#263b55" stroke="#8bd5a5" stroke-width="3"/>
+<text x="865" y="640" text-anchor="middle" class="sh green">Şâfiî · Mâlikî · Hanbelî</text>
+<text x="865" y="695" text-anchor="middle" class="tx white">Farz oruç</text>
+<text x="865" y="735" text-anchor="middle" class="tx green">Niyet geceden yapılır</text>
+<text x="600" y="815" text-anchor="middle" class="sm muted">* Kazâ ve keffâret orucunda Hanefîlere göre de niyet geceden yapılır.</text>
+<rect class="panel" x="60" y="885" width="1080" height="300" rx="26"/>
+<text x="600" y="940" text-anchor="middle" class="sh gold">3 · BOZULMA SONUCU</text>
+<rect x="105" y="980" width="460" height="145" rx="18" fill="#263b55" stroke="#91c7f4" stroke-width="2"/>
+<text x="335" y="1030" text-anchor="middle" class="sh blue">Yalnız kazâ</text>
+<text x="335" y="1075" text-anchor="middle" class="tx white">Özür / kasıtsız bozma</text>
+<rect x="635" y="980" width="460" height="145" rx="18" fill="#3d2b34" stroke="#ff9b91" stroke-width="2"/>
+<text x="865" y="1030" text-anchor="middle" class="sh red">Kazâ + keffâret</text>
+<text x="865" y="1075" text-anchor="middle" class="tx white">Hanefî çerçevesinde kasten</text>
+<text x="600" y="1155" text-anchor="middle" class="sm muted">Keffâret sırası: köle azadı → 60 gün peş peşe oruç → 60 yoksulu doyurma.</text>
+<rect class="panel" x="60" y="1220" width="1080" height="250" rx="26"/>
+<text x="600" y="1275" text-anchor="middle" class="sh gold">4 · MUAFİYET VE HARAM GÜNLER</text>
+<text x="130" y="1340" class="tx white">• Yolcu ve hasta: ruhsat hükümleri</text>
+<text x="130" y="1390" class="tx white">• Sürekli oruç tutamayan yaşlı / hasta: fidye</text>
+<text x="650" y="1340" class="tx red">• Ramazan Bayramı'nın 1. günü</text>
+<text x="650" y="1390" class="tx red">• Kurban Bayramı ve teşrik günleri</text>
+<text x="600" y="1530" text-anchor="middle" class="sm gold">VAKİT → NİYET → İMSÂK → KAZÂ / KEFFÂRET</text>
+</svg>
