@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1460" viewBox="0 0 1000 1460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f4eb"/><stop offset="1" stop-color="#e9f0ed"/>
+    </linearGradient>
+    <linearGradient id="mekke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b87938"/><stop offset="1" stop-color="#e0ad62"/>
+    </linearGradient>
+    <linearGradient id="medine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#287b70"/><stop offset="1" stop-color="#65aa91"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1460" rx="34" fill="url(#bg)"/>
+  <rect x="34" y="34" width="932" height="1392" rx="28" fill="none" stroke="#c8d4cc" stroke-width="3"/>
+  <text x="500" y="105" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="700" fill="#203c37">HZ. PEYGAMBER'İN HAYATI</text>
+  <text x="500" y="151" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#536a62">Mekke ve Medine dönemleri · Miladî tarih sıralaması</text>
+  <rect x="78" y="192" width="844" height="62" rx="18" fill="url(#mekke)"/>
+  <text x="500" y="233" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#fff">MEKKE DÖNEMİ · 610–622</text>
+  <line x1="170" y1="282" x2="170" y2="760" stroke="#c18a4c" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="sans-serif">
+    <circle cx="170" cy="315" r="17" fill="#fff" stroke="#b87938" stroke-width="8"/>
+    <text x="225" y="308" font-size="31" font-weight="700" fill="#74471f">610 · İlk vahiy</text>
+    <text x="225" y="346" font-size="24" fill="#4d5d55">Hira Mağarası · Alak sûresinin ilk âyetleri</text>
+    <circle cx="170" cy="405" r="17" fill="#fff" stroke="#b87938" stroke-width="8"/>
+    <text x="225" y="398" font-size="31" font-weight="700" fill="#74471f">615 · Habeşistan hicreti</text>
+    <text x="225" y="436" font-size="24" fill="#4d5d55">Müslümanların ilk toplu göçü</text>
+    <circle cx="170" cy="495" r="17" fill="#fff" stroke="#b87938" stroke-width="8"/>
+    <text x="225" y="488" font-size="31" font-weight="700" fill="#74471f">619 · Hüzün yılı</text>
+    <text x="225" y="526" font-size="24" fill="#4d5d55">Hz. Hatice ve Ebû Tâlib'in vefatı</text>
+    <circle cx="170" cy="585" r="17" fill="#fff" stroke="#b87938" stroke-width="8"/>
+    <text x="225" y="578" font-size="31" font-weight="700" fill="#74471f">620–621 · Akabe biatları</text>
+    <text x="225" y="616" font-size="24" fill="#4d5d55">Medine'ye hicret için zemin oluştu</text>
+    <circle cx="170" cy="675" r="17" fill="#fff" stroke="#b87938" stroke-width="8"/>
+    <text x="225" y="668" font-size="31" font-weight="700" fill="#74471f">622 · Hicret</text>
+    <text x="225" y="706" font-size="24" fill="#4d5d55">Mekke'den Medine'ye göç · Hicrî takvimin başlangıcı</text>
+  </g>
+  <rect x="78" y="780" width="844" height="62" rx="18" fill="url(#medine)"/>
+  <text x="500" y="821" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#fff">MEDİNE DÖNEMİ · 622–632</text>
+  <line x1="170" y1="870" x2="170" y2="1295" stroke="#3b8c7c" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="sans-serif">
+    <circle cx="170" cy="900" r="17" fill="#fff" stroke="#287b70" stroke-width="8"/>
+    <text x="225" y="893" font-size="31" font-weight="700" fill="#205d54">624 · Bedir</text>
+    <text x="225" y="931" font-size="24" fill="#4d5d55">Müslümanların ilk büyük zaferi</text>
+    <circle cx="170" cy="980" r="17" fill="#fff" stroke="#287b70" stroke-width="8"/>
+    <text x="225" y="973" font-size="31" font-weight="700" fill="#205d54">625 · Uhud</text>
+    <text x="225" y="1011" font-size="24" fill="#4d5d55">Okçular Tepesi ve Hamrâü'l-esed</text>
+    <circle cx="170" cy="1060" r="17" fill="#fff" stroke="#287b70" stroke-width="8"/>
+    <text x="225" y="1053" font-size="31" font-weight="700" fill="#205d54">627–628 · Hendek ve Hudeybiye</text>
+    <text x="225" y="1091" font-size="24" fill="#4d5d55">Savunma ve ardından barış antlaşması</text>
+    <circle cx="170" cy="1140" r="17" fill="#fff" stroke="#287b70" stroke-width="8"/>
+    <text x="225" y="1133" font-size="31" font-weight="700" fill="#205d54">630 · Mekke'nin fethi</text>
+    <text x="225" y="1171" font-size="24" fill="#4d5d55">Ardından Huneyn ve Tâif seferleri</text>
+    <circle cx="170" cy="1220" r="17" fill="#fff" stroke="#287b70" stroke-width="8"/>
+    <text x="225" y="1213" font-size="31" font-weight="700" fill="#205d54">632 · Veda Haccı ve vefat</text>
+    <text x="225" y="1251" font-size="24" fill="#4d5d55">Veda Hutbesi · Rebîülevvel ayında vefat</text>
+  </g>
+  <rect x="78" y="1320" width="844" height="70" rx="18" fill="#e2e8df" stroke="#bdcbbf" stroke-width="2"/>
+  <text x="500" y="1364" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#405b51">Not: Tarihler yaklaşık miladî karşılıklardır; bazı olayların yılı kaynaklarda farklı verilebilir.</text>
+</svg>

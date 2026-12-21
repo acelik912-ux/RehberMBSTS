@@ -289,6 +289,7 @@ Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). 
 
 @@ siyer-mekke-zor | Mekke'de zor yıllar: Habeşistan'dan Akabe'ye | Hz. Peygamber'in hayatı | Habeşistan hicreti; Necâşî; boykot; Şi'b-i Ebî Tâlib; hüzün yılı; Tâif; Addâs; İsrâ; Mi'râc; Akabe biatları |
 = Habeşistan hicretinden Medine'ye hicrete uzanan sıkıntılı dönem ve önemli dönüm noktaları.
+@img sema/siyer_kronolojisi.svg
 - **Habeşistan hicreti** (615, peygamberliğin 5. yılı): İlk kafilede Hz. Osman ve eşi **Rukiye** vardı. Necâşî'nin huzurunda **Ca'fer b. Ebû Tâlib** konuştu ve **Meryem** sûresinden okudu.
 - **Boykot**: Hâşimoğulları yaklaşık 3 yıl **Şi'b-i Ebî Tâlib**'de kuşatıldı; boykot metni Kâbe'ye asılmıştı.
 - **Hüzün yılı** (619, 10. yıl): Hz. Hatice ve Ebû Tâlib'in vefatı.
@@ -301,6 +302,7 @@ Bkz. [[hicret]].
 
 @@ siyer-hicret-yolu | Hicret yolculuğu ve Medine'nin ilk yılları | Hz. Peygamber'in hayatı | Sevr; Abdullah b. Uraykıt; Sürâka; Kubâ; Rânûnâ; Ebû Eyyûb; muâhât; ezan; kıble |
 = 622'deki hicret yolculuğu ve Medine'de yeni toplumun kuruluş adımları.
+@img sema/siyer_kronolojisi.svg
 ## Yolculuk
 - Hicret gecesi Hz. Peygamber'in yatağında **Hz. Ali** yattı ve emanetleri sahiplerine verdi.
 - **Sevr** mağarasında 3 gün; haberleri Abdullah b. Ebû Bekir getirdi. Kılavuz, henüz Müslüman olmayan **Abdullah b. Uraykıt**.
@@ -317,6 +319,7 @@ Bkz. [[hicret]].
 
 @@ siyer-bedir-uhud | Bedir ve Uhud'dan ayrıntılar | Hz. Peygamber'in hayatı | Hubâb; mübâreze; Afrâ'nın oğulları; Ayneyn; Abdullah b. Cübeyr; Vahşî; Hanzala; Nesîbe; Hamrâü'l-esed |
 = Sınavlarda sık sorulan Bedir ve Uhud savaşlarına ait kişi ve olaylar.
+@img sema/siyer_kronolojisi.svg
 ## Bedir (2/624, 17 Ramazan)
 - Sebep: Ebû Süfyân'ın idaresindeki Kureyş kervanı. Müslümanlar yaklaşık 313 kişi.
 - Su kuyularına yakın konaklamayı **Hubâb b. Münzir** önerdi.
@@ -333,6 +336,7 @@ Bkz. [[gazveler]].
 
 @@ siyer-hendek-huneyn | Hendek'ten Huneyn'e | Hz. Peygamber'in hayatı | Ahzâb; Nuaym b. Mes'ûd; Huyey; Rıdvan; Süheyl b. Amr; Ebû Cendel; mektuplar; tulekâ; Şeymâ; Ci'râne |
 = Hendek, Hudeybiye, hükümdarlara mektuplar, Mekke'nin fethi ve Huneyn ile ilgili ayrıntılar.
+@img sema/siyer_kronolojisi.svg
 ## Hendek (Ahzâb) (5/627)
 - Kabileleri Medine'ye karşı birleştiren Benî Nadîr lideri **Huyey b. Ahtab**. Hendeği öneren **Selmân-ı Fârisî**.
 - Düşman safında ayrılık çıkaran yeni Müslüman: **Nuaym b. Mes'ûd**. Kazıda **Câbir**'in az yemeğiyle ordunun doyması; kayayı kırarken Kisrâ, Kayser ve Yemen'in fethi müjdesi.
@@ -353,6 +357,7 @@ Bkz. [[gazveler]].
 
 @@ siyer-son-yillar | Heyetler yılı, Tebük, Veda Haccı ve vefat | Hz. Peygamber'in hayatı | Âmü'l-vüfûd; Ceyşü'l-usre; Mescid-i Dırâr; Ka'b b. Mâlik; Veda Haccı; Üsâme; er-Refîku'l-a'lâ; Sakîfe |
 = Hicretin 9–11. yılları: İslâm'ın Arabistan'da yaygınlaşması ve Hz. Peygamber'in vefatı.
+@img sema/siyer_kronolojisi.svg
 - **Âmü'l-vüfûd** (9. yıl): Kabilelerin heyet gönderip Müslüman olduğu yıl.
 - **Tebük** (9. yıl): Katıldığı son sefer; zorluk ordusu (**Ceyşü'l-usre**). Hz. Osman orduyu donattı, Hz. Ebû Bekir bütün malını getirdi. Medine'de bırakılan Hz. Ali'ye: "Bana Hârûn'un Mûsâ'ya olan yakınlığı gibi..." Dönüşte münafıkların **Mescid-i Dırâr**'ı yıktırıldı (Tevbe 107). Özürsüz geri kalan **Ka'b b. Mâlik** ve iki arkadaşının tevbesi (Tevbe 118).
 - **Veda Haccı** (10. yıl): Hicretten sonraki tek hac; yaklaşık 100 bin kişi. Arafat'ta **Mâide 3** indi. Hutbe ilkeleri: can-mal-namus dokunulmazlığı, câhiliye faizi ve kan davasının kaldırılması, kadın hakları, "Bulunanlar bulunmayanlara tebliğ etsin."
