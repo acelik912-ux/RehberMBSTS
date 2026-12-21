@@ -855,7 +855,7 @@ void sinavTestleri() {
     expect(find.widgetWithText(AppBar, 'Sıhhatine göre hadisler'), findsOneWidget);
     // görünür alanın dışındaki çipler bulunmaz: çipin kendisine kaydır
     await tester.scrollUntilVisible(find.widgetWithText(ActionChip, 'Sened kopukluğu'), 200, scrollable: find.byType(Scrollable).first);
-    expect(find.text('Bu konudan sonra'), findsOneWidget);
+    expect(find.text('Bundan sonra öğrenebileceklerin'), findsOneWidget);
     expect(find.widgetWithText(ActionChip, 'Sened kopukluğu'), findsOneWidget);
     // konu testi
     await tester.pumpWidget(MaterialApp(key: UniqueKey(), home: const KonuScreen(id: 'h-kopukluk')));
