@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff7ff"/><stop offset="1" stop-color="#f7f2e8"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9edff"/><stop offset="1" stop-color="#b9dcf5"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1c8"/><stop offset="1" stop-color="#f4d995"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#234" flood-opacity=".13"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#55738b"/></marker>
+ <style>
+ .h{font:700 38px Arial,sans-serif;fill:#17324d}.sub{font:500 20px Arial,sans-serif;fill:#52677a}
+ .t{font:700 25px Arial,sans-serif;fill:#18344d}.b{font:500 19px Arial,sans-serif;fill:#304b60}
+ .small{font:500 17px Arial,sans-serif;fill:#52677a}.node{stroke:#9bb7ca;stroke-width:2;rx:22;filter:url(#shadow)}
+ .line{stroke:#55738b;stroke-width:4;fill:none;marker-end:url(#arrow)}
+ </style>
+</defs>
+<rect width="1200" height="1500" rx="34" fill="url(#bg)"/>
+<text x="600" y="70" text-anchor="middle" class="h">TAHÂRET VE TEMİZLİK AKIŞI</text>
+<text x="600" y="108" text-anchor="middle" class="sub">Su, hades ve necaset: hangi durumda hangi temizlik gerekir?</text>
+<rect x="340" y="145" width="520" height="105" class="node" fill="#fff" />
+<text x="600" y="188" text-anchor="middle" class="t">Temizlik ihtiyacı var mı?</text>
+<text x="600" y="220" text-anchor="middle" class="b">Namaz / ibadet öncesi durumu değerlendir</text>
+<path d="M600 250 V295" class="line"/>
+<rect x="90" y="310" width="470" height="150" class="node" fill="url(#blue)"/>
+<text x="325" y="355" text-anchor="middle" class="t">HADES: hükmî kirlilik</text>
+<text x="325" y="392" text-anchor="middle" class="b">Abdestsizlik veya cünüplük</text>
+<text x="325" y="425" text-anchor="middle" class="small">Abdest / gusül / şartları varsa teyemmüm</text>
+<rect x="640" y="310" width="470" height="150" class="node" fill="url(#gold)"/>
+<text x="875" y="355" text-anchor="middle" class="t">NECÂSET: maddî kirlilik</text>
+<text x="875" y="392" text-anchor="middle" class="b">Beden, elbise veya namaz yeri</text>
+<text x="875" y="425" text-anchor="middle" class="small">Kirli maddeyi ve bulaştığı yeri temizle</text>
+<path d="M325 460 V510" class="line"/><path d="M875 460 V510" class="line"/>
+<rect x="90" y="525" width="470" height="185" class="node" fill="#fff"/>
+<text x="325" y="570" text-anchor="middle" class="t">Su kullanılabiliyor mu?</text>
+<text x="325" y="610" text-anchor="middle" class="b">Evet → Abdest veya gusül</text>
+<text x="325" y="645" text-anchor="middle" class="b">Hayır / zarar var → Teyemmüm</text>
+<text x="325" y="680" text-anchor="middle" class="small">Su bulunmaması veya kullanma mazereti</text>
+<rect x="640" y="525" width="470" height="185" class="node" fill="#fff"/>
+<text x="875" y="570" text-anchor="middle" class="t">Necâseti gider</text>
+<text x="875" y="610" text-anchor="middle" class="b">Temiz suyla yıka / gider</text>
+<text x="875" y="645" text-anchor="middle" class="b">Ağır ve hafif necaset ölçülerine dikkat</text>
+<text x="875" y="680" text-anchor="middle" class="small">Mezheplere göre ayrıntılar farklılaşabilir</text>
+<path d="M325 710 V760" class="line"/>
+<rect x="90" y="775" width="470" height="145" class="node" fill="#e5f4e8"/>
+<text x="325" y="820" text-anchor="middle" class="t">ABDEST</text>
+<text x="325" y="858" text-anchor="middle" class="b">Yüz · kollar · başı mesh · ayaklar</text>
+<text x="325" y="890" text-anchor="middle" class="small">Hanefî farzları; diğer mezheplerde ek şartlar</text>
+<path d="M325 920 V965" class="line"/>
+<rect x="90" y="980" width="470" height="145" class="node" fill="#e5f4e8"/>
+<text x="325" y="1025" text-anchor="middle" class="t">GUSÜL</text>
+<text x="325" y="1063" text-anchor="middle" class="b">Hanefî: ağız · burun · bütün beden</text>
+<text x="325" y="1095" text-anchor="middle" class="small">Niyet ve diğer ayrıntılarda mezhep farkı vardır</text>
+<rect x="640" y="775" width="470" height="145" class="node" fill="#fff"/>
+<text x="875" y="820" text-anchor="middle" class="t">SU TÜRLERİ</text>
+<text x="875" y="858" text-anchor="middle" class="b">Mutlak · mukayyet · müstemel</text>
+<text x="875" y="890" text-anchor="middle" class="small">Her sıvı abdest ve gusül için kullanılmaz</text>
+<path d="M325 1125 V1175" class="line"/><path d="M875 920 V1175" class="line"/>
+<rect x="90" y="1190" width="1020" height="130" class="node" fill="#fff"/>
+<text x="600" y="1235" text-anchor="middle" class="t">ÖZEL DURUMLAR</text>
+<text x="600" y="1275" text-anchor="middle" class="b">Yara / sargı → cebîre üzerine mesh hükümleri</text>
+<text x="600" y="1305" text-anchor="middle" class="small">Hayız, nifas, özür ve mest hükümleri ayrıca değerlendirilir</text>
+<rect x="150" y="1360" width="900" height="85" rx="18" fill="#17324d"/>
+<text x="600" y="1395" text-anchor="middle" style="font:700 21px Arial;fill:#fff">Kontrol: Hades giderildi mi? Necâset temizlendi mi?</text>
+<text x="600" y="1425" text-anchor="middle" style="font:500 17px Arial;fill:#dbeaf5">Namaz için gerekli temizlik şartlarını birlikte tamamla.</text>
+</svg>
