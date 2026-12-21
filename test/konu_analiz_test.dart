@@ -154,7 +154,7 @@ void main() {
         cevaplar: const {},
       );
 
-      expect(() => rapor.konular.clear(), throwsUnsupportedError);
+      expect(() => rapor.konular.clear(), throwsA(isA<UnsupportedError>()));
     });
   });
 }
