@@ -1,0 +1,29 @@
+name: Kod kontrolü ve testler
+
+on:
+  push:
+    branches: [feature/konu-analiz-ilk-asama]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Kod kontrolü
+        run: flutter analyze --no-fatal-infos lib test
+      - name: Testler
+        run: flutter test
