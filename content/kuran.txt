@@ -123,6 +123,7 @@ Peygamber'in "Allah'ım onu dinde fakih kıl ve ona te'vili öğret" duasına ma
 
 @@ rivayet-tefsiri | Rivayet tefsiri | Tefsir çeşitleri | me'sûr tefsir; Taberî | 2023,2025,2026
 = Kur'an'ı Kur'an, sünnet, sahabe ve tâbiûn sözleriyle açıklayan tefsir.
+@img sema/tefsir_yontemleri.svg
 ## Eserler
 - **Taberî, Câmiu'l-beyân**: Rivayet tefsirinin ilk büyük örneği; kıraat farklılıkları, şiirle dil açıklamaları ve fıkhi tahliller de yapar; **İsrâiliyattan uzak değildir** (2026, 2023).
 - İbn Kesîr, Tefsîrü'l-Kur'âni'l-azîm.
@@ -135,6 +136,7 @@ Bkz. [[israiliyat]], [[dirayet-tefsiri]].
 
 @@ dirayet-tefsiri | Dirayet tefsiri | Tefsir çeşitleri | re'y tefsiri | 2023
 = Dil, akıl, içtihat ve diğer ilimleri kullanarak Kur'an'ı açıklayan tefsir.
+@img sema/tefsir_yontemleri.svg
 ## Eserler
 - **Zemahşerî, el-Keşşâf**: Mutezilî, dil ve belâgat ağırlıklı; Beyzâvî ondan çokça yararlanmıştır (2023).
 - Beyzâvî, Envârü't-tenzîl.
@@ -149,6 +151,7 @@ Bkz. [[israiliyat]], [[dirayet-tefsiri]].
 
 @@ isari-tefsir | İşârî tefsir | Tefsir çeşitleri | sûfî tefsir | 2024
 = Ayetlerin zâhirî anlamını kabul ederek, sûfîlerin kalbine doğan iç (işârî) anlamları açıklayan tefsir.
+@img sema/tefsir_yontemleri.svg
 ## Kabul şartları (2024)
 - ✔ Ayetin zâhirî anlamıyla uyumlu olmalı.
 - ✔ Destekleyen bir şer'î delil bulunmalı.

@@ -512,6 +512,7 @@ Vaftiz · Konfirmasyon · **Evharistiya** (ekmek ve şarap ayini) · İtiraf (t�
 
 @@ dinler-genel | Dinler tarihinde temel kavramlar | Diğer dinler | semavi dinler; Ehl-i kitap; monoteizm; politeizm; Maniheizm |
 = Dinleri sınıflandırırken kullanılan temel kavramlar ve sınavda sorulan küçük dinler.
+@img sema/dinler_tarihi_siniflama.svg
 - **Semavi (vahye dayalı) dinler**: Yahudilik, Hristiyanlık, İslâm. Kur'an'daki **Ehl-i kitap**: Yahudiler ve Hristiyanlar (Âl-i İmrân 64).
 - **Monoteizm**: Tek tanrı. **Politeizm**: Çok tanrı. **Panteizm**: Tanrı-evren özdeşliği.
 - **Maniheizm**: 3. yüzyılda **Mani**'nin kurduğu, ışık-karanlık ikiliğine dayanan din.

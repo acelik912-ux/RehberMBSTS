@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 import '../app_state.dart';
 import '../baglanti.dart';
@@ -261,16 +262,20 @@ class _CueStrip extends StatelessWidget {
 class _AssetImage extends StatelessWidget {
   final String path;
   const _AssetImage({required this.path});
+  Widget _gorsel() => path.toLowerCase().endsWith('.svg')
+      ? SvgPicture.asset(path, fit: BoxFit.fitWidth, width: double.infinity)
+      : Image.asset(path, fit: BoxFit.fitWidth, width: double.infinity);
+
   @override
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.symmetric(vertical: 8),
         child: GestureDetector(
-          onTap: () => showImage(context, Image.asset(path)),
+          onTap: () => showImage(context, _gorsel()),
           child: Container(
             decoration: BoxDecoration(border: Border.all(color: Colors.black12), borderRadius: BorderRadius.circular(10)),
             clipBehavior: Clip.antiAlias,
             child: Stack(children: [
-              Image.asset(path, fit: BoxFit.fitWidth, width: double.infinity),
+              _gorsel(),
               const Positioned(right: 6, bottom: 6, child: Icon(Icons.zoom_in, color: Colors.black54)),
             ]),
           ),
@@ -278,7 +283,7 @@ class _AssetImage extends StatelessWidget {
       );
 }
 
-void showImage(BuildContext context, Image img) {
+void showImage(BuildContext context, Widget img) {
   Navigator.push(
     context,
     MaterialPageRoute(
