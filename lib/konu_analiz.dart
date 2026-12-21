@@ -25,7 +25,9 @@ class KonuAnaliz {
       );
     }
 
-    final konuKimlikleri = konular.map((k) => k.id).toSet();
+    // Iterable tek kullanımlık olsa bile güvenli biçimde yalnız bir kez tüketilir.
+    final konuListesi = konular.toList(growable: false);
+    final konuKimlikleri = konuListesi.map((k) => k.id).toSet();
     final sayaclar = <String, _KonuSayaci>{
       for (final id in konuKimlikleri) id: _KonuSayaci(),
     };
@@ -45,7 +47,7 @@ class KonuAnaliz {
     }
 
     final sonuclar = <String, KonuAnalizSonucu>{
-      for (final konu in konular)
+      for (final konu in konuListesi)
         konu.id: KonuAnalizSonucu._(
           konuId: konu.id,
           konuAdi: konu.ad,
@@ -57,7 +59,7 @@ class KonuAnaliz {
         ),
     };
 
-    return KonuAnalizRaporu._(sonuclar);
+    return KonuAnalizRaporu._(Map.unmodifiable(sonuclar));
   }
 }
 
