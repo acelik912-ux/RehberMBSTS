@@ -45,7 +45,7 @@ class TerimSozluk {
       'abdest', 'gusul', 'teyemmum', 'mest', 'hayiz', 'nifas', 'sahibiozur',
       'necasetigaliza', 'necasetihafife', 'istinca', 'mustemel', 'mazmaza',
       'istinsak', 'hayizadet', 'nifaslohusalik', 'mestuzerinemesh', 'istihaze',
-      'mustehaza', 'kuru', 'istibra',
+      'mustehaza', 'kuru', 'istibra', 'muvalat', 'delk',
     };
     const namaz = {
       'fecrisadik', 'feyizeval', 'surukistivagurub', 'altisart', 'altifarz',
@@ -53,12 +53,13 @@ class TerimSozluk {
       'cuma', 'kasrcem', 'cenazenamazi', 'nafile', 'suruk', 'istiva', 'gurub',
       'isfar', 'taglis', 'ibrad', 'teharri', 'tadilierkan', 'kunut',
       'tilavetsecdesi', 'subhaneke', 'amelikesir', 'tenahnuh', 'kahkaha',
+      'kamis', 'izar', 'lifafe', 'techizvetekfin',
       'itimad', 'kavme', 'celse', 'teverruk', 'mufteriz', 'muteneffil',
       'istihlaf', 'istinaf', 'muhazat', 'faite', 'sahibitertib', 'tertip',
       'mudrik', 'mesbuk', 'lahik', 'cemitakdim', 'cemitehir', 'takdim', 'tehir',
     };
     const oruc = {
-      'niyetvakti', 'fidye', 'keffaret', 'niyet', 'mendup', 'mendupmustehapadab',
+      'niyetvakti', 'fidye', 'keffaret', 'niyet', 'mendup', 'mendupmustehapadab', 'umumibelva',
     };
     const zekat = {
       'fitirsadakasi', 'nisap', 'havelanihavl', 'osur', 'sekizsinif',
@@ -68,6 +69,7 @@ class TerimSozluk {
       'ihram', 'tavaf', 'say', 'vakfe', 'ifradtemettukiran', 'tahallul',
       'ihsarfevat', 'ifrad', 'temettu', 'kiran', 'muzdelife', 'arafat',
       'hedy', 'ihsar', 'fevat', 'ilktahallul', 'buyukikincitahallul',
+      'udhiyye', 'akika', 'adakyemin',
       'buyuktahallul',
     };
     const muamelat = {
@@ -75,6 +77,8 @@ class TerimSozluk {
       'asabe', 'miras', 'bey', 'selem', 'istisna', 'icare', 'riba', 'garar',
       'sirketler', 'muhayyerlik', 'rehinkefalethavale', 'had', 'kisas', 'diyet',
       'tazir', 'siyer', 'gabin', 'tagrir', 'ihtikar', 'necs', 'hiyar', 'zebh',
+      'sahihhalvet', 'ricitalak', 'baintalak', 'ihdadyas', 'mehrimusemma',
+      'mehrimisil', 'hulle',
       'nahr', 'carih', 'adakkurbani', 'kurban', 'veli', 'vasiyet', 'zevilerham',
       'mirascilik', 'mirasci', 'nafaka', 'nesep', 'mesken', 'hibe', 'ariyet',
       'karz', 'vedia', 'sarf', 'rehin', 'kefalet', 'havale', 'vekalet',
