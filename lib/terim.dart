@@ -65,12 +65,12 @@ class TerimSozluk {
       'fitirsadakasi', 'nisap', 'havelanihavl', 'osur', 'sekizsinif',
       'nami', 'havl', 'zekatiseriyye',
     };
-    const hac = {
+    const ibadet = {
       'ihram', 'tavaf', 'say', 'vakfe', 'ifradtemettukiran', 'tahallul',
       'ihsarfevat', 'ifrad', 'temettu', 'kiran', 'muzdelife', 'arafat',
       'hedy', 'ihsar', 'fevat', 'ilktahallul', 'buyukikincitahallul',
       'udhiyye', 'akika', 'adakyemin',
-      'buyuktahallul',
+      'buyuktahallul', 'niyet',
     };
     const muamelat = {
       'nikah', 'mehir', 'talak', 'hul', 'iddet', 'hidane', 'ashabulferaiz',
@@ -118,7 +118,7 @@ class TerimSozluk {
     if (namaz.contains(k)) return 'assets/sema/namaz_haritasi.svg';
     if (oruc.contains(k)) return 'assets/sema/oruc_haritasi.svg';
     if (zekat.contains(k)) return 'assets/sema/zekat_haritasi.svg';
-    if (hac.contains(k)) return 'assets/sema/fikih_ibadet_ozet.svg';
+    if (ibadet.contains(k)) return 'assets/sema/fikih_ibadet_ozet.svg';
     if (muamelat.contains(k)) return 'assets/sema/fikih_muamelat.svg';
     if (mezhepler.contains(k)) return 'assets/sema/fikhi_mezhepler.svg';
     if (deliller.contains(k)) return 'assets/sema/fikih_deliller_haritasi.svg';
