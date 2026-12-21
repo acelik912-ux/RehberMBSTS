@@ -14,6 +14,14 @@ const _kirmizi = Color(0xFFA8402F);
 /// Kişisel cevap kayıtlarından konu başarısını hesaplar; hiçbir veriyi değiştirmez.
 Map<String, bool> konuAnalizCevaplariniTopla(KonuAgaci agac) {
   final cevaplar = <String, bool>{};
+  final cevapGunleri = <String, int>{};
+  void ekle(String id, bool dogru, int gun) {
+    if (gun >= (cevapGunleri[id] ?? -1)) {
+      cevaplar[id] = dogru;
+      cevapGunleri[id] = gun;
+    }
+  }
+
   final testKimlikleri = <String, String>{
     for (var i = 0; i < content.questions.length; i++)
       testSoruKimligi(content.questions[i]): 'q:$i',
@@ -25,9 +33,11 @@ Map<String, bool> konuAnalizCevaplariniTopla(KonuAgaci agac) {
   final gunler = store.gunluk.entries.toList()
     ..sort((a, b) => a.key.compareTo(b.key));
   for (final gun in gunler) {
-    cevaplar.addAll(gun.value.sinavCevap);
+    for (final e in gun.value.sinavCevap.entries) {
+      ekle(normalize(e.key), e.value, gun.key);
+    }
     for (final e in gun.value.soruCevap.entries) {
-      cevaplar[normalize(e.key)] = e.value;
+      ekle(normalize(e.key), e.value, gun.key);
     }
   }
 
@@ -50,7 +60,7 @@ Map<String, bool> konuAnalizCevaplariniTopla(KonuAgaci agac) {
         }
       }
     }
-    if (dogru != null) cevaplar[normalize(e.key)] = dogru;
+    if (dogru != null) ekle(normalize(e.key), dogru, cv.gun);
   }
 
   // Hazır sınav ekranındaki cevaplar, eski günlük kayıtların üzerine yazılır.
@@ -59,9 +69,8 @@ Map<String, bool> konuAnalizCevaplariniTopla(KonuAgaci agac) {
       final secim = e.value[i];
       if (secim < 0) continue;
       final dogru = agac.sinavDogru(e.key, i);
-      if (secim == 9) {
-        cevaplar['s:${e.key}:$i'] = false;
-      } else if (dogru != null) {
+      // 9 = boş bırakıldı; bilgi düzeyini ölçmediği için analiz paydasına girmez.
+      if (secim != 9 && dogru != null) {
         cevaplar['s:${e.key}:$i'] = secim == dogru;
       }
     }
