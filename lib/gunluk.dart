@@ -147,10 +147,14 @@ class GunlukPlan {
   String? _maddeKonusu(String m, List<String> haftaMaddeleri, Set<String> ekler) {
     final aday = _maddeKonulari[m] ?? const <String>[];
     if (aday.isEmpty) return null;
+    // Önce normal konuları tercih et; ancak maddenin tek sahibi ek konuysa
+    // onu da seç. Aksi hâlde konu kimliği '?' olur ve konu ağacı çözümlenemez.
+    final normal = aday.where((k) => !ekler.contains(k)).toList();
+    final secenekler = normal.isNotEmpty ? normal : aday;
     String? en;
     var enSayi = -1;
-    for (final k in aday) {
-      final sayi = haftaMaddeleri.where((x) => (_maddeKonulari[x] ?? const <String>[]).contains(k)).length - (ekler.contains(k) ? 1000 : 0);
+    for (final k in secenekler) {
+      final sayi = haftaMaddeleri.where((x) => (_maddeKonulari[x] ?? const <String>[]).contains(k)).length;
       if (sayi > enSayi) {
         en = k;
         enSayi = sayi;
