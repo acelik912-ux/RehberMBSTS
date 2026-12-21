@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../content.dart';
-import '../plan.dart';
 import '../reminder.dart';
 import '../tts.dart';
 import '../widgets/not_katman.dart';
@@ -140,7 +139,6 @@ class _BugunSekme extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final due = store.dueCards().where(entryExists).length;
     final tt = Theme.of(context).textTheme;
     return ListView(
       key: const PageStorageKey('sekme-bugun'),
@@ -156,53 +154,42 @@ class _BugunSekme extends StatelessWidget {
         const SizedBox(height: 10),
         _Countdown(days: daysToExam()),
         const SizedBox(height: 14),
-        Text('Bugün sırayla', style: tt.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
-        const SizedBox(height: 2),
-        const Text('Yukarıdan aşağı yap: haftanın konuları ve sınavı, sonra tekrar kartları, sonra yanlışlar.', style: TextStyle(fontSize: 12.5, color: Colors.black54)),
-        const SizedBox(height: 8),
-        const _Adim(no: 1, baslik: 'Bu haftanın planı'),
-        FutureBuilder<List<PlanHafta>>(
-          future: PlanHafta.yukle(),
-          builder: (context, snap) {
-            if (!snap.hasData) return const Padding(padding: EdgeInsets.all(12), child: LinearProgressIndicator());
-            final bu = PlanHafta.buHafta(snap.data!);
-            return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              if (bu != null) HaftaKart(key: ValueKey('bugun-${bu.no}'), h: bu, acik: true, vurgu: true),
-              Align(
-                alignment: Alignment.centerRight,
-                child: TextButton.icon(
-                  onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'plan'), builder: (_) => const PlanScreen())),
-                  icon: const Icon(Icons.calendar_month, size: 18),
-                  label: Text('Bütün plan (${snap.data!.length} hafta)'),
-                ),
-              ),
-            ]);
-          },
+        Text('Hızlı erişim', style: tt.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+        const SizedBox(height: 6),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            ActionChip(
+              avatar: const Icon(Icons.menu_book_outlined, size: 18),
+              label: const Text('Konular'),
+              onPressed: () => onSekme('konular'),
+            ),
+            ActionChip(
+              avatar: const Icon(Icons.quiz_outlined, size: 18),
+              label: const Text('Sınav çöz'),
+              onPressed: () => onSekme('sinav'),
+            ),
+            ActionChip(
+              avatar: const Icon(Icons.style_outlined, size: 18),
+              label: const Text('Tekrar kartları'),
+              onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'kartlar'), builder: (_) => const CardsScreen())),
+            ),
+            ActionChip(
+              avatar: const Icon(Icons.replay_outlined, size: 18),
+              label: const Text('Yanlışlarım'),
+              onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'yanlislar'), builder: (_) => const YanlislarScreen())),
+            ),
+          ],
         ),
-        const _Adim(no: 2, baslik: 'Tekrar kartları'),
-        _Kapi(
-          ikon: Icons.style,
-          renk: const Color(0xFFB9862F),
-          baslik: due == 0 ? 'Bugün bekleyen kart yok' : '$due kart bekliyor',
-          alt: due == 0 ? 'Yarın yine bak · toplam ${store.cards.length} kart' : 'Bildiğin kart seyrekleşir, bilemediğin yarın yine gelir',
-          rozet: due,
-          onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'kartlar'), builder: (_) => const CardsScreen())),
-        ),
-        const SizedBox(height: 8),
-        const _Adim(no: 3, baslik: 'Yanlışlar'),
-        FutureBuilder<List<Yanlis>>(
-          future: tumYanlislar(),
-          builder: (context, snap) {
-            final n = snap.data?.length;
-            return _Kapi(
-              ikon: Icons.replay,
-              renk: const Color(0xFFA8402F),
-              baslik: n == null ? 'Yanlışlarım' : (n == 0 ? 'Yanlışın yok' : '$n yanlış soru'),
-              alt: 'Test, deneme ve ÖSYM tarzı sınavların yanlışları bir arada · yeniden çöz',
-              rozet: n ?? 0,
-              onTap: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'yanlislar'), builder: (_) => const YanlislarScreen())),
-            );
-          },
+        const SizedBox(height: 6),
+        Align(
+          alignment: Alignment.centerRight,
+          child: TextButton.icon(
+            onPressed: () => Navigator.push(context, MaterialPageRoute(settings: const RouteSettings(name: 'plan'), builder: (_) => const PlanScreen())),
+            icon: const Icon(Icons.calendar_month, size: 18),
+            label: const Text('Haftalık planın tamamı'),
+          ),
         ),
         if (store.history.any(entryExists)) ...[
           const SizedBox(height: 16),
@@ -228,22 +215,6 @@ class _BugunSekme extends StatelessWidget {
       ],
     );
   }
-}
-
-class _Adim extends StatelessWidget {
-  final int no;
-  final String baslik;
-  const _Adim({required this.no, required this.baslik});
-
-  @override
-  Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.only(top: 6, bottom: 6),
-        child: Row(children: [
-          CircleAvatar(radius: 11, backgroundColor: const Color(0xFF0F5C63), child: Text('$no', style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w800))),
-          const SizedBox(width: 8),
-          Text(baslik, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
-        ]),
-      );
 }
 
 // ---------------------------------------------------------------- Konular
