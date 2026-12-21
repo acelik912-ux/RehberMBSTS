@@ -184,6 +184,7 @@ Hadis usulünde sahabe sözüne [[mevkuf]] denir.
 
 @@ hanefi | Hanefî mezhebi | Mezhepler ve eserler | Ebû Hanîfe; Ehl-i re'y | 2026
 = Ebû Hanîfe'nin (ö. 150/767) görüşleri etrafında Kûfe'de oluşan, re'y ve kıyasa geniş yer veren fıkıh mezhebi.
+@img sema/fikhi_mezhepler.svg
 İmameyn: Ebû Yûsuf ve İmam Muhammed. Ayırt edici delili: [[istihsan]]. Farz–[[vacip]] ayrımı bu mezhebe özgüdür.
 ## Temel eserler
 - Serahsî, **el-Mebsût** (2026)
@@ -198,16 +199,19 @@ Hadis usulünde sahabe sözüne [[mevkuf]] denir.
 
 @@ maliki | Mâlikî mezhebi | Mezhepler ve eserler | İmam Mâlik; Ehl-i Medîne |
 = İmam Mâlik'in (ö. 179/795) görüşleri etrafında Medine'de oluşan fıkıh mezhebi.
+@img sema/fikhi_mezhepler.svg
 Ayırt edici delilleri: [[amel-i-ehl-i-medine]], [[istislah]], [[sedd-i-zerai]].
 Eserler: [[muvatta]] (İmam Mâlik), el-Müdevvenetü'l-kübrâ (Sahnûn). Kuzey ve Batı Afrika'da yaygındır.
 
 @@ safii | Şâfiî mezhebi | Mezhepler ve eserler | İmam Şâfiî; er-Risâle |
 = İmam Şâfiî'nin (ö. 204/820) kurduğu, Ehl-i hadis ile Ehl-i re'y arasında sistemli bir usul geliştiren fıkıh mezhebi.
+@img sema/fikhi_mezhepler.svg
 Şâfiî, **er-Risâle** ile fıkıh usulünün ilk sistematik eserini yazdı. [[istishab]]ı yaygın kullanır; istihsanı eleştirir.
 Eserler: el-Ümm (Şâfiî), **Minhâcü't-tâlibîn** ve el-Mecmû' (Nevevî — 2026), el-Ahkâmu's-sultâniyye (Mâverdî).
 
 @@ hanbeli | Hanbelî mezhebi | Mezhepler ve eserler | Ahmed b. Hanbel |
 = [[ahmed-b-hanbel|Ahmed b. Hanbel]]'in görüşleri etrafında oluşan, nassa ve sahabe görüşlerine sıkı bağlı fıkıh mezhebi.
+@img sema/fikhi_mezhepler.svg
 Zayıf hadisi kıyasa tercih eder. Eserler: el-Muğnî (İbn Kudâme), es-Siyâsetü'ş-şer'iyye (İbn Teymiyye), el-Kavâid (İbn Receb). Bugün Suudi Arabistan'da yaygındır.
 
 @@ abdest | Abdest ve taharet | İbadetler: taharet ve namaz | kahkaha; gusül | 2023
