@@ -131,13 +131,15 @@ class _EntryScreenState extends State<EntryScreen> {
                   ),
                 ]),
               ),
-              if (e.summary.isNotEmpty)
+              if (e.summary.isNotEmpty) ...[
+                _SectionTitle(icon: Icons.lightbulb_outline, text: 'Kısa özet', color: area.color),
                 Container(
-                  margin: const EdgeInsets.only(top: 10, bottom: 6),
+                  margin: const EdgeInsets.only(top: 4, bottom: 8),
                   padding: const EdgeInsets.all(12),
                   decoration: BoxDecoration(
                     color: area.color.withValues(alpha: 0.10),
                     borderRadius: BorderRadius.circular(12),
+                    border: Border(left: BorderSide(color: area.color, width: 3)),
                   ),
                   child: RichBody(
                     text: e.summary,
@@ -147,10 +149,20 @@ class _EntryScreenState extends State<EntryScreen> {
                     terimli: e.area == 'fikih',
                   ),
                 ),
+              ],
               // Kullanıcının çağrışım görseli en üstte
               if (notes.any((n) => n.images.isNotEmpty)) _CueStrip(notes: notes),
-              const SizedBox(height: 4),
-              RichBody(text: e.body, exists: entryExists, onLink: (id) => openEntry(context, id), terimli: e.area == 'fikih'),
+              if (e.body.trim().isNotEmpty) ...[
+                _SectionTitle(icon: Icons.menu_book_outlined, text: 'Konu anlatımı', color: area.color),
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 6),
+                  child: Text(
+                    'Ayrıntıları sırayla oku. Renkli bilgi kutularına, örneklere ve bağlantılı kavramlara dikkat et.',
+                    style: TextStyle(fontSize: 12.5, height: 1.35, color: Theme.of(context).colorScheme.onSurfaceVariant),
+                  ),
+                ),
+                RichBody(text: e.body, exists: entryExists, onLink: (id) => openEntry(context, id), terimli: e.area == 'fikih'),
+              ],
               for (final img in e.images) _AssetImage(path: img),
               const SizedBox(height: 18),
               _SectionTitle(icon: Icons.sticky_note_2, text: 'Notlarım (${notes.length})', color: area.color),
