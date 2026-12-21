@@ -918,6 +918,63 @@ class _KonuScreenState extends State<KonuScreen> {
               ]),
             ),
           ],
+          baslik('Çalışma rotası', 'Konuyu daha kolay öğrenmek için şu sırayı izle'),
+          Card(
+            margin: EdgeInsets.zero,
+            elevation: 0,
+            color: Colors.white,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(14),
+              side: const BorderSide(color: Color(0xFFE4DDCE)),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                _KonuRotaAdimi(
+                  no: '1',
+                  ikon: Icons.menu_book_outlined,
+                  baslik: 'Önce konu anlatımını oku',
+                  aciklama: maddeler.isEmpty
+                      ? 'Bu başlıkta ayrı madde bulunmuyor. Aşağıdaki soruların açıklamalarını ve bağlantılı konuları incele.'
+                      : '${maddeler.length} kısa konu maddesini sırayla incele; önemli kavramları favorilerine veya notlarına ekle.',
+                  renk: a.color,
+                ),
+                const Divider(height: 18),
+                _KonuRotaAdimi(
+                  no: '2',
+                  ikon: Icons.quiz_outlined,
+                  baslik: 'Ardından kendini dene',
+                  aciklama: k.soruSayisi == 0
+                      ? 'Bu başlığa eşlenmiş soru yok. İlişkili konulardan çalışmaya devam edebilirsin.'
+                      : 'Önce 10 soruluk testi çöz. Sonuç, bu konudaki eksiklerini görmene yardım eder.',
+                  renk: a.color,
+                ),
+                const Divider(height: 18),
+                _KonuRotaAdimi(
+                  no: '3',
+                  ikon: Icons.replay_outlined,
+                  baslik: 'Yanlışlarını tekrar et',
+                  aciklama: b.yanlisSorular.isEmpty
+                      ? 'Henüz kayıtlı yanlışın yok. Testten sonra bu bölümde yanlışların görünür.'
+                      : '${b.yanlisSorular.length} yanlış sorun var. Yeni konuya geçmeden önce yeniden çöz.',
+                  renk: a.color,
+                ),
+                if (k.onKosul.isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  const Text('Bu konudan önce', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5)),
+                  const SizedBox(height: 5),
+                  cipler(k.onKosul, c: const Color(0xFFE08A00)),
+                ],
+                if (k.sonra.isNotEmpty) ...[
+                  const SizedBox(height: 10),
+                  const Text('Bundan sonra öğrenebileceklerin', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5)),
+                  const SizedBox(height: 5),
+                  cipler(k.sonra, c: const Color(0xFF2E7D4F)),
+                ],
+              ]),
+            ),
+          ),
+          const SizedBox(height: 4),
           baslik('Sorular', '${k.soruSayisi} soru bu konuya bağlı (otomatik eşleme; elle kontrolde %86–91 doğru)'),
           Wrap(spacing: 8, runSpacing: 8, children: [
             FilledButton.icon(
@@ -956,8 +1013,6 @@ class _KonuScreenState extends State<KonuScreen> {
                   onTap: () => openEntry(context, e.id),
                 ),
               ),
-          if (k.onKosul.isNotEmpty) ...[baslik('Ön koşul konuları', 'Önce öğrenilmesi gereken'), cipler(k.onKosul, c: const Color(0xFFE08A00))],
-          if (k.sonra.isNotEmpty) ...[baslik('Bu konudan sonra', 'Bunu ön koşul sayan konular'), cipler(k.sonra, c: const Color(0xFF2E7D4F))],
           if (k.ilgili.isNotEmpty) ...[baslik('İlişkili konular'), cipler(k.ilgili, c: _ilgRenk)],
           if (k.karsilastir.isNotEmpty) ...[baslik('Karşılaştırılacak konular', 'Kavramları birbirine karıştırılıyor'), cipler(k.karsilastir, c: _karsRenk)],
           if (kavramlar.isNotEmpty) ...[
@@ -1005,6 +1060,45 @@ class _KonuScreenState extends State<KonuScreen> {
     }
     Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'konu-test:${k.id}'), builder: (_) => KonuTestScreen(baslik: k.ad, soruIdleri: secim)));
   }
+}
+
+
+/// Konu ekranında öğrenme sırasını görünür kılan kısa, üç adımlı rehber.
+class _KonuRotaAdimi extends StatelessWidget {
+  final String no, baslik, aciklama;
+  final IconData ikon;
+  final Color renk;
+  const _KonuRotaAdimi({
+    required this.no,
+    required this.ikon,
+    required this.baslik,
+    required this.aciklama,
+    required this.renk,
+  });
+
+  @override
+  Widget build(BuildContext context) => Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          CircleAvatar(
+            radius: 17,
+            backgroundColor: renk.withValues(alpha: 0.12),
+            child: Text(no, style: TextStyle(color: renk, fontWeight: FontWeight.w900)),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                Icon(ikon, size: 17, color: renk),
+                const SizedBox(width: 5),
+                Expanded(child: Text(baslik, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5))),
+              ]),
+              const SizedBox(height: 3),
+              Text(aciklama, style: const TextStyle(fontSize: 12.5, height: 1.35, color: Color(0xFF5E625F))),
+            ]),
+          ),
+        ],
+      );
 }
 
 /// Konuya bağlı mevcut sorular; durumları (doğru, yanlış, çözülmedi) cevap kayıtlarından okunur.
