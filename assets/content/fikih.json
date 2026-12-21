@@ -626,7 +626,10 @@
     "o": "Nisap miktarı mala sahip olan Müslüman'ın, belirli mallarının belli bir oranını hak sahiplerine vermesi.",
     "b": "## Şartları\nMüslüman, akıllı, ergen, hür olmak; malın **nisap** miktarına ulaşması, temel ihtiyaçlardan ve borçtan fazla olması, artıcı (nâmî) olması ve üzerinden [[havelan-i-havl|bir yıl geçmesi]].\n## Açık mallar (emvâl-i zâhire — 2023)\nHayvanlar ve toprak ürünleri. Borç, bunların zekâtına (öşre) engel değildir.\nBkz. [[osur]].\n&& 🐷📏🌱📅 | Bir kumbara dört kontrolden geçiyor: çizgiyi aşacak kadar dolu mu (**nisap**), ev masrafı ve borç çıkınca hâlâ dolu mu (**ihtiyaç fazlası**), içindeki mal çoğalıyor mu (**nâmî**), üstündeki takvimde bir yıl dolmuş mu (**havl**). Dördünü de geçerse payı fakire akıyor.",
     "ic": "💰",
-    "ih": "Nisap + artıcı mal + bir yıl"
+    "ih": "Nisap + artıcı mal + bir yıl",
+    "img": [
+      "assets/sema/zekat_haritasi.svg"
+    ]
   },
   {
     "id": "havelan-i-havl",
@@ -1431,7 +1434,10 @@
     "o": "Fecr-i sâdıktan akşama kadar, niyetle yemek, içmek ve cinsel ilişkiden uzak durmak.",
     "b": "## Çeşitleri\n- **Farz**: Ramazan orucu ve kazâsı. **Vâcip**: adak ve keffâret orucu. **Sünnet**: Muharrem'in 9-10 ya da 10-11'i, Arefe, her ayın 13-14-15. günleri, pazartesi-perşembe. **Mekruh**: yalnızca cumayı tutmak gibi.\n- **Haram günler**: iki bayramın birinci günleri ve Kurban'ın dört günü (teşrik).\n## Niyet vakti\n- Hanefî: Ramazan ve belirli adak orucunda **zevâl vaktinden önce** (kuşluk zamanı) niyet edilebilir; kazâ ve keffâret orucunda geceden.\n- Şâfiî, Mâlikî, Hanbelî: farz oruçta niyet geceden yapılmalıdır.\n## Oruçtan muaf olanlar\nYolcu, hasta, hamile ve emziren (zarar görürse), çok yaşlı (fidye verir). Fidye bir yoksulu doyurmaktır.\n%% Hanefî niyet: \"öğleden önce\". Diğer üçü: \"geceden\".\n&& 🌙🍽️⏰ | Bir iftar sofrası, ucuna bir saat asılmış: öğleden önce saat (Hanefî niyet penceresi) yeşil yanıyor. Diğer üç mezhep kapıdan \"geceden hazır ol\" levhası asmış. Takvimde kırmızı iki gün (**bayramlar**) ve dört gün (**teşrik**) çarpı işaretli.",
     "ic": "🌙",
-    "ih": "Hanefî niyet: öğleden önce"
+    "ih": "Hanefî niyet: öğleden önce",
+    "img": [
+      "assets/sema/oruc_haritasi.svg"
+    ]
   },
   {
     "id": "oruc-bozanlar",
@@ -1448,7 +1454,10 @@
     "o": "Orucu bozan hâller ve bozulunca gereken yükümlülük.",
     "b": "- **Yalnızca kazâ** gerektirenler: unutarak değil ama kasıtsız bozma (su kaçırmak), sağlık özrü, ilaç, hayız-nifas.\n- **Kazâ ve keffâret** gerektirenler: kasten yeme-içme ya da cinsel ilişki. Keffâret: köle azâtı → olmazsa **60 gün peş peşe oruç** → olmazsa 60 yoksulu doyurmak.\n- **Bozmayanlar**: unutarak yeme-içme, yanlışlıkla yutulan su, gözyaşı-kan alma, misvak, ihtilam.\n- **Fidye**: oruç tutamayacak yaşlı veya sürekli hasta için, günü başına bir yoksulu doyurmak.\n- **Fıtır sadakası**: Ramazan'ın sonunda yoksula verilen, bayram namazından önce ödenmesi gereken sadaka.\n&& 🍉😅🔥 | Sofrada unutarak tabağa uzanan çocuğun kolunu **uyarı lambası** tutuyor; oruç bozulmuyor. Yanında kasten tabağa dalan kişiye kocaman bir **60 günlük takvim** kuruluyor.",
     "ic": "🍉",
-    "ih": "Unutan bozmaz; kasten: 60 gün"
+    "ih": "Unutan bozmaz; kasten: 60 gün",
+    "img": [
+      "assets/sema/oruc_haritasi.svg"
+    ]
   },
   {
     "id": "zekat-oranlari",
@@ -1465,7 +1474,10 @@
     "o": "Hangi malda ne kadar verileceği ve kime verileceği.",
     "b": "## Oranlar\n- Altın **80,18 g**, gümüş **561 g**, para ve ticaret malı: nisap karşılığı → **kırkta bir (%2,5)**.\n- Ziraî ürün: yağmurla sulananda **onda bir (öşür)**, emekle sulananda **yirmide bir**.\n- Hayvan: koyun ve keçide nisap 40; 40-120 arası bir koyun.\n## Kimlere?\nTevbe 60 sekiz sınıf: yoksul, düşkün, zekât memuru, kalbi İslâm'a ısındırılacak olan, köle, borçlu, Allah yolunda olan, yolcu. **Ana-baba ve çocuğa** verilmez; eşe de verilmez.\n&& 💰🧮🍇 | Bir terazinin bir kefesinde altı sınıf para, öbüründe tahıl: para kırkta bir; yağmurla sulanan bağ onda bir. Bir kapıdan sekiz kuyruk çıkıyor (sekiz sınıf); yanında \"anne baba çocuk\" yazılı bir kapı kapalı.",
     "ic": "💰",
-    "ih": "Kırkta bir, onda bir, sekiz sınıf"
+    "ih": "Kırkta bir, onda bir, sekiz sınıf",
+    "img": [
+      "assets/sema/zekat_haritasi.svg"
+    ]
   },
   {
     "id": "talak-evlilik-engel",
