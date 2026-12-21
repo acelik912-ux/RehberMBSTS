@@ -4,6 +4,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter_svg/flutter_svg.dart';
 
 class TerimSozluk {
   static Map<String, List<String>> _s = {};
@@ -34,6 +35,17 @@ class TerimSozluk {
     return null;
   }
 
+  static String _gorselYolu(String ad) {
+    final k = norm(ad);
+    const hadis = {'sunnet', 'metin', 'sahabe', 'tabiun', 'itibar', 'mutabi', 'sahid', 'ricalulhadis', 'garibulhadis', 'muhtelifulhadis', 'esbabivurud', 'buhari', 'muslim', 'ebudavud', 'tirmizi', 'nesai', 'ibnmace', 'muvatta', 'ahmedbhanbel', 'tahric', 'mustedrek', 'mustahrec', 'zevaid', 'etraf', 'erbaun', 'serh'};
+    const kelam = {'tevhid', 'adl', 'vadvaid', 'kesb', 'illiyet', 'murcie', 'haricilik', 'kaderiyye', 'cehmiyye', 'imamet', 'beda', 'takiye', 'vasilbata', 'gazali'};
+    const kuran = {'vahiy', 'mekkimedeni', 'kuranisimleri', 'harfsifatlari', 'tilavetadab', 'icazkissa', 'tefsireserleri', 'israiliyat', 'ibnabbas', 'kavimler'};
+    if (hadis.contains(k)) return 'assets/sema/hadis_rivayet_ve_kaynaklar.svg';
+    if (kelam.contains(k)) return 'assets/sema/kelam_firkalar_ve_tarih.svg';
+    if (kuran.contains(k)) return 'assets/sema/kuran_kissalar_ve_tilavet.svg';
+    return 'assets/sema/fikih_hayat_ve_muamelat.svg';
+  }
+
   static void ac(BuildContext context, List<String> t) {
     showModalBottomSheet<void>(
       context: context,
@@ -44,6 +56,15 @@ class TerimSozluk {
           padding: const EdgeInsets.fromLTRB(20, 18, 20, 20),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
             Text(t[0], style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: Color(0xFF0F5C63))),
+            const SizedBox(height: 12),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(14),
+              child: Container(
+                color: const Color(0xFF101A32),
+                padding: const EdgeInsets.all(6),
+                child: SvgPicture.asset(_gorselYolu(t[0]), height: 150, width: double.infinity, fit: BoxFit.contain),
+              ),
+            ),
             const SizedBox(height: 12),
             _satir(Icons.menu_book, 'Anlamı', t[1]),
             _satir(Icons.lightbulb_outline, 'Örnek', t[2]),
