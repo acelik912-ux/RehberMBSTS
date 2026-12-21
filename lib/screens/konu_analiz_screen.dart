@@ -107,11 +107,19 @@ class KonuAnalizScreen extends StatelessWidget {
               );
               final yeterli = rapor.yeterliVeriliKonular.toList()
                 ..sort((a, b) => a.basariYuzdesi!.compareTo(b.basariYuzdesi!));
-              final yetersiz = rapor.yetersizVeriliKonular
+              final yetersiz = rapor.yetersizVeriliKonular.toList()
                 ..sort((a, b) => b.cevaplananSoru.compareTo(a.cevaplananSoru));
               return ListView(
                 padding: const EdgeInsets.fromLTRB(14, 12, 14, 28),
                 children: [
+                  Center(
+                    child: Image.asset(
+                      'assets/categories/konu_analiz_header.webp',
+                      height: 150,
+                      fit: BoxFit.contain,
+                      errorBuilder: (_, __, ___) => const SizedBox.shrink(),
+                    ),
+                  ),
                   _OzetKart(
                     toplam: rapor.toplamCevaplananBenzersizSoru,
                     yeterli: rapor.yeterliVeriKonuSayisi,
