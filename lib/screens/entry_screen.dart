@@ -9,6 +9,7 @@ import '../tts.dart';
 import '../widgets/entry_icon.dart';
 import '../widgets/player_bar.dart';
 import '../widgets/read_bar.dart';
+import '../widgets/kudsi_video_ders.dart';
 import '../widgets/rich_body.dart';
 import 'baglanti_screen.dart';
 import 'entry_editor.dart';
@@ -153,6 +154,7 @@ class _EntryScreenState extends State<EntryScreen> {
               ],
               // Kullanıcının çağrışım görseli en üstte
               if (notes.any((n) => n.images.isNotEmpty)) _CueStrip(notes: notes),
+              if (e.id == 'kudsi') const KudsiVideoDers(),
               if (e.body.trim().isNotEmpty) ...[
                 _SectionTitle(icon: Icons.menu_book_outlined, text: 'Konu anlatımı', color: area.color),
                 Padding(
