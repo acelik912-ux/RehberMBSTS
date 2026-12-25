@@ -16,6 +16,7 @@ dependencies:
   file_selector: ^1.0.3
   archive: ^3.6.1
   flutter_tts: ^4.2.0
+  video_player: ^2.9.2
   url_launcher: ^6.3.0
   flutter_local_notifications: 19.5.0
   timezone: ^0.10.0
@@ -37,6 +38,7 @@ flutter:
     - assets/hikaye/
     - assets/dil_resim/
     - assets/categories/
+    - assets/videos/
     - assets/fonts/OFL.txt
   fonts:
     - family: AmiriQuran
