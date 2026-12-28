@@ -65,7 +65,7 @@ void main() {
     await tester.pumpWidget(const MaterialApp(home: KpssScreen()));
     await tester.pumpAndSettle();
 
-    expect(find.text('KPSS P3 + Kaymakamlık'), findsOneWidget);
+    expect(find.text('KPSS P3 / P32 + Kaymakamlık'), findsOneWidget);
     expect(find.text('Çalışma günleri'), findsOneWidget);
     expect(find.text('Gün 1 · Pazartesi'), findsOneWidget);
     expect(find.text('Bugünün dersleri'), findsOneWidget);
