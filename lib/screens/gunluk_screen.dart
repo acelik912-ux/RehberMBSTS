@@ -725,7 +725,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
         _ezberTakipKarti(gp, r),
         const SizedBox(height: 10),
         _bolumBasligi('Soru, yanlış ve tekrar araçları', alt: 'Konu anlatımlarından sonra soru çözümü ve tekrar kayıtlarını buradan sürdür'),
-        for (final a in RotaAdim.values.where((a) => a != RotaAdim.yeniKonu && a != RotaAdim.konuOgrenme)) _adimKarti(context, gp, r, a),
+        for (final a in RotaAdim.values) _adimKarti(context, gp, r, a),
         if (r.gorevGunu && r.gorevler.isNotEmpty) ...[
           _bolumBasligi('Haftanın plan görevleri', alt: 'Plan ekranındaki kutularla aynı'),
           _gorevKarti(r),

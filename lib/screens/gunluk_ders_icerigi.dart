@@ -17,28 +17,35 @@ class GunlukDersIcerigi extends StatelessWidget {
  const GunlukDersIcerigi({super.key,required this.plan,required this.rota});
 
  @override Widget build(BuildContext context){
-  final gruplar=<({String baslik,String? konu,List<Entry> maddeler})>[];
-  final gorulen=<String>{};
+  final konuIds=<String>[];
+  final planliMaddeler=<String>[];
   for(final islem in rota.hepsi){
-   final p=islem.id.split(':');
-   if(p.first=='konu'){
+   if(islem.id.startsWith('konu:')){
     final id=islem.id.substring(5);
-    final k=plan.agac.konu(id);
-    if(k==null)continue;
-    final maddeler=<Entry>[];
-    for(final mid in k.maddeler){
-     if(gorulen.add(mid)&&entryExists(mid)){
-      final e=store.resolve(content,mid);
-      if(e!=null)maddeler.add(e);
-     }
-    }
-    gruplar.add((baslik:k.ad,konu:id,maddeler:maddeler));
-   }else if(p.first=='madde'){
+    if(!konuIds.contains(id))konuIds.add(id);
+   }else if(islem.id.startsWith('madde:')){
     final id=islem.id.substring(6);
-    if(gorulen.add(id)&&entryExists(id)){
-     final e=store.resolve(content,id);
-     if(e!=null)gruplar.add((baslik:e.title,konu:null,maddeler:[e]));
+    if(!planliMaddeler.contains(id))planliMaddeler.add(id);
+   }
+  }
+  final gruplar=<({String baslik,String? konu,List<Entry> maddeler})>[];
+  final atanan=<String>{};
+  for(final id in konuIds){
+   final k=plan.agac.konu(id);
+   if(k==null)continue;
+   final maddeler=<Entry>[];
+   for(final mid in planliMaddeler){
+    if(k.maddeler.contains(mid)&&atanan.add(mid)&&entryExists(mid)){
+     final e=store.resolve(content,mid);
+     if(e!=null)maddeler.add(e);
     }
+   }
+   gruplar.add((baslik:k.ad,konu:id,maddeler:maddeler));
+  }
+  for(final mid in planliMaddeler){
+   if(atanan.add(mid)&&entryExists(mid)){
+    final e=store.resolve(content,mid);
+    if(e!=null)gruplar.add((baslik:e.title,konu:null,maddeler:[e]));
    }
   }
   final toplam=gruplar.fold<int>(0,(s,g)=>s+g.maddeler.length+(g.konu==null?0:1));
@@ -55,7 +62,7 @@ class GunlukDersIcerigi extends StatelessWidget {
    if(gruplar.isEmpty)
     const Padding(padding:EdgeInsets.symmetric(vertical:14),child:Text('Bu gün için yeni konu maddesi tanımlanmamış. Soru çözümü ve tekrar görevlerini aşağıdan sürdürebilirsin.',style:TextStyle(color:_gunlukSoluk)))
    else
-    ...List<Widget>.generate(gruplar.length,(i)=>_grup(context,gruplar[i])),
+    for(final g in gruplar)_grup(context,g),
   ]);
  }
 
@@ -72,7 +79,7 @@ class GunlukDersIcerigi extends StatelessWidget {
      value:konuBitti,title:Text(g.baslik,style:const TextStyle(color:_gunlukYazi,fontSize:15,fontWeight:FontWeight.w900)),
      subtitle:Text('${g.maddeler.length} konu maddesi',style:const TextStyle(color:_gunlukSoluk,fontSize:11.5)),
      onChanged:(v){
-      if(v==true){store.visual[konuKey!]=true;store.gunKaydi(rota.bugun).konular.add(g.konu!);}else{store.visual.remove(konuKey);}
+      if(v==true){store.visual[konuKey!]=true;store.gunKaydi(rota.bugun).konular.add(g.konu!);}else{store.visual.remove(konuKey);store.gunKaydi(rota.bugun).konular.remove(g.konu!);}
       store.save();
      },
     )else Text(g.baslik,style:const TextStyle(color:_gunlukYesil,fontWeight:FontWeight.w900,fontSize:15)),
