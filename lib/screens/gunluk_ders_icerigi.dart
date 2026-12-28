@@ -51,7 +51,7 @@ class GunlukDersIcerigi extends StatelessWidget {
     const Text('Bugün çalışman gereken maddeler bu ekranda. Konuyu okuyup öğrendiğinde kutusunu işaretle; başka menüde aramana gerek yok.',style:TextStyle(color:_gunlukSoluk,fontSize:12.5,height:1.35)),
     const SizedBox(height:9),
     ClipRRect(borderRadius:BorderRadius.circular(6),child:LinearProgressIndicator(value:oran,minHeight:7,color:_gunlukYesil,backgroundColor:const Color(0xFFE5EBE7))),
-   ]),
+   ])),
    if(gruplar.isEmpty)
     const Padding(padding:EdgeInsets.symmetric(vertical:14),child:Text('Bu gün için yeni konu maddesi tanımlanmamış. Soru çözümü ve tekrar görevlerini aşağıdan sürdürebilirsin.',style:TextStyle(color:_gunlukSoluk)))
    else
@@ -59,11 +59,11 @@ class GunlukDersIcerigi extends StatelessWidget {
   ]);
  }
 
- Widget _grup(BuildContext context,({String baslik,String? konu,List<Entry> maddeler}) g,int index){
+ Widget _grup(BuildContext context,({String baslik,String? konu,List<Entry> maddeler}) g){
   final konuKey=g.konu==null?null:_dersAnahtari(rota.bugun,'konu:${g.konu}');
   final konuBitti=konuKey!=null&&store.visual[konuKey]==true;
   return Card(
-   key:ValueKey('gunluk-inline-grup-$index'),
+   key:ValueKey('gunluk-inline-grup-${g.konu??g.baslik}'),
    color:Colors.white,elevation:0,margin:const EdgeInsets.only(top:9),
    shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(15),side:const BorderSide(color:Color(0x1A173F33))),
    child:Padding(padding:const EdgeInsets.fromLTRB(12,10,12,8),child:Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
