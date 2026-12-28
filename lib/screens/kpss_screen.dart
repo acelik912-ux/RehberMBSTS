@@ -75,7 +75,7 @@ class _KpssScreenState extends State<KpssScreen>{
     const SizedBox(height:5),Text(g.odak,style:const TextStyle(color:Color(0xFFE4EEE8),height:1.35)),
     const SizedBox(height:10),ClipRRect(borderRadius:BorderRadius.circular(6),child:LinearProgressIndicator(value:oran,minHeight:8,color:_altin,backgroundColor:Colors.white24)),
     const SizedBox(height:5),Text(oran>=1?'Bu günün bütün görevleri tamamlandı.':'Bu günün %${(oran*100).round()} tamamlandı.',style:const TextStyle(color:Colors.white,fontSize:12,fontWeight:FontWeight.w700)),
-   ]),
+   ])),
    if(g.tekrarGunu)...[const SizedBox(height:10),_bilgi('Tekrar günü','Yeni konu yükleme; haftanın konularını kitaba bakmadan hatırla, karma test çöz ve eksiklerini belirle.')],
    if(g.denemeGunu)...[const SizedBox(height:10),_bilgi('Deneme haftası','Süre tutarak deneme çöz; yalnızca puana değil yanlışlarının nedenine de bak.')],
    const SizedBox(height:14),const Text('Bugünün dersleri',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),const SizedBox(height:8),
