@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../kpss.dart';
+import '../kpss_sorular.dart';
 import '../app_state.dart';
 import '../widgets/rich_body.dart';
 
@@ -14,11 +15,13 @@ class _KpssScreenState extends State<KpssScreen>{
  late int _seciliGun;
  @override void initState(){super.initState();_seciliGun=_ilkEksikGun();}
  int _ilkEksikGun(){for(final g in kpssGunProgrami){if(_tamamlanan(g)<_toplam(g))return g.no;}return 1;}
- int _toplam(KpssGun g)=>g.dersler.length+g.gorevler.length;
+ List<KpssSoru> _gunSorulari(KpssGun g)=>[for(final d in g.dersler) for(final s in kpssSorulari) if(s.dersId==d.id)s];
+ int _toplam(KpssGun g)=>g.dersler.length+g.gorevler.length+_gunSorulari(g).length;
  int _tamamlanan(KpssGun g){
   var n=0;
   for(final d in g.dersler){if(store.visual[_anahtar(g.no,'ders',d.id)]==true)n++;}
   for(var i=0;i<g.gorevler.length;i++){if(store.visual[_anahtar(g.no,'gorev',i.toString())]==true)n++;}
+  for(final s in _gunSorulari(g)){if(store.visual[_anahtar(g.no,'soru','${s.id}:kontrol')]==true)n++;}
   return n;
  }
  double _oran(KpssGun g)=>_toplam(g)==0?0:_tamamlanan(g)/_toplam(g);
@@ -77,6 +80,12 @@ class _KpssScreenState extends State<KpssScreen>{
    if(g.denemeGunu)...[const SizedBox(height:10),_bilgi('Deneme haftası','Süre tutarak deneme çöz; yalnızca puana değil yanlışlarının nedenine de bak.')],
    const SizedBox(height:14),const Text('Bugünün dersleri',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),const SizedBox(height:8),
    for(final d in g.dersler)_dersKarti(g,d),
+   if(_gunSorulari(g).isNotEmpty)...[
+    const SizedBox(height:8),
+    const Text('Günün soru çalışması',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),
+    const SizedBox(height:7),
+    for(final s in _gunSorulari(g))_KpssSoruKart(gun:g,soru:s),
+   ],
    const SizedBox(height:8),const Text('Günlük kontrol listem',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),const SizedBox(height:4),
    const Text('Her görevi gerçekten bitirdiğinde işaretle. İşaretler uygulama verilerine kaydedilir.',style:TextStyle(color:_soluk,fontSize:12.5)),
    Card(color:Colors.white,elevation:0,child:Column(children:[for(var i=0;i<g.gorevler.length;i++)CheckboxListTile(key:ValueKey('kpss-gorev-${g.no}-$i'),dense:false,activeColor:_yesil,controlAffinity:ListTileControlAffinity.leading,value:store.visual[_anahtar(g.no,'gorev',i.toString())]==true,title:Text(g.gorevler[i],style:const TextStyle(color:_yazi,fontSize:14)),onChanged:(v)=>_isaretle(_anahtar(g.no,'gorev',i.toString()),v==true)])),
@@ -100,4 +109,64 @@ class _KpssScreenState extends State<KpssScreen>{
   ])));
  }
  Widget _bilgi(String baslik,String metin)=>Container(padding:const EdgeInsets.all(10),decoration:BoxDecoration(color:const Color(0xFFF5F0E2),borderRadius:BorderRadius.circular(10),border:const Border(left:BorderSide(color:_altin,width:3))),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text(baslik,style:const TextStyle(color:Color(0xFF805E16),fontWeight:FontWeight.w900,fontSize:12)),const SizedBox(height:3),Text(metin,style:const TextStyle(color:_yazi,fontSize:13.2,height:1.4))]));
+}
+
+class _KpssSoruKart extends StatefulWidget{
+ final KpssGun gun;
+ final KpssSoru soru;
+ const _KpssSoruKart({required this.gun,required this.soru});
+ @override State<_KpssSoruKart> createState()=>_KpssSoruKartState();
+}
+class _KpssSoruKartState extends State<_KpssSoruKart>{
+ int? _secim;
+ bool _kontrol=false;
+ bool _dogru=false;
+ String _anahtar(String parca)=>'kpss:v1:${widget.gun.no}:soru:${widget.soru.id}:$parca';
+ @override void initState(){
+  super.initState();
+  for(var i=0;i<widget.soru.secenekler.length;i++){if(store.visual[_anahtar('secim:$i')]==true)_secim=i;}
+  _kontrol=store.visual[_anahtar('kontrol')]==true;
+  _dogru=store.visual[_anahtar('dogru')]==true;
+ }
+ void _sec(int? i){
+  if(i==null)return;
+  setState(()=>_secim=i);
+  for(var j=0;j<widget.soru.secenekler.length;j++){store.visual.remove(_anahtar('secim:$j'));}
+  store.visual[_anahtar('secim:$i')]=true;
+  store.visual.remove(_anahtar('kontrol'));
+  store.visual.remove(_anahtar('dogru'));
+  _kontrol=false;_dogru=false;
+  store.save();
+ }
+ void _kontrolEt(){
+  if(_secim==null)return;
+  final dogru=_secim==widget.soru.dogru;
+  setState(()=>{_kontrol=true,_dogru=dogru});
+  store.visual[_anahtar('kontrol')]=true;
+  if(dogru){store.visual[_anahtar('dogru')]=true;}else{store.visual.remove(_anahtar('dogru'));}
+  store.save();
+ }
+ @override Widget build(BuildContext context)=>Card(
+  color:Colors.white,elevation:0,margin:const EdgeInsets.only(bottom:9),
+  shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(14),side:BorderSide(color:_kontrol?(_dogru?const Color(0xFF8EB99C):const Color(0xFFD8A49C)):const Color(0x1A174C43))),
+  child:Padding(padding:const EdgeInsets.fromLTRB(12,12,12,10),child:Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
+   Row(children:[const Icon(Icons.quiz_outlined,color:_yesil,size:19),const SizedBox(width:7),const Text('UYGULAMA SORUSU',style:TextStyle(color:_yesil,fontWeight:FontWeight.w900,fontSize:10.5,letterSpacing:.6)),const Spacer(),if(_kontrol)Icon(_dogru?Icons.check_circle:Icons.error_outline,color:_dogru?_yesil:const Color(0xFFB04436),size:18)]),
+   const SizedBox(height:7),
+   Text(widget.soru.soru,style:const TextStyle(color:_yazi,fontSize:14.5,fontWeight:FontWeight.w700,height:1.35)),
+   const SizedBox(height:5),
+   for(var i=0;i<widget.soru.secenekler.length;i++)RadioListTile<int>(
+    value:i,groupValue:_secim,activeColor:_yesil,contentPadding:EdgeInsets.zero,dense:true,visualDensity:VisualDensity.compact,
+    title:Text('${String.fromCharCode(65+i)}) ${widget.soru.secenekler[i]}',style:const TextStyle(color:_yazi,fontSize:13.5)),
+    onChanged:_sec,
+   ),
+   if(_kontrol)...[
+    Container(padding:const EdgeInsets.all(10),decoration:BoxDecoration(color:_dogru?const Color(0xFFE8F3EB):const Color(0xFFF9EAE7),borderRadius:BorderRadius.circular(10)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
+     Text(_dogru?'Doğru cevap.':'Bu cevap doğru değil. Doğru seçenek: ${String.fromCharCode(65+widget.soru.dogru)}',style:TextStyle(color:_dogru?_yesil:const Color(0xFF9D3C31),fontWeight:FontWeight.w900,fontSize:13)),
+     const SizedBox(height:4),Text(widget.soru.aciklama,style:const TextStyle(color:_yazi,fontSize:12.8,height:1.4)),
+    ])),
+    const SizedBox(height:6),
+   ],
+   Align(alignment:Alignment.centerRight,child:FilledButton.tonal(onPressed:_secim==null?null:(_kontrol?()=>_sec(_secim):_kontrolEt),child:Text(_kontrol?'Yeniden dene':'Cevabı kontrol et'))),
+  ])),
+ );
 }
