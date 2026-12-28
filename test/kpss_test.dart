@@ -45,6 +45,20 @@ void main() {
       }
     });
 
+    test('normal günler P3, Kaymakamlık ve P32 havuzlarını dengeli kullanır', () {
+      expect(kpssGenelDersleri,isNotEmpty);expect(kpssKaymakamDersleri,isNotEmpty);expect(kpssP32Dersleri,isNotEmpty);
+      for(final g in kpssGunProgrami.where((g)=>!g.tekrarGunu)){
+        expect(g.dersler,hasLength(3));
+        expect(g.dersler.where((d)=>kpssGenelDersleri.any((x)=>x.id==d.id)).length,1);
+        expect(g.dersler.where((d)=>kpssKaymakamDersleri.any((x)=>x.id==d.id)).length,1);
+        expect(g.dersler.where((d)=>kpssP32Dersleri.any((x)=>x.id==d.id)).length,1);
+      }
+    });
+    test('her dersin en az bir açıklamalı uygulama sorusu vardır', () {
+      final soruDersleri=kpssSorulari.map((s)=>s.dersId).toSet();
+      expect(soruDersleri,containsAll(kpssDersleri.map((d)=>d.id)));
+    });
+
     test('iki haftada bir tekrar gününde deneme hedefi işaretlenir', () {
       final tekrarlar = kpssGunProgrami.where((g) => g.tekrarGunu).toList();
       expect(tekrarlar, hasLength(20));

@@ -40,6 +40,8 @@ class _KpssScreenState extends State<KpssScreen>{
     _ustKart(tamamGun,bitenIs,tumIs),
     const SizedBox(height:9),
     _mulakatKarti(context),
+    const SizedBox(height:8),
+    _dagilimKarti(),
     const SizedBox(height:14),
     const Text('Çalışma günleri',style:TextStyle(fontSize:19,fontWeight:FontWeight.w900,color:_yazi)),
     const SizedBox(height:4),
@@ -50,6 +52,16 @@ class _KpssScreenState extends State<KpssScreen>{
     _gunIcerigi(secili),
    ]));
  });
+
+ Widget _dagilimKarti()=>Card(color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(15),side:const BorderSide(color:Color(0x223F6D58))),child:ExpansionTile(
+  leading:const Icon(Icons.pie_chart_outline,color:_yesil),title:const Text('Resmî sınav dağılımları',style:TextStyle(color:_yazi,fontWeight:FontWeight.w900)),subtitle:const Text('P3 · P32 · Kaymakamlık',style:TextStyle(color:_soluk,fontSize:12)),
+  children:[
+   const ListTile(title:Text('KPSS P3',style:TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('Genel Yetenek %50 · Genel Kültür %50',style:TextStyle(color:_soluk))),
+   const ListTile(title:Text('KPSS P32 (2026 kılavuzu)',style:TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('GY %10 · GK %10 · Hukuk %20 · İktisat %15 · Maliye %15 · Kamu Yönetimi %30',style:TextStyle(color:_soluk))),
+   const ListTile(title:Text('Kaymakamlık (2027 ilanı)',style:TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('120 soru · 165 dakika. GYGK 38 soru; alan bilgisi 82 soru. Türkçe 20, Atatürk 5, sosyo-ekonomik yapı 8, demokrasi/insan hakları 5; Anayasa 20, İdare 22, idari yapı 16, mahallî idareler 13, ekonomi 11.',style:TextStyle(color:_soluk))),
+   const Padding(padding:EdgeInsets.fromLTRB(16,0,16,12),child:Text('Dağılımlar ilgili yılın resmî kılavuz ve ilanına göredir; yeni sınav yılı için yeniden kontrol et.',style:TextStyle(color:_soluk,fontSize:11.5))),
+  ]));
+
  Widget _mulakatKarti(BuildContext context)=>Card(color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(15),side:const BorderSide(color:Color(0x223F6D58))),child:ListTile(contentPadding:const EdgeInsets.symmetric(horizontal:14,vertical:5),leading:Container(width:42,height:42,decoration:BoxDecoration(color:_altin.withValues(alpha:.16),borderRadius:BorderRadius.circular(12)),child:const Icon(Icons.record_voice_over_outlined,color:_yesil)),title:const Text('Kaymakamlık sözlü mülakat',style:TextStyle(color:_yazi,fontWeight:FontWeight.w900)),subtitle:const Text('20 örnek soru · cevap iskeletleri · kendini değerlendirme',style:TextStyle(color:_soluk,fontSize:12)),trailing:const Icon(Icons.chevron_right,color:_yesil),onTap:()=>Navigator.push(context,MaterialPageRoute(builder:(_)=>const KpssMulakatScreen()))));
  Widget _ustKart(int tamamGun,int bitenIs,int tumIs){
   final oran=tumIs==0?0.0:bitenIs/tumIs;
