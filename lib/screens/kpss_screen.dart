@@ -45,11 +45,11 @@ class _KpssScreenState extends State<KpssScreen>{
    ]));
  });
  Widget _ustKart(int tamamGun,int bitenIs,int tumIs){
-  final oran=tumIs==0?0:bitenIs/tumIs;
+  final oran=tumIs==0?0.0:bitenIs/tumIs;
   return Container(padding:const EdgeInsets.all(16),decoration:BoxDecoration(gradient:const LinearGradient(colors:[_yesil,Color(0xFF276B5D)],begin:Alignment.topLeft,end:Alignment.bottomRight),borderRadius:BorderRadius.circular(22)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
    const Text('KPSS P3 + Kaymakamlık',style:TextStyle(color:Colors.white,fontSize:20,fontWeight:FontWeight.w900)),
    const SizedBox(height:4),const Text('120 günlük program · 20 hafta · konu öğrenme, soru çözümü ve tekrar',style:TextStyle(color:Color(0xFFE3EFE9),height:1.35)),
-   const SizedBox(height:14),Row(children:[_istatistik('${tamamGun}/120','Tamamlanan gün'),const SizedBox(width:10),_istatistik('$bitenIs/$tumIs','Tamamlanan görev')]),
+   const SizedBox(height:14),Row(children:[_istatistik('$tamamGun/120','Tamamlanan gün'),const SizedBox(width:10),_istatistik('$bitenIs/$tumIs','Tamamlanan görev')]),
    const SizedBox(height:12),ClipRRect(borderRadius:BorderRadius.circular(8),child:LinearProgressIndicator(value:oran,minHeight:9,backgroundColor:Colors.white24,color:_altin)),
    const SizedBox(height:6),Text('Genel ilerleme %${(oran*100).round()}',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w700)),
   ]));
@@ -88,7 +88,7 @@ class _KpssScreenState extends State<KpssScreen>{
    ],
    const SizedBox(height:8),const Text('Günlük kontrol listem',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),const SizedBox(height:4),
    const Text('Her görevi gerçekten bitirdiğinde işaretle. İşaretler uygulama verilerine kaydedilir.',style:TextStyle(color:_soluk,fontSize:12.5)),
-   Card(color:Colors.white,elevation:0,child:Column(children:[for(var i=0;i<g.gorevler.length;i++)CheckboxListTile(key:ValueKey('kpss-gorev-${g.no}-$i'),dense:false,activeColor:_yesil,controlAffinity:ListTileControlAffinity.leading,value:store.visual[_anahtar(g.no,'gorev',i.toString())]==true,title:Text(g.gorevler[i],style:const TextStyle(color:_yazi,fontSize:14)),onChanged:(v)=>_isaretle(_anahtar(g.no,'gorev',i.toString()),v==true)])),
+   Card(color:Colors.white,elevation:0,child:Column(children:[...g.gorevler.asMap().entries.map((entry)=>CheckboxListTile(key:ValueKey('kpss-gorev-${g.no}-${entry.key}'),dense:false,activeColor:_yesil,controlAffinity:ListTileControlAffinity.leading,value:store.visual[_anahtar(g.no,'gorev',entry.key.toString())]==true,title:Text(entry.value,style:const TextStyle(color:_yazi,fontSize:14)),onChanged:(v)=>_isaretle(_anahtar(g.no,'gorev',entry.key.toString()),v==true)))])),
    const SizedBox(height:10),Row(children:[
     Expanded(child:OutlinedButton.icon(onPressed:g.no>1?()=>setState(()=>_seciliGun=g.no-1):null,icon:const Icon(Icons.chevron_left),label:const Text('Önceki gün'))),
     const SizedBox(width:8),Expanded(child:FilledButton.icon(style:FilledButton.styleFrom(backgroundColor:_yesil),onPressed:g.no<kpssToplamGun?()=>setState(()=>_seciliGun=g.no+1):null,icon:const Icon(Icons.chevron_right),label:const Text('Sonraki gün')))
@@ -104,7 +104,7 @@ class _KpssScreenState extends State<KpssScreen>{
    const SizedBox(height:10),_bilgi('Örnek',d.ornek),const SizedBox(height:6),_bilgi('Akılda tut',d.hatirla),
    const SizedBox(height:8),const Text('Çalışma adımları',style:TextStyle(fontWeight:FontWeight.w800,color:_yazi)),
    for(final m in d.maddeler)Padding(padding:const EdgeInsets.only(top:4),child:Row(crossAxisAlignment:CrossAxisAlignment.start,children:[const Icon(Icons.check_circle_outline,size:16,color:_yesil),const SizedBox(width:7),Expanded(child:Text(m,style:const TextStyle(color:_yazi,fontSize:13.2,height:1.3)))])),
-   const SizedBox(height:8),Container(padding:const EdgeInsets.all(10),decoration:BoxDecoration(color:const Color(0xFFF2F5F1),borderRadius:BorderRadius.circular(10)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('KENDİNİ YOKLA',style:TextStyle(color:_yesil,fontWeight:FontWeight.w900,fontSize:10.5,letterSpacing:.6)),for(var i=0;i<d.kontrol.length;i++)Padding(padding:const EdgeInsets.only(top:5),child:Text('${i+1}. ${d.kontrol[i]}',style:const TextStyle(color:_yazi,fontSize:13)))])),
+   const SizedBox(height:8),Container(padding:const EdgeInsets.all(10),decoration:BoxDecoration(color:const Color(0xFFF2F5F1),borderRadius:BorderRadius.circular(10)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('KENDİNİ YOKLA',style:TextStyle(color:_yesil,fontWeight:FontWeight.w900,fontSize:10.5,letterSpacing:.6)),...List<Widget>.generate(d.kontrol.length,(i)=>Padding(padding:const EdgeInsets.only(top:5),child:Text('${i+1}. ${d.kontrol[i]}',style:const TextStyle(color:_yazi,fontSize:13))))])),
    const SizedBox(height:9),CheckboxListTile(contentPadding:EdgeInsets.zero,dense:true,activeColor:_yesil,value:bitti,title:Text(bitti?'Bu dersi tamamladım':'Dersi çalıştım ve kendimi kontrol ettim',style:const TextStyle(color:_yazi,fontWeight:FontWeight.w800,fontSize:13.5)),onChanged:(v)=>_isaretle(key,v==true))
   ])));
  }
@@ -154,11 +154,11 @@ class _KpssSoruKartState extends State<_KpssSoruKart>{
    const SizedBox(height:7),
    Text(widget.soru.soru,style:const TextStyle(color:_yazi,fontSize:14.5,fontWeight:FontWeight.w700,height:1.35)),
    const SizedBox(height:5),
-   for(var i=0;i<widget.soru.secenekler.length;i++)RadioListTile<int>(
+   ...List<Widget>.generate(widget.soru.secenekler.length,(i)=>RadioListTile<int>(
     value:i,groupValue:_secim,activeColor:_yesil,contentPadding:EdgeInsets.zero,dense:true,visualDensity:VisualDensity.compact,
     title:Text('${String.fromCharCode(65+i)}) ${widget.soru.secenekler[i]}',style:const TextStyle(color:_yazi,fontSize:13.5)),
     onChanged:_sec,
-   ),
+   )),
    if(_kontrol)...[
     Container(padding:const EdgeInsets.all(10),decoration:BoxDecoration(color:_dogru?const Color(0xFFE8F3EB):const Color(0xFFF9EAE7),borderRadius:BorderRadius.circular(10)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
      Text(_dogru?'Doğru cevap.':'Bu cevap doğru değil. Doğru seçenek: ${String.fromCharCode(65+widget.soru.dogru)}',style:TextStyle(color:_dogru?_yesil:const Color(0xFF9D3C31),fontWeight:FontWeight.w900,fontSize:13)),
