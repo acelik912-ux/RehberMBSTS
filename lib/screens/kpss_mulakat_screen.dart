@@ -66,7 +66,7 @@ class _KpssMulakatScreenState extends State<KpssMulakatScreen>{
   return Card(color:Colors.white,elevation:0,child:Padding(padding:const EdgeInsets.all(13),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
    const Text('Kendini değerlendirme ölçütleri',style:TextStyle(color:_mYazi,fontWeight:FontWeight.w900,fontSize:15)),
    const SizedBox(height:4),const Text('Her sözlü çalışma sonunda bu ölçütleri kontrol et.',style:TextStyle(color:_mSoluk,fontSize:12.5)),
-   for(var i=0;i<kriterler.length;i++)CheckboxListTile(dense:true,contentPadding:EdgeInsets.zero,activeColor:_mYesil,value:store.visual['kpss:v1:mulakat:rubrik:$i']==true,title:Text(kriterler[i],style:const TextStyle(color:_mYazi,fontSize:13)),onChanged:(v){final k='kpss:v1:mulakat:rubrik:$i';if(v==true){store.visual[k]=true;}else{store.visual.remove(k);}store.save();}),
+   ...List<Widget>.generate(kriterler.length,(i)=>CheckboxListTile(dense:true,contentPadding:EdgeInsets.zero,activeColor:_mYesil,value:store.visual['kpss:v1:mulakat:rubrik:$i']==true,title:Text(kriterler[i],style:const TextStyle(color:_mYazi,fontSize:13)),onChanged:(v){final k='kpss:v1:mulakat:rubrik:$i';if(v==true){store.visual[k]=true;}else{store.visual.remove(k);}store.save();})),
   ])));
  }
  Widget _soruKarti(int i,_MulakatKonu e){

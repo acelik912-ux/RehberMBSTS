@@ -6,6 +6,7 @@ import 'package:rehber_mbsts/app_state.dart';
 import 'package:rehber_mbsts/kpss.dart';
 import 'package:rehber_mbsts/kpss_sorular.dart';
 import 'package:rehber_mbsts/screens/kpss_screen.dart';
+import 'package:rehber_mbsts/screens/kpss_mulakat_screen.dart';
 
 void main() {
   group('KPSS günlük programı', () {
@@ -76,4 +77,22 @@ void main() {
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
+  testWidgets('Kaymakamlık sözlü mülakat bölümü soru ve cevap çerçevesi sunar', (tester) async {
+    final temp = Directory.systemTemp.createTempSync('kpss-mulakat-test');
+    store.dir = temp;
+    store.visual.removeWhere((k, _) => k.startsWith('kpss:v1:mulakat:'));
+    await store.save();
+    tester.view.physicalSize = const Size(1080, 5000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(const MaterialApp(home: KpssMulakatScreen()));
+    await tester.pumpAndSettle();
+    expect(find.text('Cevap verirken kullanacağın yöntem'), findsOneWidget);
+    expect(find.text('Neden kaymakam olmak istiyorsunuz?'), findsOneWidget);
+    expect(find.text('Kendini değerlendirme ölçütleri'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
 }
+

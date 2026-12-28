@@ -3,6 +3,7 @@ import '../kpss.dart';
 import '../kpss_sorular.dart';
 import '../app_state.dart';
 import '../widgets/rich_body.dart';
+import 'kpss_mulakat_screen.dart';
 
 const _yesil=Color(0xFF174C43),_altin=Color(0xFFC49A3A),_zemin=Color(0xFFF5F3ED),_yazi=Color(0xFF202B27),_soluk=Color(0xFF64716B);
 String _anahtar(int gun,String tur,String id)=>'kpss:v1:$gun:$tur:$id';
@@ -13,7 +14,11 @@ class KpssScreen extends StatefulWidget {
 }
 class _KpssScreenState extends State<KpssScreen>{
  late int _seciliGun;
+ final ScrollController _scrollController=ScrollController();
+ final GlobalKey _gunIcerikKey=GlobalKey();
  @override void initState(){super.initState();_seciliGun=_ilkEksikGun();}
+ @override void dispose(){_scrollController.dispose();super.dispose();}
+ void _gunSec(int no){setState(()=>_seciliGun=no);WidgetsBinding.instance.addPostFrameCallback((_) {final c=_gunIcerikKey.currentContext;if(c!=null)Scrollable.ensureVisible(c,duration:const Duration(milliseconds:320),curve:Curves.easeInOut,alignment:0);});}
  int _ilkEksikGun(){for(final g in kpssGunProgrami){if(_tamamlanan(g)<_toplam(g))return g.no;}return 1;}
  List<KpssSoru> _gunSorulari(KpssGun g)=>[for(final d in g.dersler) for(final s in kpssSorulari) if(s.dersId==d.id)s];
  int _toplam(KpssGun g)=>g.dersler.length+g.gorevler.length+_gunSorulari(g).length;
@@ -24,16 +29,18 @@ class _KpssScreenState extends State<KpssScreen>{
   for(final s in _gunSorulari(g)){if(store.visual[_anahtar(g.no,'soru','${s.id}:kontrol')]==true)n++;}
   return n;
  }
- double _oran(KpssGun g)=>_toplam(g)==0?0:_tamamlanan(g)/_toplam(g);
+ double _oran(KpssGun g)=>_toplam(g)==0?0.0:_tamamlanan(g)/_toplam(g);
  void _isaretle(String key,bool v){if(v){store.visual[key]=true;}else{store.visual.remove(key);}store.save();setState((){});}
  @override Widget build(BuildContext context)=>ListenableBuilder(listenable:store,builder:(context,_){
   final tamamGun=kpssGunProgrami.where((g)=>_oran(g)>=1).length;
   final tumIs=kpssGunProgrami.fold<int>(0,(s,g)=>s+_toplam(g));
   final bitenIs=kpssGunProgrami.fold<int>(0,(s,g)=>s+_tamamlanan(g));
   final secili=kpssGunProgrami[_seciliGun-1];
-  return Scaffold(backgroundColor:_zemin,appBar:AppBar(backgroundColor:_yesil,foregroundColor:Colors.white,title:const Text('KPSS çalışma merkezi',style:TextStyle(fontWeight:FontWeight.w800)),actions:[IconButton(tooltip:'İlk tamamlanmamış güne git',onPressed:()=>setState(()=>_seciliGun=_ilkEksikGun()),icon:const Icon(Icons.flag_outlined))]),
-   body:ListView(key:const PageStorageKey('kpss-calisma-merkezi'),padding:const EdgeInsets.fromLTRB(14,12,14,36),children:[
+  return Scaffold(backgroundColor:_zemin,appBar:AppBar(backgroundColor:_yesil,foregroundColor:Colors.white,title:const Text('KPSS çalışma merkezi',style:TextStyle(fontWeight:FontWeight.w800)),actions:[IconButton(tooltip:'İlk tamamlanmamış güne git',onPressed:()=>_gunSec(_ilkEksikGun()),icon:const Icon(Icons.flag_outlined))]),
+   body:ListView(controller:_scrollController,key:const PageStorageKey('kpss-calisma-merkezi'),padding:const EdgeInsets.fromLTRB(14,12,14,36),children:[
     _ustKart(tamamGun,bitenIs,tumIs),
+    const SizedBox(height:9),
+    _mulakatKarti(context),
     const SizedBox(height:14),
     const Text('Çalışma günleri',style:TextStyle(fontSize:19,fontWeight:FontWeight.w900,color:_yazi)),
     const SizedBox(height:4),
@@ -44,11 +51,12 @@ class _KpssScreenState extends State<KpssScreen>{
     _gunIcerigi(secili),
    ]));
  });
+ Widget _mulakatKarti(BuildContext context)=>Card(color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(15),side:const BorderSide(color:Color(0x223F6D58))),child:ListTile(contentPadding:const EdgeInsets.symmetric(horizontal:14,vertical:5),leading:Container(width:42,height:42,decoration:BoxDecoration(color:_altin.withValues(alpha:.16),borderRadius:BorderRadius.circular(12)),child:const Icon(Icons.record_voice_over_outlined,color:_yesil)),title:const Text('Kaymakamlık sözlü mülakat',style:TextStyle(color:_yazi,fontWeight:FontWeight.w900)),subtitle:const Text('20 örnek soru · cevap iskeletleri · kendini değerlendirme',style:TextStyle(color:_soluk,fontSize:12)),trailing:const Icon(Icons.chevron_right,color:_yesil),onTap:()=>Navigator.push(context,MaterialPageRoute(builder:(_)=>const KpssMulakatScreen()))));
  Widget _ustKart(int tamamGun,int bitenIs,int tumIs){
   final oran=tumIs==0?0.0:bitenIs/tumIs;
   return Container(padding:const EdgeInsets.all(16),decoration:BoxDecoration(gradient:const LinearGradient(colors:[_yesil,Color(0xFF276B5D)],begin:Alignment.topLeft,end:Alignment.bottomRight),borderRadius:BorderRadius.circular(22)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
-   const Text('KPSS P3 + Kaymakamlık',style:TextStyle(color:Colors.white,fontSize:20,fontWeight:FontWeight.w900)),
-   const SizedBox(height:4),const Text('120 günlük program · 20 hafta · konu öğrenme, soru çözümü ve tekrar',style:TextStyle(color:Color(0xFFE3EFE9),height:1.35)),
+   const Text('KPSS P3 / P32 + Kaymakamlık',style:TextStyle(color:Colors.white,fontSize:20,fontWeight:FontWeight.w900)),
+   const SizedBox(height:4),const Text('P3 genel yetenek-genel kültür · P32 alan dersleri · Kaymakamlık yazılı ve sözlü hazırlığı',style:TextStyle(color:Color(0xFFE3EFE9),height:1.35)),
    const SizedBox(height:14),Row(children:[_istatistik('$tamamGun/120','Tamamlanan gün'),const SizedBox(width:10),_istatistik('$bitenIs/$tumIs','Tamamlanan görev')]),
    const SizedBox(height:12),ClipRRect(borderRadius:BorderRadius.circular(8),child:LinearProgressIndicator(value:oran,minHeight:9,backgroundColor:Colors.white24,color:_altin)),
    const SizedBox(height:6),Text('Genel ilerleme %${(oran*100).round()}',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w700)),
@@ -63,16 +71,17 @@ class _KpssScreenState extends State<KpssScreen>{
   return Card(margin:const EdgeInsets.only(bottom:7),color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(14),side:BorderSide(color:acik?_altin:const Color(0x1A174C43),width:acik?1.6:1)),child:ExpansionTile(key:PageStorageKey('kpss-hafta-$hafta'),initiallyExpanded:hafta==1||acik,tilePadding:const EdgeInsets.symmetric(horizontal:13,vertical:2),childrenPadding:const EdgeInsets.fromLTRB(10,0,10,12),title:Text('$hafta. Hafta',style:const TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('$tamam/6 gün tamamlandı',style:const TextStyle(color:_soluk,fontSize:12)),trailing:SizedBox(width:52,child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Text('%${(haftaOrani*100).round()}',style:const TextStyle(fontWeight:FontWeight.w800,color:_yesil)),const SizedBox(height:3),ClipRRect(borderRadius:BorderRadius.circular(5),child:LinearProgressIndicator(value:haftaOrani,minHeight:5,color:_yesil,backgroundColor:const Color(0xFFE5E9E5)))])),children:[
    GridView.builder(shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),itemCount:gunler.length,gridDelegate:const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount:3,mainAxisSpacing:8,crossAxisSpacing:8,childAspectRatio:2.25),itemBuilder:(context,i){
     final g=gunler[i];final secili=g.no==_seciliGun;final bitti=_oran(g)>=1;
-    return OutlinedButton(style:OutlinedButton.styleFrom(backgroundColor:secili?_yesil:(bitti?const Color(0xFFE6F1EA):Colors.white),foregroundColor:secili?Colors.white:_yazi,side:BorderSide(color:secili?_yesil:(bitti?const Color(0xFF8EB99C):const Color(0xFFD8DED9))),padding:const EdgeInsets.symmetric(horizontal:4,vertical:5),shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(11))),onPressed:()=>setState(()=>_seciliGun=g.no),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Text('${g.no}. Gün',style:const TextStyle(fontWeight:FontWeight.w900,fontSize:14)),const SizedBox(height:2),Row(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(bitti?Icons.check_circle:Icons.circle_outlined,size:12,color:secili?Colors.white:_yesil),const SizedBox(width:4),Text('${_tamamlanan(g)}/${_toplam(g)}',style:TextStyle(fontSize:10.5,color:secili?Colors.white:_soluk))])]));
+    return OutlinedButton(style:OutlinedButton.styleFrom(backgroundColor:secili?_yesil:(bitti?const Color(0xFFE6F1EA):Colors.white),foregroundColor:secili?Colors.white:_yazi,side:BorderSide(color:secili?_yesil:(bitti?const Color(0xFF8EB99C):const Color(0xFFD8DED9))),padding:const EdgeInsets.symmetric(horizontal:4,vertical:5),shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(11))),onPressed:()=>_gunSec(g.no),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Text('${g.no}. Gün',style:const TextStyle(fontWeight:FontWeight.w900,fontSize:14)),const SizedBox(height:2),Row(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(bitti?Icons.check_circle:Icons.circle_outlined,size:12,color:secili?Colors.white:_yesil),const SizedBox(width:4),Text('${_tamamlanan(g)}/${_toplam(g)}',style:TextStyle(fontSize:10.5,color:secili?Colors.white:_soluk))])]));
    })
   ]));
  }
  Widget _gunIcerigi(KpssGun g){
   final tamam=_tamamlanan(g),toplam=_toplam(g),oran=_oran(g);
-  return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
+  return Column(key:_gunIcerikKey,crossAxisAlignment:CrossAxisAlignment.stretch,children:[
    Container(padding:const EdgeInsets.all(16),decoration:BoxDecoration(color:_yesil,borderRadius:BorderRadius.circular(18)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
     Row(children:[Expanded(child:Text(g.baslik,style:const TextStyle(color:Colors.white,fontSize:19,fontWeight:FontWeight.w900))),Container(padding:const EdgeInsets.symmetric(horizontal:9,vertical:5),decoration:BoxDecoration(color:_altin,borderRadius:BorderRadius.circular(20)),child:Text('$tamam/$toplam',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w800)))]),
     const SizedBox(height:5),Text(g.odak,style:const TextStyle(color:Color(0xFFE4EEE8),height:1.35)),
+   Align(alignment:Alignment.centerRight,child:TextButton.icon(onPressed:()=>_scrollController.animateTo(0,duration:const Duration(milliseconds:280),curve:Curves.easeInOut),icon:const Icon(Icons.list,color:Colors.white,size:17),label:const Text('Gün listesine dön',style:TextStyle(color:Colors.white,fontSize:12)))),
     const SizedBox(height:10),ClipRRect(borderRadius:BorderRadius.circular(6),child:LinearProgressIndicator(value:oran,minHeight:8,color:_altin,backgroundColor:Colors.white24)),
     const SizedBox(height:5),Text(oran>=1?'Bu günün bütün görevleri tamamlandı.':'Bu günün %${(oran*100).round()} tamamlandı.',style:const TextStyle(color:Colors.white,fontSize:12,fontWeight:FontWeight.w700)),
    ])),
@@ -84,14 +93,14 @@ class _KpssScreenState extends State<KpssScreen>{
     const SizedBox(height:8),
     const Text('Günün soru çalışması',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),
     const SizedBox(height:7),
-    for(final s in _gunSorulari(g))_KpssSoruKart(gun:g,soru:s),
+    for(final s in _gunSorulari(g))_KpssSoruKart(key:ValueKey('kpss-soru-${g.no}-${s.id}'),gun:g,soru:s),
    ],
    const SizedBox(height:8),const Text('Günlük kontrol listem',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),const SizedBox(height:4),
    const Text('Her görevi gerçekten bitirdiğinde işaretle. İşaretler uygulama verilerine kaydedilir.',style:TextStyle(color:_soluk,fontSize:12.5)),
    Card(color:Colors.white,elevation:0,child:Column(children:[...g.gorevler.asMap().entries.map((entry)=>CheckboxListTile(key:ValueKey('kpss-gorev-${g.no}-${entry.key}'),dense:false,activeColor:_yesil,controlAffinity:ListTileControlAffinity.leading,value:store.visual[_anahtar(g.no,'gorev',entry.key.toString())]==true,title:Text(entry.value,style:const TextStyle(color:_yazi,fontSize:14)),onChanged:(v)=>_isaretle(_anahtar(g.no,'gorev',entry.key.toString()),v==true)))])),
    const SizedBox(height:10),Row(children:[
-    Expanded(child:OutlinedButton.icon(onPressed:g.no>1?()=>setState(()=>_seciliGun=g.no-1):null,icon:const Icon(Icons.chevron_left),label:const Text('Önceki gün'))),
-    const SizedBox(width:8),Expanded(child:FilledButton.icon(style:FilledButton.styleFrom(backgroundColor:_yesil),onPressed:g.no<kpssToplamGun?()=>setState(()=>_seciliGun=g.no+1):null,icon:const Icon(Icons.chevron_right),label:const Text('Sonraki gün')))
+    Expanded(child:OutlinedButton.icon(onPressed:g.no>1?()=>_gunSec(g.no-1):null,icon:const Icon(Icons.chevron_left),label:const Text('Önceki gün'))),
+    const SizedBox(width:8),Expanded(child:FilledButton.icon(style:FilledButton.styleFrom(backgroundColor:_yesil),onPressed:g.no<kpssToplamGun?()=>_gunSec(g.no+1):null,icon:const Icon(Icons.chevron_right),label:const Text('Sonraki gün')))
    ])
   ]);
  }
@@ -114,7 +123,7 @@ class _KpssScreenState extends State<KpssScreen>{
 class _KpssSoruKart extends StatefulWidget{
  final KpssGun gun;
  final KpssSoru soru;
- const _KpssSoruKart({required this.gun,required this.soru});
+ const _KpssSoruKart({super.key,required this.gun,required this.soru});
  @override State<_KpssSoruKart> createState()=>_KpssSoruKartState();
 }
 class _KpssSoruKartState extends State<_KpssSoruKart>{
