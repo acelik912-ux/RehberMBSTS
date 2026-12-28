@@ -14,6 +14,7 @@ import 'cards_screen.dart';
 import 'dil_screen.dart';
 import 'gunluk_screen.dart';
 import 'kapali_sema_screen.dart';
+import 'kpss_screen.dart';
 import 'kaynaklar_screen.dart';
 import 'konu_haritasi_screen.dart';
 import 'konu_analiz_screen.dart';
@@ -36,6 +37,7 @@ const _sekmeler = <(String, String, IconData, IconData)>[
   ('sinav', 'Sınav', Icons.quiz_outlined, Icons.quiz),
   ('hafiza', 'Hafıza', Icons.psychology_outlined, Icons.psychology),
   ('dil', 'Dil', Icons.translate_outlined, Icons.translate),
+  ('kpss', 'KPSS', Icons.school_outlined, Icons.school),
 ];
 
 class HomeScreen extends StatefulWidget {
@@ -79,6 +81,7 @@ class _HomeScreenState extends State<HomeScreen> {
           'sinav' => const TestMerkezi(),
           'hafiza' => const _HafizaSekme(),
           'dil' => const DilScreen(),
+          'kpss' => const KpssScreen(),
           _ => _BugunSekme(onSekme: _sec),
         };
         return Readable(
