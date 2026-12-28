@@ -3,8 +3,6 @@ import 'package:flutter/material.dart';
 import '../app_state.dart';
 import '../content.dart';
 import '../gunluk.dart';
-import '../konu.dart';
-import '../store.dart';
 import '../widgets/rich_body.dart';
 
 const _gunlukYesil=Color(0xFF173F33);
@@ -74,7 +72,7 @@ class GunlukDersIcerigi extends StatelessWidget {
      value:konuBitti,title:Text(g.baslik,style:const TextStyle(color:_gunlukYazi,fontSize:15,fontWeight:FontWeight.w900)),
      subtitle:Text('${g.maddeler.length} konu maddesi',style:const TextStyle(color:_gunlukSoluk,fontSize:11.5)),
      onChanged:(v){
-      if(v==true){store.visual[konuKey!]=true;store.gunlukKonuAcildi(g.konu!);}else{store.visual.remove(konuKey);}
+      if(v==true){store.visual[konuKey!]=true;store.gunKaydi(rota.bugun).konular.add(g.konu!);}else{store.visual.remove(konuKey);}
       store.save();
      },
     )else Text(g.baslik,style:const TextStyle(color:_gunlukYesil,fontWeight:FontWeight.w900,fontSize:15)),
@@ -95,7 +93,7 @@ class GunlukDersIcerigi extends StatelessWidget {
     Row(crossAxisAlignment:CrossAxisAlignment.start,children:[
      Expanded(child:Text(e.title,style:const TextStyle(color:_gunlukYazi,fontSize:14,fontWeight:FontWeight.w800))),
      Checkbox(value:bitti,activeColor:_gunlukYesil,visualDensity:VisualDensity.compact,onChanged:(v){
-      if(v==true){store.visual[key]=true;store.visit(e.id);}else{store.visual.remove(key);store.save();}
+      if(v==true){store.visual[key]=true;store.read.add(e.id);store.gunKaydi(rota.bugun).maddeler.add(e.id);store.history.remove(e.id);store.history.insert(0,e.id);if(store.history.length>30)store.history.removeLast();store.save();}else{store.visual.remove(key);store.save();}
      })
     ]),
     if(e.summary.isNotEmpty)...[
