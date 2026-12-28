@@ -617,25 +617,26 @@ class _GunlukScreenState extends State<GunlukScreen> {
           title: const Text('Bütün çalışma günleri', style: TextStyle(color: _yazi, fontWeight: FontWeight.w900)),
           subtitle: Text('${gp.plan.length} hafta · ${gp.plan.length * 7} günlük program', style: const TextStyle(color: _soluk, fontSize: 12)),
           children: [
-            for (final b in gp.plan)
+            for (final h in gp.plan)
               ExpansionTile(
-                key: PageStorageKey('mbsts-gun-hafta-${b.hafta.no}'),
-                initiallyExpanded: b.hafta.no == aktifHafta,
+                key: PageStorageKey('mbsts-gun-hafta-${h.no}'),
+                initiallyExpanded: h.no == aktifHafta,
                 tilePadding: const EdgeInsets.symmetric(horizontal: 14),
-                title: Text('${b.hafta.no}. Hafta', style: const TextStyle(color: _yazi, fontWeight: FontWeight.w800)),
-                subtitle: Text(b.hafta.baslik, style: const TextStyle(color: _soluk, fontSize: 11.5)),
+                title: Text('${h.no}. Hafta', style: const TextStyle(color: _yazi, fontWeight: FontWeight.w800)),
+                subtitle: Text(h.baslik, style: const TextStyle(color: _soluk, fontSize: 11.5)),
                 children: [
                   GridView.builder(
                     shrinkWrap: true,
                     physics: const NeverScrollableScrollPhysics(),
                     padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
-                    itemCount: b.gunler.length,
+                    itemCount: 7,
                     gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, mainAxisSpacing: 8, crossAxisSpacing: 8, childAspectRatio: 2.15),
                     itemBuilder: (context, i) {
-                      final tarih = gunTarihi(b.haftaBasi + i);
-                      final secili = gunNo(tarih) == _gun;
-                      final gunSira = (b.hafta.no - 1) * 7 + i + 1;
-                      final oran = gunIlerlemesi(gp, store, b.hafta, i, maddeVar: entryExists) ?? 0.0;
+                      final tarih = h.bas.add(Duration(days: i));
+                      final gunId = gunNo(tarih);
+                      final secili = gunId == _gun;
+                      final gunSira = (h.no - 1) * 7 + i + 1;
+                      final oran = gunIlerlemesi(gp, store, h, i, maddeVar: entryExists) ?? 0.0;
                       final tamam = oran >= 1;
                       final renk = secili ? _koyuYesil : (tamam ? _yesil : _soluk);
                       return OutlinedButton(
@@ -646,7 +647,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
                           padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
                           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(11)),
                         ),
-                        onPressed: () => setState(() { _seciliGun = gunNo(tarih); _hafta = false; }),
+                        onPressed: () => setState(() { _seciliGun = gunId; _hafta = false; }),
                         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                           Text('$gunSira. Gün', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13)),
                           const SizedBox(height: 2),

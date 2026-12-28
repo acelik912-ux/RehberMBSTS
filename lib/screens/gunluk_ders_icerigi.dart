@@ -55,7 +55,7 @@ class GunlukDersIcerigi extends StatelessWidget {
    if(gruplar.isEmpty)
     const Padding(padding:EdgeInsets.symmetric(vertical:14),child:Text('Bu gün için yeni konu maddesi tanımlanmamış. Soru çözümü ve tekrar görevlerini aşağıdan sürdürebilirsin.',style:TextStyle(color:_gunlukSoluk)))
    else
-    ...List<Widget>.generate(gruplar.length,(i)=>_grup(context,gruplar[i],i)),
+    ...List<Widget>.generate(gruplar.length,(i)=>_grup(context,gruplar[i])),
   ]);
  }
 

@@ -52,7 +52,7 @@ class _KpssMulakatScreenState extends State<KpssMulakatScreen>{
     Row(children:[Expanded(child:Text('$tamam/${_mulakatSorulari.length} soru çalışıldı',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w800))),Text('%${(tamam/_mulakatSorulari.length*100).round()}',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w900))]),
     const SizedBox(height:6),
     ClipRRect(borderRadius:BorderRadius.circular(6),child:LinearProgressIndicator(value:tamam/_mulakatSorulari.length,minHeight:8,color:_mAltin,backgroundColor:Colors.white24)),
-   ]),
+   ])),
    const SizedBox(height:12),
    _rubrik(),
    for(final grup in gruplar)...[
