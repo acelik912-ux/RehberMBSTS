@@ -605,7 +605,6 @@ class _GunlukScreenState extends State<GunlukScreen> {
   }
 
   Widget _tumGunlerKarti(GunlukPlan gp, {bool ilkAcilis = false}) {
-    final aktifHafta = gunlukRotaHesapla(gp, _gun)?.konum.hafta.no ?? 1;
     return _Kart(
       padding: EdgeInsets.zero,
       child: Theme(
@@ -620,7 +619,7 @@ class _GunlukScreenState extends State<GunlukScreen> {
             for (final h in gp.plan)
               ExpansionTile(
                 key: PageStorageKey('mbsts-gun-hafta-${h.no}'),
-                initiallyExpanded: h.no == aktifHafta,
+                initiallyExpanded: false,
                 tilePadding: const EdgeInsets.symmetric(horizontal: 14),
                 title: Text('${h.no}. Hafta', style: const TextStyle(color: _yazi, fontWeight: FontWeight.w800)),
                 subtitle: Text(h.baslik, style: const TextStyle(color: _soluk, fontSize: 11.5)),
