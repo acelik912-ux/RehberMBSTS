@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../kpss.dart';
-import '../store.dart';
+import '../app_state.dart';
 import '../widgets/rich_body.dart';
 
 const _yesil=Color(0xFF174C43),_altin=Color(0xFFC49A3A),_zemin=Color(0xFFF5F3ED),_yazi=Color(0xFF202B27),_soluk=Color(0xFF64716B);
