@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 /// KPSS P3 ve Kaymakamlık için MBSTS'den bağımsız çalışma içeriği.
 class KpssDers {
   final String id, alan, baslik, hedef, anlatim, ornek, hatirla;
