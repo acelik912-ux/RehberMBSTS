@@ -15,10 +15,9 @@ class KpssScreen extends StatefulWidget {
 class _KpssScreenState extends State<KpssScreen>{
  late int _seciliGun;
  final ScrollController _scrollController=ScrollController();
- final GlobalKey _gunIcerikKey=GlobalKey();
  @override void initState(){super.initState();_seciliGun=_ilkEksikGun();}
  @override void dispose(){_scrollController.dispose();super.dispose();}
- void _gunSec(int no){setState(()=>_seciliGun=no);WidgetsBinding.instance.addPostFrameCallback((_) {final c=_gunIcerikKey.currentContext;if(c!=null)Scrollable.ensureVisible(c,duration:const Duration(milliseconds:320),curve:Curves.easeInOut,alignment:0);});}
+ void _gunSec(int no)=>setState(()=>_seciliGun=no);
  int _ilkEksikGun(){for(final g in kpssGunProgrami){if(_tamamlanan(g)<_toplam(g))return g.no;}return 1;}
  List<KpssSoru> _gunSorulari(KpssGun g)=>[for(final d in g.dersler) for(final s in kpssSorulari) if(s.dersId==d.id)s];
  int _toplam(KpssGun g)=>g.dersler.length+g.gorevler.length+_gunSorulari(g).length;
@@ -77,7 +76,7 @@ class _KpssScreenState extends State<KpssScreen>{
  }
  Widget _gunIcerigi(KpssGun g){
   final tamam=_tamamlanan(g),toplam=_toplam(g),oran=_oran(g);
-  return Column(key:_gunIcerikKey,crossAxisAlignment:CrossAxisAlignment.stretch,children:[
+  return Column(crossAxisAlignment:CrossAxisAlignment.stretch,children:[
    Container(padding:const EdgeInsets.all(16),decoration:BoxDecoration(color:_yesil,borderRadius:BorderRadius.circular(18)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
     Row(children:[Expanded(child:Text(g.baslik,style:const TextStyle(color:Colors.white,fontSize:19,fontWeight:FontWeight.w900))),Container(padding:const EdgeInsets.symmetric(horizontal:9,vertical:5),decoration:BoxDecoration(color:_altin,borderRadius:BorderRadius.circular(20)),child:Text('$tamam/$toplam',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w800)))]),
     const SizedBox(height:5),Text(g.odak,style:const TextStyle(color:Color(0xFFE4EEE8),height:1.35)),
