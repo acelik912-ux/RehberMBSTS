@@ -141,7 +141,7 @@ class _KpssSoruKartState extends State<_KpssSoruKart>{
  void _kontrolEt(){
   if(_secim==null)return;
   final dogru=_secim==widget.soru.dogru;
-  setState(()=>{_kontrol=true,_dogru=dogru});
+  setState((){_kontrol=true;_dogru=dogru;});
   store.visual[_anahtar('kontrol')]=true;
   if(dogru){store.visual[_anahtar('dogru')]=true;}else{store.visual.remove(_anahtar('dogru'));}
   store.save();
