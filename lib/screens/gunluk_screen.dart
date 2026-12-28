@@ -17,6 +17,7 @@ import '../plan.dart';
 import '../reminder.dart';
 import '../store.dart';
 import 'cards_screen.dart';
+import 'gunluk_ders_icerigi.dart';
 import 'entry_screen.dart';
 import 'konu_haritasi_screen.dart';
 import 'sinavlar_screen.dart';
@@ -643,11 +644,14 @@ class _GunlukScreenState extends State<GunlukScreen> {
             child: Column(children: [for (final i in geciken) _isSatiri(gp, i, alt: '${gunAdlari[i.gelinenGun!]} gününden')]),
           ),
         ],
+        _bolumBasligi('Günün çalışma alanı', alt: 'Konu anlatımları, özetler ve tamamlandı işaretleri aynı ekranda'),
+        GunlukDersIcerigi(plan: gp, rota: r),
+        const SizedBox(height: 12),
         _bolumBasligi('Ezber kontrol listem', alt: 'Bir maddeyi gerçekten ezberlediğinde kendin onayla. Okuma kaydıyla karıştırılmaz.'),
         _ezberTakipKarti(gp, r),
         const SizedBox(height: 10),
-        _bolumBasligi('Bugünün adımları', alt: 'Bitirdiğin işler kendiliğinden işaretlenir'),
-        for (final a in RotaAdim.values) _adimKarti(context, gp, r, a),
+        _bolumBasligi('Soru, yanlış ve tekrar araçları', alt: 'Konu anlatımlarından sonra soru çözümü ve tekrar kayıtlarını buradan sürdür'),
+        for (final a in RotaAdim.values.where((a) => a != RotaAdim.yeniKonu && a != RotaAdim.konuOgrenme)) _adimKarti(context, gp, r, a),
         if (r.gorevGunu && r.gorevler.isNotEmpty) ...[
           _bolumBasligi('Haftanın plan görevleri', alt: 'Plan ekranındaki kutularla aynı'),
           _gorevKarti(r),
