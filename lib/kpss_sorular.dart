@@ -1,5 +1,3 @@
-import 'kpss.dart';
-
 class KpssSoru {
  final String id,dersId,soru,aciklama;
  final List<String> secenekler;
