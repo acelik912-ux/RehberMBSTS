@@ -39,7 +39,7 @@ class _KpssScreenState extends State<KpssScreen>{
     const SizedBox(height:4),
     const Text('Bir gün seç. O güne ait bütün ders anlatımları, örnekler ve kontrol görevleri aşağıda açılır. Günler birbirinden bağımsızdır; istediğin güne dönebilirsin.',style:TextStyle(color:_soluk,height:1.4)),
     const SizedBox(height:10),
-    for(var hafta=1;hafta<=20;hafta++)_haftaKart(hafta),
+    ...List<Widget>.generate(20,(i)=>_haftaKart(i+1)),
     const SizedBox(height:18),
     _gunIcerigi(secili),
    ]));
