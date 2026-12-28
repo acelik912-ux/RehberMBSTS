@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rehber_mbsts/app_state.dart';
 import 'package:rehber_mbsts/kpss.dart';
+import 'package:rehber_mbsts/kpss_sorular.dart';
 import 'package:rehber_mbsts/screens/kpss_screen.dart';
 
 void main() {
@@ -29,6 +30,17 @@ void main() {
         expect(d.anlatim.trim().length, greaterThan(80), reason: d.id);
         expect(d.ornek.trim(), isNotEmpty, reason: d.id);
         expect(d.kontrol, isNotEmpty, reason: d.id);
+      }
+    });
+
+    test('soru bankasındaki bütün sorular geçerli derslere ve dört seçeneğe bağlıdır', () {
+      final dersIdleri=kpssDersleri.map((d)=>d.id).toSet();
+      expect(kpssSorulari.map((s)=>s.id).toSet().length,kpssSorulari.length);
+      for(final s in kpssSorulari){
+        expect(dersIdleri.contains(s.dersId),isTrue,reason:s.id);
+        expect(s.secenekler,hasLength(4),reason:s.id);
+        expect(s.dogru,inInclusiveRange(0,3),reason:s.id);
+        expect(s.aciklama,isNotEmpty,reason:s.id);
       }
     });
 
