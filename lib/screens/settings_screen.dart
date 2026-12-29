@@ -153,7 +153,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             padding: const EdgeInsets.all(16),
             child: Text(
               'Sınava ${daysToExam()} gün kaldı (4 Nisan 2027).\nBaşvuru: 9–17 Şubat 2027 · Geç başvuru: 25 Şubat 2027 · Sonuç: 21 Nisan 2027',
-              style: const TextStyle(color: Colors.grey),
+              style: const TextStyle(color: Color(0xFF4F5853)),
             ),
           ),
         ],

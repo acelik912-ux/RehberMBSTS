@@ -508,7 +508,6 @@ class _HaritaTuvaliState extends State<_HaritaTuvali> {
           widget.odaklandi();
         });
       }
-      final renk = _alan(widget.alan).color;
       return Stack(children: [
         Positioned.fill(
           child: InteractiveViewer(
@@ -530,7 +529,7 @@ class _HaritaTuvaliState extends State<_HaritaTuvali> {
                   Positioned(
                     left: 12,
                     top: by,
-                    child: Text('${s + 1}. basamak', style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: renk.withValues(alpha: 0.85))),
+                    child: Text('${s + 1}. basamak', style: TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: _koyuYesil)),
                   ),
                 for (final e in y.kutu.entries)
                   Positioned.fromRect(
