@@ -10,8 +10,8 @@ import 'package:rehber_mbsts/screens/kpss_mulakat_screen.dart';
 
 void main() {
   group('KPSS günlük programı', () {
-    test('120 günün her biri ders ve görev içerir; hafta ve gün sırası tutarlıdır', () {
-      expect(kpssGunProgrami, hasLength(120));
+    test('36 haftanın 216 gününün her biri ders ve görev içerir; hafta ve gün sırası tutarlıdır', () {
+      expect(kpssGunProgrami, hasLength(216));
       for (var i = 0; i < kpssGunProgrami.length; i++) {
         final g = kpssGunProgrami[i];
         expect(g.no, i + 1);
@@ -61,9 +61,9 @@ void main() {
 
     test('iki haftada bir tekrar gününde deneme hedefi işaretlenir', () {
       final tekrarlar = kpssGunProgrami.where((g) => g.tekrarGunu).toList();
-      expect(tekrarlar, hasLength(20));
+      expect(tekrarlar, hasLength(36));
       expect(tekrarlar.every((g) => g.haftaninGunu == 5), isTrue);
-      expect(tekrarlar.where((g) => g.denemeGunu).length, 10);
+      expect(tekrarlar.where((g) => g.denemeGunu).length, 18);
     });
   });
 
@@ -100,8 +100,8 @@ void main() {
     expect(find.text('KONU ANLATIMI'), findsWidgets);
     expect(tester.takeException(), isNull);
 
-    // Ders anlatımı haftalık gün listesinin altında olduğundan, ikinci günü seçmeden
-    // önce ana listeyi yukarı kaydırıp gün ızgarasını yeniden görünür yap.
+    // Gün içeriği seçilen haftanın hemen altında yer alır. İkinci günü seçmeden
+    // önce aynı haftanın gün ızgarasını yeniden görünür yap.
     final ikinciGunFinder = find.text('2. Gün');
     await tester.dragUntilVisible(ikinciGunFinder, anaKaydirma, const Offset(0, 450));
     await tester.pump(const Duration(milliseconds: 350));

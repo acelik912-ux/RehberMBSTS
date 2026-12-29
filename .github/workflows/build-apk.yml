@@ -5,6 +5,7 @@ on:
     branches:
       - prep/apk-candidate-verified-20261229
       - prep/kpss-apk-candidate-20261229
+      - fix/kpss-content-visible-36-weeks
     paths:
       - '.github/workflows/build-apk.yml'
       - 'lib/**'
@@ -24,7 +25,7 @@ concurrency:
 
 jobs:
   build-apk:
-    if: github.ref == 'refs/heads/prep/apk-candidate-verified-20261229' || github.ref == 'refs/heads/prep/kpss-apk-candidate-20261229'
+    if: github.ref == 'refs/heads/prep/apk-candidate-verified-20261229' || github.ref == 'refs/heads/prep/kpss-apk-candidate-20261229' || github.ref == 'refs/heads/fix/kpss-content-visible-36-weeks'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:

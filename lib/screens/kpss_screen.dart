@@ -47,9 +47,13 @@ class _KpssScreenState extends State<KpssScreen>{
     const SizedBox(height:4),
     const Text('Bir gün seç. O güne ait bütün ders anlatımları, örnekler ve kontrol görevleri aşağıda açılır. Günler birbirinden bağımsızdır; istediğin güne dönebilirsin.',style:TextStyle(color:_soluk,height:1.4)),
     const SizedBox(height:10),
-    ...List<Widget>.generate(20,(i)=>_haftaKart(i+1)),
-    const SizedBox(height:18),
-    _gunIcerigi(secili),
+    for(var hafta=1;hafta<=36;hafta++)...[
+     _haftaKart(hafta),
+     if(_seciliGun>=((hafta-1)*6+1)&&_seciliGun<=hafta*6)...[
+      const SizedBox(height:18),
+      _gunIcerigi(secili),
+     ],
+    ],
    ]));
  });
 
@@ -68,7 +72,7 @@ class _KpssScreenState extends State<KpssScreen>{
   return Container(padding:const EdgeInsets.all(16),decoration:BoxDecoration(gradient:const LinearGradient(colors:[_yesil,Color(0xFF276B5D)],begin:Alignment.topLeft,end:Alignment.bottomRight),borderRadius:BorderRadius.circular(22)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
    const Text('KPSS P3 / P32 + Kaymakamlık',style:TextStyle(color:Colors.white,fontSize:20,fontWeight:FontWeight.w900)),
    const SizedBox(height:4),const Text('P3 genel yetenek-genel kültür · P32 alan dersleri · Kaymakamlık yazılı ve sözlü hazırlığı',style:TextStyle(color:Color(0xFFE3EFE9),height:1.35)),
-   const SizedBox(height:14),Row(children:[_istatistik('$tamamGun/120','Tamamlanan gün'),const SizedBox(width:10),_istatistik('$bitenIs/$tumIs','Tamamlanan görev')]),
+   const SizedBox(height:14),Row(children:[_istatistik('$tamamGun/216','Tamamlanan gün'),const SizedBox(width:10),_istatistik('$bitenIs/$tumIs','Tamamlanan görev')]),
    const SizedBox(height:12),ClipRRect(borderRadius:BorderRadius.circular(8),child:LinearProgressIndicator(value:oran,minHeight:9,backgroundColor:Colors.white24,color:_altin)),
    const SizedBox(height:6),Text('Genel ilerleme %${(oran*100).round()}',style:const TextStyle(color:Colors.white,fontWeight:FontWeight.w700)),
   ]));
@@ -79,7 +83,7 @@ class _KpssScreenState extends State<KpssScreen>{
   final tamam=gunler.where((g)=>_oran(g)>=1).length;
   final acik=_seciliGun>=((hafta-1)*6+1)&&_seciliGun<=hafta*6;
   final haftaOrani=gunler.fold<double>(0,(s,g)=>s+_oran(g))/6;
-  return Card(margin:const EdgeInsets.only(bottom:7),color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(14),side:BorderSide(color:acik?_altin:const Color(0x1A174C43),width:acik?1.6:1)),child:ExpansionTile(key:PageStorageKey('kpss-hafta-$hafta'),initiallyExpanded:hafta==1||acik,tilePadding:const EdgeInsets.symmetric(horizontal:13,vertical:2),childrenPadding:const EdgeInsets.fromLTRB(10,0,10,12),title:Text('$hafta. Hafta',style:const TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('$tamam/6 gün tamamlandı',style:const TextStyle(color:_soluk,fontSize:12)),trailing:SizedBox(width:52,child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Text('%${(haftaOrani*100).round()}',style:const TextStyle(fontWeight:FontWeight.w800,color:_yesil)),const SizedBox(height:3),ClipRRect(borderRadius:BorderRadius.circular(5),child:LinearProgressIndicator(value:haftaOrani,minHeight:5,color:_yesil,backgroundColor:const Color(0xFFE5E9E5)))])),children:[
+  return Card(margin:const EdgeInsets.only(bottom:7),color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(14),side:BorderSide(color:acik?_altin:const Color(0x1A174C43),width:acik?1.6:1)),child:ExpansionTile(key:PageStorageKey('kpss-hafta-$hafta'),initiallyExpanded:acik,tilePadding:const EdgeInsets.symmetric(horizontal:13,vertical:2),childrenPadding:const EdgeInsets.fromLTRB(10,0,10,12),title:Text('$hafta. Hafta',style:const TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('$tamam/6 gün tamamlandı',style:const TextStyle(color:_soluk,fontSize:12)),trailing:SizedBox(width:52,child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Text('%${(haftaOrani*100).round()}',style:const TextStyle(fontWeight:FontWeight.w800,color:_yesil)),const SizedBox(height:3),ClipRRect(borderRadius:BorderRadius.circular(5),child:LinearProgressIndicator(value:haftaOrani,minHeight:5,color:_yesil,backgroundColor:const Color(0xFFE5E9E5)))])),children:[
    GridView.builder(key:PageStorageKey('kpss-gun-grid-$hafta'),shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),itemCount:gunler.length,gridDelegate:const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount:3,mainAxisSpacing:8,crossAxisSpacing:8,childAspectRatio:2.25),itemBuilder:(context,i){
     final g=gunler[i];final secili=g.no==_seciliGun;final bitti=_oran(g)>=1;
     return OutlinedButton(style:OutlinedButton.styleFrom(backgroundColor:secili?_yesil:(bitti?const Color(0xFFE6F1EA):Colors.white),foregroundColor:secili?Colors.white:_yazi,side:BorderSide(color:secili?_yesil:(bitti?const Color(0xFF8EB99C):const Color(0xFFD8DED9))),padding:const EdgeInsets.symmetric(horizontal:4,vertical:5),shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(11))),onPressed:()=>_gunSec(g.no),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Text('${g.no}. Gün',style:const TextStyle(fontWeight:FontWeight.w900,fontSize:14)),const SizedBox(height:2),Row(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(bitti?Icons.check_circle:Icons.circle_outlined,size:12,color:secili?Colors.white:_yesil),const SizedBox(width:4),Text('${_tamamlanan(g)}/${_toplam(g)}',style:TextStyle(fontSize:10.5,color:secili?Colors.white:_soluk))])]));
