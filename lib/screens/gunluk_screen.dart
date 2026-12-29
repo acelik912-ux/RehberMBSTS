@@ -79,19 +79,28 @@ String _yuzde(double o) => '%${(o * 100).round()}';
 
 String _tarihYaz(DateTime t) => '${t.day} ${_aylar[t.month - 1]}';
 
-/// Ezber onayları mevcut kişisel veri dosyasındaki visual alanında tutulur.
-/// Okuma kaydından ayrıdır: maddeyi açmak ezberlendi sayılmaz.
-String ezberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+/// Ezber onayları mevcut yedek alanı (vk/visual) içinde, ayrı bir anahtar ad alanında tutulur.
+/// Eski sürümün 'ez:' anahtarları okunur; yeni anahtara kopyalanır ve eski kayıt silinmez.
+String ezberTakipAnahtari(int gun, String madde) => 'ezber:v1:$gun:$madde';
 
-bool ezberTamamlandi(Store s, int gun, String madde) => s.visual[ezberTakipAnahtari(gun, madde)] == true;
+String _eskiEzberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+
+bool ezberTamamlandi(Store s, int gun, String madde) {
+  final yeni = ezberTakipAnahtari(gun, madde);
+  if (s.visual.containsKey(yeni)) return s.visual[yeni] == true;
+  final eski = _eskiEzberTakipAnahtari(gun, madde);
+  if (s.visual[eski] == true) {
+    s.visual[yeni] = true;
+    s.save();
+    return true;
+  }
+  return false;
+}
 
 void ezberDurumunuKaydet(Store s, int gun, String madde, bool tamam) {
-  final anahtar = ezberTakipAnahtari(gun, madde);
-  if (tamam) {
-    s.visual[anahtar] = true;
-  } else {
-    s.visual.remove(anahtar);
-  }
+  // false da yazılır: eski yedekte true varsa kullanıcının kaldırdığı onayı geri gelmesin.
+  // Eski anahtar özellikle silinmez; önceki yedekler ve sürümler için korunur.
+  s.visual[ezberTakipAnahtari(gun, madde)] = tamam;
   s.save();
 }
 
