@@ -102,10 +102,10 @@ void main() {
 
     // Ders anlatımı haftalık gün listesinin altında olduğundan, ikinci günü seçmeden
     // önce ana listeyi yukarı kaydırıp gün ızgarasını yeniden görünür yap.
-    final ikinciGunFinder = find.text('2. Gün').first;
+    final ikinciGunFinder = find.text('2. Gün');
     await tester.dragUntilVisible(ikinciGunFinder, anaKaydirma, const Offset(0, 450));
     await tester.pump(const Duration(milliseconds: 350));
-    await tester.tap(ikinciGunFinder);
+    await tester.tap(ikinciGunFinder.first);
     await tester.pump(const Duration(milliseconds: 350));
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
