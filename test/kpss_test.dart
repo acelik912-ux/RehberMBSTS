@@ -1,0 +1,126 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:rehber_mbsts/app_state.dart';
+import 'package:rehber_mbsts/kpss.dart';
+import 'package:rehber_mbsts/kpss_sorular.dart';
+import 'package:rehber_mbsts/screens/kpss_screen.dart';
+import 'package:rehber_mbsts/screens/kpss_mulakat_screen.dart';
+
+void main() {
+  group('KPSS günlük programı', () {
+    test('120 günün her biri ders ve görev içerir; hafta ve gün sırası tutarlıdır', () {
+      expect(kpssGunProgrami, hasLength(120));
+      for (var i = 0; i < kpssGunProgrami.length; i++) {
+        final g = kpssGunProgrami[i];
+        expect(g.no, i + 1);
+        expect(g.hafta, i ~/ 6 + 1);
+        expect(g.haftaninGunu, i % 6);
+        expect(g.dersler, isNotEmpty);
+        expect(g.gorevler, isNotEmpty);
+        expect(g.dersler.map((d) => d.id).toSet().length, g.dersler.length);
+      }
+    });
+
+    test('ders içerikleri boş değil ve her dersin kendini yoklama soruları var', () {
+      expect(kpssDersleri.length, greaterThanOrEqualTo(30));
+      for (final d in kpssDersleri) {
+        expect(d.baslik.trim(), isNotEmpty, reason: d.id);
+        expect(d.hedef.trim(), isNotEmpty, reason: d.id);
+        expect(d.anlatim.trim().length, greaterThan(80), reason: d.id);
+        expect(d.ornek.trim(), isNotEmpty, reason: d.id);
+        expect(d.kontrol, isNotEmpty, reason: d.id);
+      }
+    });
+
+    test('soru bankasındaki bütün sorular geçerli derslere ve dört seçeneğe bağlıdır', () {
+      final dersIdleri=kpssDersleri.map((d)=>d.id).toSet();
+      expect(kpssSorulari.map((s)=>s.id).toSet().length,kpssSorulari.length);
+      for(final s in kpssSorulari){
+        expect(dersIdleri.contains(s.dersId),isTrue,reason:s.id);
+        expect(s.secenekler,hasLength(4),reason:s.id);
+        expect(s.dogru,inInclusiveRange(0,3),reason:s.id);
+        expect(s.aciklama,isNotEmpty,reason:s.id);
+      }
+    });
+
+    test('normal günler P3, Kaymakamlık ve P32 havuzlarını dengeli kullanır', () {
+      expect(kpssGenelDersleri,isNotEmpty);expect(kpssKaymakamDersleri,isNotEmpty);expect(kpssP32Dersleri,isNotEmpty);
+      for(final g in kpssGunProgrami.where((g)=>!g.tekrarGunu)){
+        expect(g.dersler,hasLength(3));
+        expect(g.dersler.where((d)=>kpssGenelDersleri.any((x)=>x.id==d.id)).length,1);
+        expect(g.dersler.where((d)=>kpssKaymakamDersleri.any((x)=>x.id==d.id)).length,1);
+        expect(g.dersler.where((d)=>kpssP32Dersleri.any((x)=>x.id==d.id)).length,1);
+      }
+    });
+    test('her dersin en az bir açıklamalı uygulama sorusu vardır', () {
+      final soruDersleri=kpssSorulari.map((s)=>s.dersId).toSet();
+      expect(soruDersleri,containsAll(kpssDersleri.map((d)=>d.id)));
+    });
+
+    test('iki haftada bir tekrar gününde deneme hedefi işaretlenir', () {
+      final tekrarlar = kpssGunProgrami.where((g) => g.tekrarGunu).toList();
+      expect(tekrarlar, hasLength(20));
+      expect(tekrarlar.every((g) => g.haftaninGunu == 5), isTrue);
+      expect(tekrarlar.where((g) => g.denemeGunu).length, 10);
+    });
+  });
+
+  testWidgets('KPSS ekranı gün seçimini ve ders anlatımını aynı alanda gösterir', (tester) async {
+    final temp = Directory.systemTemp.createTempSync('kpss-ekran-test');
+    store.dir = temp;
+    store.visual.removeWhere((k, _) => k.startsWith('kpss:v1:'));
+    await store.save();
+    // Uzun ekran, 120 günlük içeriğin tamamını tek seferde kurup test motorunu kilitliyordu.
+    // Gerçek telefon yüksekliğinde kaydırarak ilgili bölümü görünür yap.
+    tester.view.physicalSize = const Size(1080, 900);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(const MaterialApp(home: KpssScreen()));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
+    // İçteki GridView kaydırılamaz; testte daima ana çalışma listesinin Scrollable alanını kullan.
+    final anaKaydirma = find.descendant(
+      of: find.byKey(const PageStorageKey('kpss-calisma-merkezi')),
+      matching: find.byType(Scrollable),
+    ).first;
+
+    expect(find.text('KPSS P3 / P32 + Kaymakamlık'), findsOneWidget);
+    expect(find.text('Çalışma günleri'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('1. Gün').first, 250, scrollable: anaKaydirma);
+    expect(find.text('1. Gün').first, findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Bugünün dersleri'), 350, scrollable: anaKaydirma);
+    expect(find.text('Gün 1 · Pazartesi'), findsOneWidget);
+    expect(find.text('Bugünün dersleri'), findsOneWidget);
+    expect(find.text('KONU ANLATIMI'), findsWidgets);
+    expect(tester.takeException(), isNull);
+
+    await tester.scrollUntilVisible(find.text('2. Gün').first, 350, scrollable: anaKaydirma);
+    await tester.tap(find.text('2. Gün').first);
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(find.text('Gün 2 · Salı'), 350, scrollable: anaKaydirma);
+    expect(find.text('Gün 2 · Salı'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+  testWidgets('Kaymakamlık sözlü mülakat bölümü soru ve cevap çerçevesi sunar', (tester) async {
+    final temp = Directory.systemTemp.createTempSync('kpss-mulakat-test');
+    store.dir = temp;
+    store.visual.removeWhere((k, _) => k.startsWith('kpss:v1:mulakat:'));
+    await store.save();
+    tester.view.physicalSize = const Size(1080, 5000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(const MaterialApp(home: KpssMulakatScreen()));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text('Cevap verirken kullanacağın yöntem'), findsOneWidget);
+    expect(find.text('Neden kaymakam olmak istiyorsunuz?'), findsOneWidget);
+    expect(find.text('Kendini değerlendirme ölçütleri'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+}
+
