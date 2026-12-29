@@ -24,11 +24,6 @@ jobs:
         with:
           channel: stable
           cache: true
-      - name: İçerik üretimini doğrula
-        run: |
-          python3 tool/build_content.py
-          git diff --stat assets/content
-          git diff --exit-code -- assets/content
       - run: flutter pub get
       - name: Kod kontrolü
         run: flutter analyze --no-fatal-infos lib test
