@@ -91,7 +91,7 @@ class _CardsScreenState extends State<CardsScreen> {
           padding: const EdgeInsets.all(8),
           child: Text(
             _reverse ? 'Ters yön: özeti okuyup terimi bul.' : 'Terimi gör, anlamını içinden söyle, sonra kartı çevir.',
-            style: const TextStyle(fontSize: 12, color: Colors.grey),
+            style: const TextStyle(fontSize: 12, color: Color(0xFF4A4A4A)),
           ),
         ),
         Expanded(child: _queue.isEmpty ? _empty() : _card(_queue.first)),
