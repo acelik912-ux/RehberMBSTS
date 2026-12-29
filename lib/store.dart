@@ -884,6 +884,12 @@ class Store extends ChangeNotifier {
   @visibleForTesting
   void replaceAllSync(Map<String, dynamic> j) => _fromJson(j);
 
+  /// Validates backup data using an isolated Store without touching the live instance.
+  static void validateBackupData(Map<String, dynamic> j) => Store()._fromJson(j);
+
+  /// Restores the in-memory snapshot after a failed backup transaction.
+  void restoreInMemorySnapshot(Map<String, dynamic> j) => _fromJson(j);
+
   Future<void> replaceAll(Map<String, dynamic> j) async {
     _fromJson(j);
     await save();

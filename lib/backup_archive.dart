@@ -55,6 +55,6 @@ RehberBackupArchive decodeRehberBackup(List<int> bytes) {
   }
 
   // Validate the entire data schema in an isolated Store before touching live data.
-  Store().replaceAllSync(data);
+  Store.validateBackupData(data);
   return RehberBackupArchive(data: data, images: images);
 }

@@ -222,7 +222,7 @@ class _BackupScreenState extends State<BackupScreen> {
         try {
           await store.replaceAll(previousData);
         } catch (_) {
-          store.replaceAllSync(previousData);
+          store.restoreInMemorySnapshot(previousData);
         }
         rethrow;
       }
