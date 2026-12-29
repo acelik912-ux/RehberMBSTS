@@ -71,36 +71,35 @@ void main() {
     final temp = Directory.systemTemp.createTempSync('kpss-ekran-test');
     store.dir = temp;
     store.visual.removeWhere((k, _) => k.startsWith('kpss:v1:'));
-    await store.save();
-    // Uzun ekran, 120 günlük içeriğin tamamını tek seferde kurup test motorunu kilitliyordu.
-    // Gerçek telefon yüksekliğinde kaydırarak ilgili bölümü görünür yap.
     tester.view.physicalSize = const Size(1080, 900);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
     await tester.pumpWidget(const MaterialApp(home: KpssScreen()));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 300));
-    // İçteki GridView kaydırılamaz; testte daima ana çalışma listesinin Scrollable alanını kullan.
-    final anaKaydirma = find.descendant(
-      of: find.byKey(const PageStorageKey('kpss-calisma-merkezi')),
-      matching: find.byType(Scrollable),
-    ).first;
+    await tester.pump(const Duration(milliseconds: 350));
 
     expect(find.text('KPSS P3 / P32 + Kaymakamlık'), findsOneWidget);
     expect(find.text('Çalışma günleri'), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('1. Gün').first, 250, scrollable: anaKaydirma);
-    expect(find.text('1. Gün').first, findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Bugünün dersleri'), 350, scrollable: anaKaydirma);
+
+    // Ekranı gerçek telefon yüksekliğinde tut; yalnızca hedef bölüme kaydır.
+    final ilkGun = find.text('1. Gün').first;
+    await tester.ensureVisible(ilkGun);
+    await tester.pump(const Duration(milliseconds: 350));
+    expect(ilkGun, findsOneWidget);
+
+    final dersler = find.text('Bugünün dersleri');
+    await tester.ensureVisible(dersler);
+    await tester.pump(const Duration(milliseconds: 350));
     expect(find.text('Gün 1 · Pazartesi'), findsOneWidget);
-    expect(find.text('Bugünün dersleri'), findsOneWidget);
+    expect(dersler, findsOneWidget);
     expect(find.text('KONU ANLATIMI'), findsWidgets);
     expect(tester.takeException(), isNull);
 
-    await tester.scrollUntilVisible(find.text('2. Gün').first, 350, scrollable: anaKaydirma);
-    await tester.tap(find.text('2. Gün').first);
-    await tester.pumpAndSettle();
-    await tester.scrollUntilVisible(find.text('Gün 2 · Salı'), 350, scrollable: anaKaydirma);
+    final ikinciGun = find.text('2. Gün').first;
+    await tester.ensureVisible(ikinciGun);
+    await tester.pump(const Duration(milliseconds: 350));
+    await tester.tap(ikinciGun);
+    await tester.pump(const Duration(milliseconds: 350));
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -108,17 +107,19 @@ void main() {
     final temp = Directory.systemTemp.createTempSync('kpss-mulakat-test');
     store.dir = temp;
     store.visual.removeWhere((k, _) => k.startsWith('kpss:v1:mulakat:'));
-    await store.save();
-    tester.view.physicalSize = const Size(1080, 5000);
+    // Tüm soru listesini tek seferde ekrana sığdırmak yerine gerçek telefon alanını kullan.
+    tester.view.physicalSize = const Size(1080, 900);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
 
     await tester.pumpWidget(const MaterialApp(home: KpssMulakatScreen()));
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 300));
+    await tester.pump(const Duration(milliseconds: 350));
     expect(find.text('Cevap verirken kullanacağın yöntem'), findsOneWidget);
-    expect(find.text('Neden kaymakam olmak istiyorsunuz?'), findsOneWidget);
     expect(find.text('Kendini değerlendirme ölçütleri'), findsOneWidget);
+    final ilkSoru = find.text('Neden kaymakam olmak istiyorsunuz?');
+    await tester.ensureVisible(ilkSoru);
+    await tester.pump(const Duration(milliseconds: 350));
+    expect(ilkSoru, findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 
