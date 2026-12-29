@@ -17,6 +17,28 @@ double _contrast(Color a, Color b) {
   return (hi + 0.05) / (lo + 0.05);
 }
 
+void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
+  final cards = find.byType(Card);
+  expect(cards, findsWidgets);
+  for (final element in cards.evaluate()) {
+    final card = element.widget as Card;
+    final background = card.color ?? theme.cardTheme.color ?? theme.colorScheme.surfaceContainerLow;
+    final texts = find.descendant(of: find.byWidget(card), matching: find.byType(Text));
+    for (final textElement in texts.evaluate()) {
+      final text = textElement.widget as Text;
+      final inherited = DefaultTextStyle.of(textElement).style.color ??
+          theme.textTheme.bodyMedium?.color ??
+          theme.colorScheme.onSurface;
+      final foreground = text.style?.color ?? inherited;
+      expect(
+        _contrast(foreground, background),
+        greaterThanOrEqualTo(4.5),
+        reason: 'Ana ekran kartında metin/zemin kontrastı 4.5:1 altında: ${text.data}',
+      );
+    }
+  }
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -66,8 +88,15 @@ void main() {
     final rotaMaterial = tester.widget<Material>(rota);
     expect(_contrast(Colors.white, rotaMaterial.color!), greaterThanOrEqualTo(4.5));
 
-    final cardBg = theme.cardTheme.color ?? theme.colorScheme.surfaceContainerLow;
-    final cardFg = theme.textTheme.bodyMedium?.color ?? theme.colorScheme.onSurface;
-    expect(_contrast(cardFg, cardBg), greaterThanOrEqualTo(4.5));
+    _expectCardTextContrast(tester, theme);
+
+    // Konular ve Hafıza sekmelerindeki kartlar da aynı kontrast kuralına uymalı.
+    await tester.tap(find.text('Konular').last);
+    await tester.pumpAndSettle();
+    _expectCardTextContrast(tester, theme);
+
+    await tester.tap(find.text('Hafıza').last);
+    await tester.pumpAndSettle();
+    _expectCardTextContrast(tester, theme);
   });
 }
