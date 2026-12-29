@@ -48,51 +48,62 @@ void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
 void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme) {
   for (final element in find.byType(Text).evaluate()) {
     final text = element.widget as Text;
-    Color? background;
+    var backgrounds = <Color>[];
     var faded = false;
     element.visitAncestorElements((ancestor) {
       final widget = ancestor.widget;
       if (widget is Opacity && widget.opacity < 0.99) faded = true;
       if (widget is Card) {
-        background = widget.color ?? theme.cardTheme.color ?? theme.colorScheme.surfaceContainerLow;
+        backgrounds = [widget.color ?? theme.cardTheme.color ?? theme.colorScheme.surfaceContainerLow];
         return false;
       }
       if (widget is Material && widget.color != null && widget.color!.alpha == 255) {
-        background = widget.color;
+        backgrounds = [widget.color!];
         return false;
       }
       if (widget is Container) {
-        final decorationColor = widget.decoration is BoxDecoration
-            ? (widget.decoration as BoxDecoration).color
-            : null;
-        final color = widget.color ?? decorationColor;
+        final decoration = widget.decoration is BoxDecoration ? widget.decoration as BoxDecoration : null;
+        final color = widget.color ?? decoration?.color;
         if (color != null && color.alpha == 255) {
-          background = color;
+          backgrounds = [color];
+          return false;
+        }
+        final gradient = decoration?.gradient;
+        if (gradient != null && gradient.colors.isNotEmpty && gradient.colors.every((c) => c.alpha == 255)) {
+          backgrounds = gradient.colors;
           return false;
         }
       }
       if (widget is DecoratedBox && widget.decoration is BoxDecoration) {
-        final color = (widget.decoration as BoxDecoration).color;
+        final decoration = widget.decoration as BoxDecoration;
+        final color = decoration.color;
         if (color != null && color.alpha == 255) {
-          background = color;
+          backgrounds = [color];
+          return false;
+        }
+        final gradient = decoration.gradient;
+        if (gradient != null && gradient.colors.isNotEmpty && gradient.colors.every((c) => c.alpha == 255)) {
+          backgrounds = gradient.colors;
           return false;
         }
       }
       return true;
     });
-    if (background == null || faded) continue;
+    if (backgrounds.isEmpty || faded) continue;
     final inherited = DefaultTextStyle.of(element).style.color ??
         theme.textTheme.bodyMedium?.color ??
         theme.colorScheme.onSurface;
     final foreground = text.style?.color ?? inherited;
-    final effectiveForeground = foreground.alpha == 255
-        ? foreground
-        : Color.alphaBlend(foreground, background!);
-    expect(
-      _contrast(effectiveForeground, background!),
-      greaterThanOrEqualTo(4.5),
-      reason: 'Görünen yüzeyde metin/zemin kontrastı 4.5:1 altında: ${text.data}',
-    );
+    for (final background in backgrounds) {
+      final effectiveForeground = foreground.alpha == 255
+          ? foreground
+          : Color.alphaBlend(foreground, background);
+      expect(
+        _contrast(effectiveForeground, background),
+        greaterThanOrEqualTo(4.5),
+        reason: 'Görünen yüzeyde metin/zemin kontrastı 4.5:1 altında: ${text.data}',
+      );
+    }
   }
 
   for (final element in find.byType(TextField).evaluate()) {
@@ -115,7 +126,6 @@ void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme) {
     );
   }
 }
-
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
