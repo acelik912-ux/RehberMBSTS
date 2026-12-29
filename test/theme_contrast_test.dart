@@ -21,38 +21,6 @@ double _contrast(Color a, Color b) {
   final hi = x > y ? x : y;
   final lo = x > y ? y : x;
   return (hi + 0.05) / (lo + 0.05);
-  testWidgets('günlük, konu haritası, yanlışlar, kartlar, ayarlar ve yedek ekranlarında yüzey kontrastı korunur', (tester) async {
-    tester.platformDispatcher.platformBrightnessTestValue = Brightness.dark;
-    addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
-
-    final tmp = Directory.systemTemp.createTempSync('rehber-all-screen-contrast');
-    store.dir = tmp;
-    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
-    store.kayitKapali = true;
-    store.replaceAllSync({'v': 1});
-
-    await tester.pumpWidget(const RehberApp());
-    await tester.pumpAndSettle();
-    final navigator = tester.state<NavigatorState>(find.byType(Navigator).first);
-
-    Future<void> checkScreen(Widget screen) async {
-      navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
-      await tester.pumpAndSettle();
-      expect(find.byType(Scaffold), findsWidgets);
-      final scaffold = find.byType(Scaffold).last;
-      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)));
-      navigator.pop();
-      await tester.pumpAndSettle();
-    }
-
-    await checkScreen(const GunlukScreen());
-    await checkScreen(const KonuHaritasiScreen());
-    await checkScreen(const YanlislarScreen());
-    await checkScreen(const CardsScreen());
-    await checkScreen(const SettingsScreen());
-    await checkScreen(const BackupScreen());
-  });
-
 }
 
 void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
@@ -207,4 +175,37 @@ void main() {
     await tester.pumpAndSettle();
     _expectCardTextContrast(tester, theme);
   });
+
+  testWidgets('günlük, konu haritası, yanlışlar, kartlar, ayarlar ve yedek ekranlarında yüzey kontrastı korunur', (tester) async {
+    tester.platformDispatcher.platformBrightnessTestValue = Brightness.dark;
+    addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
+
+    final tmp = Directory.systemTemp.createTempSync('rehber-all-screen-contrast');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.kayitKapali = true;
+    store.replaceAllSync({'v': 1});
+
+    await tester.pumpWidget(const RehberApp());
+    await tester.pumpAndSettle();
+    final navigator = tester.state<NavigatorState>(find.byType(Navigator).first);
+
+    Future<void> checkScreen(Widget screen) async {
+      navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
+      await tester.pumpAndSettle();
+      expect(find.byType(Scaffold), findsWidgets);
+      final scaffold = find.byType(Scaffold).last;
+      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)));
+      navigator.pop();
+      await tester.pumpAndSettle();
+    }
+
+    await checkScreen(const GunlukScreen());
+    await checkScreen(const KonuHaritasiScreen());
+    await checkScreen(const YanlislarScreen());
+    await checkScreen(const CardsScreen());
+    await checkScreen(const SettingsScreen());
+    await checkScreen(const BackupScreen());
+  });
+
 }
