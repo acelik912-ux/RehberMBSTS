@@ -178,12 +178,12 @@ void gunlukIlkAcilis(int gun) {
   final hazir = GunlukVeri.hazir;
   if (hazir != null) {
     eskiYanlislariPlanla(store, hazir.agac, gun, testSorulari: content.questions);
-    store.notifyListeners();
+    store.degisiklikBildir();
     return;
   }
   GunlukVeri.yukle().then((gp) {
     eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions);
-    store.notifyListeners();
+    store.degisiklikBildir();
   });
 }
 
