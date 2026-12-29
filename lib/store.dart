@@ -808,6 +808,9 @@ class Store extends ChangeNotifier {
   }
 
   // ---------------- akıllı günlük çalışma ----------------
+  /// Ekranlar, bellekte güncellenen günlük çalışma verisini yeniden çizsin.
+  void degisiklikBildir() => notifyListeners();
+
   /// O günün kaydı (yoksa açılır).
   GunKaydi gunKaydi([int? gun]) => gunluk.putIfAbsent(gun ?? today(), () => GunKaydi());
 
@@ -883,6 +886,12 @@ class Store extends ChangeNotifier {
   // ---------------- yedek ----------------
   @visibleForTesting
   void replaceAllSync(Map<String, dynamic> j) => _fromJson(j);
+
+  /// Validates backup data using an isolated Store without touching the live instance.
+  static void validateBackupData(Map<String, dynamic> j) => Store()._fromJson(j);
+
+  /// Restores the in-memory snapshot after a failed backup transaction.
+  void restoreInMemorySnapshot(Map<String, dynamic> j) => _fromJson(j);
 
   Future<void> replaceAll(Map<String, dynamic> j) async {
     _fromJson(j);

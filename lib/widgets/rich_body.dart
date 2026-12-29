@@ -176,11 +176,11 @@ class _RichBodyState extends State<RichBody> {
           ]),
         ));
       } else if (line.startsWith('> ')) {
-        kids.add(_box(line.substring(2), dark ? const Color(0xFF16363A) : const Color(0xFFE3F0F0), const Color(0xFF0F7C86), 'İPUCU', base, link));
+        kids.add(_box(line.substring(2), dark ? const Color(0xFF16363A) : const Color(0xFFE3F0F0), const Color(0xFF0B6870), 'İPUCU', base, link));
       } else if (line.startsWith('!! ')) {
-        kids.add(_box(line.substring(3), dark ? const Color(0xFF3A1F1B) : const Color(0xFFF8E6E2), const Color(0xFFC0503C), 'DİKKAT / TUZAK', base, link));
+        kids.add(_box(line.substring(3), dark ? const Color(0xFF3A1F1B) : const Color(0xFFF8E6E2), const Color(0xFF8B4A20), 'DİKKAT / TUZAK', base, link));
       } else if (line.startsWith('%% ')) {
-        kids.add(_box(line.substring(3), dark ? const Color(0xFF3A2F17) : const Color(0xFFF7EEDB), const Color(0xFFB9862F), 'AKILDA TUT', base, link));
+        kids.add(_box(line.substring(3), dark ? const Color(0xFF3A2F17) : const Color(0xFFF7EEDB), const Color(0xFF765018), 'AKILDA TUT', base, link));
       } else if (line.startsWith('&& ')) {
         final parts = line.substring(3).split(' | ');
         final strip = parts.length > 1 ? parts.first.trim() : '';
