@@ -85,7 +85,6 @@ void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme) {
         theme.textTheme.bodyMedium?.color ??
         theme.colorScheme.onSurface;
     final foreground = text.style?.color ?? inherited;
-    if (foreground == null) continue;
     final effectiveForeground = foreground.alpha == 255
         ? foreground
         : Color.alphaBlend(foreground, background!);
