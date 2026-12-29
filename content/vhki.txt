@@ -7,6 +7,7 @@
 # Kaynak: Diyanet 2026 VHKİ (Taşra) sınav duyurusu, ilgili kanun/yönetmelikler. Kendi cümlelerimizle yazılmıştır.
 
 # genel | VHKİ nedir? Yol haritası | 🧭 | #2B4C7E
+@img sema/vhki_yol_haritasi.svg
 p: **Veri Hazırlama ve Kontrol İşletmeni (VHKİ)**, 657 sayılı Kanun'a göre **Genel İdare Hizmetleri** sınıfında bir memur unvanıdır. Müftülük ve Başkanlık birimlerinde evrak kayıt, yazışma hazırlama, bilgisayara veri girme ve girilen verileri kontrol etme, dosyalama ve arşiv gibi büro işlerini yürütür.
 h: İki ayrı yol var
 - **Kurum içi (görevde yükselme):** Diyanet'te zaten 4/A memuru olanlar, açılan duyuruya DİBBYS üzerinden başvurur; yazılı + sözlü sınav yapılır. Bu rehberin ana konusu bu yoldur.
@@ -149,6 +150,7 @@ q: "birçok" nasıl yazılır? | Bitişik.
 q: "Hiç kimse" nasıl yazılır? | Ayrı.
 
 # anayasa | T.C. Anayasası (özet) | 🏛️ | #7A5A3A
+@img sema/vhki_mevzuat_haritasi.svg
 h: Genel esaslar (1–9)
 t: 1 | Devletin şekli: Cumhuriyet
 t: 2 | Cumhuriyetin nitelikleri: demokratik, laik, sosyal hukuk devleti; insan haklarına saygılı; Atatürk milliyetçiliğine bağlı; Başlangıçtaki temel ilkelere dayalı
