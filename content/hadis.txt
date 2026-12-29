@@ -1,4 +1,6 @@
 @@ hadis | Hadis | Temel kavramlar | haber; eser |
+@img sema/hadis_agaci.png
+@img sema/hadis_siniflandirma.svg
 = Hz. Peygamber'e ait söz, fiil ve takrirlerin (onaylarının) rivayet yoluyla aktarılmış hâli.
 Hadis iki parçadan oluşur: hadisi nakledenlerin zinciri olan [[sened]] ve aktarılan söz olan [[metin]]. Aktaran kişiye [[ravi]] denir.
 ## Hadis, sünnet, haber, eser
@@ -11,9 +13,9 @@ Hadis iki parçadan oluşur: hadisi nakledenlerin zinciri olan [[sened]] ve akta
 - Ravi sayısına göre: [[mutevatir]], [[ahad]] ([[meshur]], [[aziz]], [[garib]]).
 - Sıhhatine göre: [[sahih]], [[hasen]], [[zayif]], [[mevzu]].
 %% Ağacı ezberden çizebiliyorsan hadis usulünün yarısını biliyorsun: "Kime ait? Kaç kişi? Sağlam mı? Kusur nerede?"
-@img sema/hadis_agaci.png
 
 @@ sunnet | Sünnet | Temel kavramlar | kavlî sünnet; fiilî sünnet; takrîrî sünnet |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Hz. Peygamber'in söz (kavlî), davranış (fiilî) ve onaylarıyla (takrîrî) ortaya koyduğu dini yaşama örneği.
 Sözlükte "yol, gidişat" demektir. Hadis usulünde üç türü vardır:
 - **Kavlî sünnet**: Peygamber'in sözleri ("Ameller niyetlere göredir").
@@ -23,6 +25,7 @@ Sözlükte "yol, gidişat" demektir. Hadis usulünde üç türü vardır:
 !! Fıkıhta "sünnet" bir hüküm derecesidir (farz değil, ama Peygamber'in devam ettiği davranış). Hadis usulündeki "sünnet" ise kaynak anlamındadır; ikisini karıştırma. Fıkıhtaki anlamı için: [[sunnet-mustehap]].
 
 @@ sened | Sened (isnad) | Temel kavramlar | isnâd; tarik |
+@img sema/sened_zinciri.png
 = Hadisi Hz. Peygamber'e ulaştıran ravilerin zinciri.
 Sened, metnin "kimden kime" geldiğini gösterir: musannif (kitabı yazan) → hocası → … → [[tabiun|tâbiî]] → [[sahabe|sahabî]] → Hz. Peygamber.
 Senedi oluşturma işine **isnad** denir. Aynı hadisin farklı ravi zincirleriyle gelmesine **tarik** (yol) denir; bir hadisin çok tarikinin olması onu güçlendirir (bkz. [[mutabi]], [[sahid]]).
@@ -30,14 +33,15 @@ Senedi oluşturma işine **isnad** denir. Aynı hadisin farklı ravi zincirleriy
 - Zincirin kesintisiz olması (ittisal) — kopuklukları: [[muallak]], [[mursel]], [[munkati]], [[mudal]], [[mudelles]].
 - Ravilerin güvenilir ([[adalet]]) ve sağlam hafızalı ([[zabt]]) olması.
 > Abdullah b. Mübârek: "İsnad dindendir; isnad olmasaydı dileyen dilediğini söylerdi."
-@img sema/sened_zinciri.png
 
 @@ metin | Metin | Temel kavramlar | metn |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Senedin sonunda gelen, hadisin asıl sözü / içeriği.
 Senedle ilgilenen ilimler ravilere bakar ([[cerh-tadil]], [[ricalul-hadis]]); metinle ilgilenenler ise anlamı inceler ([[garibul-hadis]], [[muhtelifu-l-hadis]], [[esbabu-vurud]]).
 Bir hadis senedi sağlam olduğu halde metninde gizli bir kusur ([[muallel|illet]]) ya da [[saz|şâzlık]] taşıyabilir. Bu yüzden sahihlik için ikisine birlikte bakılır.
 
 @@ ravi | Ravi | Temel kavramlar | râvî |
+@img sema/ravi_tan.png
 = Hadisi duyduğu kişiden alıp başkasına aktaran kişi.
 Bir ravinin rivayetinin kabul edilmesi için iki temel şart vardır:
 - **[[adalet|Adalet]]**: Dürüst, takvalı, güvenilir kişilik.
@@ -46,6 +50,7 @@ Her ikisini de taşıyan raviye **sika** (güvenilir) denir. Ravilerin durumunu 
 Ravinin hadisi alma yollarına "tahammül", aktarmasına "edâ" denir: [[tahammul-yollari]].
 
 @@ sahabe | Sahabe | Temel kavramlar | sahâbî; ashâb |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Hz. Peygamber'i mümin olarak görüp mümin olarak vefat eden kişi.
 Hadis usulünde sahabenin tamamı **âdil** kabul edilir; bu yüzden ravileri incelenirken sahabe hakkında [[cerh-tadil]] yapılmaz.
 Senedde sahabe düşerse hadis [[mursel]] olur. Sahabeye ait söz ve fiillere [[mevkuf]] denir.
@@ -54,6 +59,7 @@ Ebû Hüreyre, Abdullah b. Ömer, Enes b. Mâlik, Hz. Âişe, Abdullah b. Abbâs
 > 2026 sorusu: Bir eserin içindekiler listesinde "Aşere-i mübeşşere, Ehl-i beyt, müksirûn rivayetleri" yazıyorsa o eser bir [[musned]]dir.
 
 @@ tabiun | Tâbiûn | Temel kavramlar | tâbiî; tâbiîn |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Sahabeyi mümin olarak görüp mümin olarak ölen nesil (tekili tâbiî).
 Sahabeden sonraki kuşaktır; onlardan sonra gelene **etbâu't-tâbiîn** denir.
 - Tâbiûna ait söz ve fiiller: [[maktu]].
@@ -61,12 +67,14 @@ Sahabeden sonraki kuşaktır; onlardan sonra gelene **etbâu't-tâbiîn** denir.
 Meşhurları: Saîd b. el-Müseyyeb, Hasan-ı Basrî, İbn Şihâb [[zuhri|ez-Zührî]], Mücâhid, İkrime, Alkame.
 
 @@ kudsi | Kudsî hadis | Kaynağına göre | hadîs-i kudsî |
+@img sema/hadis_siniflandirma.svg
 = Manası Allah'a, lafzı Hz. Peygamber'e ait olan hadis.
 Peygamber, Allah'tan naklederek "Allah Teâlâ buyurdu ki…" diye aktarır.
 !! Kudsî hadis Kur'an değildir: namazda okunmaz, mucize (i'caz) özelliği yoktur, tevatür şartı aranmaz; sahih, hasen veya zayıf olabilir.
 %% Kod: "Kudret Mermer Mevki Makamda" → Kudsî · Merfû · Mevkûf · Maktû (Allah → Peygamber → Sahabe → Tâbiûn).
 
 @@ merfu | Merfû | Kaynağına göre | |
+@img sema/hadis_siniflandirma.svg
 = Hz. Peygamber'e ait olduğu bildirilen söz, fiil veya takrir.
 **Kök:** r-f-ʿ "yükseltmek" → rivayet zincirde en üste, Peygamber'e kadar **yükseltilmiştir**.
 Senedin kesintisiz olması şart değildir; kopuk senedli bir hadis de merfû olabilir. Hem merfû hem kesintisiz olana [[musned|müsned]] hadis denir.
@@ -76,6 +84,7 @@ Sahabe "…sünnettendir", "bize şu emredildi" derse ya da akılla bilinemeyece
 > 2024 sorusu: Merfû bir hadisi [[mevkuf]] gibi rivayet etmek ([[muallel|illet]]) örneği.
 
 @@ mevkuf | Mevkûf | Kaynağına göre | eser |
+@img sema/hadis_siniflandirma.svg
 = Sahabeye ait söz veya fiil; rivayet sahabede durur.
 **Kök:** v-k-f "durdurmak" → rivayet sahabede **durdurulmuştur**, Peygamber'e çıkmaz.
 Örnek: Hz. Ömer'in hutbede söylediği bir söz. Fıkıhta "sahabe kavli" olarak delil sayılır: [[kavl-i-sahabi]].
@@ -83,12 +92,14 @@ Sahabe "…sünnettendir", "bize şu emredildi" derse ya da akılla bilinemeyece
 > 2023 tuzağı: "Nokta veya harekesi değiştirilen hadise mevkuf denir" → YANLIŞ. Doğrusu [[musahhaf]].
 
 @@ maktu | Maktû | Kaynağına göre | |
+@img sema/hadis_siniflandirma.svg
 = Tâbiûna (sahabeyi görmüş kuşağa) ait söz veya fiil.
 **Kök:** k-t-ʿ "kesmek" → rivayet tâbiûnda **kesilmiştir**.
 Örnek: Hasan-ı Basrî'nin bir sözü.
 !! Klasik tuzak: Maktû bir **kaynak** sınıflamasıdır (sözün kime ait olduğu). Senedden ravi düşmesi değildir! Sened kopukluğu [[munkati]]dır. Kökleri aynı, anlamları farklı.
 
 @@ mutevatir | Mütevâtir | Ravi sayısına göre | tevâtür; lafzî mütevâtir; mânevî mütevâtir | 2026
+@img sema/hadis_siniflandirma.svg
 = Her tabakada yalan üzerinde birleşmeleri aklen ve âdeten imkânsız bir topluluğun, duyularla bildikleri bir şeyi aktardığı haber.
 **Kök:** v-t-r "art arda gelmek" → haber kalabalıklarca **ardı ardına** gelir.
 ## Şartları
@@ -103,6 +114,7 @@ Mütevâtir haber **kesin bilgi** (ilm-i zarûrî) ifade eder; ravilerinin tek t
 !! Karıştırma: [[meshur]] en az üç ravi ile gelir ama tevatür derecesine ulaşmaz.
 
 @@ ahad | Âhâd haber | Ravi sayısına göre | haber-i vâhid |
+@img sema/hadis_siniflandirma.svg
 = Mütevâtir derecesine ulaşmayan her haber.
 Ravi sayısına göre üçe ayrılır: [[meshur]] (en az 3), [[aziz]] (en az 2), [[garib]] (1).
 Âhâd haber kesin bilgi değil **zan** (kuvvetli ihtimal) ifade eder; ama sahihse amelde (fıkhi hükümlerde) delil kabul edilir.
@@ -110,16 +122,19 @@ Ravi sayısına göre üçe ayrılır: [[meshur]] (en az 3), [[aziz]] (en az 2),
 %% Kod: "Meşhur Aziz Garip" = 3 – 2 – 1.
 
 @@ meshur | Meşhur | Ravi sayısına göre | müstefîz |
+@img sema/hadis_siniflandirma.svg
 = Her tabakada en az üç ravi ile gelen, fakat tevatür sayısına ulaşmayan hadis.
 Hanefîlere göre meşhur hadis [[mutevatir]] ile [[ahad]] arasında ayrı bir derecedir ve Kur'an'daki genel bir hükmü tahsis edebilir.
 !! Halk arasında "meşhur" denen söz (dilde dolaşan) usuldeki meşhurla aynı değildir; halk arasında dolaşan sözler [[mevzuat-eserleri|Keşfü'l-hafâ]] gibi eserlerde incelenir.
 
 @@ aziz | Azîz | Ravi sayısına göre | |
+@img sema/hadis_siniflandirma.svg
 = Senedin her tabakasında en az iki ravisi olan hadis.
 Bir tabakada bile sayı ikiye düşerse hadis "azîz" adını alır; hadis en düşük sayılı tabakaya göre isimlendirilir.
 %% Azîz = "nadir, değerli" → az bulunur, ama tek de değildir: 2 kişi.
 
 @@ garib | Garîb / Ferd | Ravi sayısına göre | ferd; garîb-i mutlak; garîb-i nisbî |
+@img sema/hadis_siniflandirma.svg
 = Senedinin herhangi bir tabakasında tek ravi bulunan hadis.
 **Kök:** garîb "yalnız, gurbette" → ravi o tabakada **yapayalnız**.
 - **Garîb-i mutlak (ferd-i mutlak)**: Sahabeden sonra tek bir ravi ile devam eden.
@@ -128,6 +143,7 @@ Bir tabakada bile sayı ikiye düşerse hadis "azîz" adını alır; hadis en d�
 Tek sanılan bir hadisin başka yollarını aramaya [[itibar]] denir.
 
 @@ itibar | İ'tibâr | Ravi sayısına göre | |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Tek ravili (ferd) sanılan bir hadisin başka rivayet yollarını araştırma işi.
 İ'tibâr sonunda iki tür destek bulunabilir:
 - Aynı sahabiden gelen başka bir yol: [[mutabi]].
@@ -135,6 +151,7 @@ Tek sanılan bir hadisin başka yollarını aramaya [[itibar]] denir.
 İ'tibâr bir hadis çeşidi değil, bir **yöntem**dir.
 
 @@ mutabi | Mütâbi | Ravi sayısına göre | mütâbaa; tam mütâbaa; kâsır mütâbaa | 2024
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Ferd sanılan bir hadisi, aynı sahabiden gelen başka bir rivayet yolunun desteklemesi.
 **Kök:** t-b-ʿ "peşinden gitmek" → aynı yoldan **ikinci bir yolcu** gelmiştir.
 - **Tam mütâbaa**: Destek doğrudan ravinin kendisine (onunla aynı hocadan) olur.
@@ -143,12 +160,15 @@ Tek sanılan bir hadisin başka yollarını aramaya [[itibar]] denir.
 !! Karıştırma: [[sahid]] başka bir sahabiden gelir.
 
 @@ sahid | Şâhid | Ravi sayısına göre | |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Aynı lafız veya manadaki hadisin başka bir sahabiden de rivayet edilmesi.
 **Kök:** ş-h-d "tanıklık etmek" → başka bir sahabi gelip **tanıklık** eder.
 Örnek: Ebû Hüreyre'nin rivayet ettiği bir hadisin aynı manasını İbn Ömer'in de aktarması.
 %% Aynı sahabi → [[mutabi]] · Farklı sahabi → şâhid. Destek arama işinin adı → [[itibar]].
 
 @@ sahih | Sahih hadis | Sıhhatine göre | sahîh li-zâtihî; sahîh li-gayrihî |
+@img sema/hadis_agaci.png
+@img sema/hadis_siniflandirma.svg
 = Senedi kesintisiz, ravileri âdil ve zabtı tam olan; şâz ve illetli olmayan hadis.
 ## Beş şart — "İnce Adam Zor Şeyi İster"
 - **İ**ttisâl: Senedin baştan sona kesintisiz olması (kopukluklar: [[munkati]], [[mursel]]…).
@@ -158,15 +178,18 @@ Tek sanılan bir hadisin başka yollarını aramaya [[itibar]] denir.
 - **İ**llet olmamak: Gizli bir kusur taşımaması ([[muallel]]).
 Bu şartları kendi başına taşıyan **sahîh li-zâtihî**dir. Zabtı biraz eksik olan [[hasen]], başka yollarla desteklenince **sahîh li-gayrihî** olur.
 > En güvenilir iki eser: [[buhari]] ve [[muslim]]in Sahîh'leri (Sahîhayn).
-@img sema/hadis_agaci.png
 
 @@ hasen | Hasen hadis | Sıhhatine göre | hasen li-zâtihî; hasen li-gayrihî |
+@img sema/hadis_siniflandirma.svg
 = Sahih hadisin şartlarını taşıyan, fakat ravilerinden birinin zabtı biraz hafif olan hadis.
 Hasen hadis delil olarak kabul edilir. Bu terimi bir hadis türü olarak yaygınlaştıran [[tirmizi]]dir; Câmi'inde her hadisin derecesini "hasen sahîh" gibi notlarla belirtir.
 - **Hasen li-zâtihî**: Kendi başına hasen.
 - **Hasen li-gayrihî**: Hafif zayıf olup başka yollarla desteklenerek hasen derecesine çıkan.
 
 @@ zayif | Zayıf hadis | Sıhhatine göre | da'îf |
+@img sema/hadis_kopukluk.png
+@img sema/ravi_tan.png
+@img sema/hadis_siniflandirma.svg
 = Sahih ve hasen hadisin şartlarından en az birini taşımayan hadis.
 Zayıflık iki ana sebepten doğar:
 - **Senedde kopukluk**: [[muallak]], [[mursel]], [[munkati]], [[mudal]], [[mudelles]].
@@ -174,11 +197,10 @@ Zayıflık iki ana sebepten doğar:
 > 2026 sorusu: "Muztarib, muallel, münker, şâz, maklûb" listesi için doğru başlık: **Ravideki kusur açısından zayıf hadisler.**
 !! Zayıf hadis uydurma ([[mevzu]]) değildir; çoğunluğa göre fezâil (amellerin fazileti) konusunda şartlı olarak rivayet edilebilir.
 ## Görsel haritalar
-@img sema/hadis_kopukluk.png
-@img sema/ravi_tan.png
 Ayrıntı: [[ravi-tan|Ravideki 10 kusur]] · Kodların hepsi: [[hadis-kodlari]].
 
 @@ adalet | Adalet (ravide) | Sıhhatine göre | adl ravi |
+@img sema/ravi_tan.png
 = Ravinin dürüst, takvalı ve güvenilir kişiliğe sahip olması.
 ## Adaleti zedeleyen 5 kusur — "Kimliği Yok, Fena Bir Cahil"
 - **Kizb**: Hadis uydurduğu bilinmek → [[mevzu]].
@@ -191,6 +213,7 @@ Ayrıntı: [[ravi-tan|Ravideki 10 kusur]] · Kodların hepsi: [[hadis-kodlari]].
 !! Bu "adalet", Mutezile'nin [[adl]] ilkesiyle karıştırılmamalı.
 
 @@ zabt | Zabt | Sıhhatine göre | zabt-ı sadr; zabt-ı kitâb |
+@img sema/ravi_tan.png
 = Ravinin duyduğunu eksiksiz koruması ve aynen aktarabilmesi.
 - **Zabt-ı sadr**: Hafızayla koruma.
 - **Zabt-ı kitâb**: Yazılı kayıtla koruma.
@@ -203,15 +226,16 @@ Ayrıntı: [[ravi-tan|Ravideki 10 kusur]] · Kodların hepsi: [[hadis-kodlari]].
 Zabtı biraz hafif olan ravinin hadisi [[hasen]], zabtı bozuk olanınki [[zayif]] olur.
 
 @@ muallak | Muallak | Sened kopukluğu | ta'lîk; ta'lîkât |
+@img sema/hadis_kopukluk.png
 = Senedin başından (musannif tarafından) bir veya daha fazla ravinin atılmasıyla oluşan hadis.
 **Kök:** ʿ-l-k "asmak" → zincirin **alt ucu boş**, havada asılı kalmış.
 Bazen senedin tamamı atılıp doğrudan "Peygamber şöyle buyurdu" denir.
 > Örnek: [[buhari]]nin bab başlıklarında senedsiz aktardığı rivayetler (ta'lîkât).
 !! Karıştırma: [[mursel]] en üstten (sahabe) düşer; muallak en alttan (musannif tarafı) düşer.
-@img sema/hadis_kopukluk.png
 %% Akılda: alt ucu boş, asılı ip. "**Mual**lim dipte."
 
 @@ mursel | Mürsel | Sened kopukluğu | irsâl |
+@img sema/hadis_kopukluk.png
 = Tâbiînin, aradaki sahabeyi söylemeden doğrudan "Resulullah şöyle dedi" demesi.
 **Kök:** r-s-l "salıvermek" → tâbiî sahabeyi atlayıp sözü **salıvermiştir**.
 ## Delil değeri
@@ -221,26 +245,26 @@ Bazen senedin tamamı atılıp doğrudan "Peygamber şöyle buyurdu" denir.
 > Örnek: Saîd b. el-Müseyyeb'in "Resulullah buyurdu ki…" diye başlayan rivayetleri.
 !! 2024 sorusu: Mürsel bir hadisi müsned (kesintisiz) gibi rivayet etmek bir [[muallel|illet]] örneğidir.
 %% Akılda: tepeden salıverilen kuş. "**Mür**şit tepede."
-@img sema/hadis_kopukluk.png
 
 @@ munkati | Munkatı' | Sened kopukluğu | inkıtâ' |
+@img sema/hadis_kopukluk.png
 = Senedin ortasından (sahabeden sonraki tabakalardan) bir ravinin düşmesiyle oluşan hadis.
 **Kök:** k-t-ʿ (inkıtâ') "kopmak" → zincirin **ortasında** bir halka kopmuş.
 Farklı yerlerden birer ravi düşmesi de munkatı' sayılır.
 Örnek: Bir ravinin hiç görüşmediği bir hocadan doğrudan rivayet etmesi.
 !! Klasik karıştırma: [[maktu]] (tâbiûn sözü) — aynı kök, farklı kavram. Art arda iki ravi düşerse [[mudal]] olur.
 %% Akılda: tek tek kesik ip; düşenler **yan yana değil**.
-@img sema/hadis_kopukluk.png
 
 @@ mudal | Mu'dal | Sened kopukluğu | i'dâl |
+@img sema/hadis_kopukluk.png
 = Senedin ortasından art arda iki veya daha fazla ravinin düşmesiyle oluşan hadis.
 **Kök:** ʿ-d-l "zorlaştırmak, yormak" → iki halka birden eksik; izini sürmek **zor**.
 > Örnek: İmam [[muvatta|Mâlik]]'in "Ebû Hüreyre'den bana ulaştı ki…" demesi (Mâlik ile Ebû Hüreyre arasında iki ravi vardır).
 %% Munkatı' = 1 kopuk halka · Mu'dal = yan yana 2+ kopuk halka.
 %% Akılda: çözülmez düğüm; **yan yana iki halka** yok.
-@img sema/hadis_kopukluk.png
 
 @@ mudelles | Müdelles | Sened kopukluğu | tedlîs; tedlîsü'l-isnâd; tedlîsü'ş-şüyûh |
+@img sema/hadis_kopukluk.png
 = Ravinin senetteki bir kusuru gizleyerek rivayet ettiği hadis.
 **Kök:** d-l-s "karanlık; satıcının malın kusurunu gizlemesi".
 ## Türleri
@@ -249,9 +273,9 @@ Farklı yerlerden birer ravi düşmesi de munkatı' sayılır.
 Tedlis yapan ravinin, açıkça "işittim" demediği rivayetleri şüpheli sayılır.
 - **Mürsel-i hafî**: Ravi, aynı dönemde yaşadığı (muâsır) ama **hiç görüşmediği** birinden duymuş gibi rivayet eder. Tedlîste görüşme vardır, mürsel-i hafîde yoktur.
 %% Akılda: makyajlı yüz — kusur var ama gizli. "**Müd**elles maskeli."
-@img sema/hadis_kopukluk.png
 
 @@ mevzu | Mevzû (uydurma) hadis | Ravideki kusur | vaz'; uydurma |
+@img sema/hadis_illet_ve_zaaf.svg
 = Hz. Peygamber'in söylemediği halde yalan yere ona nispet edilen söz.
 **Kök:** v-d-ʿ "koymak" → söz Peygamber'in ağzına **konulmuştur**.
 ## Uydurma sebepleri
@@ -266,12 +290,14 @@ Uyduranın itirafı; Kur'an'a, sahih sünnete, akla veya tarihe açık aykırıl
 Uydurma olduğu belirtilmeden aktarılması caiz değildir. İnceleyen eserler: [[mevzuat-eserleri]].
 
 @@ metruk | Metrûk | Ravideki kusur | |
+@img sema/hadis_illet_ve_zaaf.svg
 = Yalan söylemekle itham edilen (ama yalanı kesin olarak sabit olmayan) bir ravinin tek başına rivayet ettiği hadis.
 **Kök:** t-r-k "bırakmak" → bu ravinin hadisi **bırakılır**.
 Ravinin yalanı kesinleşirse hadis [[mevzu]] olur.
 %% Yalancı = mevzû · Yalanla itham edilen = metrûk.
 
 @@ munker | Münker | Ravideki kusur | ma'rûf |
+@img sema/hadis_illet_ve_zaaf.svg
 = Zayıf bir ravinin, güvenilir (sika) ravilere aykırı rivayeti.
 **Kök:** n-k-r "yadırgamak" → herkesin **tuhaf bulduğu** rivayet.
 Karşıtına, yani sikaların doğru rivayetine **ma'rûf** denir. Çok hata yapan, gafil veya fâsık ravinin tek kaldığı rivayet de münker kabul edilir.
@@ -279,6 +305,7 @@ Karşıtına, yani sikaların doğru rivayetine **ma'rûf** denir. Çok hata yap
 !! Karıştırma: [[saz]].
 
 @@ saz | Şâz | Ravideki kusur | şüzûz; mahfûz | 2023
+@img sema/hadis_illet_ve_zaaf.svg
 = Sika (güvenilir) bir ravinin, kendisinden daha sika veya daha kalabalık sika ravilere aykırı rivayeti.
 **Kök:** ş-z-z "sürüden ayrılmak" → güvenilir bir koyun, ama sürüden ayrı yöne gidiyor.
 Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
@@ -287,6 +314,7 @@ Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
 > 2023 sorusu: "Muztarib ve şâz" tanımları doğru verilmişti.
 
 @@ muallel | Muallel (illetli) hadis | Ravideki kusur | illet; ma'lûl | 2024
+@img sema/hadis_illet_ve_zaaf.svg
 = Görünüşte sahih olduğu halde, uzmanların ancak bütün rivayet yollarını toplayınca fark edebildiği gizli bir kusur (illet) taşıyan hadis.
 **Kök:** ʿ-l-l "hastalık" → dıştan sağlıklı görünür, **içinde gizli hastalık** vardır.
 ## İllet örnekleri
@@ -298,6 +326,7 @@ Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
 !! Açık kusurlar (kopukluk, yalancı ravi) illet sayılmaz; illet **gizli**dir.
 
 @@ mudrec | Müdrec | Ravideki kusur | idrâc; müdrecü'l-metn; müdrecü'l-isnâd |
+@img sema/hadis_illet_ve_zaaf.svg
 = Ravinin kendi açıklamasını ayırt etmeden hadisin metnine veya senedine katmasıyla oluşan hadis.
 **Kök:** d-r-c "araya sokmak" → ravinin sözü hadisin içine **sıkıştırılmıştır**.
 - **Müdrecü'l-metn**: Metne ekleme.
@@ -306,6 +335,7 @@ Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
 !! Karıştırma: [[maklub]] ekleme değil yer değişimidir.
 
 @@ maklub | Maklûb | Ravideki kusur | kalb | 2023
+@img sema/hadis_illet_ve_zaaf.svg
 = Senedde ravi adlarının ya da metinde kelimelerin yer değiştirmesiyle oluşan hadis.
 **Kök:** k-l-b "çevirmek" → bir şey **ters** yazılmış.
 - Senedde: "Ka'b b. Mürre" yerine "Mürre b. Ka'b" demek; aynı tabakadaki iki raviyi karıştırmak.
@@ -313,12 +343,14 @@ Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
 > 2023 sorusu: Bir ravinin, hadisi aldığı kişi yerine başka bir raviyi (kardeşini) zikretmesi → maklûb.
 
 @@ muztarib | Muztarib | Ravideki kusur | ıztırâb; mahfûz | 2023
+@img sema/hadis_illet_ve_zaaf.svg
 = Aynı hadisin, güç bakımından birbirine denk ve aralarında ne tercih ne de uzlaştırma yapılabilen farklı şekillerde rivayet edilmesi.
 **Kök:** d-r-b (ıztırâb) "çalkalanmak" → rivayetler dalga gibi sağa sola gidiyor.
 Örnek: Bir ravi aynı senedi bir kez Ebû Hüreyre'den, bir kez Âişe'den, bir kez [[mursel]] olarak aktarır ve hiçbiri diğerinden güçlü değildir.
 !! Rivayetlerden biri daha güçlüyse hadis muztarib olmaz: güçlü olan **mahfûz/ma'rûf**, zayıf olan [[saz]] / [[munker]] olur.
 
 @@ musahhaf | Musahhaf / Muharref | Ravideki kusur | tashîf; tahrîf; muharref |
+@img sema/hadis_illet_ve_zaaf.svg
 = Harflerin iskeleti aynı kaldığı halde noktalarının değişmesiyle oluşan yanlış rivayet (harekesi değişirse muharref).
 **Kök:** s-h-f "sahife" → sahifeden **yanlış okunmuş** kelime.
 > Klasik örnek: "Ramazan orucundan sonra Şevvâl'den **altı** gün (sitten)" ifadesinin "Şevvâl'den **bir şey** (şey'en)" diye okunması.
@@ -326,8 +358,8 @@ Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
 %% Musahhaf = **nokta** değişti · Muharref = **hareke** değişti · [[maklub]] = **yer** değişti.
 
 @@ ravi-tan | Ravideki 10 kusur (ta'nü'r-râvî) | Ravideki kusur | ta'n; adalete yönelik kusurlar; zabta yönelik kusurlar | 2026
-= Raviyi güvenilmez kılan, beşi adalete (kişilik) beşi zabta (hafıza) yönelik on kusur ve doğurdukları zayıf hadis türleri.
 @img sema/ravi_tan.png
+= Raviyi güvenilmez kılan, beşi adalete (kişilik) beşi zabta (hafıza) yönelik on kusur ve doğurdukları zayıf hadis türleri.
 ## I. Adalete yönelik
 - **Kizb** (yalancılık): Ravi hadiste yalan söylemiştir → [[mevzu|mevzû]].
 - **İttihâm bi'l-kizb**: Günlük hayatta yalancı bilinir, hadiste yalanı sabit değildir → [[metruk|metrûk]].
@@ -346,6 +378,7 @@ Karşıtı, yani tercih edilen rivayet **mahfûz** adını alır.
 Bkz. [[adalet]], [[zabt]], [[zayif]].
 
 @@ cerh-tadil | Cerh ve ta'dîl | Hadis ilimleri | el-cerh ve't-ta'dîl | 2026
+@img sema/ravi_tan.png
 = Ravileri kusurlu (cerh) veya güvenilir (ta'dîl) olarak niteleyen, öncelikle senedle ilgilenen ilim.
 **Cerh**: yaralamak → ravinin kusurunu ortaya koymak. **Ta'dîl**: âdil olduğunu belirtmek.
 Kullanılan ifadelerin dereceleri vardır: "sika sebt" (en üst) … "kezzâb" (en alt).
@@ -354,6 +387,7 @@ Kullanılan ifadelerin dereceleri vardır: "sika sebt" (en üst) … "kezzâb" (
 !! Sahabe hakkında cerh-ta'dîl yapılmaz; hepsi âdil kabul edilir.
 
 @@ ricalul-hadis | Ricâlü'l-hadis / Tabakât | Hadis ilimleri | tabakât; esmâ ve künâ; mu'telif-muhtelif |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Ravilerin hayatlarını, hocalarını, öğrencilerini ve hangi kuşağa (tabakaya) ait olduklarını inceleyen ilim.
 Sened incelemesinin temel aracıdır: iki ravinin aynı çağda yaşayıp görüşebilip görüşemeyeceği buradan anlaşılır ([[munkati]], [[mudelles]] tespiti).
 Yakın dallar:
@@ -363,27 +397,33 @@ Yakın dallar:
 - **Vefeyât**: Ölüm tarihleri.
 
 @@ ilelul-hadis | İlelü'l-hadis | Hadis ilimleri | ilel |
+@img sema/hadis_illet_ve_zaaf.svg
 = Hadislerdeki gizli kusurları (illet) ortaya çıkaran, hem sened hem metinle ilgilenen ilim.
 Hadis ilimlerinin en zorudur; bir hadisin bütün rivayet yollarını toplayıp karşılaştırmayı gerektirir.
 İlgili: [[muallel]].
 
 @@ garibul-hadis | Garîbü'l-hadis | Hadis ilimleri | |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Hadislerde geçen az bilinen, anlaşılması güç kelimeleri açıklayan ilim (metin odaklı).
 Kur'an'daki karşılığı Garîbü'l-Kur'an'dır ([[ulumul-kuran]]).
 !! Karıştırma: [[garib]] hadis (tek ravili hadis) ile ilgisi yoktur.
 
 @@ muhtelifu-l-hadis | Muhtelifü'l-hadis | Hadis ilimleri | müşkilü'l-hadis; telfîk |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Birbiriyle çelişkili görünen hadisleri uzlaştıran, uzlaştırılamazsa birini tercih eden ilim.
 Yöntem sırası: önce **cem'** (uzlaştırma), olmazsa **nesh** (biri öbürünü kaldırmış mı?), o da olmazsa **tercih**.
 Kur'an ilimlerindeki karşılığı Müşkilü'l-Kur'an'dır.
 
 @@ esbabu-vurud | Esbâbü vürûdi'l-hadis | Hadis ilimleri | sebeb-i vürûd | 2024
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Bir hadisin söylenme sebebini (olayını) inceleyen ilim.
 Kur'an'daki karşılığı [[esbab-i-nuzul]]dür.
 > 2024 sorusu: "Ameller niyetlere göredir… Kimin hicreti evleneceği bir kadın içinse…" hadisinin, Ümmü Kays ile evlenmek için hicret eden kişi (**Muhâcir-i Ümmü Kays**) üzerine söylendiğinin bilinmesi → esbâbü vürûdi'l-hadis.
 %% Hadiste "vürûd" (geliş) · Kur'an'da "nüzûl" (iniş).
 
 @@ tahammul-yollari | Tahammül ve edâ yolları | Tahammül ve edâ | semâ'; kırâat; arz; icâzet; münâvele; kitâbet; mükâtebe; i'lâm; vasiyyet; vicâde | 2023
+@img sema/tahammul.png
+@img sema/tahammul_kod.png
 = Ravinin hadisi hocasından alma (tahammül) ve başkasına aktarma (edâ) yöntemleri.
 ## 8 yol — güçlüden zayıfa: "SEKİ MÜKİ VAVİ"
 - **Semâ'**: Öğrenci hocanın okuduğunu **dinler**. En üstün yol. (kök: işitmek)
@@ -395,14 +435,13 @@ Kur'an'daki karşılığı [[esbab-i-nuzul]]dür.
 - **Vasiyyet**: Hoca ölüm veya yolculuk öncesi kitaplarını birine **vasiyet** eder.
 - **Vicâde**: Birinin el yazısı hadis sahifesi **bulunur**. (vecd = bulmak)
 !! 2023 tuzağı: "Vasiyye = 'Benim rivayetlerim işte bunlardır' sözü" → bu i'lâm'dır. "Semâ = talebeye izin vermek" → bu icâzettir. Doğru eşleşme yalnızca münâvele idi.
-@img sema/tahammul.png
 ## Yeni kod
 %% "**S**abah **K**ahvesini **İ**çen **M**ehmet **M**ektubu **İ**lk **V**apurda **V**erdi" → Semâ · Kırâat · İcâzet · Münâvele · Mükâtebe · İ'lâm · Vasiyyet · Vicâde.
 - **İmlâ**: Hoca okur, öğrenci yazar. Yazdıran hocaya **mümlî**, yazan öğrenciye **müstemlî** denir.
 - En makbul iki yol: **semâ** ve **kırâat**. İ'lâm, vasiyyet ve vicâde ile rivayeti âlimlerin çoğu yeterli görmez; vicâdede "haddesenî" denmez, "falanın yazısında buldum" denir.
-@img sema/tahammul_kod.png
 
 @@ hadis-tarihi | Hadis tarihinin dönemleri | Hadis tarihi | hıfz; kitâbet; tedvîn; tasnîf | 2024
+@img sema/hadis_agaci.png
 = Hadislerin ezberlenmesinden kitaplarda tasnifine kadar geçirdiği aşamalar.
 ## Dönemler — "Hİ-Kİ-TE-TA"
 - **Hıfz**: Ezberleme, Hz. Peygamber ve sahabe dönemi.
@@ -413,6 +452,7 @@ Kur'an'daki karşılığı [[esbab-i-nuzul]]dür.
 !! 2024 tuzağı: **İstinbât** bir hadis tarihi dönemi değildir.
 
 @@ sahife | Sahifeler (yazılı ilk derlemeler) | Hadis tarihi | es-Sahîfetü's-sâdıka; Hemmâm b. Münebbih |
+@img sema/hadis_agaci.png
 = Hz. Peygamber döneminde ve sonrasında sahabe ve tâbiûnun hadisleri yazdığı küçük derlemeler.
 Hadislerin ilk kez tedvin döneminde yazıldığı düşüncesi **yanlıştır** (2026 sorusu).
 - **es-Sahîfetü's-sâdıka**: Abdullah b. Amr b. Âs'ın, Peygamber'in izniyle yazdığı sahife.
@@ -421,6 +461,7 @@ Hadislerin ilk kez tedvin döneminde yazıldığı düşüncesi **yanlıştır**
 > Peygamber'in başta hadis yazımını yasakladığı, sonra izin verdiği rivayetler vardır: yasak, Kur'an'la karışma endişesine bağlanır.
 
 @@ tedvin | Tedvîn | Hadis tarihi | resmî tedvin | 2026
+@img sema/hadis_agaci.png
 = Hadislerin devlet eliyle, resmî olarak toplanıp yazıya geçirilmesi.
 - Emevî halifesi **[[omer-b-abdulaziz|Ömer b. Abdülaziz]]** (99–101/717–720) başlattı. ✔
 - Görevlendirilenler: Medine valisi Ebû Bekir b. Hazm ve **İbn Şihâb [[zuhri|ez-Zührî]]**.
@@ -429,15 +470,18 @@ Hadislerin ilk kez tedvin döneminde yazıldığı düşüncesi **yanlıştır**
 > 2026 sorusu: Üç öncülden yalnızca "Resmî tedvin Ömer b. Abdülaziz'in emriyle başladı" doğruydu.
 
 @@ omer-b-abdulaziz | Ömer b. Abdülaziz | Hadis tarihi | II. Ömer |
+@img sema/hadis_agaci.png
 = Hadislerin resmî tedvinini başlatan, adaletiyle tanınan Emevî halifesi (h. 99–101).
 Âlimlerin ölmesiyle hadislerin kaybolmasından endişe ederek valilerine hadisleri toplamalarını emretti: [[tedvin]].
 Emevîler içinde "beşinci râşid halife" diye anılır. Bkz. [[emeviler]].
 
 @@ zuhri | İbn Şihâb ez-Zührî | Hadis tarihi | Zührî |
+@img sema/hadis_agaci.png
 = Hadislerin ilk resmî tedvinini gerçekleştiren meşhur tâbiî muhaddis (ö. 124/742).
 [[omer-b-abdulaziz]]in görevlendirmesiyle Medine'deki hadisleri topladı. Senedi sistemli kullananların öncülerindendir.
 
 @@ kutub-i-sitte | Kütüb-i Sitte | Hadis tarihi | altı kitap; Sahîhayn |
+@img sema/hafiza_sarayi.png
 = Hadis tasnif döneminin en muteber altı eseri.
 ## Hafıza sarayı: Ev
 - **Kapı**: [[buhari]] — el-Câmiu's-sahîh (ö. 256)
@@ -447,42 +491,49 @@ Emevîler içinde "beşinci râşid halife" diye anılır. Bkz. [[emeviler]].
 - **Banyo**: [[nesai]] — es-Sünen (el-Müctebâ) (ö. 303) — en titiz
 - **Balkon**: [[ibn-mace]] — es-Sünen (ö. 273) — dışarıya en açık
 İlk ikisine **Sahîhayn**, diğer dördüne **Sünen-i Erbaa** denir.
-@img sema/hafiza_sarayi.png
 
 @@ buhari | Buhârî | Hadis tarihi | el-Câmiu's-sahîh; Sahîh-i Buhârî |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Kütüb-i Sitte'nin ilki olan el-Câmiu's-sahîh'in müellifi (ö. 256/870).
 Buhara'da doğdu; yaklaşık 600 bin hadis arasından seçtiği hadislerle eserini 16 yılda tamamladı. Eser [[cami]] türündedir; bab başlıklarındaki fıkhi tespitleri (terâcim) ve senedsiz [[muallak]] rivayetleri meşhurdur.
 Şartı: ravinin hocasıyla **görüşmüş olması (likâ')**.
 En meşhur şerhi: İbn Hacer, Fethu'l-Bârî ([[serh]]).
 
 @@ muslim | Müslim | Hadis tarihi | Sahîh-i Müslim |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Kütüb-i Sitte'nin ikincisi, el-Câmiu's-sahîh'in müellifi (ö. 261/875).
 Eseri [[cami]] türündedir; bir hadisin farklı rivayetlerini tek yerde topladığı için düzenli ve kullanışlıdır. Başına hadis usulüne dair önemli bir mukaddime yazmıştır.
 Şartı: ravilerin **çağdaş olması (muâsara)** yeterlidir; Buhârî kadar sıkı değildir.
 Nevevî'nin şerhi meşhurdur.
 
 @@ ebu-davud | Ebû Dâvûd | Hadis tarihi | Sünen-i Ebî Dâvûd |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Ahkâm (fıkıh) hadislerini topladığı es-Sünen'in müellifi (ö. 275/889).
 Eser [[sunen]] türünün en önemlisidir; fakihler için temel kaynaktır.
 
 @@ tirmizi | Tirmizî | Hadis tarihi | Câmiu't-Tirmizî; Sünenü't-Tirmizî |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = es-Sünen (el-Câmi') müellifi; her hadisin derecesini belirtmesiyle tanınır (ö. 279/892).
 "[[hasen]]" terimini bir hadis çeşidi olarak yaygınlaştırmıştır. Ayrıca her konuda fakihlerin görüşlerini de aktarır. Eser hem [[cami]] hem [[sunen]] özelliği taşır.
 Ayrıca Hz. Peygamber'in şemâilini anlatan eş-Şemâil'i meşhurdur.
 
 @@ nesai | Nesâî | Hadis tarihi | el-Müctebâ |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = es-Sünen (el-Müctebâ) müellifi; ravi seçiminde titizliğiyle bilinir (ö. 303/915).
 Şartları Sahîhayn'dan sonra en sıkı kabul edilen Sünen'dir.
 
 @@ ibn-mace | İbn Mâce | Hadis tarihi | |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Kütüb-i Sitte'nin altıncısı es-Sünen'in müellifi (ö. 273/887).
 Diğerlerine göre zayıf hadisi en çok olan eserdir; bu yüzden altıncı kitabın hangisi olacağı (bazıları [[muvatta]]yı sayar) tartışılmıştır.
 
 @@ muvatta | Muvatta' (İmam Mâlik) | Hadis tarihi | İmam Mâlik |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = İmam Mâlik'in (ö. 179/795) hadis, sahabe ve tâbiûn görüşleri ile Medine amelini bir arada topladığı eser.
 [[musannef]] tarzında, fıkıh bablarına göre düzenlenmiştir; merfûların yanında [[mevkuf]], [[maktu]] ve [[mursel]]ler de içerir. Mâlikî mezhebinin temel kaynağıdır: [[maliki]], [[amel-i-ehl-i-medine]].
 
 @@ ahmed-b-hanbel | Ahmed b. Hanbel | Hadis tarihi | İmam Ahmed; el-Müsned |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Hanbelî mezhebinin imamı, el-Müsned'in müellifi, [[mihne]] karşısındaki direnişiyle tanınan âlim (ö. 241/855).
 ## İki yönü
 - **Hadisçi**: el-Müsned, en büyük [[musned]] eseridir; hadisleri sahabe isimlerine göre sıralar.
@@ -490,27 +541,32 @@ Diğerlerine göre zayıf hadisi en çok olan eserdir; bu yüzden altıncı kita
 Mezhebi: [[hanbeli]].
 
 @@ tahric | Tahrîc | Hadis tarihi | | 2024
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Bir hadisin asıl kaynaklarını (sened ile rivayet eden eserleri) bulup gösterme ve sıhhat derecesini belirleme işi.
 **Kök:** h-r-c "çıkmak" → hadisin kaynağını **çıkarmak**.
 > 2024 sorusu: Bir hadisin aslî kaynaklarını tespit edip sıhhatini belirleme → tahrîc.
 !! Karıştırma: [[mustahrec]] bir eser türüdür; tahrîc ise yöntemdir.
 
 @@ cami | Câmi' | Eser türleri | |
+@img sema/hadis_tasnif_turleri.svg
 = Akaid, ahkâm, rikak (zühd), âdâb, tefsir, siyer, fiten ve menâkıb olmak üzere sekiz ana konunun hepsini içeren hadis eseri.
 Örnek: [[buhari]], [[muslim]], [[tirmizi]].
 %% "Câmi' = cami gibi herkesi toplar." Hafıza sarayında kapıdır.
 !! Suyûtî'nin el-Câmiu's-sağîr'i de bir câmi'dir (alfabetik); mevzuat kitabı değildir.
 
 @@ sunen | Sünen | Eser türleri | |
+@img sema/hadis_tasnif_turleri.svg
 = Fıkıh bablarına (taharet, namaz, zekât…) göre düzenlenmiş, ağırlıkla merfû ahkâm hadislerini toplayan eser.
 Örnek: [[ebu-davud]], [[nesai]], [[ibn-mace]], [[tirmizi]].
 !! Karıştırma: [[musannef]] de fıkıh bablarına göredir ama mevkûf ve maktû rivayetler de içerir.
 
 @@ musannef | Musannef | Eser türleri | |
+@img sema/hadis_tasnif_turleri.svg
 = Fıkıh bablarına göre düzenlenmiş; merfû hadislerin yanında sahabe ve tâbiûn sözlerini ([[mevkuf]], [[maktu]]) de bolca içeren eser.
 Örnek: Abdürrezzâk es-San'ânî'nin ve İbn Ebî Şeybe'nin Musannef'leri; [[muvatta]] da bu tarzdadır.
 
 @@ musned | Müsned | Eser türleri | | 2023,2026
+@img sema/hadis_tasnif_turleri.svg
 = Hadisleri, onları rivayet eden sahabenin isimlerine göre sıralayan eser.
 **Kök:** isnâd "dayandırmak".
 Sahabeler çoğu kez fazilet sırasına göre dizilir: Aşere-i mübeşşere → Ehl-i beyt → müksirûn (çok rivayet edenler) → diğerleri. Bazı müsnedler alfabetik veya kabilelere göredir.
@@ -519,16 +575,19 @@ En büyük örnek: [[ahmed-b-hanbel]]in el-Müsned'i. Ayrıca Tayâlisî ve Hume
 !! "Müsned hadis" ise ayrı bir terimdir: hem [[merfu]] hem senedi kesintisiz olan hadis.
 
 @@ mucem | Mu'cem | Eser türleri | |
+@img sema/hadis_tasnif_turleri.svg
 = Hadisleri hocaların, sahabenin veya şehirlerin alfabetik sırasına göre düzenleyen eser.
 Örnek: Taberânî'nin el-Mu'cemü'l-kebîr, el-Mu'cemü'l-evsat ve el-Mu'cemü's-sağîr'i.
 
 @@ mustedrek | Müstedrek | Eser türleri | Hâkim en-Nîsâbûrî |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Bir eserin şartlarına uyduğu halde o eserde yer almayan hadisleri toplayan eser.
 **Kök:** idrâk "yetişmek, eksiği yakalamak" → eksik kalanı **tamamlar**.
 Örnek: Hâkim en-Nîsâbûrî'nin el-Müstedrek ale's-Sahîhayn'ı ([[buhari]] ve [[muslim]]in şartlarına uyan ama onlarda olmayan hadisler).
 !! Karıştırma: [[mustahrec]] var olanı kendi senediyle yeniden çıkarır; [[zevaid]] fazlalıkları ayıklar.
 
 @@ mustahrec | Müstahrec | Eser türleri | | 2023,2026
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Başka bir eserdeki hadisleri, müellifin kendi senediyle ve o eserin yazarına uğramadan yeniden rivayet ettiği eser.
 **Kök:** h-r-c "çıkarmak" → **yeniden çıkarılmış**.
 ## Faydaları
@@ -539,16 +598,19 @@ En büyük örnek: [[ahmed-b-hanbel]]in el-Müsned'i. Ayrıca Tayâlisî ve Hume
 > 2026 sorusu: Müslim'deki rivayetlerin başka senedlerle ayrı bir eserde toplanması → müstahrec.
 
 @@ zevaid | Zevâid | Eser türleri | |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Bir kitapta olup temel kitaplarda (çoğunlukla Kütüb-i Sitte) bulunmayan fazla hadisleri ayıklayıp toplayan eser.
 Örnek: Heysemî, Mecmau'z-zevâid.
 
 @@ etraf | Etrâf | Eser türleri | | 2023
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Hadislerin yalnızca baş kısmını (tarafını) verip hangi kitaplarda, hangi senedlerle geçtiğini rumuzlarla gösteren eser.
 **Kök:** taraf "uç, baş".
 > 2023 sorusu: "Hadis başları alfabetik, kaynakları rumuzlarla" → etrâf.
 Örnek: Mizzî, Tuhfetü'l-eşrâf; Nablusî, Zehâirü'l-mevâris. Bugünkü fihrist ve indekslerin atasıdır.
 
 @@ mevzuat-eserleri | Mevzûât eserleri | Eser türleri | Keşfü'l-hafâ; el-Makâsıdü'l-hasene | 2024
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Uydurma hadisleri veya halk arasında hadis diye dolaşan sözleri inceleyen eserler.
 - İbnü'l-Cevzî, el-Mevzûât (uydurmalar).
 - Sehâvî, el-Makâsıdü'l-hasene (dilde dolaşan sözler).
@@ -557,15 +619,18 @@ En büyük örnek: [[ahmed-b-hanbel]]in el-Müsned'i. Ayrıca Tayâlisî ve Hume
 Bkz. [[mevzu]].
 
 @@ erbaun | Erbaûn (Kırk hadis) | Eser türleri | |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Belli bir konuda veya genel olarak seçilmiş kırk hadisi bir araya getiren eser.
 En meşhuru: Nevevî, el-Erbaûn. "Ümmetim için kırk hadis ezberleyen…" rivayeti bu türün yaygınlaşmasında etkilidir. Türk edebiyatında da çok sayıda manzum "Kırk Hadis" vardır.
 
 @@ serh | Şerh | Eser türleri | Fethu'l-Bârî |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Bir hadis kitabını açıklayan eser.
 Örnek: İbn Hacer el-Askalânî, Fethu'l-Bârî ve Aynî, Umdetü'l-kârî ([[buhari]] şerhleri); Nevevî'nin [[muslim]] şerhi.
 Resmî kaynaklar arasındaki **Riyâzü's-Sâlihîn** ise Nevevî'nin ahlak ve âdâba dair konulu hadis seçkisidir.
 
 @@ veda-hutbesi | Veda Hutbesi'nin rivayeti | Hadis tarihi | Hutbetü'l-vedâ | 2025
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Hz. Peygamber'in 10/632 Veda Haccı'nda Arafat ve Minâ'da yaptığı konuşmaların, pek çok sahabi tarafından farklı parçalar hâlinde rivayet edilmesi.
 Veda Hutbesi tek bir metin olarak değil, onu dinleyen çok sayıda sahabinin aktardığı parçalarla bize ulaşmıştır. En uzun rivayet Câbir b. Abdullah'ındır (Müslim). Buhârî'de İbn Abbâs, İbn Ömer, Ebû Bekre gibi sahabilerden gelen bölümler vardır.
 ## Neden "ferd" değildir?
@@ -575,14 +640,15 @@ Can, mal ve namus dokunulmazlığı; cahiliye faizinin ve kan davalarının kald
 Bkz. [[mutevatir]], [[meshur]].
 
 @@ hadis-kodlari | Hadis kod kartları (son tekrar) | Temel kavramlar | kodlar; hafıza kodları; hadis şifreleri |
-= Hadis usulünün en çok sorulan konularını tek sayfada toplayan hafıza kodları.
 @img sema/hadis_kodlari.png
 @img sema/hadis_kopukluk.png
 @img sema/ravi_tan.png
 @img sema/tahammul_kod.png
+= Hadis usulünün en çok sorulan konularını tek sayfada toplayan hafıza kodları.
 > Kullanım: Her kodu söyle, sonra kapatıp açılımını yaz. Yazamadığın kodun maddesine dön: [[merfu]], [[meshur]], [[mutabi]], [[zayif]], [[ravi-tan]], [[tahammul-yollari]], [[kutub-i-sitte]].
 
 @@ riyazus-salihin | Riyâzü's-Sâlihîn ve öne çıkan ahlâk hadisleri | Eser türleri | Nevevî; ihlâs ve niyet; ahlâk hadisleri |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Nevevî'nin âyet ve hadislerle ahlâk ve âdâbı konu konu derlediği eser ile sınavda öne çıkan hadis temaları.
 - Müellifi **Nevevî**; ilk babı **ihlâs ve niyet**, ilk hadisi "Ameller niyetlere göredir".
 ## Tema → hadis anahtarı
@@ -602,6 +668,7 @@ Bkz. [[mutevatir]], [[meshur]].
 Bkz. [[erbaun]].
 
 @@ sahabe-rivayet | Sahâbe döneminde rivayet ve hadisin korunması | Hadis tarihi | sahâbenin adaleti; müksirûn; rivayet bi'l-mânâ; rıhle; istidrâk; uydurma sebepleri |
+@img sema/hadis_rivayet_ve_kaynaklar.svg
 = Sahâbenin hadis rivayetindeki titizliği ve hadislerin uydurmalardan korunması için alınan tedbirler.
 - **Sahâbenin adaleti**: Ehl-i sünnete göre sahâbenin hepsi adildir; ayrıca cerh-ta'dîle tabi tutulmaz. Bu yüzden **mürsel-i sahâbî** kabul edilir.
 - **Müksirûn** (binden fazla rivayet): Ebû Hüreyre, İbn Ömer, Enes, Hz. Âişe, İbn Abbas, Câbir, Ebû Saîd el-Hudrî.
