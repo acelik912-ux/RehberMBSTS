@@ -7,6 +7,12 @@ on:
       - prep/kpss-apk-candidate-20261229
     paths:
       - '.github/workflows/build-apk.yml'
+      - 'lib/**'
+      - 'test/**'
+      - 'assets/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'tool/**'
   workflow_dispatch:
 
 permissions:
