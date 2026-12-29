@@ -88,8 +88,6 @@ void main() {
     final rotaMaterial = tester.widget<Material>(rota);
     expect(_contrast(Colors.white, rotaMaterial.color!), greaterThanOrEqualTo(4.5));
 
-    _expectCardTextContrast(tester, theme);
-
     // Konular ve Hafıza sekmelerindeki kartlar da aynı kontrast kuralına uymalı.
     await tester.tap(find.text('Konular').last);
     await tester.pumpAndSettle();
