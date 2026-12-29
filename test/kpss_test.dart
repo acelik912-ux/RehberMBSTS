@@ -107,6 +107,8 @@ void main() {
     await tester.pump(const Duration(milliseconds: 350));
     await tester.tap(ikinciGunFinder.first);
     await tester.pump(const Duration(milliseconds: 350));
+    await tester.scrollUntilVisible(find.text('Gün 2 · Salı'), 400, scrollable: anaKaydirma);
+    await tester.pump(const Duration(milliseconds: 350));
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
