@@ -8,7 +8,7 @@ import 'package:rehber_mbsts/store.dart';
 List<int> _zip(List<ArchiveFile> files) {
   final archive = Archive();
   for (final file in files) {
-    archive.addFile(file);
+    archive.files.add(file);
   }
   return ZipEncoder().encode(archive)!;
 }
