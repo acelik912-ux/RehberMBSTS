@@ -100,10 +100,12 @@ void main() {
     expect(find.text('KONU ANLATIMI'), findsWidgets);
     expect(tester.takeException(), isNull);
 
-    final ikinciGun = find.text('2. Gün').first;
-    await tester.ensureVisible(ikinciGun);
+    // Ders anlatımı haftalık gün listesinin altında olduğundan, ikinci günü seçmeden
+    // önce ana listeyi yukarı kaydırıp gün ızgarasını yeniden görünür yap.
+    final ikinciGunFinder = find.text('2. Gün').first;
+    await tester.dragUntilVisible(ikinciGunFinder, anaKaydirma, const Offset(0, 450));
     await tester.pump(const Duration(milliseconds: 350));
-    await tester.tap(ikinciGun);
+    await tester.tap(ikinciGunFinder);
     await tester.pump(const Duration(milliseconds: 350));
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
