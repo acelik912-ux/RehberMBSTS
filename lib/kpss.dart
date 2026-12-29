@@ -87,10 +87,10 @@ final List<KpssDers> kpssKaymakamDersleri=List.unmodifiable(kpssDersleri.where((
 final List<KpssDers> kpssP32Dersleri=List.unmodifiable(kpssDersleri.where((d)=>_p32Alanlari.contains(d.alan)));
 final List<KpssDers> kpssGenelDersleri=List.unmodifiable(kpssDersleri.where((d)=>!_kaymakamAlanlari.contains(d.alan)&&!_p32Alanlari.contains(d.alan)));
 KpssDers _havuzdanSec(List<KpssDers> havuz,int baslangic,Set<String> kullanilan){for(var i=0;i<havuz.length;i++){final d=havuz[(baslangic+i)%havuz.length];if(kullanilan.add(d.id))return d;}throw StateError('Ders havuzunda yeterli farklı konu bulunamadı.');}
-final List<KpssGun> kpssGunProgrami=List<KpssGun>.unmodifiable(List<KpssGun>.generate(120,(index){
+final List<KpssGun> kpssGunProgrami=List<KpssGun>.unmodifiable(List<KpssGun>.generate(216,(index){
  final no=index+1,hafta=index~/6+1,gun=index%6,tekrar=gun==5,slot=(hafta-1)*5+gun;final kullanilan=<String>{};late final List<KpssDers> secilen;late final String odak;
  if(tekrar){final genel=_havuzdanSec(kpssGenelDersleri,hafta-1,kullanilan);final havuz=hafta.isEven?kpssP32Dersleri:kpssKaymakamDersleri;final alan=_havuzdanSec(havuz,(hafta-1)*2,kullanilan);secilen=[genel,alan];odak='Haftalık tekrar: ${genel.alan} ve ${alan.alan}';}
  else{final genel=_havuzdanSec(kpssGenelDersleri,slot,kullanilan);final kaymakam=_havuzdanSec(kpssKaymakamDersleri,slot*2,kullanilan);final p32=_havuzdanSec(kpssP32Dersleri,slot*3+5,kullanilan);secilen=[genel,kaymakam,p32];odak='${genel.alan} · Kaymakamlık: ${kaymakam.alan} · P32: ${p32.alan}';}
  return KpssGun(no:no,hafta:hafta,haftaninGunu:gun,baslik:tekrar?'Hafta $hafta · haftalık tekrar':'Gün $no · ${_gunAdlari[gun]}',odak:odak,dersler:List.unmodifiable(secilen),gorevler:tekrar?const ['KPSS P3 Genel Yetenek ve Genel Kültür konularını karışık tekrar et.','Kaymakamlık alan konularını mevzuat ilişkisiyle tekrar et.','P32 Hukuk, İktisat, Maliye ve Kamu Yönetimi eksiklerini tamamla.','Haftalık karma test çöz; yanlışları konu başlığına göre sınıflandır.','Bir Kaymakamlık sözlü mülakat sorusuna 2 dakika cevap ver.']:_temelGorevler,tekrarGunu:tekrar,denemeGunu:tekrar&&hafta%2==0);
 }));
-const int kpssToplamGun=120;
+const int kpssToplamGun=216;
