@@ -457,10 +457,10 @@ class _Countdown extends StatelessWidget {
         Expanded(
           child: Text(
             days > 0 ? 'Sınava $days gün kaldı' : (days == 0 ? 'Sınav bugün, başarılar!' : 'Sınav tamamlandı'),
-            style: const TextStyle(fontWeight: FontWeight.w800),
+            style: const TextStyle(fontWeight: FontWeight.w800, color: Color(0xFF1E2A26)),
           ),
         ),
-        if (last != null) Flexible(child: Text('Son deneme: ${last.right}/${last.total}', textAlign: TextAlign.right, style: const TextStyle(fontWeight: FontWeight.w600))),
+        if (last != null) Flexible(child: Text('Son deneme: ${last.right}/${last.total}', textAlign: TextAlign.right, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF1E2A26)))),
       ]),
     );
   }
