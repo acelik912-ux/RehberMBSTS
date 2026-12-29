@@ -85,7 +85,19 @@ void main() {
       'notes': [
         {'id': 'n1', 'e': 'entry-1', 't': 'Özel not', 'i': ['not.png'], 'c': 123}
       ],
-      'custom': [],
+      'custom': [
+        {
+          'id': 'custom-1',
+          't': 'Kendi maddem',
+          'a': 'fikih',
+          'g': 'Kullanıcı',
+          'k': ['özel eş anlamlı'],
+          'y': [2026],
+          'o': 'Kısa özet',
+          'b': 'Kendi açıklamam',
+          'img': ['not.png'],
+        }
+      ],
       'overrides': {'entry-1': 'Düzenlenmiş metin'},
       'cards': {'entry-1': {'b': 3, 'd': 20000}},
       'fav': ['entry-1'],
@@ -99,7 +111,11 @@ void main() {
       'snv': {'1': [0, 2, -1]},
       'wc': {'kelime|1': {'b': 2, 'd': 20001}},
       'att': {'entry-1': ['not.png']},
-      'bb': {},
+      'bb': {
+        'entry-1': [
+          {'id': 'bubble-1', 'x': 0.3, 'y': 42.0, 't': 'Baloncuk notu', 'm': ['not.png']}
+        ]
+      },
       'vk': {
         'ez:123:abdest': true,
         'ezber:v1:123:abdest': true,
@@ -119,6 +135,8 @@ void main() {
     expect(restored.toJson(), equals(original.toJson()));
     expect(decoded.images, equals({'not.png': image}));
     expect(restored.notes.single.text, 'Özel not');
+    expect(restored.custom['custom-1']?.title, 'Kendi maddem');
+    expect(restored.bubbles['entry-1']?.single.text, 'Baloncuk notu');
     expect(restored.cards['entry-1']?.box, 3);
     expect(restored.visual['ez:123:abdest'], isTrue);
     expect(restored.visual['ezber:v1:123:abdest'], isTrue);
