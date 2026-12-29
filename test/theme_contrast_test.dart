@@ -45,11 +45,12 @@ void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
   }
 }
 
-void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme, Finder surface) {
+void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme, Finder surface, ModalRoute<dynamic> route) {
   // Only inspect the active screen. Previous routes remain mounted beneath
   // Navigator.push and must not leak their text into this screen's audit.
   final scopedTexts = find.descendant(of: surface, matching: find.byType(Text));
   for (final element in scopedTexts.evaluate()) {
+    if (ModalRoute.of(element) != route) continue;
     final text = element.widget as Text;
     var backgrounds = <Color>[];
     var faded = false;
@@ -111,6 +112,7 @@ void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme, Fin
 
   final scopedFields = find.descendant(of: surface, matching: find.byType(TextField));
   for (final element in scopedFields.evaluate()) {
+    if (ModalRoute.of(element) != route) continue;
     final field = element.widget as TextField;
     final decoration = field.decoration ?? const InputDecoration();
     final background = decoration.filled == true ? decoration.fillColor : null;
@@ -208,9 +210,11 @@ void main() {
       await tester.pumpAndSettle();
       final page = find.byWidget(screen);
       expect(page, findsOneWidget);
+      final route = ModalRoute.of(tester.element(page));
+      expect(route?.isCurrent, isTrue);
       final scaffold = find.descendant(of: page, matching: find.byType(Scaffold));
       expect(scaffold, findsOneWidget);
-      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)), scaffold);
+      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)), scaffold, route!);
       navigator.pop();
       await tester.pumpAndSettle();
     }
