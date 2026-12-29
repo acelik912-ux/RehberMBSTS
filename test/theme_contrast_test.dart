@@ -8,7 +8,6 @@ import 'package:rehber_mbsts/baglanti.dart';
 import 'package:rehber_mbsts/content.dart';
 import 'package:rehber_mbsts/konu.dart';
 import 'package:rehber_mbsts/plan.dart';
-import 'package:rehber_mbsts/store.dart';
 
 double _contrast(Color a, Color b) {
   final x = a.computeLuminance();
