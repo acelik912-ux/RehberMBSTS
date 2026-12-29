@@ -8,6 +8,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../app_state.dart';
+import '../backup_archive.dart';
 import '../store.dart' show KurtarmaAdayi;
 
 String _tarihSaat(DateTime t) {
@@ -177,27 +178,63 @@ class _BackupScreenState extends State<BackupScreen> {
     );
     if (ok != true) return;
     setState(() => _busy = true);
+    Directory? staging;
+    final installedImages = <String>[];
+    final previousData = store.toJson();
     try {
-      final arc = ZipDecoder().decodeBytes(bytes);
-      Map<String, dynamic>? data;
-      for (final f in arc.files) {
-        if (!f.isFile) continue;
-        final bytes = f.content as List<int>;
-        if (f.name == 'rehber_veri.json') {
-          data = jsonDecode(utf8.decode(bytes)) as Map<String, dynamic>;
-        } else if (f.name.startsWith('gorseller/')) {
-          await store.imageFile(f.name.substring('gorseller/'.length)).writeAsBytes(bytes);
+      // Decode and validate every field and image name before changing live files or records.
+      final backup = decodeRehberBackup(bytes);
+      final temp = await getTemporaryDirectory();
+      staging = Directory('${temp.path}/rehber-yedek-${DateTime.now().microsecondsSinceEpoch}');
+      final staged = Directory('${staging.path}/new');
+      final originals = Directory('${staging.path}/old');
+      await staged.create(recursive: true);
+      await originals.create(recursive: true);
+
+      for (final entry in backup.images.entries) {
+        await File('${staged.path}/${entry.key}').writeAsBytes(entry.value, flush: true);
+      }
+
+      try {
+        // Keep a rollback copy of every image that will be overwritten.
+        for (final name in backup.images.keys) {
+          final destination = store.imageFile(name);
+          if (await destination.exists()) {
+            await destination.copy('${originals.path}/$name');
+          }
+          installedImages.add(name);
+          await File('${staged.path}/$name').copy(destination.path);
         }
+        await store.replaceAll(backup.data);
+      } catch (_) {
+        // Restore overwritten images (or remove newly-created ones) if the restore fails.
+        for (final name in installedImages.reversed) {
+          final destination = store.imageFile(name);
+          final original = File('${originals.path}/$name');
+          try {
+            if (await original.exists()) {
+              await original.copy(destination.path);
+            } else if (await destination.exists()) {
+              await destination.delete();
+            }
+          } catch (_) {}
+        }
+        try {
+          await store.replaceAll(previousData);
+        } catch (_) {
+          store.replaceAllSync(previousData);
+        }
+        rethrow;
       }
-      if (data == null) {
-        _msg('Bu dosya bir Rehber MBSTS yedeği değil.');
-      } else {
-        await store.replaceAll(data);
-        _msg('Yedek geri yüklendi.');
-      }
+      _msg('Yedek geri yüklendi.');
     } catch (e) {
-      _msg('Geri yüklenemedi: $e');
+      _msg('Geri yüklenemedi; mevcut veriler korunmaya çalışıldı: $e');
     } finally {
+      if (staging != null && await staging.exists()) {
+        try {
+          await staging.delete(recursive: true);
+        } catch (_) {}
+      }
       if (mounted) setState(() => _busy = false);
     }
   }
