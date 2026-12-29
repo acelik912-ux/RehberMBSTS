@@ -81,7 +81,7 @@ class _CardsScreenState extends State<CardsScreen> {
                   ),
                   child: Column(children: [
                     Text('${boxes[b]}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
-                    Text('$b. kutu', style: const TextStyle(color: Colors.white70, fontSize: 10)),
+                    Text('$b. kutu', style: TextStyle(color: b == 2 ? const Color(0xFF14221D) : Colors.white, fontSize: 10)),
                   ]),
                 ),
               ),
