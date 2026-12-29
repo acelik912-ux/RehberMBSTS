@@ -18,7 +18,6 @@ import '../reminder.dart';
 import '../store.dart';
 import 'cards_screen.dart';
 import 'gunluk_ders_icerigi.dart';
-import 'gunluk_ders_icerigi.dart';
 import 'entry_screen.dart';
 import 'konu_haritasi_screen.dart';
 import 'sinavlar_screen.dart';
