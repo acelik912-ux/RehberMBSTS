@@ -83,6 +83,9 @@
         "s": "Kurum içi yolda başvuru nereden yapılır?",
         "a": "DİBBYS (İKYS) sınav ekranından, adayın kendisi tarafından."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -182,6 +185,9 @@
         "s": "Görev sürelerinin hesabında hangi veri esastır?",
         "a": "DİBBYS (İKYS) verileri."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -329,6 +335,9 @@
         "s": "Sözlüde bilgi düzeyi kaç puan?",
         "a": "50 (diğer beş başlık 10'ar)."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -543,6 +552,9 @@
         "s": "Anayasa'nın Diyanet'e ayrılmış maddesi kaçtır?",
         "a": "136."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -735,6 +747,9 @@
         "s": "\"Hiç kimse\" nasıl yazılır?",
         "a": "Ayrı."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -881,6 +896,9 @@
         "s": "Değiştirilemez maddeler hangileri?",
         "a": "İlk üç madde (1, 2, 3); değiştirilmesi teklif bile edilemez (madde 4)."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_mevzuat_haritasi.svg"
     ]
   },
   {
@@ -1096,6 +1114,9 @@
         "s": "657'de kaç hizmet sınıfı vardır?",
         "a": "9."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_mevzuat_haritasi.svg"
     ]
   },
   {
@@ -1209,6 +1230,9 @@
         "s": "Atama ve Yer Değiştirme Yönetmeliği'nde eşdeğer kadrolar hangi maddededir?",
         "a": "44. madde (2026 duyurusunda anılan)."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_mevzuat_haritasi.svg"
     ]
   },
   {
@@ -1428,6 +1452,9 @@
         "s": "\"Arz ederim\" kime kullanılır?",
         "a": "Üst makama; eşit/alt makama \"rica ederim\"."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -1567,6 +1594,9 @@
         "s": "Elektronik belge sayısı hangi harfle başlar?",
         "a": "E-."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   },
   {
@@ -1761,6 +1791,9 @@
         "s": "Taşınır sayımı ne zaman yapılır?",
         "a": "Her yıl sonunda."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_mevzuat_haritasi.svg"
     ]
   },
   {
@@ -1939,6 +1972,9 @@
         "s": "Sınav günü hangi iki belge zorunlu?",
         "a": "Sınav Giriş Belgesi ve kimlik."
       }
+    ],
+    "img": [
+      "assets/sema/vhki_yol_haritasi.svg"
     ]
   }
 ]
