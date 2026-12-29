@@ -82,14 +82,19 @@ void main() {
     expect(find.text('Çalışma günleri'), findsOneWidget);
 
     // Ekranı gerçek telefon yüksekliğinde tut; yalnızca hedef bölüme kaydır.
-    final ilkGun = find.text('1. Gün').first;
-    await tester.ensureVisible(ilkGun);
+    final ilkHafta = find.text('1. Hafta').first;
+    await tester.ensureVisible(ilkHafta);
     await tester.pump(const Duration(milliseconds: 350));
+    final ilkGun = find.text('1. Gün').first;
     expect(ilkGun, findsOneWidget);
 
-    final dersler = find.text('Bugünün dersleri');
-    await tester.ensureVisible(dersler);
+    final anaKaydirma = find.descendant(
+      of: find.byKey(const PageStorageKey('kpss-calisma-merkezi')),
+      matching: find.byType(Scrollable),
+    ).first;
+    await tester.scrollUntilVisible(find.text('Bugünün dersleri'), 400, scrollable: anaKaydirma);
     await tester.pump(const Duration(milliseconds: 350));
+    final dersler = find.text('Bugünün dersleri');
     expect(find.text('Gün 1 · Pazartesi'), findsOneWidget);
     expect(dersler, findsOneWidget);
     expect(find.text('KONU ANLATIMI'), findsWidgets);
