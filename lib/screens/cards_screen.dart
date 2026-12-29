@@ -80,7 +80,7 @@ class _CardsScreenState extends State<CardsScreen> {
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Column(children: [
-                    Text('${boxes[b]}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
+                    Text('${boxes[b]}', style: TextStyle(color: b == 2 ? const Color(0xFF14221D) : Colors.white, fontWeight: FontWeight.w800)),
                     Text('$b. kutu', style: TextStyle(color: b == 2 ? const Color(0xFF14221D) : Colors.white, fontSize: 10)),
                   ]),
                 ),
