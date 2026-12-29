@@ -2209,7 +2209,10 @@ void konuSorusuVeTekrarTestleri() {
     await tester.scrollUntilVisible(adim5, 500, scrollable: rotaKaydirma);
     expect(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')), findsOneWidget);
     expect(find.descendant(of: adim5, matching: find.textContaining('1 gün sonra, yine yanlışsa 3 ve 7 gün')), findsOneWidget);
-    await tester.tap(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')));
+    final tekrarBasligi = find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı'));
+    await tester.ensureVisible(tekrarBasligi);
+    await tester.pump(const Duration(milliseconds: 350));
+    await tester.tap(tekrarBasligi);
     await bekle(tester);
     final test = tester.widget<KonuTestScreen>(find.byType(KonuTestScreen));
     expect(test.soruIdleri, ['q:$j', sId]);
