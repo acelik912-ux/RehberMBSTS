@@ -53,7 +53,7 @@ class _KpssScreenState extends State<KpssScreen>{
    ]));
  });
 
- Widget _dagilimKarti()=>Card(color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(15),side:const BorderSide(color:Color(0x223F6D58))),child:ExpansionTile(
+ Widget _dagilimKarti()=>Card(color:Colors.white,elevation:0,shape:RoundedRectangleBorder(borderRadius:BorderRadius.circular(15),side:const BorderSide(color:Color(0x223F6D58))),child:ExpansionTile(key:const PageStorageKey('kpss-resmi-dagilimlar'),
   leading:const Icon(Icons.pie_chart_outline,color:_yesil),title:const Text('Resmî sınav dağılımları',style:TextStyle(color:_yazi,fontWeight:FontWeight.w900)),subtitle:const Text('P3 · P32 · Kaymakamlık',style:TextStyle(color:_soluk,fontSize:12)),
   children:[
    const ListTile(title:Text('KPSS P3',style:TextStyle(fontWeight:FontWeight.w800,color:_yazi)),subtitle:Text('Genel Yetenek %50 · Genel Kültür %50',style:TextStyle(color:_soluk))),
