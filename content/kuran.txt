@@ -1,4 +1,5 @@
 @@ nun-sakin | Sakin nun ve tenvin | Tecvid | izhar; idgam meal-gunne; idgam bilâ-gunne; iklâb; ihfâ | 2023
+@img sema/tecvid_carki.png
 = Sakin nun veya tenvinden sonra gelen harfe göre uygulanan dört kural.
 - **İzhâr** — boğaz harfleri ء ه ع ح غ خ (6): Açıkça okunur.
 - **İdgam meal-gunne** — ي ن م و (4), kod **"YeNMU"**: Genizden kaynaştırılır.
@@ -7,15 +8,16 @@
 - **İhfâ** — kalan 15 harf: Genizden gizlenerek okunur.
 %% Renk çarkı: 6 yeşil – 4 mavi – 2 mor – 1 kırmızı – 15 altın = 28 harf.
 Bkz. [[idgam]], [[mim-sakin]].
-@img sema/tecvid_carki.png
 
 @@ mim-sakin | Sakin mim | Tecvid | ihfâ-i şefevî; idgam-ı misleyn; izhâr-ı şefevî | 2024,2026
+@img sema/tecvid_carki.png
 = Sakin mimden sonra gelen harfe göre üç kural.
 - **İhfâ-i şefevî**: Sakin mimden sonra ب gelirse dudakta gizlenerek gunneyle okunur.
 - **İdgam-ı misleyn meal-gunne**: Sakin mimden sonra م gelirse kaynaştırılıp bir buçuk elif gunne yapılır (2026).
 - **İzhâr-ı şefevî**: Diğer harflerde açık okunur; özellikle و ve ف yanında **idgam yapılmaz** (2024).
 
 @@ idgam | İdgam türleri | Tecvid | misleyn; mütecâniseyn; mütekâribeyn; şemsiyye | 2025
+@img sema/tecvid_carki.png
 = Sakin bir harfi, kendinden sonraki harekeli harfin içine katıp tek şeddeli harf gibi okumak.
 - **Misleyn**: Aynı iki harf (lam + lam).
 - **Mütecâniseyn**: Mahreci aynı, sıfatı farklı harfler (د→ت, ت→ط, ذ→ظ, ب→م).
@@ -24,6 +26,7 @@ Bkz. [[idgam]], [[mim-sakin]].
 - **Şemsiyye**: Harf-i tarif lamının şemsî harflerde okunmaması (eş-şems).
 
 @@ med | Med çeşitleri | Tecvid | tabiî; muttasıl; munfasıl; lâzım; âriz; lîn | 2024,2026
+@img sema/tecvid_carki.png
 = Med harflerinde (elif, vav, ye) sesin uzatılması.
 - **Tabiî**: Sebepsiz; 1 elif.
 - **Muttasıl**: Med harfi ve hemze **aynı kelimede**; 2–4 elif.
@@ -33,6 +36,7 @@ Bkz. [[idgam]], [[mim-sakin]].
 - **Lîn** (2026): Üstünlü harften sonra gelen sakin و / ي, vakıfta; 1–3 elif.
 
 @@ vakf | Vakıf şekilleri ve işaretleri | Tecvid | revm; işmâm; kasr; tûl; vakf işaretleri | 2023,2026
+@img sema/tecvid_carki.png
 = Okumayı durdurma şekilleri ve mushaftaki durma işaretleri.
 ## Vakıf şekilleri
 - **Kasr**: Bir elif uzatma. **Tûl**: Uzun uzatma.
@@ -43,24 +47,28 @@ Bkz. [[idgam]], [[mim-sakin]].
 م lâzım (durmak gerekir) · ط mutlak · ج câiz · ز geçmek evlâ · لا durulmaz · ع **aşr/rükû**: konu bitti, rükû için uygun yer (2023).
 
 @@ kuran-tarihi | Kur'an'ın cem'i ve istinsahı | Kur'an tarihi | cem'; istinsah; Zeyd b. Sâbit |
+@img sema/kuranin_cem_i.svg
 = Kur'an'ın Hz. Ebû Bekir döneminde tek bir mushafta toplanması ve Hz. Osman döneminde çoğaltılması.
 - **Hz. Ebû Bekir**: Yemâme savaşında çok sayıda hâfızın şehit düşmesi üzerine, Hz. Ömer'in teklifiyle **Zeyd b. Sâbit** başkanlığında Kur'an tek mushafta toplandı (cem').
 - **Hz. Osman**: Okuyuş farklılıkları üzerine mushaf çoğaltılıp (istinsah) büyük şehirlere gönderildi.
 Bkz. [[tencim]], [[harekeleme]], [[ebu-bekir]], [[osman]].
 
 @@ tencim | Tencîm ve tedrîc | Kur'an tarihi | tencîm; tedrîc | 2023
+@img sema/kuranin_cem_i.svg
 = Tencîm: Kur'an'ın 23 yılda olaylara göre parça parça inmesi; tedrîc: hükümlerin aşama aşama gelmesi.
 - Tencîmin dayanağı: İsrâ 106, Furkân 32.
 - Tedrîcin örnekleri: **içki** ve faiz yasakları adım adım geldi (2023).
 Bkz. [[esbab-i-nuzul]].
 
 @@ harekeleme | Kur'an'ın harekelenmesi | Kur'an tarihi | Ebü'l-Esved ed-Düelî; Halîl b. Ahmed | 2024
+@img sema/kuranin_cem_i.svg
 = Mushaf yazısına okumayı kolaylaştıran işaretlerin aşamalı olarak eklenmesi.
 - **Ebü'l-Esved ed-Düelî**: Harekeleri (i'rabı) nokta şeklinde gösterdi.
 - **Nasr b. Âsım ve Yahyâ b. Ya'mer**: Benzer harfleri ayırt eden noktaları (i'câm) koydu.
 - **Halîl b. Ahmed**: Bugün kullandığımız hareke sistemini geliştirdi (2024).
 
 @@ mekki-medeni | Mekkî ve Medenî sureler | Kur'an tarihi | | 2024
+@img sema/kuran_tefsir_usul.svg
 = Hicretten önce inen sureler Mekkî, sonra inenler Medenî kabul edilir.
 ## Mekkî özellikleri
 "Yâ eyyühe'n-nâs" hitabı, tevhid ve ahiret vurgusu, Âdem–İblis kıssası gibi kıssalar, kısa ve ahenkli ayetler, "kellâ" kelimesi, secde ayetleri.
@@ -68,6 +76,7 @@ Bkz. [[esbab-i-nuzul]].
 "Yâ eyyühellezîne âmenû" hitabı, ibadet ve muamelat hükümleri, cihat, hadler, miras, münafıklar ve Ehl-i kitap ile ilişkiler.
 
 @@ kavimler | Kur'an'da helak edilen kavimler | Kur'an'da kıssalar | Âd; Semûd; Medyen; Eyke; Ress | 2026
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Peygamberlerini yalanlayarak helak edilen kavimler.
 - Nûh kavmi → Hz. Nûh
 - **Âd** → Hz. Hûd
@@ -78,6 +87,7 @@ Bkz. [[esbab-i-nuzul]].
 %% "Âdam Hûd'ini aldı, Semûd Sâlih oldu, Medyen'de Şuayb şarkı söyledi."
 
 @@ ashab-gruplari | Kur'an'daki "ashâb" grupları | Kur'an'da kıssalar | Ashâb-ı Uhdûd; Ashâb-ı Kehf; Ashâb-ı Fîl; Ashâb-ı Meymene | 2023,2024
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Kur'an'da "… sahipleri / halkı" diye anılan topluluklar.
 - **Ashâb-ı Uhdûd** (2024): Necranlı Hristiyanları ateş hendeklerine atanlar (Burûc suresi; Himyerî kralı Zûnüvâs).
 - Ashâb-ı Kehf / Rakîm: Mağara arkadaşları.
@@ -87,8 +97,8 @@ Bkz. [[esbab-i-nuzul]].
 - **Ashâb-ı Meymene** (2023): Ahirette sağdakiler — kınanan bir grup değildir.
 
 @@ kiraat | Kıraat ve kırâat-i seb'a | Kur'an tarihi | kıraat imamları; yedi kıraat; şâz kıraat; Hafs; Âsım; İbn Mücâhid |
-= Kur'an'ın Hz. Peygamber'den nakledilen farklı okunuş tarzları; sahih kıraatin üç şartı ve yedi (on) kıraat imamı.
 @img sema/kiraat.png
+= Kur'an'ın Hz. Peygamber'den nakledilen farklı okunuş tarzları; sahih kıraatin üç şartı ve yedi (on) kıraat imamı.
 ## Terimler
 - **Kıraat imamı**: Yaygın yedi veya on kıraatin dayandırıldığı otorite âlim.
 - **Ravi**: Kıraati imamdan alıp nakleden âlim. **Rivayet**: Bir imamın ravilerinin birbirine göre farklı naklettiği okuyuş.
@@ -111,6 +121,7 @@ Bkz. [[kuran-tarihi]], [[harekeleme]].
 @area tefsir
 
 @@ tefsir-ekolleri | Sahabe tefsir ekolleri | Tefsir ekolleri | Mekke ekolü; Medine ekolü; Kûfe ekolü | 2023,2026
+@img sema/kuran_tefsir_usul.svg
 = Sahabe döneminde üç merkezde oluşan tefsir okulları.
 - **Mekke**: [[ibn-abbas]] → Mücâhid, İkrime, Atâ, Saîd b. Cübeyr.
 - **Medine**: Übey b. Ka'b → Zeyd b. Eslem, Ebü'l-Âliye, Muhammed b. Ka'b.
@@ -118,12 +129,13 @@ Bkz. [[kuran-tarihi]], [[harekeleme]].
 %% Kod: "**A**-**Ü**-**M**" → Abbâs (Mekke), Übey (Medine), Mes'ûd (Kûfe).
 
 @@ ibn-abbas | Abdullah b. Abbâs | Tefsir ekolleri | Hibrü'l-ümme; Tercümânü'l-Kur'ân | 2023
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Hz. Peygamber'in amcasının oğlu; "Hibrü'l-ümme" (ümmetin âlimi) ve "Tercümânü'l-Kur'ân" lakaplı en büyük sahabe müfessiri.
 Peygamber'in "Allah'ım onu dinde fakih kıl ve ona te'vili öğret" duasına mazhar oldu. Mekke tefsir ekolünün kurucusudur ([[tefsir-ekolleri]]); kendisinden en çok tefsir rivayeti nakledilen sahabidir.
 
 @@ rivayet-tefsiri | Rivayet tefsiri | Tefsir çeşitleri | me'sûr tefsir; Taberî | 2023,2025,2026
-= Kur'an'ı Kur'an, sünnet, sahabe ve tâbiûn sözleriyle açıklayan tefsir.
 @img sema/tefsir_yontemleri.svg
+= Kur'an'ı Kur'an, sünnet, sahabe ve tâbiûn sözleriyle açıklayan tefsir.
 ## Eserler
 - **Taberî, Câmiu'l-beyân**: Rivayet tefsirinin ilk büyük örneği; kıraat farklılıkları, şiirle dil açıklamaları ve fıkhi tahliller de yapar; **İsrâiliyattan uzak değildir** (2026, 2023).
 - İbn Kesîr, Tefsîrü'l-Kur'âni'l-azîm.
@@ -135,8 +147,8 @@ Bkz. [[israiliyat]], [[dirayet-tefsiri]].
 %% Rivayet üçlüsü: "**Taberî – İbn Kesîr – Suyûtî**" → Câmiu'l-beyân · Tefsîrü'l-Kur'âni'l-azîm · ed-Dürrü'l-mensûr
 
 @@ dirayet-tefsiri | Dirayet tefsiri | Tefsir çeşitleri | re'y tefsiri | 2023
-= Dil, akıl, içtihat ve diğer ilimleri kullanarak Kur'an'ı açıklayan tefsir.
 @img sema/tefsir_yontemleri.svg
+= Dil, akıl, içtihat ve diğer ilimleri kullanarak Kur'an'ı açıklayan tefsir.
 ## Eserler
 - **Zemahşerî, el-Keşşâf**: Mutezilî, dil ve belâgat ağırlıklı; Beyzâvî ondan çokça yararlanmıştır (2023).
 - Beyzâvî, Envârü't-tenzîl.
@@ -150,8 +162,8 @@ Bkz. [[israiliyat]], [[dirayet-tefsiri]].
 > Örnek: Hz. Ömer, Nasr suresine İbn Abbâs'ın "Peygamber'in vefatının yaklaştığını haber veriyor" şeklindeki yorumunu beğenmişti.
 
 @@ isari-tefsir | İşârî tefsir | Tefsir çeşitleri | sûfî tefsir | 2024
-= Ayetlerin zâhirî anlamını kabul ederek, sûfîlerin kalbine doğan iç (işârî) anlamları açıklayan tefsir.
 @img sema/tefsir_yontemleri.svg
+= Ayetlerin zâhirî anlamını kabul ederek, sûfîlerin kalbine doğan iç (işârî) anlamları açıklayan tefsir.
 ## Kabul şartları (2024)
 - ✔ Ayetin zâhirî anlamıyla uyumlu olmalı.
 - ✔ Destekleyen bir şer'î delil bulunmalı.
@@ -162,6 +174,7 @@ Eserler: Kuşeyrî, Letâifü'l-işârât; Sülemî, Hakâiku't-tefsîr.
 - Diğer adları: remzî tefsir, tasavvufî tefsir. Temsilciler: **Sülemî**, **Kuşeyrî**, **İsmail Hakkı Bursevî** (Rûhu'l-beyân).
 
 @@ ilmi-tefsir | İlmî ve modern tefsir | Tefsir çeşitleri | Tantâvî Cevherî; el-Menâr; Fazlurrahman | 2024,2026
+@img sema/kuran_tefsir_usul.svg
 = Ayetleri bilimsel bulgular ışığında yorumlayan (ilmî) ve çağdaş sorunlara cevap arayan (modern) tefsir yaklaşımları.
 - **Tantâvî Cevherî, el-Cevâhir**: Çağdaş ilmî tefsirin temsilcisi (2026).
 - **Muhammed Abduh – Reşîd Rızâ, el-Menâr**: İçtimaî-edebî tefsir.
@@ -170,10 +183,12 @@ Eserler: Kuşeyrî, Letâifü'l-işârât; Sülemî, Hakâiku't-tefsîr.
 Nüzul ortamını dikkate almak, mezhebi kaygılardan uzak durmak, dilsel tahlili ikinci plana itmek, hidayet yönünü vurgulamak. **Bâtınî yönü öne çıkarmak** bu ilkelerden değildir.
 
 @@ israiliyat | İsrâiliyat | Tefsir çeşitleri | |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Yahudi ve Hristiyan kaynaklarından tefsire girmiş, özellikle kıssaların ayrıntılarına dair rivayetler.
 Kur'an ve sahih sünnete uygun olanlar kabul, aykırı olanlar red edilir; hakkında bilgi olmayanlar hakkında susulur. [[rivayet-tefsiri|Taberî]] gibi rivayet tefsirlerinde bolca bulunur.
 
 @@ ulumul-kuran | Ulûmu'l-Kur'ân | Kur'an ilimleri | Kur'an ilimleri | 2023,2024
+@img sema/kuran_tefsir_usul.svg
 = Kur'an'ın anlaşılmasına yardımcı olan ilimlerin genel adı.
 - [[esbab-i-nuzul]] · [[nasih-mensuh]] · [[muhkem-mutesabih]] · [[vucuh-nezair]] · [[mubhemat]] · [[siyak-sibak]]
 - **Garîbü'l-Kur'an**: Az bilinen kelimeler. **Müşkilü'l-Kur'an**: Çelişkili görünen ayetler.
@@ -188,39 +203,46 @@ Kur'an ve sahih sünnete uygun olanlar kabul, aykırı olanlar red edilir; hakk�
 %% "**Rivayet = ne oldu, ne geldi?** · **Dirayet = nasıl söylendi?** · **Karma = ne demek, nasıl uygulanır?**"
 
 @@ esbab-i-nuzul | Esbâb-ı nüzûl | Kur'an ilimleri | sebeb-i nüzûl | 2024
+@img sema/kuran_tefsir_usul.svg
 = Bir ayetin inmesine sebep olan olay veya soru.
 Örnek: Mümtehine suresi Hudeybiye sonrası iman edip Medine'ye gelen kadın muhacirler üzerine indi.
 Hadisteki karşılığı [[esbabu-vurud]]. Fazlurrahman'ın yönteminin ilk aşamasıdır ([[ilmi-tefsir]]).
 
 @@ nasih-mensuh | Nâsih ve mensûh | Kur'an ilimleri | nesh |
+@img sema/kuran_tefsir_usul.svg
 = Önceki bir şer'î hükmün sonradan gelen bir hükümle kaldırılması; kaldıran nâsih, kaldırılan mensûh.
 Hadislerde de nesh vardır: [[muhtelifu-l-hadis]] çelişkiyi çözerken nesh ihtimalini de inceler.
 
 @@ muhkem-mutesabih | Muhkem ve müteşâbih | Kur'an ilimleri | | 2024
+@img sema/kuran_tefsir_usul.svg
 = Muhkem: anlamı açık, tek manalı ayet; müteşâbih: birden çok anlama ihtimali olan veya mahiyeti tam bilinemeyen ayet.
 > 2024 sorusu: "Rabbin ve melekler saf saf geldiğinde" ayetindeki "Allah'ın gelmesi" ifadesi → müteşâbih.
 Selef müteşâbihleri tevil etmeden kabul etmiş; halef ve [[kadi-abdulcebbar|Mutezile]] akli yorum (te'vil) yapmıştır.
 
 @@ vucuh-nezair | Vücûh ve nezâir | Kur'an ilimleri | | 2023,2024
+@img sema/kuran_tefsir_usul.svg
 = Vücûh: aynı kelimenin farklı ayetlerde farklı anlamlarda kullanılması; nezâir: farklı yerlerde aynı anlamda kullanılması.
 > 2023: "Afv" kelimesi: bağışlama, harcamada ihtiyaç fazlası, çokluk.
 
 @@ mubhemat | Mübhemât | Kur'an ilimleri | | 2024,2026
+@img sema/kuran_tefsir_usul.svg
 = Kur'an'da adı verilmeden zamir veya genel bir ifadeyle anılan kişi, yer ve zamanları belirleyen ilim.
 > Örnek: Hz. Musa'nın yolculuğundaki "genç" (Yûşâ) ve "salih kul" (Hızır).
 
 @@ siyak-sibak | Siyak ve sibak | Kur'an ilimleri | bağlam | 2026
+@img sema/kuran_tefsir_usul.svg
 = Bir ayetin önü (sibak) ve arkası (siyak), yani bağlamı; kelimenin anlamını bağlamdan çıkarma yöntemi.
 > 2026 sorusu: Mücâhid'in Yûsuf suresindeki "muttekeen" kelimesini, devamında kadınlara bıçak verildiği için "turunç (meyve)" diye açıklaması → siyak-sibak.
 
 @@ mezhebi-tefsir | Mezhebî tefsir yorumları | Kur'an ilimleri | | 2026
+@img sema/kuran_tefsir_usul.svg
 = Ayetlerin bir mezhebin görüşlerini destekleyecek şekilde yorumlanması.
 > 2026: Mâide 44'ü ("Allah'ın indirdiğiyle hükmetmeyenler kâfirlerdir") günah işleyen Müslümanları da kapsayacak şekilde tekfirle yorumlayan → [[haricilik|Haricî]] müfessirler.
 [[kadi-abdulcebbar]] Mutezilî, Nesefî Mâtürîdî, Râzî Eş'arî bakışla tefsir yazmıştır.
 
 @@ sunnetin-beyani | Sünnetin Kur'an'ı açıklaması (4M → 4T) | Kur'an ilimleri | mücmelin tebyîni; mübhemin tafsîli; mutlakın takyîdi; müşkilin tavzîhi; orta namaz | 2023,2024
-= Kur'an'daki mücmel, mübhem, mutlak ve müşkil ifadelerin Hz. Peygamber'in açıklamalarıyla tebyîn, tafsîl, takyîd ve tavzîh edilmesi.
 @img sema/sunnet_4t.png
+= Kur'an'daki mücmel, mübhem, mutlak ve müşkil ifadelerin Hz. Peygamber'in açıklamalarıyla tebyîn, tafsîl, takyîd ve tavzîh edilmesi.
 ## 1. Mücmelin tebyîni
 Lafzın kendisinden kaynaklanan kapalılık; ne kastedildiğini gösteren yeterli bir karine yoktur. Namaz, zekât, hac, diyet ve kısas emirlerinin nasıl uygulanacağını sünnet açıklamıştır. Kelime örnekleri: "as'ase" (Tekvîr 17), "helû'" (Meâric 19).
 ## 2. Mübhemin tafsîli
@@ -240,6 +262,7 @@ Kur'an'da kim veya ne olduğu açıkça söylenmeyen bir ifadenin ayrıntıland�
 Bkz. [[mubhemat]], [[muhkem-mutesabih]], [[ulumul-kuran]].
 
 @@ sahabe-tabiun-tefsiri | Sahabe ve tâbiûn dönemi tefsiri | Tefsir ekolleri | sahabe tefsiri; tâbiûn tefsiri; hükmen merfû; Mukātil b. Süleyman |
+@img sema/kuran_tefsir_usul.svg
 = Sahabe ve tâbiûn dönemlerinde tefsirin kapsamı, kaynakları ve özellikleri.
 ## Sahabe dönemi
 - Sahabenin bir kısmı Allah'ın muradına kendi tercihini karıştırma endişesiyle **ihtiyatlı** davrandı; bir kısmı nakil bulamayınca **kendi içtihadıyla** tefsir etti.
@@ -256,6 +279,7 @@ Bkz. [[mubhemat]], [[muhkem-mutesabih]], [[ulumul-kuran]].
 Bkz. [[tefsir-ekolleri]], [[israiliyat]].
 
 @@ diger-tefsir-turleri | Lügavî, mezhebî, ictimâî ve konulu tefsir | Tefsir çeşitleri | lügavî tefsir; filolojik tefsir; mezhebî tefsir; ictimâî tefsir; konulu tefsir; ahkâm tefsiri |
+@img sema/kuran_tefsir_usul.svg
 = Rivayet, dirayet, işârî ve ilmî tefsir dışında kalan başlıca tefsir türleri.
 - **Lügavî (filolojik)**: Lafız ve cümlelerin anlamı, Kur'an'ın üslubu, dil incelikleri ve metnin bütünlüğü. Eser başlıkları: **İ'râbü'l-Kur'ân, Garîbü'l-Kur'ân, Meâni'l-Kur'ân** (ör. Ferrâ).
 - **Mezhebî**: Müfessirin kendi mezhebinin inançlarına ve konularına ağırlık verdiği yorumlar. Bkz. [[mezhebi-tefsir]].
@@ -267,6 +291,7 @@ Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]]
 @area kuran
 
 @@ vahiy | Vahiy ve geliş şekilleri | Kur'an tarihi | sâdık rüya; çan sesi; Dıhye suretinde; ilham; Şûrâ 51 |
+@img sema/kuran_tefsir_usul.svg
 = Allah'ın peygamberlerine bildirmek istediklerini olağan dışı bir yolla iletmesi.
 ## Geliş şekilleri
 - **Sâdık rüya**: Vahyin başlangıcı.
@@ -283,6 +308,7 @@ Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]]
 %% "RüKİÇAP" → Rüya · Kalbe · İnsan suretinde · Çan sesi · Asıl suret · Perde arkası.
 
 @@ kuran-isimleri | Kur'an'ın isimleri ve sayısal bilgiler | Kur'an tarihi | Furkân; Zikr; Kitâb; Hüdâ; Nûr; sûre; âyet; cüz; hizb; mukattaa; Zehrâveyn; Muavvizeteyn |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Kur'an'ın kendisi için kullandığı isimler ve mushafla ilgili sık sorulan sayısal bilgiler.
 ## İsimleri
 - **Kur'an**: Okunan. **Furkân**: Hak ile bâtılı ayıran. **Zikr**: Hatırlatıcı öğüt (Hicr 9). **Kitâb**: Yazılıp toplanan. **Hüdâ, Nûr, Şifâ, Rahmet**.
@@ -300,6 +326,7 @@ Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]]
 - Peygamber adı taşıyanlar: Yûnus, Hûd, Yûsuf, İbrâhîm, Nûh, Muhammed (Mûsâ adında sûre yoktur).
 
 @@ harf-sifatlari | Mahreç, harf sıfatları ve ra/lâm hükümleri | Tecvid | mahreç; hems; cehr; isti'lâ; kalkale; tefhîm; terkîk; lafzatullah; şemsî; kamerî |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Harflerin çıkış yerleri ve onları birbirinden ayıran sıfatlar.
 - **Mahreç**: Harfin çıktığı yer; yaygın kabule göre **17** (boğaz, dil, dudak, ağız boşluğu, geniz).
 - **Hems**: Nefesin aktığı harfler → "**fehassehû şahsun sekete**". Zıddı **cehr**.
@@ -316,6 +343,7 @@ Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]]
 - **Şedde**: Harf iki harf hükmündedir. **Gunne**: Genizden gelen ses; şeddeli nûn ve mîmde bir elif miktarı.
 
 @@ hafs-ozel | Hafs rivayetinin özel okuyuşları | Tecvid | sekte; imâle; teshîl; işmâm; Mecrâhâ; ea'cemiyyün |
+@img sema/tecvid_carki.png
 = Türkiye'de okunan Âsım kıraati Hafs rivayetinde kuralın dışına çıkan ve sınavda sorulan özel yerler.
 - **Sekte** (nefes almadan kısa duraklama) 4 yerde: **Kehf 1** (ıvecâ), **Yâsîn 52** (merkadinâ), **Kıyâme 27** (men râk), **Mutaffifîn 14** (bel râne).
 - **İmâle** tek yerde: **Hûd 41** "Mecrâhâ" → "mecrêhâ".
@@ -326,6 +354,7 @@ Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]]
 %% Sekte kodu: "**K**ehf **Y**olunda **K**ıyamet **M**ühürlü" → Kehf 1, Yâsîn 52, Kıyâme 27, Mutaffifîn 14.
 
 @@ tilavet-adab | Tilâvet secdesi ve Kur'an okuma âdâbı | Tecvid | secde âyetleri; hıfz; lahn-i celî; lahn-i hafî; tahkîk; tedvîr; hadr; mukabele; hatim |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Kur'an okumanın hükümleri, edepleri ve secde âyetleri.
 ## Tilâvet secdesi
 - Hanefîlere göre **vâcip**; okuyan da dinleyen de yapar. Aynı mecliste aynı âyet tekrarlanırsa bir secde yeter.
@@ -342,6 +371,7 @@ Bkz. [[rivayet-tefsiri]], [[dirayet-tefsiri]], [[isari-tefsir]], [[ilmi-tefsir]]
 %% Secde sûreleri: "A Ra Na İ Me Ha Fu Ne Se Sa Fu Ne İn A".
 
 @@ icaz-kissa | İ'câz, tehaddî ve Kur'an'ın anlatım yolları | Kur'an'da kıssalar | i'câz; tehaddî; kasem; emsâl; kıssa; ahsenü'l-kasas |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Kur'an'ın benzerinin getirilemeyişi ve öğretirken kullandığı yemin, benzetme ve kıssa gibi yollar.
 - **Tehaddî**: "Benzerini getirin" meydan okuması (Bakara 23, Yûnus 38, Hûd 13, İsrâ 88).
 - **İ'câz yönleri**: Dil ve üslup, gaybdan haberler, 23 yılda inmesine rağmen çelişkisizlik (Nisâ 82).
@@ -354,6 +384,7 @@ Bkz. [[kavimler]].
 @area tefsir
 
 @@ tefsir-eserleri | Başlıca tefsirler ve müellifleri | Tefsir çeşitleri | Taberî; Zemahşerî; Râzî; Beyzâvî; Kurtubî; Cessâs; İbn Kesîr; Elmalılı; Kur'an Yolu |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Sınavda müellifi ve özelliği sorulan klasik ve modern tefsirler.
 ## Rivayet ağırlıklı
 - **Mukātil b. Süleyman**: Günümüze ulaşan ilk tam tefsirlerden.
@@ -373,6 +404,7 @@ Bkz. [[kavimler]].
 - *el-Menâr* (M. Abduh – R. Rızâ), *Fî Zılâli'l-Kur'ân* (Seyyid Kutub), *Tefhîmü'l-Kur'ân* (Mevdûdî).
 
 @@ tefsir-tevil | Tefsir, te'vil ve müfessirin şartları | Tefsir çeşitleri | te'vil; Kur'an'ın Kur'an'la tefsiri; mahmûd re'y; mezmûm re'y |
+@img sema/kuran_tefsir_usul.svg
 = Tefsir ile te'vil arasındaki fark, tefsirin kaynak sırası ve müfessirde aranan nitelikler.
 - **Tefsir**: Daha çok rivayete dayanan, anlamı açıklama. **Te'vil**: Lafzın muhtemel anlamlarından birini delille tercih etme (dirayet ağırlıklı).
 ## Kaynak sırası
@@ -387,6 +419,7 @@ Arap dili ve belâgat, esbâb-ı nüzûl, nâsih-mensûh, kıraat, hadis, fıkı
 - Tefsirde genel ilke: "Hükümde lafzın umumu esastır, sebebin hususu değil" ([[esbab-i-nuzul]]).
 
 @@ kuran-ogutler | Kur'an'daki öğüt toplulukları | Kur'an ilimleri | İsrâ 23-39; Lokmân 12-19; Furkân 63-77; Mü'minûn 1-11; Hucurât; En'âm 151-153; Nahl 90 |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Sınavda sıkça "hangi sûrede?" diye sorulan, ahlâkî öğütlerin bir arada geçtiği âyet grupları.
 - **İsrâ 23–39**: Anne babaya "öf" bile deme; tebzir etme (26–27); harcamada orta yol (29); çocukları öldürme; zinaya yaklaşma (32); ölçüyü tam yap (35); bilmediğin şeyin ardına düşme (36); kibirle yürüme.
 - **Lokmân 12–19**: Şirk büyük zulümdür (13); anne baba ama şirke itaat yok (14–15); hardal tanesi (16); namaz, iyiliği emretme, sabır (17); kibir yok, sesi alçalt (18–19).
@@ -399,6 +432,7 @@ Arap dili ve belâgat, esbâb-ı nüzûl, nâsih-mensûh, kıraat, hadis, fıkı
 %% "İLFMH-EN" → İsrâ · Lokmân · Furkân · Mü'minûn · Hucurât · En'âm · Nûr.
 
 @@ kisa-sureler | Kısa sûrelerin ana konuları | Kur'an ilimleri | Duhâ; İnşirâh; Tîn; Alak; Kadr; Zilzâl; Asr; Hümeze; Fil; Kureyş; Mâûn; Kevser; Kâfirûn; Nasr; Tebbet; İhlâs; Felak; Nâs |
+@img sema/kuran_kissalar_ve_tilavet.svg
 = Namazda en çok okunan kısa sûrelerin tek cümlelik konuları.
 - **Duhâ**: Vahyin gecikmesine teselli; yetime ve isteyene iyi davran.
 - **İnşirâh**: Göğsün açılması; "güçlükle beraber kolaylık" (iki kez).

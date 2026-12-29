@@ -7,6 +7,7 @@
 # Kaynak: Diyanet 2026 VHKİ (Taşra) sınav duyurusu, ilgili kanun/yönetmelikler. Kendi cümlelerimizle yazılmıştır.
 
 # genel | VHKİ nedir? Yol haritası | 🧭 | #2B4C7E
+@img sema/vhki_yol_haritasi.svg
 p: **Veri Hazırlama ve Kontrol İşletmeni (VHKİ)**, 657 sayılı Kanun'a göre **Genel İdare Hizmetleri** sınıfında bir memur unvanıdır. Müftülük ve Başkanlık birimlerinde evrak kayıt, yazışma hazırlama, bilgisayara veri girme ve girilen verileri kontrol etme, dosyalama ve arşiv gibi büro işlerini yürütür.
 h: İki ayrı yol var
 - **Kurum içi (görevde yükselme):** Diyanet'te zaten 4/A memuru olanlar, açılan duyuruya DİBBYS üzerinden başvurur; yazılı + sözlü sınav yapılır. Bu rehberin ana konusu bu yoldur.
@@ -24,6 +25,7 @@ q: VHKİ kurum içi atamasında sınav kaç aşamadır? | İki: yazılı ve söz
 q: Kurum içi yolda başvuru nereden yapılır? | DİBBYS (İKYS) sınav ekranından, adayın kendisi tarafından.
 
 # sart | Başvuru şartları ve belgeler | 📋 | #A8402F
+@img sema/vhki_yol_haritasi.svg
 p: 2026 duyurusuna göre şartlar şunlardı (yeni duyuruda değişebilir):
 - Halen Başkanlık teşkilatında 657 sayılı Kanun'un **4/A** maddesine göre (kadrolu memur) çalışıyor olmak.
 - 657 sayılı Kanun'un **68. maddesinin (B) bendi** kapsamındaki kadrolara atanmak için gereken **hizmet süresine** sahip olmak ve görevde yükselmeye tabi kadro için atanabileceği kadronun **alt görevlerinden birinde** çalışmış olmak.
@@ -48,6 +50,7 @@ q: Başkanlıkta en az kaç yıl görev şartı vardı? | 2 yıl.
 q: Görev sürelerinin hesabında hangi veri esastır? | DİBBYS (İKYS) verileri.
 
 # sinav | Sınavın işleyişi ve puanlama | 🎯 | #3F7A3A
+@img sema/vhki_yol_haritasi.svg
 h: Aşamalar
 - **Yazılı sınav:** Çoktan seçmeli test, Ankara'da. Başarılı olanlardan puan sırasına göre **kadro sayısının 5 katı** aday sözlüye çağrılır (son adayla eşit puandakiler de çağrılır).
 - **Sözlü sınav:** Komisyon her adayı ayrı ayrı puanlar.
@@ -78,6 +81,7 @@ q: Başarı puanı nasıl hesaplanır? | Yazılı ve sözlü puanların aritmeti
 q: Sözlüde bilgi düzeyi kaç puan? | 50 (diğer beş başlık 10'ar).
 
 # mufredat | Müfredat: 20 konu ve nasıl çalışılır | 📚 | #6A4C93
+@img sema/vhki_yol_haritasi.svg
 p: 2026 duyurusundaki **20 yazılı sınav konusu** aşağıdadır. Duyuruda konu başına soru sayısı belirtilmemişti; dengeli çalış, ama mevzuat kısmı (13–20 ve 5–12) genelde en çok puan getirdiği için ihmal etme.
 h: A) Dinî bilgiler (uygulamadaki mevcut bölümlerle çalışılır)
 t: 1 | Kur'an-ı Kerim (Tarih, Tecvid, Meal, Tefsir) | Uygulamada: Kur'an Bilgisi + Tefsir
@@ -111,6 +115,7 @@ q: Sınavda kaç yazılı konu başlığı vardı? | 20.
 q: Anayasa'nın Diyanet'e ayrılmış maddesi kaçtır? | 136.
 
 # yazim | Türkçe yazım kuralları | ✍️ | #B8860B
+@img sema/vhki_yol_haritasi.svg
 h: Bitişik / ayrı yazılanlar
 - **de/da bağlaç** ayrı yazılır ve ünlü uyumuna uymaz: "Ben de geldim." **-de/-da hâl eki** bitişiktir: "evde, okulda".
 - **ki bağlaç** ayrı: "Duydum ki geliyormuş." Sıfat yapan **-ki** bitişik: "bugünkü, evdeki, benimki". Bitişik yazılan bağlaçlar: **mademki, sanki, çünkü, belki**; ayrı yazılanlar: **şöyle ki, ne yazık ki, yine de, belki de**.
@@ -149,6 +154,7 @@ q: "birçok" nasıl yazılır? | Bitişik.
 q: "Hiç kimse" nasıl yazılır? | Ayrı.
 
 # anayasa | T.C. Anayasası (özet) | 🏛️ | #7A5A3A
+@img sema/vhki_mevzuat_haritasi.svg
 h: Genel esaslar (1–9)
 t: 1 | Devletin şekli: Cumhuriyet
 t: 2 | Cumhuriyetin nitelikleri: demokratik, laik, sosyal hukuk devleti; insan haklarına saygılı; Atatürk milliyetçiliğine bağlı; Başlangıçtaki temel ilkelere dayalı
@@ -178,6 +184,7 @@ q: Anayasa Mahkemesi kaç üyelidir? | 15.
 q: Değiştirilemez maddeler hangileri? | İlk üç madde (1, 2, 3); değiştirilmesi teklif bile edilemez (madde 4).
 
 # k657 | 657 sayılı Devlet Memurları Kanunu | ⚖️ | #A8402F
+@img sema/vhki_mevzuat_haritasi.svg
 h: İstihdam şekilleri (madde 4)
 t: 4/A | Kadrolu memur (sürekli görev)
 t: 4/B | Sözleşmeli personel
@@ -218,6 +225,7 @@ q: En ağır disiplin cezası nedir? | Devlet memurluğundan çıkarma.
 q: 657'de kaç hizmet sınıfı vardır? | 9.
 
 # k633 | 633 ve Başkanlık mevzuatı | 🕌 | #0F5C63
+@img sema/vhki_mevzuat_haritasi.svg
 h: 633 sayılı Kanun
 p: **633 sayılı Diyanet İşleri Başkanlığı Kuruluş ve Görevleri Hakkında Kanun** (kabul: 22 Haziran 1965). Başkanlığın görevi: **İslam dininin inanç, ibadet ve ahlak esasları ile ilgili işleri yürütmek, din konusunda toplumu aydınlatmak ve ibadet yerlerini yönetmek.**
 - Başkanlık **genel idare içinde** yer alır (Anayasa 136); **Başkan** Cumhurbaşkanınca atanır.
@@ -241,6 +249,7 @@ q: 633 sayılı Kanun'un konusu nedir? | Diyanet İşleri Başkanlığının kur
 q: Atama ve Yer Değiştirme Yönetmeliği'nde eşdeğer kadrolar hangi maddededir? | 44. madde (2026 duyurusunda anılan).
 
 # dilekce | Dilekçe, bilgi edinme ve itiraz | 📝 | #B8860B
+@img sema/vhki_yol_haritasi.svg
 h: 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun
 - Dilekçe: bir kişinin **kendisiyle veya kamuyla ilgili dilek ve şikâyetini** yetkili makamlara **yazılı** bildirmesidir.
 - Dilekçe hakkı **Türk vatandaşlarının** ve karşılıklılık esasına göre Türkiye'de ikamet eden **yabancıların** hakkıdır. Dilekçe, yetkili makama veya TBMM'ye verilebilir.
@@ -324,6 +333,7 @@ q: Dilekçede mutlaka bulunması gereken üç şey? | Ad soyad, adres, imza.
 q: "Arz ederim" kime kullanılır? | Üst makama; eşit/alt makama "rica ederim".
 
 # yazisma | Resmî yazışma kuralları | 📨 | #2B4C7E
+@img sema/vhki_yol_haritasi.svg
 h: Dayanak
 p: Resmî yazışmalar **"Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik"** ile belirlenir (Cumhurbaşkanı Kararı: 9.6.2020, sayı 2646; Resmî Gazete: 10.6.2020, sayı 31151). Bütün kamu kurumlarını kapsar. Eski yönetmelikler 1994, 2004 ve 2015'te çıkmıştır.
 h: Ortam
@@ -372,6 +382,7 @@ q: Konu kısmı nasıl olmalı? | Kısa ve öz, tek satır.
 q: Elektronik belge sayısı hangi harfle başlar? | E-.
 
 # k4483 | 4483, 5018, 6245 ve Taşınır Mal | 💼 | #5B6775
+@img sema/vhki_mevzuat_haritasi.svg
 h: 4483 sayılı Kanun (Memurların yargılanması)
 - Memur ve diğer kamu görevlilerinin **görevleri sırasında veya görevleri nedeniyle** işledikleri suçlarda soruşturma için **izin** gerekir.
 - İzni, görevlinin bağlı olduğu **en üst amir** (kimi durumlarda vali/kaymakam) verir; izin vermeye yetkili makam bir **ön inceleme** yaptırır.
@@ -413,6 +424,7 @@ q: 6245 hangi kanundur? | Harcırah Kanunu.
 q: Taşınır sayımı ne zaman yapılır? | Her yıl sonunda.
 
 # plan | 12 haftalık çalışma planı ve sözlü hazırlık | 🗓️ | #3F7A3A
+@img sema/vhki_yol_haritasi.svg
 h: Haftalık plan (yaklaşık 12 hafta)
 th: Hafta | Konu
 t: 1 | Duyuru ve şartlar, sınav yapısı, puanlama

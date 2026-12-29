@@ -1,4 +1,5 @@
 @@ cahiliye-devletleri | Cahiliye dönemi Arap devletleri | İslam öncesi | Nebatîler; Hîreliler; Lahmîler; Gassânîler; Tedmür; Himyerîler; Kinde | 2023,2024,2026
+@img sema/arabistan.png
 = İslam'dan önce Arap Yarımadası ve çevresinde kurulan Arap devletleri.
 - **Nebatîler** (2026): Edom bölgesi (Ürdün), başkent **Petra**; Roma 106'da son verdi.
 - **Hîreliler (Lahmîler)** (2023): Fırat kıyısında, **Sâsânî** (İran) etkisinde; Hristiyanlık yaygın değildi.
@@ -7,9 +8,9 @@
 - **Himyerîler** (2024): Yemen; kralı Zûnüvâs Yahudi olup Necranlı Hristiyanları ateş hendeklerine attı ([[ashab-gruplari|Ashâb-ı Uhdûd]]).
 - **Kinde**: Orta Arabistan.
 %% Kod: "Hîre İran'a, Gassân Rum'a" · "Nebat Petra'da biter".
-@img sema/arabistan.png
 
 @@ kusay | Kusay ve Mekke'nin görevleri | İslam öncesi | sikâye; rifâde; nedve; livâ; hicâbe; kıyâde | 2024
+@img sema/siyer_hayat_yolu.svg
 = Kureyş'i Mekke'de toplayan ve şehrin dini-idari görevlerini düzenleyen Hz. Peygamber'in atası.
 - **Sikâye**: Hacılara su dağıtmak.
 - **Rifâde**: Fakir hacılara yemek vermek.
@@ -20,6 +21,7 @@
 Elçilik (sefâret) sonraki dönemde Adiyyoğullarına (Hz. Ömer'in ailesi) aitti.
 
 @@ hicret | Hicret | Mekke ve Medine dönemi | Akabe biatları; Habeşistan hicreti | 2023
+@img sema/siyer_kronolojisi.svg
 = Hz. Peygamber'in ve Müslümanların 622'de Mekke'den Medine'ye göçü; hicri takvimin başlangıcı.
 ## Mekke dönemi olayları (2023)
 İlk vahiy (610), Habeşistan hicreti (615), Hüzün yılı (619: Hz. Hatice ve Ebû Tâlib'in vefatı), İsrâ ve Mi'râc, Akabe biatları.
@@ -28,15 +30,19 @@ Hz. Zeyneb'in (Peygamber'in kızı) vefatı Medine dönemindedir (2023).
 Bkz. [[medine-vesikasi]], [[ashab-i-suffe]].
 
 @@ medine-vesikasi | Medine Vesikası | Mekke ve Medine dönemi | Medine Sözleşmesi | 2024
+@img sema/siyer_kronolojisi.svg
 = Hicretten sonra Hz. Peygamber'in Medine'deki toplulukların hak ve görevlerini belirleyen yazılı antlaşma.
 > 2024 sorusu: Öncelikle Medine'deki Müslümanlar (muhacir ve ensar) ile **Yahudiler** arasında düzenlenmiştir.
 Medine'yi ortak savunulacak bir şehir ilan etti; anlaşmazlıklarda son merci Hz. Peygamber oldu.
 
 @@ ashab-i-suffe | Ashâb-ı Suffe | Mekke ve Medine dönemi | Suffe | 2026
+@img sema/siyer_kronolojisi.svg
 = Mescid-i Nebevî'nin yanındaki gölgelikte (suffe) barınan, ilimle uğraşan fakir sahabeler.
 İlk İslam eğitim kurumu kabul edilir. Ebû Hüreyre de Suffe ehlindendir.
 
 @@ gazveler | Hz. Peygamber'in savaşları | Mekke ve Medine dönemi | Bedir; Uhud; Hendek; Hudeybiye; Hayber; Mûte; Mekke'nin fethi; Huneyn; Tebük | 2023,2024,2026
+@img sema/arabistan.png
+@img sema/gazveler.png
 = Medine döneminde yapılan başlıca savaşlar ve antlaşmalar.
 - **Bedir** (2/624): İlk büyük zafer.
 - **Uhud** (3/625) (2023): Peygamber kendi görüşüne rağmen çoğunluğa uyup şehir dışına çıktı; okçuların yeri terk etmesiyle yenilgi.
@@ -48,7 +54,6 @@ Medine'yi ortak savunulacak bir şehir ilan etti; anlaşmazlıklarda son merci H
 - **Huneyn** (8/630) (2024): Büyük ganimet; **müellefe-i kulûba** (kalpleri İslam'a ısındırılacaklara) pay verildi.
 - **Tebük** (9/630): Son sefer.
 %% Mûte kodu: "Zeyd Câfer'le Revâha'ya, Hâlid kurtardı" (Z-C-R-H).
-@img sema/arabistan.png
 ## Gazve ve seriyye
 - **Gazve**: Hz. Peygamber'in bizzat sevk ve idare ettiği sefer. **Seriyye**: Bir sahabinin komutasında gönderilen birlik. Asker sayısı, hareket amacı ve çarpışma olup olmaması bu ayrımı değiştirmez.
 - Vâkıdî ve İbn Sa'd'a göre **27 gazve** vardır; bunların yalnızca **9**'unda çarpışma olmuştur. Bu konudaki eserlere **megâzî** denir (Vâkıdî, Kitâbü'l-Megâzî).
@@ -57,9 +62,9 @@ Medine'yi ortak savunulacak bir şehir ilan etti; anlaşmazlıklarda son merci H
 - Ayetler: **Hac 39** (saldırıya uğrayanlara ilk savaş izni), **Bakara 190** (size savaşanlarla savaşın, haddi aşmayın), **Bakara 193** (fitne kalmayıncaya kadar), **Tevbe 52** (iki güzel sonuç: şehitlik veya zafer).
 - **3 Bedir**: I. Bedir (Safevân, takip) · II. Büyük Bedir (çarpışma; ÖSYM sordu) · III. Bedrülmev'id (randevu, savaş olmadı).
 %% 9 çarpışmalı gazve: "**B**ir **U**zun **H**ikâye: **K**ız **M**ektebe **H**ediye **M**ektup **H**ızlıca **T**aşıdı" → Bedir · Uhud · Hendek · Kurayza · Mustalik · Hayber · Mekke · Huneyn · Tâif
-@img sema/gazveler.png
 
 @@ ebu-bekir | Hz. Ebû Bekir | Dört Halife | | 2023,2026
+@img sema/siyer_hulefa_tarih.svg
 = İlk halife (11–13/632–634).
 - Ridde (dinden dönme) ve sahte peygamberlerle savaştı.
 - Kur'an'ı tek mushafta topladı ([[kuran-tarihi|cem']]).
@@ -67,6 +72,7 @@ Medine'yi ortak savunulacak bir şehir ilan etti; anlaşmazlıklarda son merci H
 - Valilikler: Yemen, Hadramut, Bahreyn, Umman… **Mısır yoktu** (2023; Mısır Hz. Ömer döneminde fethedildi).
 
 @@ omer | Hz. Ömer | Dört Halife | | 2024
+@img sema/siyer_hulefa_tarih.svg
 = İkinci halife (13–23/634–644); fetihlerin ve devlet teşkilatının genişlediği dönem.
 - **Mısır'ın fethi** (Amr b. Âs) — 2024.
 - Kadisiye (İran'a karşı), Kudüs'ün fethi.
@@ -74,29 +80,35 @@ Medine'yi ortak savunulacak bir şehir ilan etti; anlaşmazlıklarda son merci H
 - **Divan teşkilatı** (maaş ve kayıt), **hicri takvim**.
 
 @@ osman | Hz. Osman | Dört Halife | |
+@img sema/siyer_hulefa_tarih.svg
 = Üçüncü halife (23–35/644–656).
 - Mushafın çoğaltılıp (istinsah) şehirlere gönderilmesi ([[kuran-tarihi]]).
 - Deniz fetihleri (Kıbrıs).
 - Son yıllarındaki karışıklıklar ve şehadeti; ardından gelen iç savaşlar kelam tartışmalarını başlattı ([[kelam]]).
 
 @@ ali | Hz. Ali | Dört Halife | |
+@img sema/siyer_hulefa_tarih.svg
 = Dördüncü halife (35–40/656–661); iç savaşlar dönemi.
 - [[cemel]] (36/656), [[siffin]] (37/657), [[tahkim]] → [[haricilik|Haricîler]], Nehrevan (38/658).
 - Başkenti Kûfe'ye taşıdı. Bir Haricî tarafından şehit edildi.
 
 @@ cemel | Cemel Vakası | Dört Halife | | 2023
+@img sema/siyer_hulefa_tarih.svg
 = Hz. Ali ile Hz. Âişe, Talha ve Zübeyr arasında 36/656'da Basra yakınlarında yaşanan savaş.
 Hz. Âişe'nin devesi (cemel) etrafında yoğunlaştığı için bu adı aldı. Müslümanlar arasındaki ilk büyük savaştır ve [[murtekib-i-kebire]] gibi kelam tartışmalarının ortaya çıkışında etkili olmuştur (2023).
 
 @@ siffin | Sıffîn Savaşı | Dört Halife | |
+@img sema/siyer_hulefa_tarih.svg
 = Hz. Ali ile Muâviye arasında 37/657'de Fırat kıyısında yapılan savaş.
 Muâviye'nin askerleri Kur'an sayfalarını mızraklara takınca savaş durdu ve [[tahkim]]e gidildi.
 
 @@ tahkim | Tahkim | Dört Halife | hakem olayı |
+@img sema/siyer_hulefa_tarih.svg
 = Sıffîn'den sonra anlaşmazlığın iki hakeme (Ebû Mûsâ el-Eş'arî ve Amr b. Âs) havale edilmesi.
 Tahkime karşı çıkanlar "Hüküm ancak Allah'ındır" diyerek ayrıldı → [[haricilik|Haricîler]].
 
 @@ emeviler | Emevîler | Emevî ve Abbâsîler | Kerbelâ; Harre; İbn Zübeyr; Mevâlî; Süfyânîler; Mervânîler; Mervân b. Hakem | 2023,2024,2025,2026
+@img sema/siyer_hulefa_tarih.svg
 = Muâviye'nin 41/661'de kurduğu, başkenti Şam olan hanedan devleti (41–132/661–750).
 ## Süfyânîler ve Mervânîler (2025)
 - **Süfyânîler** (Ebû Süfyân'ın soyu): Muâviye b. Ebû Süfyân → I. Yezîd → **II. Muâviye**. Süfyânîlerin iktidarı yaklaşık 23 yıl sürdü.
@@ -114,14 +126,17 @@ Tahkime karşı çıkanlar "Hüküm ancak Allah'ındır" diyerek ayrıldı → [
 Hanedan içi çekişmeler, Haricî ve Şiî muhalefet, **[[mevali]]**nin hoşnutsuzluğu, Yemenli–Kaysî kabile çatışması. **Dış müdahale** bir sebep değildir.
 
 @@ mevali | Mevâlî | Emevî ve Abbâsîler | | 2023
+@img sema/siyer_hulefa_tarih.svg
 = Arap olmayan Müslümanlar; Emevî döneminde ikinci sınıf muamele gördükleri için hoşnutsuzdular.
 Abbâsî ihtilalini destekledikleri ve Abbâsîlerin onlara daha fazla yer vermesi nedeniyle Abbâsî yönetiminden **memnun kalan** grup oldular (2023).
 
 @@ abbasiler | Abbâsîler | Emevî ve Abbâsîler | Beytü'l-hikme |
+@img sema/siyer_hulefa_tarih.svg
 = 132/750'de Emevîleri yıkarak kurulan, başkenti Bağdat olan hilafet (750–1258).
 Hârûnürreşîd, [[memun]] (Beytü'l-hikme, [[mihne]]), Mu'tasım dönemleri parlaktır. Zenc isyanı (255–270) Abbâsî dönemindedir. 1258'de Moğollar Bağdat'ı yıkınca Kahire'de Memlükler himayesinde sembolik olarak sürdü.
 
 @@ islam-devletleri | İslam devletleri | Emevî ve Abbâsîler | İdrîsîler; Ağlebîler; Murâbıtlar; Muvahhidler; Fâtımîler; Memlükler | 2024,2026
+@img sema/siyer_hulefa_tarih.svg
 = Abbâsî döneminde ve sonrasında kurulan bölgesel İslam devletleri.
 - **Kuzey Afrika – Endülüs**: İdrîsîler (Fas), Ağlebîler (Tunus), Murâbıtlar, Muvahhidler, Fâtımîler, Hafsîler.
 - **Orta Asya – İran**: Karahanlılar, Gazneliler, Harizmşahlar, Selçuklular.
@@ -129,6 +144,7 @@ Hârûnürreşîd, [[memun]] (Beytü'l-hikme, [[mihne]]), Mu'tasım dönemleri p
 %% Kod: Kuzey Afrika = "İdris Ağlayıp Murabıt oldu".
 
 @@ turk-islam-eserleri | İlk Türk-İslam eserleri | Emevî ve Abbâsîler | Kutadgu Bilig; Dîvânu Lugâti't-Türk; Atabetü'l-Hakâyık; Dîvân-ı Hikmet | 2023
+@img sema/siyer_hulefa_tarih.svg
 = Karahanlılar döneminden itibaren yazılan ilk Türkçe İslami eserler.
 - **Kutadgu Bilig** — Yusuf Has Hâcib
 - **Dîvânu Lugâti't-Türk** — Kaşgarlı Mahmud
@@ -138,6 +154,7 @@ Hârûnürreşîd, [[memun]] (Beytü'l-hikme, [[mihne]]), Mu'tasım dönemleri p
 @area mezhep
 
 @@ mezhep-kavrami | Mezhep kavramı ve mezheplerin doğuş sebepleri | Mezhepler tarihine giriş | ehl-i sünnet; ehl-i bid'at; ehl-i hevâ; mübtedia; fırka |
+@img sema/mezhepler_agaci.svg
 = Dinin anlaşılması ve yorumlanmasındaki farklılıklardan doğan fikir ve uygulamaların kurumsallaşmış hâli.
 ## İlgili kavramlar
 - **Ehl-i sünnet**: Kendilerini bu adla tanımlayan geniş Müslüman toplulukları.
@@ -156,15 +173,18 @@ Hârûnürreşîd, [[memun]] (Beytü'l-hikme, [[mihne]]), Mu'tasım dönemleri p
 Bkz. [[haricilik]], [[sia-kavramlari]], [[mutezile]].
 
 @@ batinilik | Bâtınîlik | Bâtınî fırkalar | |
+@img sema/mezhepler_agaci.svg
 = Dini metinlerin zâhirî (görünen) anlamının arkasında gizli bir bâtın (iç) anlam olduğunu ileri sürüp asıl olanın bu iç anlam olduğunu söyleyen akımların ortak adı.
 [[ismaililik]], [[durzilik]], [[nusayrilik]] bu çizgidedir. Bâtınî yorum [[isari-tefsir]]den farklıdır: işârî tefsir zâhiri kabul eder, Bâtınîlik onu iptal edebilir.
 
 @@ imamiyye | İmâmiyye (İsnâaşeriyye) | Şiî fırkalar | On iki imam; Ca'feriyye |
+@img sema/mezhepler_agaci.svg
 = On iki imama inanan, Şia'nın en kalabalık kolu.
 İmamet nasla Hz. Ali ve soyuna aittir; on ikinci imam Muhammed el-Mehdî gaybettedir. Fıkhı Ca'ferî fıkhıdır. Bugün İran, Irak, Lübnan ve Azerbaycan'da yaygındır. Kavramlar: [[sia-kavramlari]].
 - Temel kavramlar: **vasiyet/nas** (imamın nasla belirlenmesi), **ismet** (imamların hata ve günahtan korunmuşluğu), **ric'at** (bazı kişilerin kıyamet öncesi dünyaya dönüşü), **takiye**, **bedâ**. Fark için: [[zeydiyye]].
 
 @@ zeydiyye | Zeydiyye | Şiî fırkalar | Zeyd b. Ali | 2026
+@img sema/mezhepler_agaci.svg
 = Zeyd b. Ali'nin (ö. 122/740) imametini kabul eden, Ehl-i sünnete en yakın Şiî kol.
 - **Efdal varken mefdûlün imameti** caizdir → Hz. Ebû Bekir ve Ömer'in hilafetini kabul eder.
 - İmam Hz. Fâtıma soyundan olmalı ve kılıçla hakkını aramalıdır.
@@ -178,6 +198,7 @@ Bkz. [[haricilik]], [[sia-kavramlari]], [[mutezile]].
 %% Zeydiyye: "**Masum yok, takiye yok, Ebû Bekir-Ömer tamam.**"
 
 @@ ismaililik | İsmâilîlik | Şiî fırkalar | Seb'iyye; Küni; Kader; Fâtımîler | 2024
+@img sema/mezhepler_agaci.svg
 = İmametin Ca'fer es-Sâdık'tan sonra büyük oğlu İsmail'e geçtiğini kabul eden Bâtınî Şiî kol.
 - **Küni – Kader** (2024): Dişil ve eril iki ilk ilke.
 - Yedi **nâtık** peygamber ve onların vasileri; zâhir–bâtın ayrımı.
@@ -185,38 +206,45 @@ Bkz. [[haricilik]], [[sia-kavramlari]], [[mutezile]].
 İlgili: [[beda]] (İsmail–Musa Kâzım meselesi).
 
 @@ durzilik | Dürzîlik | Bâtınî fırkalar | Hâkim Biemrillah; Resâilü'l-hikme | 2026
+@img sema/mezhepler_agaci.svg
 = Fâtımî halifesi Hâkim Biemrillah'ın ilahlığına (hulûl) inanan, İsmâilîlikten doğan gizli inançlı topluluk.
 Kutsal metni **Resâilü'l-hikme**dir. Dışarıdan katılıma kapalıdır. Bugün Lübnan, Suriye ve İsrail'de yaşar.
 %% "Dürzî Hikmet okur."
 
 @@ nusayrilik | Nusayrîlik | Bâtınî fırkalar | Kitâbü'l-Mecmû' | 2024
+@img sema/mezhepler_agaci.svg
 = Muhammed b. Nusayr'a nispet edilen, Hz. Ali'ye uluhiyet atfeden aşırı (gālî) Şiî fırka.
 Aşırı Şiî uluhiyet–nübüvvet anlayışı ile İmâmiyye mehdiliğini birleştirir (2024). Kitabı **Kitâbü'l-Mecmû'**. Suriye ve Hatay'da yaşar.
 %% "Nusayrî Mecmua toplar."
 
 @@ yezidilik | Yezîdîlik | Bâtınî fırkalar | Kitâbü'l-Cilve; Mushaf-ı Reş | 2023
+@img sema/mezhepler_agaci.svg
 = Kuzey Irak merkezli, Melek Tâvûs inancı taşıyan senkretik topluluk.
 Kitapları: **Kitâbü'l-Cilve** ve **Mushaf-ı Reş** (Kara Kitap).
 %% "Yezîdî Cilve yapar."
 
 @@ kadiyanilik | Kadiyânîlik (Ahmedîlik) | Modern akımlar | Ahmediyye; Mirza Gulam Ahmed; Lahor kolu | 2023,2026
+@img sema/mezhepler_agaci.svg
 = Mirza Gulam Ahmed'in (ö. 1908) Hindistan'da kurduğu hareket.
 1914'te ikiye ayrıldı: **Kadiyan kolu** Mirza'yı **nebi** kabul eder; **Lahor kolu** onu yalnızca müceddid sayar. Ayrılığın sebebi nebi olup olmadığıdır (2026).
 !! **Kitâbü'l-Beyân** Kadiyânîliğin değil, **Bâbîlik**in kitabıdır (2023).
 
 @@ babilik-bahailik | Bâbîlik ve Bahâîlik | Modern akımlar | Kitâbü'l-Beyân; Kitâb-ı Akdes |
+@img sema/mezhepler_agaci.svg
 = İran'da XIX. yüzyılda doğan Bâbîlik (Bâb'ın Kitâbü'l-Beyân'ı) ve ondan çıkan Bahâîlik (Bahâullah'ın Kitâb-ı Akdes'i).
 Bahâîlik kendini ayrı bir din olarak tanımlar.
 
 @area dinler
 
 @@ protestanlik | Protestanlık | Hristiyanlık | Luther; reform | 2026
+@img sema/dinler_dunyasi.svg
 = XVI. yüzyılda Martin Luther'in başlattığı reformla Katoliklikten ayrılan Hristiyan mezhebi.
 - Tek otorite **Kutsal Kitap**'tır; **papa otoritesini reddeder** (2026).
 - İki sakrament: vaftiz ve evharistiya (Katoliklikte yedi).
 - İbadet ana dildedir; kiliseler ikonasızdır; din adamları evlenebilir.
 
 @@ yeni-ahit | Yeni Ahit | Hristiyanlık | İncil; Kitab-ı Mukaddes | 2024
+@img sema/dinler_dunyasi.svg
 = Hristiyan kutsal kitabının ikinci bölümü; 27 kitaptan oluşur.
 - **4 İncil**: Matta, Markos, Luka, Yuhanna.
 - **Resullerin İşleri**.
@@ -225,6 +253,7 @@ Bahâîlik kendini ayrı bir din olarak tanımlar.
 !! Konsil kararları Yeni Ahit'te yer almaz (2024).
 
 @@ yahudi-bayramlari | Yahudi bayramları | Yahudilik | Roş Haşana; Yom Kippur; Pesah; Şavuot; Sukkot; Hanuka; Purim | 2023
+@img sema/dinler_dunyasi.svg
 = Yahudiliğin başlıca bayram ve kutsal günleri.
 - **Roş Haşana**: Yılbaşı; **şofar** (koç boynuzu) üflenir. "Roş = baş" (2023).
 - **Yom Kippur**: Kefaret günü, oruç. "Kippur = kefaret".
@@ -234,16 +263,19 @@ Bahâîlik kendini ayrı bir din olarak tanımlar.
 - **Hanuka**: Işıklar bayramı. **Purim**: Ester kıssası.
 
 @@ mecusilik | Mecûsîlik (Zerdüştlük) | Diğer dinler | Avesta; Dahme; Parsîler | 2024
+@img sema/dinler_dunyasi.svg
 = Zerdüşt'e dayanan, iyilik (Ahura Mazda) ve kötülük ilkesine inanan eski İran dini.
 Kutsal kitabı **Avesta**. Ölüler toprağı kirletmesin diye **Dahme** (sessizlik kulesi) üzerine bırakılır (2024). Bugün İran'da ve Hindistan'da (Parsîler) yaşar.
 
 @@ sabiilik | Sâbiîlik (Mandeizm) | Diğer dinler | Mandeizm; Ginza | 2026
+@img sema/dinler_dunyasi.svg
 = Hz. Yahya'yı önemseyen, vaftizin merkezde olduğu gnostik-düalist din.
 Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). Irak ve İran'da küçük topluluklar hâlinde yaşar.
 
 @area siyer
 
 @@ siyer-cocukluk | Doğumdan gençliğe Hz. Muhammed | Hz. Peygamber'in hayatı | Fil yılı; Halîme; Benî Sa'd; şakk-ı sadr; Ebvâ; Bahîrâ |
+@img sema/siyer_hayat_yolu.svg
 = Hz. Peygamber'in 571'deki doğumundan gençlik yıllarına kadar geçen dönem.
 ## Kronoloji (yaş → olay)
 - **0**: 571, Fil yılı, Rebîülevvel, pazartesi; Mekke. Babası **Abdullah** doğumundan önce Yesrib'de vefat etmişti.
@@ -255,6 +287,7 @@ Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). 
 !! Abdülmuttalib zemzem kuyusunu yeniden kazdıran dededir; Kusay ise Dârünnedve'yi kuran atadır ([[kusay]]).
 
 @@ siyer-genclik | Gençlik, evlilik ve peygamberlik öncesi | Hz. Peygamber'in hayatı | Ficâr; Hilfü'l-fudûl; el-Emîn; Hz. Hatice; Meysere; Kâbe hakemliği; Hanîfler |
+@img sema/siyer_hayat_yolu.svg
 = Peygamberlik öncesi dönemde Hz. Muhammed'in toplum içindeki yeri ve güvenilirliği.
 - **Çobanlık ve ticaret**: Gençliğinde koyun güttü, sonra ticaretle uğraştı.
 - **Ficâr savaşları**: Haram aylarda yapılan savaşlar; amcalarına ok toplayarak katıldı.
@@ -265,6 +298,7 @@ Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). 
 - **Hanîfler**: Putlara tapmayıp İbrâhîm'in dinini arayanlar; örnek **Zeyd b. Amr b. Nüfeyl**, **Varaka b. Nevfel**.
 
 @@ siyer-biset | Bi'set ve ilk vahiy | Hz. Peygamber'in hayatı | tehannüs; Hira; Alak; Varaka; fetret-i vahiy; Müddessir; ümmî |
+@img sema/siyer_hayat_yolu.svg
 = Hz. Muhammed'e 610 yılında Hira'da ilk vahyin gelmesiyle başlayan peygamberlik dönemi.
 - **Tehannüs**: Peygamberlikten önce Hira mağarasında yalnız kalıp tefekkür etmesi.
 - **İlk vahiy**: 610, Ramazan, 40 yaş; **Alak 1–5** ("Oku"). Cevabı: "Ben okuma bilmem" → **ümmî** (A'râf 157).
@@ -273,6 +307,7 @@ Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). 
 - Vahyin geliş şekilleri için bkz. [[vahiy]].
 
 @@ siyer-davet | Davet ve ilk Müslümanlar | Hz. Peygamber'in hayatı | gizli davet; Dârülerkam; açık davet; Safâ; işkenceler; Sümeyye |
+@img sema/siyer_hayat_yolu.svg
 = Mekke'de İslâm'a davetin gizli ve açık aşamaları ile ilk Müslümanların karşılaştığı baskılar.
 ## İlk Müslümanlar
 - Kadınlardan **Hz. Hatice**, hür erkeklerden **Hz. Ebû Bekir**, çocuklardan **Hz. Ali**, azatlılardan **Zeyd b. Hârise**.
@@ -288,8 +323,8 @@ Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). 
 %% İlk dört: "**H**anım – **E**fendi – **A**li – **Z**eyd" (HEAZ).
 
 @@ siyer-mekke-zor | Mekke'de zor yıllar: Habeşistan'dan Akabe'ye | Hz. Peygamber'in hayatı | Habeşistan hicreti; Necâşî; boykot; Şi'b-i Ebî Tâlib; hüzün yılı; Tâif; Addâs; İsrâ; Mi'râc; Akabe biatları |
-= Habeşistan hicretinden Medine'ye hicrete uzanan sıkıntılı dönem ve önemli dönüm noktaları.
 @img sema/siyer_kronolojisi.svg
+= Habeşistan hicretinden Medine'ye hicrete uzanan sıkıntılı dönem ve önemli dönüm noktaları.
 - **Habeşistan hicreti** (615, peygamberliğin 5. yılı): İlk kafilede Hz. Osman ve eşi **Rukiye** vardı. Necâşî'nin huzurunda **Ca'fer b. Ebû Tâlib** konuştu ve **Meryem** sûresinden okudu.
 - **Boykot**: Hâşimoğulları yaklaşık 3 yıl **Şi'b-i Ebî Tâlib**'de kuşatıldı; boykot metni Kâbe'ye asılmıştı.
 - **Hüzün yılı** (619, 10. yıl): Hz. Hatice ve Ebû Tâlib'in vefatı.
@@ -301,8 +336,8 @@ Kutsal kitabı **Ginza**. Kur'an'da adı geçer (Bakara 62, Mâide 69, Hac 17). 
 Bkz. [[hicret]].
 
 @@ siyer-hicret-yolu | Hicret yolculuğu ve Medine'nin ilk yılları | Hz. Peygamber'in hayatı | Sevr; Abdullah b. Uraykıt; Sürâka; Kubâ; Rânûnâ; Ebû Eyyûb; muâhât; ezan; kıble |
-= 622'deki hicret yolculuğu ve Medine'de yeni toplumun kuruluş adımları.
 @img sema/siyer_kronolojisi.svg
+= 622'deki hicret yolculuğu ve Medine'de yeni toplumun kuruluş adımları.
 ## Yolculuk
 - Hicret gecesi Hz. Peygamber'in yatağında **Hz. Ali** yattı ve emanetleri sahiplerine verdi.
 - **Sevr** mağarasında 3 gün; haberleri Abdullah b. Ebû Bekir getirdi. Kılavuz, henüz Müslüman olmayan **Abdullah b. Uraykıt**.
@@ -318,8 +353,8 @@ Bkz. [[hicret]].
 - Yahudi kabileleri: **Benî Kaynukâ'** (Bedir'den sonra), **Benî Nadîr** (suikast girişimi; Haşr sûresi), **Benî Kurayza** (Hendek'te ihanet; hakem **Sa'd b. Muâz**).
 
 @@ siyer-bedir-uhud | Bedir ve Uhud'dan ayrıntılar | Hz. Peygamber'in hayatı | Hubâb; mübâreze; Afrâ'nın oğulları; Ayneyn; Abdullah b. Cübeyr; Vahşî; Hanzala; Nesîbe; Hamrâü'l-esed |
-= Sınavlarda sık sorulan Bedir ve Uhud savaşlarına ait kişi ve olaylar.
 @img sema/siyer_kronolojisi.svg
+= Sınavlarda sık sorulan Bedir ve Uhud savaşlarına ait kişi ve olaylar.
 ## Bedir (2/624, 17 Ramazan)
 - Sebep: Ebû Süfyân'ın idaresindeki Kureyş kervanı. Müslümanlar yaklaşık 313 kişi.
 - Su kuyularına yakın konaklamayı **Hubâb b. Münzir** önerdi.
@@ -335,8 +370,8 @@ Bkz. [[hicret]].
 Bkz. [[gazveler]].
 
 @@ siyer-hendek-huneyn | Hendek'ten Huneyn'e | Hz. Peygamber'in hayatı | Ahzâb; Nuaym b. Mes'ûd; Huyey; Rıdvan; Süheyl b. Amr; Ebû Cendel; mektuplar; tulekâ; Şeymâ; Ci'râne |
-= Hendek, Hudeybiye, hükümdarlara mektuplar, Mekke'nin fethi ve Huneyn ile ilgili ayrıntılar.
 @img sema/siyer_kronolojisi.svg
+= Hendek, Hudeybiye, hükümdarlara mektuplar, Mekke'nin fethi ve Huneyn ile ilgili ayrıntılar.
 ## Hendek (Ahzâb) (5/627)
 - Kabileleri Medine'ye karşı birleştiren Benî Nadîr lideri **Huyey b. Ahtab**. Hendeği öneren **Selmân-ı Fârisî**.
 - Düşman safında ayrılık çıkaran yeni Müslüman: **Nuaym b. Mes'ûd**. Kazıda **Câbir**'in az yemeğiyle ordunun doyması; kayayı kırarken Kisrâ, Kayser ve Yemen'in fethi müjdesi.
@@ -356,8 +391,8 @@ Bkz. [[gazveler]].
 - Ganimet **Ci'râne**'de dağıtıldı; buradan umre. Pay almayan ensara: "İnsanlar deve ve koyunla, siz Allah'ın Resulü ile dönüyorsunuz."
 
 @@ siyer-son-yillar | Heyetler yılı, Tebük, Veda Haccı ve vefat | Hz. Peygamber'in hayatı | Âmü'l-vüfûd; Ceyşü'l-usre; Mescid-i Dırâr; Ka'b b. Mâlik; Veda Haccı; Üsâme; er-Refîku'l-a'lâ; Sakîfe |
-= Hicretin 9–11. yılları: İslâm'ın Arabistan'da yaygınlaşması ve Hz. Peygamber'in vefatı.
 @img sema/siyer_kronolojisi.svg
+= Hicretin 9–11. yılları: İslâm'ın Arabistan'da yaygınlaşması ve Hz. Peygamber'in vefatı.
 - **Âmü'l-vüfûd** (9. yıl): Kabilelerin heyet gönderip Müslüman olduğu yıl.
 - **Tebük** (9. yıl): Katıldığı son sefer; zorluk ordusu (**Ceyşü'l-usre**). Hz. Osman orduyu donattı, Hz. Ebû Bekir bütün malını getirdi. Medine'de bırakılan Hz. Ali'ye: "Bana Hârûn'un Mûsâ'ya olan yakınlığı gibi..." Dönüşte münafıkların **Mescid-i Dırâr**'ı yıktırıldı (Tevbe 107). Özürsüz geri kalan **Ka'b b. Mâlik** ve iki arkadaşının tevbesi (Tevbe 118).
 - **Veda Haccı** (10. yıl): Hicretten sonraki tek hac; yaklaşık 100 bin kişi. Arafat'ta **Mâide 3** indi. Hutbe ilkeleri: can-mal-namus dokunulmazlığı, câhiliye faizi ve kan davasının kaldırılması, kadın hakları, "Bulunanlar bulunmayanlara tebliğ etsin."
@@ -366,6 +401,7 @@ Bkz. [[gazveler]].
 %% "Pazartesi" kodu: doğdu, Medine'ye vardı, vefat etti.
 
 @@ siyer-aile | Hz. Peygamber'in ailesi | Hz. Peygamber'in hayatı | ezvâc-ı tâhirât; çocukları; Zinnûreyn; amcaları; Ebü'l-Kâsım |
+@img sema/siyer_hayat_yolu.svg
 = Hz. Peygamber'in eşleri, çocukları ve yakın akrabalarına dair temel bilgiler.
 ## Eşleri (seçilmiş bilgiler)
 - **Hatice**: İlk eşi; o hayattayken başka evlilik yapmadı.
@@ -391,6 +427,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 %% Hatice'nin çocukları: "**KA**ZRÜF" → Kâsım, Abdullah, Zeynep, Rukiye, Ümmü Gülsüm, Fâtıma.
 
 @@ siyer-ahlak | Hz. Peygamber'in ahlâkı ve şemâili | Hz. Peygamber'in hayatı | şemâil; üsve-i hasene; Kusvâ; Düldül; Zülfikâr; eş-Şifâ |
+@img sema/siyer_hayat_yolu.svg
 = Hz. Peygamber'in ahlâkı, günlük yaşayışı ve bu konudaki temel kaynaklar.
 - "Sen yüce bir ahlâk üzeresin" (**Kalem 4**); "Sizin için en güzel örnek" (**Ahzâb 21**); "Âlemlere rahmet" (**Enbiyâ 107**); "Size düşkün, müminlere şefkatli" (**Tevbe 128**).
 - Hz. Âişe: "Onun ahlâkı Kur'an'dı."
@@ -401,6 +438,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 - Kaynaklar: Tirmizî'nin **eş-Şemâil**'i; Kādî İyâz'ın **eş-Şifâ**'sı.
 
 @@ sahabe-lakaplari | Sahâbîlerin lakap ve unvanları | Hz. Peygamber'in hayatı | Sıddîk; Fârûk; Zinnûreyn; Ebû Türâb; Seyfullah; Seyyidü'ş-şühedâ; Emînü'l-ümme |
+@img sema/siyer_hayat_yolu.svg
 = Sınavlarda sık sorulan sahâbî lakapları ve kimlere ait oldukları.
 - **Sıddîk**: Hz. Ebû Bekir (Mi'râcı tasdik). **Fârûk**: Hz. Ömer (hak ile bâtılı ayırma). **Zinnûreyn**: Hz. Osman. **Ebû Türâb**, Esedullah: Hz. Ali.
 - **Seyfullah** (Allah'ın kılıcı): Hâlid b. Velîd. **Seyyidü'ş-şühedâ**: Hz. Hamza. **Gasîlü'l-melâike**: Hanzala.
@@ -413,6 +451,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 @area mezhep
 
 @@ tasavvuf-kavramlari | Tasavvuf kavramları | Tasavvuf | zühd; takva; tevekkül; rıza; havf; recâ; fenâ; bekâ; sahv; sekr; seyr ü sülûk; melâmet |
+@img sema/tasavvuf_yolu.svg
 = Kalbin arındırılması ve ahlâkın güzelleştirilmesi yoluyla Allah'a yaklaşmayı amaçlayan tasavvufun temel kavramları.
 - **Zühd**: Dünyaya gönül bağlamamak; dünyayı terk etmek değil, kalpte sevgi konusu yapmamak.
 - **Tevekkül**: Sebeplere sarıldıktan sonra sonucu Allah'a bırakmak ("Deveni bağla, sonra tevekkül et").
@@ -426,6 +465,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 %% "ZTR HF SS SM" → Zühd-Tevekkül-Rıza · Havf/Fenâ · Sahv/Sekr · Seyr/Melâmet.
 
 @@ tasavvuf-sahsiyetler | Mutasavvıflar ve tarikatlar | Tasavvuf | Hasan-ı Basrî; Râbia; Cüneyd; Bâyezîd; Hallâc; Gazzâlî; Geylânî; Yesevî; Mevlânâ; Nakşbend; Hacı Bektâş; Yunus Emre |
+@img sema/tasavvuf_yolu.svg
 = Tasavvuf tarihinin önde gelen isimleri, temel eserleri ve kurdukları yollar.
 ## İlk dönem
 - **Hasan-ı Basrî**: Zühd ve korku (havf) anlayışı.
@@ -443,6 +483,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 - **Yunus Emre**: Sade Türkçe; **Risâletü'n-nushiyye** ve Dîvân.
 
 @@ selefiyye | Selefiyye ve Vehhâbîlik | Kelam ekolleri | Ehl-i hadis; İbn Teymiyye; İbn Kayyim; Muhammed b. Abdülvehhâb |
+@img sema/mezhepler_agaci.svg
 = İlk nesillerin (selef) anlayışına dönmeyi hedefleyen, kelâm ve te'vile karşı çıkıp nasların zahirine bağlı kalan akım.
 - Kökleri: **Ahmed b. Hanbel** ve Ehl-i hadis; [[mihne]]'de direniş.
 - Sistemleştiren: **İbn Teymiyye**; öğrencisi **İbn Kayyim el-Cevziyye** (Zâdü'l-meâd, İ'lâmü'l-muvakkıîn).
@@ -454,6 +495,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 @area dinler
 
 @@ yahudilik | Yahudilik: temel inanç ve kurumlar | Yahudilik | Tanah; Tevrat; Talmud; Mişna; Gemara; Şabat; Kaşrut; Bar Mitzva; sinagog; Mesih |
+@img sema/dinler_dunyasi.svg
 = Hz. Mûsâ'ya indirilen Tevrat'a dayanan ve İsrâiloğullarının seçilmişliği inancı üzerine kurulu din.
 ## Kutsal metinler
 - **Tanah**: Tevrat (Tora), Neviim (Peygamberler), Ketuvim (Kitaplar).
@@ -469,6 +511,7 @@ Eşlerine "müminlerin anneleri" denir (Ahzâb 6).
 Bayramlar için bkz. [[yahudi-bayramlari]].
 
 @@ hristiyanlik | Hristiyanlık: inanç, sakramentler, mezhepler | Hristiyanlık | teslis; enkarnasyon; aslî günah; sakrament; vaftiz; evharistiya; konsil; Pavlus; 1054 |
+@img sema/dinler_dunyasi.svg
 = Hz. Îsâ'ya dayandığını kabul eden, teslis ve kurtuluş inancı üzerine kurulu din.
 ## İnanç esasları
 - **Teslis**: Baba, Oğul, Kutsal Ruh. Kur'an reddeder (Nisâ 171; İhlâs).
@@ -487,6 +530,7 @@ Vaftiz · Konfirmasyon · **Evharistiya** (ekmek ve şarap ayini) · İtiraf (t�
 - 19. yy ABD'de doğan hareketler: **Yehova Şahitleri** (teslisi ve kan naklini reddeder), **Mormonlar** (Joseph Smith).
 
 @@ hinduizm | Hinduizm | Hint dinleri | Vedalar; Upanişadlar; Bhagavad Gita; Trimurti; karma; samsara; mokşa; dharma; kast |
+@img sema/dinler_dunyasi.svg
 = Hindistan'da tarihsel olarak gelişen, kurucusu olmayan, çok tanrılı görünümlü geniş bir inanç geleneği.
 - Kutsal metinler: **Vedalar** (en eskisi **Rig Veda**), **Upanişadlar**; destanlar **Mahabharata** (içinde **Bhagavad Gita**: Krişna–Arjuna konuşması) ve **Ramayana**.
 - **Trimurti**: Brahma (yaratan), **Vişnu** (koruyan; **avatar**larıyla iner), **Şiva** (yok eden).
@@ -496,6 +540,7 @@ Vaftiz · Konfirmasyon · **Evharistiya** (ekmek ve şarap ayini) · İtiraf (t�
 %% Trimurti "**BVŞ** = Başla, Vakıf ol, Şimdi bitir" (yarat-koru-yok et).
 
 @@ budizm | Budizm | Hint dinleri | Buda; Siddhartha Gautama; Dört Yüce Gerçek; Sekiz Dilimli Yol; nirvana; Tripitaka; Sangha; Theravada; Mahayana; Zen |
+@img sema/dinler_dunyasi.svg
 = Siddhartha Gautama'nın (Buda) öğretisine dayanan ve acıdan kurtuluşu amaçlayan din.
 - **Buda**: "Aydınlanmış" demektir; asıl adı **Siddhartha Gautama**.
 - **Dört Yüce Gerçek**: Acı vardır · acının kaynağı (arzu) · acı sona erebilir · acıyı sona erdiren yol.
@@ -504,20 +549,22 @@ Vaftiz · Konfirmasyon · **Evharistiya** (ekmek ve şarap ayini) · İtiraf (t�
 - Kollar: **Theravada** ("Yaşlıların yolu"; Sri Lanka, Güneydoğu Asya), **Mahayana** ("Büyük taşıt"; Çin, Japonya, Kore), **Vajrayana** (Tibet). Meditasyon ekolü **Zen** (Çin'de Chan).
 
 @@ diger-hint-dinleri | Caynizm ve Sihizm | Hint dinleri | Mahavira; ahimsa; Guru Nanak; Granth Sahib; Altın Tapınak; Beş K |
+@img sema/dinler_dunyasi.svg
 = Hindistan kökenli diğer iki din: canlılara zarar vermemeyi öne çıkaran Caynizm ve tek tanrılı Sihizm.
 - **Caynizm**: **Mahavira** ile ilişkilendirilir; temel ilke **ahimsa** (hiçbir canlıya zarar vermemek); sıkı perhiz ve çilecilik.
 - **Sihizm**: Kurucusu **Guru Nanak** (15–16. yy); kutsal kitap **Guru Granth Sahib**; en önemli tapınak **Amritsar'daki Altın Tapınak**.
 - Sihlerin **Beş K**'sı: kesilmemiş saç, tarak, çelik bilezik, özel iç giysi, kısa kılıç.
 
 @@ uzakdogu-dinleri | Çin ve Japon dinleri | Uzak Doğu dinleri | Konfüçyüsçülük; Jen; Taoizm; Lao Tzu; Tao Te Ching; Şintoizm; kami; Amaterasu; Kojiki; Torii |
+@img sema/dinler_dunyasi.svg
 = Çin'de doğan Konfüçyüsçülük ve Taoizm ile Japonya'ya özgü Şintoizm.
 - **Konfüçyüsçülük**: Aile ve toplum ahlâkı; temel erdem **Jen (Ren)**: insanseverlik. Metin: Analektler.
 - **Taoizm**: **Lao Tzu**; metni **Tao Te Ching**; Tao = evrenin yolu ve düzeni.
 - **Şintoizm**: Varlıklardaki kutsal güçler **kami**; güneş tanrıçası **Amaterasu** (imparatorluk soyu ona bağlanır); en eski metinler **Kojiki** (712) ve Nihongi; tapınak kapısı **Torii**.
 
 @@ dinler-genel | Dinler tarihinde temel kavramlar | Diğer dinler | semavi dinler; Ehl-i kitap; monoteizm; politeizm; Maniheizm |
-= Dinleri sınıflandırırken kullanılan temel kavramlar ve sınavda sorulan küçük dinler.
 @img sema/dinler_tarihi_siniflama.svg
+= Dinleri sınıflandırırken kullanılan temel kavramlar ve sınavda sorulan küçük dinler.
 - **Semavi (vahye dayalı) dinler**: Yahudilik, Hristiyanlık, İslâm. Kur'an'daki **Ehl-i kitap**: Yahudiler ve Hristiyanlar (Âl-i İmrân 64).
 - **Monoteizm**: Tek tanrı. **Politeizm**: Çok tanrı. **Panteizm**: Tanrı-evren özdeşliği.
 - **Maniheizm**: 3. yüzyılda **Mani**'nin kurduğu, ışık-karanlık ikiliğine dayanan din.

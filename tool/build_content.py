@@ -407,10 +407,16 @@ def parse_vhki(errors):
         if ln.startswith('# '):
             f = [x.strip() for x in ln[2:].split('|')]
             if len(f) == 4 and f[3].startswith('#') and len(f[3]) == 7:
-                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'c': f[3], 'b': []}
+                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'c': f[3], 'b': [], 'img': []}
                 bol.append(cur)
             continue  # diğer '# ' satırları açıklama
         if cur is None:
+            continue
+        if ln.startswith('@img '):
+            image = 'assets/' + ln[5:].strip()
+            if not (ROOT / image).exists():
+                errors.append(f'vhki görseli yok: {image}')
+            cur['img'].append(image)
             continue
         if ln.startswith('>'):
             if ornek is None:
@@ -445,7 +451,7 @@ def parse_vhki(errors):
     for b in bol:
         if not b['b']:
             errors.append('vhki bölümü boş: ' + b['id'])
-    print(f'vhki: {len(bol)} bölüm, {nq} kart')
+    print(f'vhki: {len(bol)} bölüm, {nq} kart, {sum(len(b.get("img", [])) for b in bol)} görsel')
     return bol
 
 
@@ -791,7 +797,7 @@ def main():
         byfile.setdefault(e.pop('_f'), []).append(e)
     for f in FILES:
         ents = byfile.get(f, [])
-        (OUT / f'{f}.json').write_text(json.dumps(ents, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        (OUT / f'{f}.json').write_text(json.dumps(ents, ensure_ascii=False, indent=2), encoding='utf-8')
     for e in allent.values():
         for m in LINK.finditer(e['b'] + ' ' + e['o']):
             if not m.group(1).strip().startswith('http') and m.group(1).strip() not in allent:
@@ -815,7 +821,7 @@ def main():
     (OUT / 'tahta.json').write_text(json.dumps(tahta, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'terim.json').write_text(json.dumps(build_terim(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'hikaye.json').write_text(json.dumps(parse_hikaye(tahta, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (OUT / 'vhki.json').write_text(json.dumps(parse_vhki(errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (OUT / 'vhki.json').write_text(json.dumps(parse_vhki(errors), ensure_ascii=False, indent=2), encoding='utf-8')
     tablolar = parse_tablolar(allent, qs, tahta, errors)
     (OUT / 'tablolar.json').write_text(json.dumps(tablolar, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (OUT / 'baglantilar.json').write_text(json.dumps(parse_baglantilar(allent, qs, tablolar, sinav_nolar, errors), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
