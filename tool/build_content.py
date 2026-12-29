@@ -451,7 +451,7 @@ def parse_vhki(errors):
     for b in bol:
         if not b['b']:
             errors.append('vhki bölümü boş: ' + b['id'])
-    print(f'vhki: {len(bol)} bölüm, {nq} kart')
+    print(f'vhki: {len(bol)} bölüm, {nq} kart, {sum(len(b.get("img", [])) for b in bol)} görsel')
     return bol
 
 
