@@ -77,7 +77,8 @@ void main() {
     addTearDown(tester.view.reset);
 
     await tester.pumpWidget(const MaterialApp(home: KpssScreen()));
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
 
     expect(find.text('KPSS P3 / P32 + Kaymakamlık'), findsOneWidget);
     expect(find.text('Çalışma günleri'), findsOneWidget);
@@ -87,7 +88,8 @@ void main() {
     expect(tester.takeException(), isNull);
 
     await tester.tap(find.text('2. Gün').first);
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
@@ -101,7 +103,8 @@ void main() {
     addTearDown(tester.view.reset);
 
     await tester.pumpWidget(const MaterialApp(home: KpssMulakatScreen()));
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 300));
     expect(find.text('Cevap verirken kullanacağın yöntem'), findsOneWidget);
     expect(find.text('Neden kaymakam olmak istiyorsunuz?'), findsOneWidget);
     expect(find.text('Kendini değerlendirme ölçütleri'), findsOneWidget);
