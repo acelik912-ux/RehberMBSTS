@@ -206,8 +206,10 @@ void main() {
     Future<void> checkScreen(Widget screen) async {
       navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
       await tester.pumpAndSettle();
-      expect(find.byType(Scaffold), findsWidgets);
-      final scaffold = find.byType(Scaffold).last;
+      final page = find.byWidget(screen);
+      expect(page, findsOneWidget);
+      final scaffold = find.descendant(of: page, matching: find.byType(Scaffold));
+      expect(scaffold, findsOneWidget);
       _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)), scaffold);
       navigator.pop();
       await tester.pumpAndSettle();
