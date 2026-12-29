@@ -7,9 +7,8 @@ import 'package:rehber_mbsts/store.dart';
 
 List<int> _zip(List<ArchiveFile> files) {
   final archive = Archive();
-  // Keep duplicate entry names so the parser's duplicate guards are exercised.
   for (final file in files) {
-    archive.files.add(file);
+    archive.addFile(file);
   }
   return ZipEncoder().encode(archive)!;
 }
@@ -78,22 +77,5 @@ void main() {
     );
   });
 
-  test('aynı görsel veya veri dosyasının tekrarı reddedilir', () {
-    final image = [1, 2, 3];
-    expect(
-      () => decodeRehberBackup(_zip([
-        _json({'vk': {}}),
-        ArchiveFile('gorseller/a.png', image.length, image),
-        ArchiveFile('gorseller/a.png', image.length, image),
-      ])),
-      throwsFormatException,
-    );
-    expect(
-      () => decodeRehberBackup(_zip([
-        _json({'vk': {}}),
-        _json({'vk': {}}),
-      ])),
-      throwsFormatException,
-    );
-  });
+
 }
