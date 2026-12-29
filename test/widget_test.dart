@@ -1713,13 +1713,13 @@ void gunlukEkranTestleri() {
     expect(store.read.contains(hedef), isFalse, reason: 'ezber onayı okuma kaydından bağımsız olmalı');
     await tester.tap(kutu);
     await tester.pump();
-    expect(store.visual['ez:$pzt:$hedef'], isTrue);
+    expect(store.visual['ezber:v1:$pzt:$hedef'], isTrue);
     expect(tester.widget<CheckboxListTile>(kutu).value, isTrue);
     // Checkbox callback'i Store.save() işlemini zaten başlatır. Fake-async widget
     // testinde aynı yazma zincirini runAsync ile ikinci kez beklemek deadlock
     // oluşturabilir; burada kalıcı veri şemasına girdiğini ve geri okunabildiğini doğrula.
     final kayit = Store()..replaceAllSync(store.toJson());
-    expect(kayit.visual['ez:$pzt:$hedef'], isTrue);
+    expect(kayit.visual['ezber:v1:$pzt:$hedef'], isTrue);
 
     final cumartesi = gunlukRotaHesapla(gp, pzt + 5)!;
     expect(gununEzberHedefleri(gp, cumartesi, store), gp.hafta(h).maddeler);
