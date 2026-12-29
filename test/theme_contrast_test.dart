@@ -8,6 +8,12 @@ import 'package:rehber_mbsts/baglanti.dart';
 import 'package:rehber_mbsts/content.dart';
 import 'package:rehber_mbsts/konu.dart';
 import 'package:rehber_mbsts/plan.dart';
+import 'package:rehber_mbsts/screens/backup_screen.dart' show BackupScreen;
+import 'package:rehber_mbsts/screens/cards_screen.dart' show CardsScreen;
+import 'package:rehber_mbsts/screens/gunluk_screen.dart' show GunlukScreen;
+import 'package:rehber_mbsts/screens/konu_haritasi_screen.dart' show KonuHaritasiScreen;
+import 'package:rehber_mbsts/screens/settings_screen.dart' show SettingsScreen;
+import 'package:rehber_mbsts/screens/yanlislar_screen.dart' show YanlislarScreen;
 
 double _contrast(Color a, Color b) {
   final x = a.computeLuminance();
@@ -15,6 +21,38 @@ double _contrast(Color a, Color b) {
   final hi = x > y ? x : y;
   final lo = x > y ? y : x;
   return (hi + 0.05) / (lo + 0.05);
+  testWidgets('günlük, konu haritası, yanlışlar, kartlar, ayarlar ve yedek ekranlarında yüzey kontrastı korunur', (tester) async {
+    tester.platformDispatcher.platformBrightnessTestValue = Brightness.dark;
+    addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
+
+    final tmp = Directory.systemTemp.createTempSync('rehber-all-screen-contrast');
+    store.dir = tmp;
+    store.imgDir = Directory('${tmp.path}/gorseller')..createSync();
+    store.kayitKapali = true;
+    store.replaceAllSync({'v': 1});
+
+    await tester.pumpWidget(const RehberApp());
+    await tester.pumpAndSettle();
+    final navigator = tester.state<NavigatorState>(find.byType(Navigator).first);
+
+    Future<void> checkScreen(Widget screen) async {
+      navigator.push(MaterialPageRoute<void>(builder: (_) => screen));
+      await tester.pumpAndSettle();
+      expect(find.byType(Scaffold), findsWidgets);
+      final scaffold = find.byType(Scaffold).last;
+      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)));
+      navigator.pop();
+      await tester.pumpAndSettle();
+    }
+
+    await checkScreen(const GunlukScreen());
+    await checkScreen(const KonuHaritasiScreen());
+    await checkScreen(const YanlislarScreen());
+    await checkScreen(const CardsScreen());
+    await checkScreen(const SettingsScreen());
+    await checkScreen(const BackupScreen());
+  });
+
 }
 
 void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
@@ -36,6 +74,78 @@ void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
         reason: 'Ana ekran kartında metin/zemin kontrastı 4.5:1 altında: ${text.data}',
       );
     }
+  }
+}
+
+void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme) {
+  for (final element in find.byType(Text).evaluate()) {
+    final text = element.widget as Text;
+    Color? background;
+    var faded = false;
+    element.visitAncestorElements((ancestor) {
+      final widget = ancestor.widget;
+      if (widget is Opacity && widget.opacity < 0.99) faded = true;
+      if (widget is Card) {
+        background = widget.color ?? theme.cardTheme.color ?? theme.colorScheme.surfaceContainerLow;
+        return false;
+      }
+      if (widget is Material && widget.color != null && widget.color!.alpha == 255) {
+        background = widget.color;
+        return false;
+      }
+      if (widget is Container) {
+        final decorationColor = widget.decoration is BoxDecoration
+            ? (widget.decoration as BoxDecoration).color
+            : null;
+        final color = widget.color ?? decorationColor;
+        if (color != null && color.alpha == 255) {
+          background = color;
+          return false;
+        }
+      }
+      if (widget is DecoratedBox && widget.decoration is BoxDecoration) {
+        final color = (widget.decoration as BoxDecoration).color;
+        if (color != null && color.alpha == 255) {
+          background = color;
+          return false;
+        }
+      }
+      return true;
+    });
+    if (background == null || faded) continue;
+    final inherited = DefaultTextStyle.of(element).style.color ??
+        theme.textTheme.bodyMedium?.color ??
+        theme.colorScheme.onSurface;
+    final foreground = text.style?.color ?? inherited;
+    if (foreground == null) continue;
+    final effectiveForeground = foreground.alpha == 255
+        ? foreground
+        : Color.alphaBlend(foreground, background!);
+    expect(
+      _contrast(effectiveForeground, background!),
+      greaterThanOrEqualTo(4.5),
+      reason: 'Görünen yüzeyde metin/zemin kontrastı 4.5:1 altında: ${text.data}',
+    );
+  }
+
+  for (final element in find.byType(TextField).evaluate()) {
+    final field = element.widget as TextField;
+    final decoration = field.decoration ?? const InputDecoration();
+    final background = decoration.filled == true ? decoration.fillColor : null;
+    final hint = decoration.hintText;
+    if (background == null || background.alpha != 255 || hint == null) continue;
+    final foreground = decoration.hintStyle?.color ??
+        theme.inputDecorationTheme.hintStyle?.color ??
+        theme.textTheme.bodyMedium?.color ??
+        theme.colorScheme.onSurface;
+    final effectiveForeground = foreground.alpha == 255
+        ? foreground
+        : Color.alphaBlend(foreground, background);
+    expect(
+      _contrast(effectiveForeground, background),
+      greaterThanOrEqualTo(4.5),
+      reason: 'Metin alanı ipucu kontrastı 4.5:1 altında: $hint',
+    );
   }
 }
 
