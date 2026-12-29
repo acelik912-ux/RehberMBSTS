@@ -2204,7 +2204,8 @@ void konuSorusuVeTekrarTestleri() {
     debugPrint('C6 route after first frame: ${gunlukRotaHesapla(gp, pzt)!.isler.map((x) => x.id).toList()}');
     debugPrint('C6 due repeats after first frame: ${bugunTekrarSorulari(store, pzt, testSorulari: content.questions)}');
     final adim5 = find.byKey(const ValueKey('adim-5'));
-    expect(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')), findsOneWidget);
+    debugPrint('C6 adim5 text widgets: ${find.descendant(of: adim5, matching: find.byType(Text)).evaluate().map((e) => (e.widget as Text).data).toList()}');
+    expect(find.descendant(of: adim5, matching: find.textContaining('2 yanlış sorusunun tekrarı')), findsOneWidget);
     expect(find.descendant(of: adim5, matching: find.textContaining('1 gün sonra, yine yanlışsa 3 ve 7 gün')), findsOneWidget);
     await tester.tap(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')));
     await bekle(tester);
@@ -2481,6 +2482,7 @@ void konuSorusuVeTekrarTestleri() {
     debugPrint('C14 route after first frame: ${gunlukRotaHesapla(GunlukVeri.hazir!, pzt)!.isler.map((x) => x.id).toList()}');
     debugPrint('C14 due repeats after first frame: ${bugunTekrarSorulari(store, pzt, testSorulari: content.questions)}');
     final adim5 = find.byKey(const ValueKey('adim-5'));
+    debugPrint('C14 adim5 text widgets: ${find.descendant(of: adim5, matching: find.byType(Text)).evaluate().map((e) => (e.widget as Text).data).toList()}');
     expect(find.descendant(of: adim5, matching: find.textContaining('yanlış sorusunun tekrarı')), findsOneWidget,
         reason: 'tekrar adımı, zamanı gelen yanlış soru çalışmasını göstermeli');
     expect(find.descendant(of: adim5, matching: find.textContaining('Bunların 15 tanesi eski yanlış.')), findsOneWidget);
