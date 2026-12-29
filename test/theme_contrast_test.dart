@@ -45,8 +45,11 @@ void _expectCardTextContrast(WidgetTester tester, ThemeData theme) {
   }
 }
 
-void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme) {
-  for (final element in find.byType(Text).evaluate()) {
+void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme, Finder surface) {
+  // Only inspect the active screen. Previous routes remain mounted beneath
+  // Navigator.push and must not leak their text into this screen's audit.
+  final scopedTexts = find.descendant(of: surface, matching: find.byType(Text));
+  for (final element in scopedTexts.evaluate()) {
     final text = element.widget as Text;
     var backgrounds = <Color>[];
     var faded = false;
@@ -106,7 +109,8 @@ void _expectVisibleSurfaceTextContrast(WidgetTester tester, ThemeData theme) {
     }
   }
 
-  for (final element in find.byType(TextField).evaluate()) {
+  final scopedFields = find.descendant(of: surface, matching: find.byType(TextField));
+  for (final element in scopedFields.evaluate()) {
     final field = element.widget as TextField;
     final decoration = field.decoration ?? const InputDecoration();
     final background = decoration.filled == true ? decoration.fillColor : null;
@@ -204,7 +208,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(Scaffold), findsWidgets);
       final scaffold = find.byType(Scaffold).last;
-      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)));
+      _expectVisibleSurfaceTextContrast(tester, Theme.of(tester.element(scaffold)), scaffold);
       navigator.pop();
       await tester.pumpAndSettle();
     }
