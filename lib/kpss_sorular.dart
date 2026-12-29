@@ -69,4 +69,5 @@ const kpssSorulari=<KpssSoru>[
  KpssSoru('mal4','maliye-gelir','Vergiyi harçtan ayıran özellik hangisidir?',["Verginin karşılıksız ve zorunlu olması","Harçların gönüllü olması","Verginin hizmet karşılığı olması","Harçların borç olması"],0,'Vergi belirli bir hizmetin doğrudan karşılığı olmaksızın alınır.'),
  KpssSoru('mal5','maliye-gider-borc','Emekli aylıkları hangi harcama türüdür?',["Yatırım","Transfer","Sabit sermaye","Mal alımı"],1,'Emekli aylığı transfer harcamasıdır.'),
  KpssSoru('yon3','kamu-yonetim','Yönetim biliminin temel işlevlerinden biri hangisidir?',["Planlama","Yargılama","Kanun iptali","Seçim sayımı"],0,'Planlama yönetimin temel işlevlerinden biridir.'),
+ KpssSoru('yon4','kamu-yonetim-denetim','Sayıştayın temel denetim görevi aşağıdakilerden hangisidir?',['Kamu idarelerinin gelir, gider ve mallarını TBMM adına denetlemek','Ceza mahkemelerinin kararlarını temyiz etmek','Belediye başkanlarını doğrudan atamak','Kanun tekliflerini kabul etmek'],0,'Sayıştay kamu idarelerinin gelir, gider ve mallarını TBMM adına denetler; kamu kaynaklarının hukuka uygun ve etkili kullanımını denetim alanına alır.'),
 ];
