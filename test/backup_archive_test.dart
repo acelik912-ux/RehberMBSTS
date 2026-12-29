@@ -78,4 +78,50 @@ void main() {
   });
 
 
+
+  test('yeni yedek tüm Store alanlarını ve görsel baytlarını birebir geri getirir', () {
+    final data = {
+      'v': 1,
+      'notes': [
+        {'id': 'n1', 'e': 'entry-1', 't': 'Özel not', 'i': ['not.png'], 'c': 123}
+      ],
+      'custom': [],
+      'overrides': {'entry-1': 'Düzenlenmiş metin'},
+      'cards': {'entry-1': {'b': 3, 'd': 20000}},
+      'fav': ['entry-1'],
+      'read': ['entry-1'],
+      'qw': {'soru-hash': 2},
+      'hist': ['entry-1'],
+      'tts': 0.65,
+      'ttsv': 'voice-1',
+      'rem': {'on': true, 'h': 7, 'm': 15},
+      'dnm': [],
+      'snv': {'1': [0, 2, -1]},
+      'wc': {'kelime|1': {'b': 2, 'd': 20001}},
+      'att': {'entry-1': ['not.png']},
+      'bb': {},
+      'vk': {
+        'ez:123:abdest': true,
+        'ezber:v1:123:abdest': true,
+        'saray:tur-1|2': false,
+      },
+    };
+    final image = [9, 8, 7, 6, 5];
+    final original = Store()..replaceAllSync(data);
+    final archiveBytes = _zip([
+      _json(original.toJson()),
+      ArchiveFile('gorseller/not.png', image.length, image),
+    ]);
+
+    final decoded = decodeRehberBackup(archiveBytes);
+    final restored = Store()..replaceAllSync(decoded.data);
+
+    expect(restored.toJson(), equals(original.toJson()));
+    expect(decoded.images, equals({'not.png': image}));
+    expect(restored.notes.single.text, 'Özel not');
+    expect(restored.cards['entry-1']?.box, 3);
+    expect(restored.visual['ez:123:abdest'], isTrue);
+    expect(restored.visual['ezber:v1:123:abdest'], isTrue);
+  });
+
 }
