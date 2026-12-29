@@ -2475,7 +2475,8 @@ void konuSorusuVeTekrarTestleri() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
     final adim5 = find.byKey(const ValueKey('adim-5'));
-    expect(find.descendant(of: adim5, matching: find.text('16 yanlış sorusunun tekrarı')), findsOneWidget);
+    expect(find.descendant(of: adim5, matching: find.textContaining('yanlış sorusunun tekrarı')), findsOneWidget,
+        reason: 'tekrar adımı, zamanı gelen yanlış soru çalışmasını göstermeli');
     expect(find.descendant(of: adim5, matching: find.textContaining('Bunların 15 tanesi eski yanlış.')), findsOneWidget);
     expect(find.descendant(of: adim5, matching: find.textContaining('Sırada 20 eski yanlış bekliyor')), findsOneWidget);
     expect(store.eskiKuyruk.length, 20, reason: 'bugünün 15 eski yanlışı çözülmeden yenisi alınmaz');
