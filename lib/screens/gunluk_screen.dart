@@ -173,7 +173,18 @@ List<String> tekrarTestKimlikleri(List<String> ids) {
 /// tekrara girer.
 void gunlukIlkAcilis(int gun) {
   store.gunlukBaslat(gun);
-  GunlukVeri.yukle().then((gp) => eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions));
+  // Plan zaten bellekteyse tekrarları aynı karede hesapla; değilse yükleme bitince ekranı yenile.
+  // Aksi hâlde ilk çizimde eski yanlışlar görünmez ve ListenableBuilder yeni durumu hiç fark etmez.
+  final hazir = GunlukVeri.hazir;
+  if (hazir != null) {
+    eskiYanlislariPlanla(store, hazir.agac, gun, testSorulari: content.questions);
+    store.notifyListeners();
+    return;
+  }
+  GunlukVeri.yukle().then((gp) {
+    eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions);
+    store.notifyListeners();
+  });
 }
 
 /// İşin ilgili ekranını açar; dönünce çağıran ekran yeniden hesaplar.
