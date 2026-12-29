@@ -1,11 +1,23 @@
+import 'dart:convert';
+
+import 'package:archive/archive.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:rehber_mbsts/screens/gunluk_screen.dart';
 import 'package:rehber_mbsts/store.dart';
 
+Map<String, dynamic> _zipYedekGidisDonus(Map<String, dynamic> data) {
+  final archive = Archive();
+  final bytes = utf8.encode(jsonEncode(data));
+  archive.addFile(ArchiveFile('rehber_veri.json', bytes.length, bytes));
+  final zip = ZipEncoder().encode(archive)!;
+  final decoded = ZipDecoder().decodeBytes(zip);
+  final file = decoded.files.firstWhere((f) => f.name == 'rehber_veri.json');
+  return jsonDecode(utf8.decode(file.content as List<int>)) as Map<String, dynamic>;
+}
+
 void main() {
   test('eski biçimli yedek yüklenir, onay yeni anahtara taşınır ve eski anahtar korunur', () {
-    final store = Store()
-      ..replaceAllSync({
+    final eskiYedek = _zipYedekGidisDonus({
         'v': 1,
         'vk': {
           'ez:123:abdest': true,
@@ -13,8 +25,8 @@ void main() {
           'dl:selam-1:0': false,
           'kd:namaz:c': true,
         },
-      })
-      ..kayitKapali = true;
+      });
+    final store = Store()..replaceAllSync(eskiYedek)..kayitKapali = true;
 
     expect(ezberTamamlandi(store, 123, 'abdest'), isTrue);
     expect(store.visual['ez:123:abdest'], isTrue, reason: 'eski anahtar silinmemeli');
@@ -35,7 +47,7 @@ void main() {
         'sy:1:4': true,
       });
 
-    final yedek = source.toJson();
+    final yedek = _zipYedekGidisDonus(source.toJson());
     final restored = Store()..replaceAllSync(yedek);
 
     expect(restored.visual, equals(source.visual));
