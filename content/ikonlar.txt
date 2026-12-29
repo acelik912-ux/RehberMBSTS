@@ -1,6 +1,7 @@
 # Her madde için küçük görsel (emoji) ve tek satırlık görsel ipucu.
 # Biçim: id | emoji | ipucu
 fikih-usulu | 🧭 | Hükmün pusulası: deliller ve yöntem
+fikih-ilmi | ⚖️ | Fıkıh: amelî hükümleri bilme ve açıklama
 ser-i-hukum | ⚖️ | Allah'ın kullarına yönelik hitabı
 teklifi-hukum | 📋 | Emir, yasak, serbestlik: farzdan harama
 vazi-hukum | 🔗 | Sebep, şart, mâni' bağlantısı
