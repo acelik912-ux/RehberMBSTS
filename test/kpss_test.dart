@@ -84,19 +84,22 @@ void main() {
 
     expect(find.text('KPSS P3 / P32 + Kaymakamlık'), findsOneWidget);
     expect(find.text('Çalışma günleri'), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('1. Gün').first, 250, scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(find.text('1. Gün').first);
+    await tester.pumpAndSettle();
     expect(find.text('1. Gün').first, findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Bugünün dersleri'), 350, scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(find.text('Bugünün dersleri'));
+    await tester.pumpAndSettle();
     expect(find.text('Gün 1 · Pazartesi'), findsOneWidget);
     expect(find.text('Bugünün dersleri'), findsOneWidget);
     expect(find.text('KONU ANLATIMI'), findsWidgets);
     expect(tester.takeException(), isNull);
 
-    await tester.scrollUntilVisible(find.text('2. Gün').first, 350, scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(find.text('2. Gün').first);
+    await tester.pumpAndSettle();
     await tester.tap(find.text('2. Gün').first);
-    await tester.pump();
-    await tester.pump(const Duration(milliseconds: 300));
-    await tester.scrollUntilVisible(find.text('Gün 2 · Salı'), 350, scrollable: find.byType(Scrollable).first);
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('Gün 2 · Salı'));
+    await tester.pumpAndSettle();
     expect(find.text('Gün 2 · Salı'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
