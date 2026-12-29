@@ -808,6 +808,9 @@ class Store extends ChangeNotifier {
   }
 
   // ---------------- akıllı günlük çalışma ----------------
+  /// Ekranlar, bellekte güncellenen günlük çalışma verisini yeniden çizsin.
+  void degisiklikBildir() => notifyListeners();
+
   /// O günün kaydı (yoksa açılır).
   GunKaydi gunKaydi([int? gun]) => gunluk.putIfAbsent(gun ?? today(), () => GunKaydi());
 
