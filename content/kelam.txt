@@ -1,4 +1,5 @@
 @@ kelam | Kelam ilmi | Temel kavramlar | ilm-i kelâm; akaid; usûlü'd-dîn |
+@img sema/kelam_ana_harita.svg
 = İslam inanç esaslarını akli ve nakli delillerle açıklayıp savunan, itirazlara cevap veren ilim.
 Adının "kelâm" (söz) olması, en çok tartışılan konunun Allah'ın kelâm sıfatı ([[halku-l-kuran]]) olmasına ya da tartışma (cedel) yöntemine bağlanır.
 ## Konuları
@@ -11,6 +12,7 @@ Temel inanç esaslarını bilmek herkese farz-ı ayındır; kelam ilminde derinl
 > Kelamda siyasi olayların etkisi: Hz. Osman'ın şehadeti, [[cemel]], [[siffin]] ve [[tahkim]] → iman-amel, [[kader]], hilafet ve [[murtekib-i-kebire]] tartışmalarını doğurdu.
 
 @@ mesail-vesail | Mesâil ve vesâil | Temel kavramlar | cevher; araz; sebr ve taksim | 2026
+@img sema/kelam_ana_harita.svg
 = Mesâil: kelamın asıl inanç konuları; vesâil: bu konuları kanıtlamak için gereken araç bilgiler.
 - **Mesâil**: Allah'ın varlığı ve sıfatları, peygamberlik, ahiret (meâd), [[imamet]] gibi konular.
 - **Vesâil**: Bilginin kaynakları, **cevher ve araz** (varlığın parçalanamaz en küçük birimi ve ona ilişen nitelikler), **sebr ve taksim** (ihtimalleri sıralayıp tek tek eleme yöntemi), mantık kuralları.
@@ -18,8 +20,8 @@ Temel inanç esaslarını bilmek herkese farz-ı ayındır; kelam ilminde derinl
 %% Mesâil = **mesele** (ne?) · Vesâil = **vasıta** (nasıl kanıtlarım?).
 
 @@ varlik-delilleri | Allah'ın varlığının delilleri (genel bakış) | Allah'ın varlığının delilleri | deliller; isbât-ı vâcib; Allah'ın varlığı | 2023,2024,2026
-= Kelamcıların, filozofların ve Kur'an'ın Allah'ın varlığını ve birliğini göstermek için kullandığı akli ve fıtri delillerin toplu haritası.
 @img sema/varlik_delilleri.png
+= Kelamcıların, filozofların ve Kur'an'ın Allah'ın varlığını ve birliğini göstermek için kullandığı akli ve fıtri delillerin toplu haritası.
 ## Tek bakışta
 - [[hudus-delili|Hudûs]]: Âlem sonradan oldu → bir muhdisi var. (kelamcılar)
 - [[imkan-delili|İmkân]]: Âlem mümkin → Vâcibü'l-vücûd gerekir. (Fârâbî, İbn Sînâ)
@@ -37,6 +39,7 @@ Temel inanç esaslarını bilmek herkese farz-ı ayındır; kelam ilminde derinl
 %% Kod: "**HİGİ TFKA**" → Hudûs, İmkân, Gaye, İhtirâ, Temânu', Fıtrat, Kabûl-i âmme, Ahlak.
 
 @@ hudus-delili | Hudûs delili | Allah'ın varlığının delilleri | | 2024
+@img sema/kelam_ana_harita.svg
 = Âlemin sonradan var olduğunu (hâdis), sonradan olan her şeyin bir var edicisi (muhdis) bulunması gerektiğini söyleyen delil.
 ## Akıl yürütme
 - Âlem değişir; değişen her şey sonradan olmuştur.
@@ -49,6 +52,7 @@ Kelamcıların en çok kullandığı delildir; [[mesail-vesail|cevher–araz]] t
 Bkz. [[varlik-delilleri]].
 
 @@ imkan-delili | İmkân delili | Allah'ın varlığının delilleri | vâcibü'l-vücûd |
+@img sema/kelam_ana_harita.svg
 = Varlığı da yokluğu da mümkün olan şeylerin, varlığı zorunlu (vâcib) bir varlığa muhtaç olduğunu söyleyen delil.
 Varlıklar üçe ayrılır: **vâcib** (olmaması düşünülemez: Allah), **mümkin** (olabilir de olmayabilir de: âlem), **mümteni'** (olması imkânsız). Mümkin bir şeyi var olmaya tercih eden bir sebep gerekir; bu da Vâcibü'l-vücûd'dur.
 Özellikle Fârâbî ve **İbn Sînâ** geliştirdi; Gazzâlî sonrası kelamcılar (Fahreddin Râzî vb.) de kullandı.
@@ -57,6 +61,7 @@ Varlıklar üçe ayrılır: **vâcib** (olmaması düşünülemez: Allah), **mü
 Bkz. [[varlik-delilleri]].
 
 @@ gaye-nizam | Gaye ve nizam (inâyet) delili | Allah'ın varlığının delilleri | inâyet delili; düzen delili | 2026
+@img sema/kelam_ana_harita.svg
 = Evrendeki düzen, uyum ve amaçlılığın bilinçli bir yaratıcıyı gösterdiğini söyleyen delil.
 > 2026 sorusu: Gazzâlî'nin "herkesin yararlandığı su" örneği → gaye-nizam delili.
 Kur'an'da göklerin, yerin, gece-gündüzün düzenine dikkat çeken ayetler bu delile örnektir.
@@ -66,6 +71,7 @@ Kur'an'da göklerin, yerin, gece-gündüzün düzenine dikkat çeken ayetler bu 
 Bkz. [[varlik-delilleri]].
 
 @@ temanu | Temânu' delili | Allah'ın varlığının delilleri | | 2023
+@img sema/kelam_ana_harita.svg
 = Birden fazla ilah olsaydı iradeleri çatışır ve âlemin düzeni bozulurdu diyerek Allah'ın birliğini (vahdaniyet) kanıtlayan delil.
 **Kök:** "birbirine engel olmak".
 Dayanağı: "Eğer yerde ve gökte Allah'tan başka ilahlar olsaydı ikisi de bozulup gitmişti" (Enbiyâ 22); İsrâ 42.
@@ -75,11 +81,13 @@ Dayanağı: "Eğer yerde ve gökte Allah'tan başka ilahlar olsaydı ikisi de bo
 Bkz. [[varlik-delilleri]].
 
 @@ kabul-i-amme | Kabûl-i âmme delili | Allah'ın varlığının delilleri | consensus gentium |
+@img sema/varlik_delilleri.png
 = Tarih boyunca bütün toplumların bir yaratıcıya inanmış olmasını Allah'ın varlığına delil sayan görüş.
 Bilinen hiçbir toplumun bir yüce varlık inancı olmadan yaşamadığı söylenir; "Tapınaksız şehir görülmemiştir" sözü bu delilin özetidir.
 Yakın deliller: [[fitrat-delili|fıtrat]] ve [[ahlak-delili|ahlak]]. Bkz. [[varlik-delilleri]].
 
 @@ ihtira-delili | İhtirâ delili | Allah'ın varlığının delilleri | yaratma delili; ihtirâ' |
+@img sema/varlik_delilleri.png
 = Varlıkların, özellikle hayatın ve canlıların yoktan ve örneksiz yaratılmış olmasından Allah'ın varlığına ulaşan delil.
 **Kök:** "icat etmek, benzeri olmadan yaratmak".
 - İbn Rüşd'e göre Kur'an'ın [[gaye-nizam|inâyet]] ile birlikte kullandığı iki temel delilden biridir.
@@ -89,6 +97,7 @@ Yakın deliller: [[fitrat-delili|fıtrat]] ve [[ahlak-delili|ahlak]]. Bkz. [[var
 Bkz. [[varlik-delilleri]].
 
 @@ fitrat-delili | Fıtrat delili | Allah'ın varlığının delilleri | inanma ihtiyacı; elest |
+@img sema/varlik_delilleri.png
 = İnsanın yaratılışında bir yaratıcıya inanma ve O'na sığınma eğilimi bulunduğunu, bunun sonradan öğretilmediğini söyleyen delil.
 - **Rûm 30**: Allah'ın insanları üzerinde yarattığı fıtrat.
 - **A'râf 172**: "Ben sizin Rabbiniz değil miyim?" sorusuna "Evet" denmesi (elest bezmi).
@@ -97,12 +106,14 @@ Bkz. [[varlik-delilleri]].
 Bkz. [[kabul-i-amme]], [[varlik-delilleri]].
 
 @@ ahlak-delili | Ahlak delili | Allah'ın varlığının delilleri | vicdan delili; Kant |
+@img sema/varlik_delilleri.png
 = İnsandaki evrensel ahlak yasasının ve iyiliğin karşılık bulma beklentisinin, bir yasa koyucuyu ve ahireti gerektirdiğini söyleyen delil.
 - Batı düşüncesinde **Kant** ile özdeşleşir: Teorik akıl Allah'ın varlığını ispat edemez ama ahlak (pratik akıl) Allah'ın varlığını ve ruhun ölümsüzlüğünü zorunlu olarak kabul eder.
 - Vicdanın iyiyi emredip kötüyü yasaklaması, bu sesin kaynağı sorusunu doğurur.
 Bkz. [[varlik-delilleri]].
 
 @@ sifatlar | Zâtî (selbî) sıfatlar | Sıfatlar | vücûd; kıdem; bekâ; vahdâniyet; muhâlefetün li'l-havâdis; kıyâm bi-nefsihî | 2024
+@img sema/kelam_ana_harita.svg
 = Allah'ın zatına ait olup O'na yakışmayanları nefyeden altı sıfat.
 ## "Vukubu Var Mı Kı?"
 - **Vücûd**: Var olması.
@@ -115,6 +126,7 @@ Bkz. [[varlik-delilleri]].
 Ayrıca: [[subuti-sifatlar]].
 
 @@ subuti-sifatlar | Sübûtî sıfatlar | Sıfatlar | hayat; ilim; sem'; basar; irâde; kudret; kelâm; tekvîn |
+@img sema/kelam_ana_harita.svg
 = Allah'ın zatına ilave olarak varlıkları sabit, kemal bildiren sıfatları.
 ## "Hiç Sebebsiz İkna Ket" — 8 sıfat
 **Ha**yat · **İ**lim · **Se**m' (işitme) · **Ba**sar (görme) · **İ**râde · **K**udret · **Ke**lâm · **T**ekvîn.
@@ -123,11 +135,13 @@ Ayrıca: [[subuti-sifatlar]].
 - Kelâm sıfatının yaratılmış olup olmadığı tartışması: [[halku-l-kuran]].
 
 @@ tekvin | Tekvîn | Sıfatlar | |
+@img sema/kelam_ana_harita.svg
 = Allah'ın var etme (yaratma) sıfatı.
 Mâtürîdîlere göre tekvîn ezelî ve ayrı bir sübûtî sıfattır; yaratılmış olan (mükevven) ise sonradan olandır. Eş'arîler bunu ayrı bir sıfat saymaz, kudret sıfatının taalluku olarak görür.
 Bkz. [[maturidilik]], [[subuti-sifatlar]].
 
 @@ iman | İman | İman | tasdik; ikrar; icmâlî iman; tafsîlî iman; taklidî iman; tahkikî iman | 2023
+@img sema/kelam_ana_harita.svg
 = Hz. Peygamber'in Allah'tan getirdiği kesin olarak bilinen esasları kalple tasdik etmek.
 ## Ekollere göre tanım
 - **[[maturidilik|Mâtürîdî]]** ve Ebû Hanîfe: İman kalple tasdiktir; dil ile ikrar, dünyada Müslüman muamelesi görmek içindir. Amel imanın parçası değildir.
@@ -141,6 +155,7 @@ Bkz. [[maturidilik]], [[subuti-sifatlar]].
 - **Tahkikî**: Delilleriyle bilerek inanmak.
 
 @@ mutezile | Mu'tezile | Kelam ekolleri | Mutezile; Ehlü'l-adl ve't-tevhîd; Kaderiyye | 2023
+@img sema/kelam_ekolleri.png
 = II/VIII. yüzyılın başında Basra'da doğan, akla öncelik veren ve beş esas (usûl-i hamse) üzerine kurulan kelam ekolü.
 ## Doğuşu
 Hasan-ı Basrî'nin derslerinde büyük günah işleyenin durumu sorulunca **[[vasil-b-ata|Vâsıl b. Atâ]]**, "Ne mümindir ne kâfir, ikisi arasında bir yerdedir" dedi ve meclisten ayrıldı (i'tizâl = ayrılmak). Hasan-ı Basrî'nin "Bizden ayrıldı" sözü ekole adını verdi.
@@ -158,9 +173,9 @@ Bkz. ayrıntılı: [[usul-i-hamse]]
 ## Altın çağı ve düşüşü
 Abbâsî halifesi [[memun]] döneminde devlet desteği aldı ve [[mihne]] uygulandı. Mihnenin baskıcı yüzü, Mutezile'nin halk gözünde itibarını yitirmesine yol açtı. Mütevekkil döneminde (232/847 sonrası) destek kesildi; IV. yüzyıldan itibaren [[esarilik]] ve [[maturidilik]] öne çıktı.
 !! 2023 tuzağı: "Mihneye zemin hazırlaması" Mutezile'nin **olumlu katkılarından sayılmaz**. Olumlu katkıları: akli delillere önem vermesi, felsefi akımlara karşı İslam'ı savunması, kelam terminolojisini geliştirmesi.
-@img sema/kelam_ekolleri.png
 
 @@ usul-i-hamse | Usûl-i hamse (Mutezile'nin 5 esası) | Kelam ekolleri | beş esas |
+@img sema/mutezile_usul_hamse.svg
 = Mutezile'yi diğer ekollerden ayıran ve bir kişinin Mutezilî sayılması için kabul etmesi gereken beş ilke.
 %% Kod: "TAV-ME" → **T**evhid, **A**dl, **V**a'd-vaîd, **Me**nzile, **E**mr bi'l-ma'rûf → "TAVla MEydanı".
 ## Beşinin özü ve "nereye götürdüğü"
@@ -172,6 +187,7 @@ Abbâsî halifesi [[memun]] döneminde devlet desteği aldı ve [[mihne]] uygula
 > İlk ikisi ilâhiyyât (Allah) konusu, ortadaki ikisi ahiret ve iman, sonuncusu toplum ve siyasetle ilgilidir.
 
 @@ tevhid-mutezile | Tevhid (Mutezile anlayışı) | Kelam ekolleri | sıfatların nefyi |
+@img sema/mutezile_usul_hamse.svg
 = Mutezile'ye göre Allah'ın birliğini korumak için O'nun zatından ayrı ezelî sıfatlar kabul etmemek.
 ## Mantığı
 Eğer Allah'ın ilim, kudret, kelâm gibi sıfatları zatından ayrı ve ezelî olsaydı, Allah'la birlikte başka ezelî varlıklar da olurdu; bu "birden çok kadîm" (taaddüd-i kudemâ) demektir ve tevhide aykırıdır. Bu yüzden Allah "zatıyla bilir, zatıyla güç yetirir" derler.
@@ -182,6 +198,7 @@ Eğer Allah'ın ilim, kudret, kelâm gibi sıfatları zatından ayrı ve ezelî 
 Ehl-i sünnete göre ise sıfatlar "ne zatın aynıdır ne de gayrıdır"; ezelîdir ve zatla birlikte vardır ([[sifatlar]], [[subuti-sifatlar]]).
 
 @@ adl | Adl (Mutezile) | Kelam ekolleri | adalet ilkesi; halku'l-ef'âl; hüsün-kubuh; aslah |
+@img sema/mutezile_usul_hamse.svg
 = Mutezile'nin ikinci esası: Allah adildir, kötülük yapmaz, kuluna zulmetmez ve onu yapmadığı bir şeyden sorumlu tutmaz.
 ## İnsanlar ne demek istiyor?
 Mutezile şöyle akıl yürütür: Eğer insanın işlediği kötülükleri (inkâr, zulüm) de Allah yaratıyorsa, sonra o insanı cezalandırması **adaletsizlik** olur. Adil bir Allah bunu yapmaz. O halde:
@@ -197,6 +214,7 @@ Mutezile şöyle akıl yürütür: Eğer insanın işlediği kötülükleri (ink
 !! Hadis usulündeki ravinin "[[adalet]]i" ile karıştırma.
 
 @@ vad-vaid | el-Va'd ve'l-vaîd | Kelam ekolleri | vaat ve tehdit |
+@img sema/mutezile_usul_hamse.svg
 = Mutezile'nin üçüncü esası: Allah müminlere verdiği sevap vaadinden de günahkârlara yönelik ceza tehdidinden de dönmez.
 ## Sonuçları
 - Tövbe etmeden ölen büyük günahkâr, ebedî olarak cehennemde kalır (ama kâfirden hafif azap görür).
@@ -205,6 +223,7 @@ Mutezile şöyle akıl yürütür: Eğer insanın işlediği kötülükleri (ink
 Ehl-i sünnet ise Allah'ın dilerse büyük günahkârı affedebileceğini ve şefaatin büyük günahkârlara da olacağını söyler.
 
 @@ menzile | el-Menzile beyne'l-menzileteyn | Kelam ekolleri | iki yer arasında bir yer; fâsık |
+@img sema/mutezile_usul_hamse.svg
 = Mutezile'ye göre büyük günah işleyen Müslüman ne mümindir ne kâfir; ikisi arasında bir yerdedir (fâsıktır).
 Mutezile'nin doğuşuna sebep olan görüştür ([[vasil-b-ata]]).
 ## Üç farklı cevap — [[murtekib-i-kebire]] tartışması
@@ -213,20 +232,24 @@ Mutezile'nin doğuşuna sebep olan görüştür ([[vasil-b-ata]]).
 - **[[murcie|Mürcie]]** ve Ehl-i sünnet: **Mümin**dir (günahkâr mümin); ahiretteki durumu Allah'a kalmıştır.
 
 @@ emr-bil-maruf | Emr bi'l-ma'rûf nehy ani'l-münker | Kelam ekolleri | |
+@img sema/mutezile_usul_hamse.svg
 = İyiliği emretmek, kötülükten alıkoymak; Mutezile'de gerekirse zalim yöneticiye karşı güç kullanmayı da içeren beşinci esas.
 Bütün Müslümanlar bu ilkeyi kabul eder; Mutezile'yi ayıran, onu bir **inanç esası** sayması ve siyasi alanda isyanı da meşru görebilmesidir.
 > Mutezile, iktidarla birleştiğinde bu ilkeyi kendi görüşünü devlet eliyle yaymak için de kullandı → [[mihne]].
 
 @@ vasil-b-ata | Vâsıl b. Atâ | Kelam ekolleri | |
+@img sema/kelam_firkalar_ve_tarih.svg
 = Mutezile'nin kurucusu kabul edilen Basralı âlim (ö. 131/748).
 Hocası Hasan-ı Basrî'nin meclisinde büyük günah işleyenin "iki yer arasında" olduğunu söyleyip ayrıldı ([[menzile]]). Arkadaşı Amr b. Ubeyd ile birlikte [[mutezile]]nin temelini attı.
 
 @@ kadi-abdulcebbar | Kadı Abdülcebbâr | Kelam ekolleri | | 2024
+@img sema/kelam_firkalar_ve_tarih.svg
 = Basra Mutezile ekolünün son büyük temsilcisi (ö. 415/1025).
 Eserleri: el-Muğnî (Mutezile kelamının ansiklopedisi), Şerhu'l-Usûli'l-hamse ([[usul-i-hamse]]), **Müteşâbihü'l-Kur'ân** ve **Tenzîhü'l-Kur'ân ani'l-metâin**.
 > 2024 sorusu: Akılcı yöntemle müteşâbih ayetleri **yorumlar**; onlardan kaçınmaz. Bkz. [[muhkem-mutesabih]].
 
 @@ mihne | Mihne | Kelam ekolleri | Mihne olayı; mihnet; engizisyon | 2023
+@img sema/kelam_firkalar_ve_tarih.svg
 = Abbâsî halifesi Me'mûn'un 218/833'te başlattığı, âlim ve kadıları "Kur'an yaratılmıştır" görüşünü kabul etmeye zorlayan resmî sorgulama süreci.
 **Kelime anlamı**: "Sınama, imtihan; sıkıntı." Batı kaynaklarında "İslam engizisyonu" diye de anılır.
 ## Nasıl başladı?
@@ -248,6 +271,7 @@ Eserleri: el-Muğnî (Mutezile kelamının ansiklopedisi), Şerhu'l-Usûli'l-ham
 > Kaynak: TDV İslâm Ansiklopedisi, "Mihne", "İbn Ebû Duâd", "Ahmed b. Nasr el-Huzâî" maddeleri; Arslan–Yavuz, "Mihne Sonrası Sünni Düşüncede Kırılma" (RTEÜ İlahiyat Fak. Dergisi, 2022).
 
 @@ halku-l-kuran | Halku'l-Kur'ân | Kelam ekolleri | Kur'an'ın yaratılmışlığı; kelâm sıfatı | 2023,2026
+@img sema/kelam_firkalar_ve_tarih.svg
 = Kur'an'ın (Allah'ın kelâmının) yaratılmış (mahlûk) olup olmadığı tartışması.
 ## Görüşler
 - **[[mutezile]]**: Allah'ın zatından ayrı ezelî sıfat yoktur ([[tevhid-mutezile]]); Kur'an sonradan yaratılmış bir sözdür.
@@ -258,11 +282,13 @@ Halife [[memun]] bu görüşü devlet politikası yaptı → [[mihne]].
 > 2023: Hz. İsa'nın özü (kelime/ilahi söz) tartışmasıyla benzerliği soruldu. 2026: Kelamda siyasi olayların **en az** etkilediği konu sorulduğunda cevap buydu (felsefi-teolojik kökenli).
 
 @@ memun | Me'mûn | Kelam ekolleri | Abbâsî halifesi Me'mûn; Beytü'l-hikme |
+@img sema/kelam_firkalar_ve_tarih.svg
 = Mutezile'yi destekleyen ve [[mihne]]yi başlatan Abbâsî halifesi (hilafeti 198–218/813–833).
 Hârûnürreşîd'in oğludur. Beytü'l-hikme'yi geliştirdi; Grekçe felsefe ve bilim eserlerinin Arapçaya çevirisi bu dönemde hızlandı. [[halku-l-kuran|Halku'l-Kur'an]] görüşünü devletin resmî görüşü yaptı.
 Bkz. [[abbasiler]].
 
 @@ esarilik | Eş'arîlik | Kelam ekolleri | Eş'arî; Ebü'l-Hasen el-Eş'arî | 2026
+@img sema/kelam_ekolleri.png
 = Ebü'l-Hasen el-Eş'arî'nin (ö. 324/935-36) kurduğu, nakli esas alıp akli delillerle destekleyen Ehl-i sünnet kelam ekolü.
 ## Doğuşu
 Eş'arî kırk yaşına kadar Mutezilî idi (hocası Cübbâî). Mutezile'den ayrılıp Ehl-i hadisin görüşlerini kelam yöntemiyle savundu.
@@ -274,9 +300,9 @@ Eş'arî kırk yaşına kadar Mutezilî idi (hocası Cübbâî). Mutezile'den ay
 - Sübûtî sıfatlar yedidir; [[tekvin]] ayrı sıfat değildir.
 ## Temsilcileri
 Bâkıllânî, İbn Fûrek, İsferâyînî, Abdülkâhir el-Bağdâdî, Cüveynî, [[gazali]], Fahreddin Râzî.
-@img sema/kelam_ekolleri.png
 
 @@ maturidilik | Mâtürîdîlik | Kelam ekolleri | Mâtürîdî; Ebû Mansûr el-Mâtürîdî; Kitâbü't-Tevhîd | 2023,2024,2026
+@img sema/kelam_ekolleri.png
 = Ebû Mansûr el-Mâtürîdî'nin (ö. 333/944) Semerkant'ta kurduğu, akıl ile nakli dengeleyen Hanefî çizgisindeki Ehl-i sünnet kelam ekolü.
 ## Temel görüşleri
 - **Akıl–nakil uzlaşısı**: Akıl, iyi ve kötünün bir kısmını vahiyden önce bilebilir; Allah'ın varlığını bilmek akılla da gereklidir (2026).
@@ -289,11 +315,13 @@ Bâkıllânî, İbn Fûrek, İsferâyînî, Abdülkâhir el-Bağdâdî, Cüveyn�
 > Türk dünyasında yaygın olan itikadi mezheptir; fıkıhta [[hanefi]] mezhebiyle birlikte anılır.
 
 @@ kesb | Kesb | Kader ve insan fiilleri | |
+@img sema/kelam_firkalar_ve_tarih.svg
 = Eş'arîlere göre: fiili Allah yaratır, insan ise onu kazanır (kesb eder) ve bundan sorumlu olur.
 İnsanın fiile yönelmesiyle Allah o anda fiili ve gücü yaratır; insanın payı bu yönelme/kazanmadır. Mâtürîdîler bunu **cüz'î irade** kavramıyla açıklar. Mutezile ise kulun fiilini kendisinin yarattığını söyler ([[adl]]).
 Bkz. [[kader]].
 
 @@ kader | Kader ve kaza | Kader ve insan fiilleri | cebir; cüz'î irade; Kaderiyye; Cebriyye |
+@img sema/kelam_ana_harita.svg
 = Allah'ın olacak her şeyi ezelde bilip takdir etmesi (kader) ve vakti gelince yaratması (kaza).
 ## Uç görüşler ve orta yol
 - **Cebriyye ([[cehmiyye]])**: İnsanın iradesi yoktur; rüzgârdaki yaprak gibidir.
@@ -301,15 +329,18 @@ Bkz. [[kader]].
 - **Ehl-i sünnet**: Fiili Allah yaratır, insan seçer ve sorumludur — Eş'arî'de [[kesb]], Mâtürîdî'de cüz'î irade.
 
 @@ illiyet | İlliyet (nedensellik) | Kader ve insan fiilleri | sebep-sonuç; âdetullah | 2024
+@img sema/kelam_firkalar_ve_tarih.svg
 = Sebep ile sonuç arasında zorunlu bir bağ olup olmadığı tartışması.
 **[[gazali]]**: Ateş ile pamuğun yanması arasında zorunlu bir bağ akılla kanıtlanamaz; biz yalnızca ikisinin birlikte olduğunu gözlemleriz. Yakan Allah'tır; tabiattaki düzen Allah'ın âdetidir (âdetullah) ve Allah dilerse mucize olarak bunu değiştirebilir.
 > 2024 sorusu: Gazzâlî'nin bu görüşü → illiyet.
 
 @@ gazali | Gazzâlî | Kader ve insan fiilleri | İmam Gazzâlî; Tehâfütü'l-felâsife |
+@img sema/kelam_firkalar_ve_tarih.svg
 = Eş'arî kelamcı, fakih ve mutasavvıf (ö. 505/1111); filozofları eleştiren Tehâfütü'l-felâsife'nin ve İhyâü ulûmi'd-dîn'in müellifi.
 Kelamda [[illiyet]] eleştirisi, [[gaye-nizam]] örnekleri ve son eseri [[ilcamul-avam]] ile sınavda geçer. Bkz. [[esarilik]].
 
 @@ murcie | Mürcie | Diğer fırkalar | irca | 2026
+@img sema/kelam_firkalar_ve_tarih.svg
 = Büyük günah işleyenin hükmünü Allah'a bırakan ve ameli imandan ayrı tutan fırka.
 **Kök:** irca "ertelemek, geriye bırakmak".
 - Siyasi kökeni: Hz. Osman ve Hz. Ali ile ilgili ihtilaflarda taraf tutmayıp hükmü Allah'a bırakmak.
@@ -318,6 +349,7 @@ Kelamda [[illiyet]] eleştirisi, [[gaye-nizam]] örnekleri ve son eseri [[ilcamu
 !! Aşırı Mürcie "iman varken günahın zararı olmaz" demiştir; Ebû Hanîfe ise amelin önemini kabul eden ılımlı irca anlayışıyla anılır.
 
 @@ haricilik | Haricîler | Diğer fırkalar | Hâric; Hurûriyye; Ezârika; Necedât; İbâdiyye; Sufriyye | 2023
+@img sema/kelam_firkalar_ve_tarih.svg
 = Sıffîn'deki tahkime itiraz edip Hz. Ali'nin ordusundan ayrılan, büyük günah işleyeni kâfir sayan fırka.
 ## Doğuşu
 [[tahkim]]e "Hüküm ancak Allah'ındır" diyerek karşı çıktılar ve Harûrâ'ya çekildiler. Hz. Ali, Nehrevan'da (38/658) onlarla savaştı; sonra bir Haricî tarafından şehit edildi.
@@ -339,6 +371,7 @@ Kelamda [[illiyet]] eleştirisi, [[gaye-nizam]] örnekleri ve son eseri [[ilcamu
 %% Hâricîlere tepki olarak doğan fırka: **Mürcie** ([[murcie]]).
 
 @@ kaderiyye | Kaderiyye | Diğer fırkalar | Ma'bed el-Cühenî; Gaylân ed-Dımaşkî; kaderin inkârı |
+@img sema/kelam_firkalar_ve_tarih.svg
 = İnsanın hür ve bağımsız iradesiyle hareket ettiğini, fiillerini kendi gücüyle yaptığını savunan ve kaderi (ilahi takdiri) reddeden ilk dönem ekolü.
 - Temel ilke: **hür irade + sorumluluk**. İnsan kendi fiilinin yaratıcısıdır.
 - Öncüler: **Ma'bed el-Cühenî** (kader konusunu ilk kez açıkça tartışan), **Gaylân ed-Dımaşkî** (görüşü yayan; Hişâm b. Abdülmelik döneminde öldürüldü).
@@ -351,6 +384,7 @@ Kelamda [[illiyet]] eleştirisi, [[gaye-nizam]] örnekleri ve son eseri [[ilcamu
 Bkz. [[kader]], [[kesb]].
 
 @@ cehmiyye | Cehmiyye | Diğer fırkalar | Muattıla; Cehm b. Safvân | 2024
+@img sema/kelam_firkalar_ve_tarih.svg
 = Cehm b. Safvân'a (ö. 128/746) nispet edilen, sıfatları inkâr eden ve insan iradesini reddeden fırka.
 - Allah'ın sıfatlarını nefyettikleri için **Muattıla** (sıfatları işlevsiz bırakanlar) denir.
 - **Cebrî**dirler: İnsanın fiillerinde iradesi yoktur ([[kader]]).
@@ -359,6 +393,7 @@ Bkz. [[kader]], [[kesb]].
 - Cebrî düşünce ilk kez **Ca'd b. Dirhem**'de görüldü; Cehm b. Safvân bunu sistemleştirdi. Emevî yönetiminin politikalarını meşrulaştırmaya yaradığı ileri sürülür. Karşıtı: [[kaderiyye]].
 
 @@ sia-kavramlari | Şia kavramları | Diğer fırkalar | Şîa; ismet; gaybet; mehdî; ric'at; tevellî; teberrî | 2024
+@img sema/kelam_firkalar_ve_tarih.svg
 = Şiî inancında öne çıkan temel kavramlar.
 - **[[imamet]]**: İmamın nasla (Hz. Peygamber'in tayiniyle) belirlenmesi; Hz. Ali'nin ilk imam olması.
 - **İsmet**: İmamların günahtan korunmuşluğu.
@@ -370,15 +405,18 @@ Bkz. [[kader]], [[kesb]].
 Kollar: [[imamiyye]], [[zeydiyye]], [[ismaililik]].
 
 @@ beda | Bedâ | Diğer fırkalar | | 2024
+@img sema/kelam_firkalar_ve_tarih.svg
 = Şia'da: Allah'ın daha önceki bir iradesini sonradan değiştirmesi anlayışı.
 > 2024 sorusu: İmam Ca'fer es-Sâdık'tan sonra imametin büyük oğlu İsmail yerine Musa Kâzım'a geçtiğinin bedâ ile açıklanması.
 Ehl-i sünnet, bedânın Allah'ın ilmine bir sonradan öğrenme izafe ettiği için reddeder.
 
 @@ takiye | Takiye | Diğer fırkalar | takıyye |
+@img sema/kelam_firkalar_ve_tarih.svg
 = Can, mal veya namus tehlikesi karşısında inancını gizlemek.
 Özellikle Şia'da önemli bir ilkedir. Haricîlerden [[haricilik|Ezârika]] takiyeyi caiz görmez (2023 sorusu).
 
 @@ imamet | İmamet (hilafet) | Diğer fırkalar | hilafet; Kureyşlilik şartı | 2023
+@img sema/kelam_firkalar_ve_tarih.svg
 = Devlet başkanlığı (halifelik/imamlık) meselesi ve devlet başkanında aranacak şartlar.
 ## İmamın Kureyşli olması şartı (2023 sorusu)
 - **Ehl-i sünnet**: "İmamlar Kureyş'tendir" rivayetine dayanarak şart koşar.
@@ -389,6 +427,7 @@ Ehl-i sünnet, bedânın Allah'ın ilmine bir sonradan öğrenme izafe ettiği i
 !! Ehl-i sünnette imamet itikadi değil fıkhi (amelî) bir konudur; Şia'da ise iman esasıdır.
 
 @@ murtekib-i-kebire | Mürtekib-i kebîre | Diğer fırkalar | büyük günah işleyen | 2023
+@img sema/kelam_ana_harita.svg
 = Büyük günah işleyen Müslüman'ın dini durumu tartışması; kelamın ilk büyük meselelerinden.
 ## Görüşler
 - **[[haricilik|Haricîler]]**: Kâfirdir.
@@ -398,6 +437,7 @@ Ehl-i sünnet, bedânın Allah'ın ilmine bir sonradan öğrenme izafe ettiği i
 > 2023 sorusu: Tartışmanın ortaya çıkışında **[[cemel]]** ve sonraki siyasi olaylar etkili oldu.
 
 @@ ilcamul-avam | İlcâmü'l-avâm an ilmi'l-kelâm | Kader ve insan fiilleri | İlcâm; Risâle fî mezhebi's-selef; yedi vazife | 2025
+@img sema/kelam_firkalar_ve_tarih.svg
 = Gazzâlî'nin ölümünden kısa süre önce (505/1111) yazdığı, halkı (avâm) kelam tartışmalarından uzak tutmayı ve müteşâbih ayet ve hadislerde selefin tavrını anlatan son kelam eseri.
 **Adı:** "Halkı kelam ilmine dalmaktan gemlemek (ilcâm)". Diğer adı: Risâle fî mezhebi's-selef.
 ## Ana fikri
@@ -415,6 +455,7 @@ Gazzâlî burada Eş'arî te'vil çizgisinden selefe yaklaşır: Allah'ın eli, 
 Bkz. [[muhkem-mutesabih]], [[gazali]].
 
 @@ melekler | Melekler, cinler ve şeytan | Ahiret ve gayb | Cebrâil; Mîkâil; İsrâfil; Azrâil; kirâmen kâtibîn; hamele-i arş; Münker-Nekîr; mukarrabûn; İblis |
+@img sema/kelam_nubuvvet.svg
 = Nurdan yaratılmış, yemeyen içmeyen, cinsiyeti olmayan ve Allah'a isyan etmeyen varlıklar ile cin ve şeytan hakkındaki inanç.
 ## Özellikler
 - Nurdan yaratılmışlardır; Allah'a karşı gelmezler (Tahrîm 6). İrade ve nefisle imtihana tabi değildirler.
@@ -432,6 +473,7 @@ Bkz. [[muhkem-mutesabih]], [[gazali]].
 %% "CeMİA": Cebrâil–vahiy, Mîkâil–rızık, İsrâfil–Sûr, Azrâil–ölüm.
 
 @@ kitaplar | İlahi kitaplar ve suhuf | Ahiret ve gayb | Tevrat; Zebur; İncil; suhuf; musaddık; müheymin; tahrif |
+@img sema/kelam_nubuvvet.svg
 = Allah'ın peygamberlere indirdiği kitaplar ve küçük sayfalar (suhuf) hakkındaki inanç.
 - **Tevrat**: Hz. Mûsâ. **Zebur**: Hz. Dâvûd. **İncil**: Hz. Îsâ. **Kur'an**: Hz. Muhammed.
 - **Suhuf**: Bazı peygamberlere verilen sayfalar; Kur'an İbrâhîm ve Mûsâ'nın sahifelerini anar (A'lâ 18–19; Necm 36–37).
@@ -440,6 +482,7 @@ Bkz. [[muhkem-mutesabih]], [[gazali]].
 - Kitaplara iman, hepsinin Allah katından geldiğine inanmayı gerektirir (Nisâ 136).
 
 @@ peygamberlik | Peygamberlik (nübüvvet) | Peygamberlik | nebî; resul; sıdk; emânet; tebliğ; fetânet; ismet; zelle; ülü'l-azm; Hâtemü'n-nebiyyîn |
+@img sema/kelam_nubuvvet.svg
 = Allah'ın seçtiği insanlara vahiy göndererek onları insanlara elçi kılması.
 ## Nebî – resul
 - Yaygın görüş: **Resul** yeni şeriat/kitapla, **nebî** önceki şeriatı tebliğle görevlidir. Her resul nebîdir; tersi gerekmez.
@@ -456,6 +499,7 @@ Bkz. [[muhkem-mutesabih]], [[gazali]].
 - Lokmân, Zülkarneyn ve Hızır'ın peygamberliği tartışmalıdır; çoğunluğa göre Lokmân peygamber değil, hikmet sahibidir.
 
 @@ mucize | Mucize ve olağanüstü hâller | Peygamberlik | mucize; keramet; irhâs; meûnet; istidrâc; ihânet; şakk-ı kamer |
+@img sema/kelam_nubuvvet.svg
 = Peygamberin doğruluğunu gösteren mucize ile diğer olağanüstü hâller arasındaki farklar.
 ## Mucizenin şartları
 Peygamberlik iddiasıyla birlikte olması · iddiaya uygun gerçekleşmesi · karşı çıkanların benzerini getirememesi.
@@ -470,6 +514,7 @@ Peygamberlik iddiasıyla birlikte olması · iddiaya uygun gerçekleşmesi · ka
 %% "KİMİİ": Keramet–veli · İrhâs–peygamberlikten önce · Meûnet–mümin · İstidrâc–kâfir · İhânet–yalancı.
 
 @@ ahiret | Ahiret hâlleri | Ahiret ve gayb | berzah; kıyamet alametleri; Sûr; ba's; haşr; mîzan; sırat; havz; şefaat; a'râf; rü'yetullah |
+@img sema/kelam_ana_harita.svg
 = Ölümden sonra başlayıp cennet ve cehennemle süren ebedî hayatın aşamaları.
 ## Sıra
 1. **Ölüm ve berzah**: Kabir hayatı; kabir azabı ve nimeti gerçektir; Münker-Nekîr sorgusu.
@@ -486,6 +531,7 @@ Adalet delili (iyi ile kötü bir tutulmaz – Câsiye 21), hikmet delili (boş 
 %% "BeKSBH-DHMŞS-AC": Berzah · Kıyamet · Sûr · Ba's · Haşr · Defter · Hesap · Mîzan · Şefaat · Sırat · A'râf · Cennet/Cehennem.
 
 @@ esma-husna | Esmâ-i hüsnâ ve haberî sıfatlar | Sıfatlar | esmâ-i hüsnâ; Haşr 22-24; el-Kuddûs; el-Bâri'; el-Musavvir; el-Vedûd; el-Kayyûm; yed; vech; istivâ; tefvîz; te'vil |
+@img sema/kelam_nubuvvet.svg
 = Allah'ın güzel isimleri ve Kur'an'da geçen "el, yüz, istivâ" gibi haberî sıfatların anlaşılması.
 ## Esmâ-i hüsnâ
 - Hadiste 99 isim sayılır; bu sayı isimleri sınırlamaz (A'râf 180: "En güzel isimler O'nundur").
@@ -500,6 +546,7 @@ Adalet delili (iyi ile kötü bir tutulmaz – Câsiye 21), hikmet delili (boş 
 Bkz. [[sifatlar]], [[subuti-sifatlar]].
 
 @@ guncel-akimlar | Güncel inanç akımları | İman | deizm; ateizm; agnostisizm; panteizm; reenkarnasyon; tenâsüh; materyalizm |
+@img sema/kelam_firkalar_ve_tarih.svg
 = Günümüzde tartışılan ve İslâm inancı açısından değerlendirilen düşünce akımları.
 - **Deizm**: Allah'ı kabul eder; vahyi, peygamberliği ve Allah'ın âleme müdahalesini reddeder.
 - **Ateizm**: Allah'ın varlığını inkâr eder.
@@ -512,6 +559,7 @@ Hudûs, imkân, gaye ve nizam, fıtrat ve ahlâk delilleri ([[varlik-delilleri]]
 %% "DAAP-MR": Deizm (Allah var, vahiy yok) · Ateizm (yok) · Agnostik (bilinemez) · Panteizm (her şey) · Materyalizm (madde) · Reenkarnasyon (tekrar doğuş).
 
 @@ iman-meseleleri | İmanla ilgili meseleler | İman | iman-amel; iman-İslâm; istisnâ; iman-ı ye's; tekfir; şirk; nifak; irtidad; ehl-i fetret; bilgi kaynakları |
+@img sema/kelam_nubuvvet.svg
 = İmanın kapsamı, artıp eksilmesi, geçerliliği ve imanı zedeleyen durumlarla ilgili kelâm tartışmaları.
 - **Bilgi kaynakları** (Nesefî): Sağlam duyular, doğru haber, akıl.
 - **İman – amel**: Ehl-i sünnete göre amel imanın parçası değildir; amelsiz mümin fâsıktır, kâfir değildir. "İman edip salih amel işleyenler" ifadesi ikisinin ayrı ama bağlı olduğunu gösterir.
