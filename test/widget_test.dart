@@ -2201,10 +2201,12 @@ void konuSorusuVeTekrarTestleri() {
     expect(bugunTekrarSorulari(store, pzt), [tKey, sId], reason: 'en eski önce');
     await tester.pumpWidget(MaterialApp(home: GunlukScreen(gun: pzt)));
     await tester.pump();
-    debugPrint('C6 route after first frame: ${gunlukRotaHesapla(gp, pzt)!.isler.map((x) => x.id).toList()}');
-    debugPrint('C6 due repeats after first frame: ${bugunTekrarSorulari(store, pzt, testSorulari: content.questions)}');
+    final rotaKaydirma = find.descendant(
+      of: find.byKey(const PageStorageKey('gunluk-rota')),
+      matching: find.byType(Scrollable),
+    ).first;
     final adim5 = find.byKey(const ValueKey('adim-5'));
-    debugPrint('C6 adim5 text widgets: ${find.descendant(of: adim5, matching: find.byType(Text)).evaluate().map((e) => (e.widget as Text).data).toList()}');
+    await tester.scrollUntilVisible(adim5, 500, scrollable: rotaKaydirma);
     expect(find.descendant(of: adim5, matching: find.textContaining('2 yanlış sorusunun tekrarı')), findsOneWidget);
     expect(find.descendant(of: adim5, matching: find.textContaining('1 gün sonra, yine yanlışsa 3 ve 7 gün')), findsOneWidget);
     await tester.tap(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')));
@@ -2479,10 +2481,12 @@ void konuSorusuVeTekrarTestleri() {
     await tester.pumpWidget(MaterialApp(home: GunlukScreen(gun: pzt)));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
-    debugPrint('C14 route after first frame: ${gunlukRotaHesapla(GunlukVeri.hazir!, pzt)!.isler.map((x) => x.id).toList()}');
-    debugPrint('C14 due repeats after first frame: ${bugunTekrarSorulari(store, pzt, testSorulari: content.questions)}');
+    final rotaKaydirma = find.descendant(
+      of: find.byKey(const PageStorageKey('gunluk-rota')),
+      matching: find.byType(Scrollable),
+    ).first;
     final adim5 = find.byKey(const ValueKey('adim-5'));
-    debugPrint('C14 adim5 text widgets: ${find.descendant(of: adim5, matching: find.byType(Text)).evaluate().map((e) => (e.widget as Text).data).toList()}');
+    await tester.scrollUntilVisible(adim5, 500, scrollable: rotaKaydirma);
     expect(find.descendant(of: adim5, matching: find.textContaining('yanlış sorusunun tekrarı')), findsOneWidget,
         reason: 'tekrar adımı, zamanı gelen yanlış soru çalışmasını göstermeli');
     expect(find.descendant(of: adim5, matching: find.textContaining('Bunların 15 tanesi eski yanlış.')), findsOneWidget);
