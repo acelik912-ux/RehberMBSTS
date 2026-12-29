@@ -7,6 +7,7 @@ import 'package:rehber_mbsts/store.dart';
 
 List<int> _zip(List<ArchiveFile> files) {
   final archive = Archive();
+  // Keep duplicate entry names so the parser's duplicate guards are exercised.
   for (final file in files) {
     archive.files.add(file);
   }
