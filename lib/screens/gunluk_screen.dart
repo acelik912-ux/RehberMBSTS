@@ -79,19 +79,28 @@ String _yuzde(double o) => '%${(o * 100).round()}';
 
 String _tarihYaz(DateTime t) => '${t.day} ${_aylar[t.month - 1]}';
 
-/// Ezber onayları mevcut kişisel veri dosyasındaki visual alanında tutulur.
-/// Okuma kaydından ayrıdır: maddeyi açmak ezberlendi sayılmaz.
-String ezberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+/// Ezber onayları visual alanında ayrı bir ad alanında tutulur.
+/// Eski sürümlerin ez: anahtarı da eşzamanlı güncellenir; böylece yeni yedek
+/// eski sürümde açıldığında ezber onayları görünür ve kaldırılan onay geri gelmez.
+String ezberTakipAnahtari(int gun, String madde) => 'ezber:v1:$gun:$madde';
 
-bool ezberTamamlandi(Store s, int gun, String madde) => s.visual[ezberTakipAnahtari(gun, madde)] == true;
+String _eskiEzberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+
+bool ezberTamamlandi(Store s, int gun, String madde) {
+  final yeni = ezberTakipAnahtari(gun, madde);
+  if (s.visual.containsKey(yeni)) return s.visual[yeni] == true;
+  if (s.visual[_eskiEzberTakipAnahtari(gun, madde)] == true) {
+    s.visual[yeni] = true;
+    s.save();
+    return true;
+  }
+  return false;
+}
 
 void ezberDurumunuKaydet(Store s, int gun, String madde, bool tamam) {
-  final anahtar = ezberTakipAnahtari(gun, madde);
-  if (tamam) {
-    s.visual[anahtar] = true;
-  } else {
-    s.visual.remove(anahtar);
-  }
+  // Yeni ve eski anahtarlar aynı değeri taşır; eski sürüm de aynı onayı görür.
+  s.visual[ezberTakipAnahtari(gun, madde)] = tamam;
+  s.visual[_eskiEzberTakipAnahtari(gun, madde)] = tamam;
   s.save();
 }
 
@@ -440,7 +449,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     const Text('Bugünün rotası', style: TextStyle(color: _krem, fontSize: 18, fontWeight: FontWeight.w800)),
-                    Text('${r.konum.hafta.no}. hafta · ${gunAdlari[r.konum.gun]}', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5)),
+                    Text('${r.konum.hafta.no}. hafta · ${gunAdlari[r.konum.gun]}', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5)),
                     const SizedBox(height: 6),
                     if (r.sinavGunu)
                       const Text('Bugün sınav günü. Başarılar!', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
@@ -462,7 +471,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
                           ? const Text('Bugünün rotası tamamlandı.', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
                           : Text.rich(
                               TextSpan(children: [
-                                const TextSpan(text: 'Sıradaki: ', style: TextStyle(color: Color(0xB3F7F1E3))),
+                                const TextSpan(text: 'Sıradaki: ', style: TextStyle(color: Color(0xC0F7F1E3))),
                                 TextSpan(text: adimAdlari[sira.adim], style: const TextStyle(fontWeight: FontWeight.w800)),
                                 TextSpan(text: ' · ${isBasligi(gp, sira)}'),
                               ]),
@@ -480,7 +489,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
                 if (r.ertelenen.isNotEmpty)
                   Padding(
                     padding: const EdgeInsets.only(top: 4),
-                    child: Text('${r.ertelenen.length} iş sonraya bırakıldı (rotada görünüyor)', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5)),
+                    child: Text('${r.ertelenen.length} iş sonraya bırakıldı (rotada görünüyor)', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5)),
                   ),
               ],
               const SizedBox(height: 12),
@@ -613,14 +622,14 @@ class _GunlukScreenState extends State<GunlukScreen> {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('${_tarihYaz(tarih)} ${gunAdlari[r.konum.gun]}', style: const TextStyle(color: _krem, fontSize: 17, fontWeight: FontWeight.w800)),
-              Text('${r.konum.hafta.no}. hafta · ${r.konum.hafta.baslik}', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5), maxLines: 2, overflow: TextOverflow.ellipsis),
+              Text('${r.konum.hafta.no}. hafta · ${r.konum.hafta.baslik}', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5), maxLines: 2, overflow: TextOverflow.ellipsis),
               const SizedBox(height: 8),
               if (r.sinavGunu)
                 const Text('Bugün sınav günü. Başarılar!', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
               else ...[
                 Text('Tamamlanan: ${sureYaz(r.biten)}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),
                 Text('Kalan: ${sureYaz(r.kalan)}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),
-                Text('Hedef: ${sureYaz(r.hedef)}${kalanGun > 0 ? ' · sınava $kalanGun gün' : ''}', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5)),
+                Text('Hedef: ${sureYaz(r.hedef)}${kalanGun > 0 ? ' · sınava $kalanGun gün' : ''}', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5)),
               ],
             ]),
           ),

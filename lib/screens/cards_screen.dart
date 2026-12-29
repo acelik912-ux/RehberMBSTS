@@ -80,8 +80,8 @@ class _CardsScreenState extends State<CardsScreen> {
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Column(children: [
-                    Text('${boxes[b]}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
-                    Text('$b. kutu', style: const TextStyle(color: Colors.white70, fontSize: 10)),
+                    Text('${boxes[b]}', style: TextStyle(color: b == 2 ? const Color(0xFF14221D) : Colors.white, fontWeight: FontWeight.w800)),
+                    Text('$b. kutu', style: TextStyle(color: b == 2 ? const Color(0xFF14221D) : Colors.white, fontSize: 10)),
                   ]),
                 ),
               ),
@@ -91,7 +91,7 @@ class _CardsScreenState extends State<CardsScreen> {
           padding: const EdgeInsets.all(8),
           child: Text(
             _reverse ? 'Ters yön: özeti okuyup terimi bul.' : 'Terimi gör, anlamını içinden söyle, sonra kartı çevir.',
-            style: const TextStyle(fontSize: 12, color: Colors.grey),
+            style: const TextStyle(fontSize: 12, color: const Color(0xFF4F5853)),
           ),
         ),
         Expanded(child: _queue.isEmpty ? _empty() : _card(_queue.first)),
@@ -137,7 +137,7 @@ class _CardsScreenState extends State<CardsScreen> {
               ),
             Padding(padding: const EdgeInsets.only(bottom: 10), child: EntryIcon(entry: e, size: 72)),
             Text(e.title, textAlign: TextAlign.center, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800, fontFamily: 'serif')),
-            if (e.aliases.isNotEmpty) Text(e.aliases.join(' · '), style: const TextStyle(color: Colors.grey)),
+            if (e.aliases.isNotEmpty) Text(e.aliases.join(' · '), style: const TextStyle(color: const Color(0xFF4F5853))),
           ]);
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
@@ -151,7 +151,7 @@ class _CardsScreenState extends State<CardsScreen> {
               Row(children: [
                 Expanded(child: Text(a.name, overflow: TextOverflow.ellipsis, style: TextStyle(color: a.color, fontWeight: FontWeight.w700, fontSize: 12))),
                 const SizedBox(width: 8),
-                Text('$box. kutu · ${_queue.length}', style: const TextStyle(fontSize: 12, color: Colors.grey)),
+                Text('$box. kutu · ${_queue.length}', style: const TextStyle(fontSize: 12, color: const Color(0xFF4F5853))),
               ]),
               const SizedBox(height: 20),
               front,
