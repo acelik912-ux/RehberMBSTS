@@ -407,10 +407,16 @@ def parse_vhki(errors):
         if ln.startswith('# '):
             f = [x.strip() for x in ln[2:].split('|')]
             if len(f) == 4 and f[3].startswith('#') and len(f[3]) == 7:
-                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'c': f[3], 'b': []}
+                cur = {'id': f[0], 't': f[1], 'ic': f[2], 'c': f[3], 'b': [], 'img': []}
                 bol.append(cur)
             continue  # diğer '# ' satırları açıklama
         if cur is None:
+            continue
+        if ln.startswith('@img '):
+            image = 'assets/' + ln[5:].strip()
+            if not (ROOT / image).exists():
+                errors.append(f'vhki görseli yok: {image}')
+            cur['img'].append(image)
             continue
         if ln.startswith('>'):
             if ornek is None:
