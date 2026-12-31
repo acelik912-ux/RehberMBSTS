@@ -3,6 +3,7 @@ import '../kpss.dart';
 import '../kpss_sorular.dart';
 import '../app_state.dart';
 import '../widgets/rich_body.dart';
+import '../widgets/context_note_section.dart';
 import 'kpss_mulakat_screen.dart';
 
 const _yesil=Color(0xFF174C43),_altin=Color(0xFFC49A3A),_zemin=Color(0xFFF5F3ED),_yazi=Color(0xFF202B27),_soluk=Color(0xFF64716B);
@@ -102,6 +103,7 @@ class _KpssScreenState extends State<KpssScreen>{
    ])),
    if(g.tekrarGunu)...[const SizedBox(height:10),_bilgi('Tekrar günü','Yeni konu yükleme; haftanın konularını kitaba bakmadan hatırla, karma test çöz ve eksiklerini belirle.')],
    if(g.denemeGunu)...[const SizedBox(height:10),_bilgi('Deneme haftası','Süre tutarak deneme çöz; yalnızca puana değil yanlışlarının nedenine de bak.')],
+   ContextNoteSection(entryId: 'kpss:gun:${g.no}', title: 'KPSS · ${g.no}. Gün notları'),
    const SizedBox(height:14),const Text('Bugünün dersleri',style:TextStyle(fontSize:18,fontWeight:FontWeight.w900,color:_yazi)),const SizedBox(height:8),
    for(final d in g.dersler)_dersKarti(g,d),
    if(_gunSorulari(g).isNotEmpty)...[
@@ -129,6 +131,7 @@ class _KpssScreenState extends State<KpssScreen>{
    const SizedBox(height:8),const Text('Çalışma adımları',style:TextStyle(fontWeight:FontWeight.w800,color:_yazi)),
    for(final m in d.maddeler)Padding(padding:const EdgeInsets.only(top:4),child:Row(crossAxisAlignment:CrossAxisAlignment.start,children:[const Icon(Icons.check_circle_outline,size:16,color:_yesil),const SizedBox(width:7),Expanded(child:Text(m,style:const TextStyle(color:_yazi,fontSize:13.2,height:1.3)))])),
    const SizedBox(height:8),Container(padding:const EdgeInsets.all(10),decoration:BoxDecoration(color:const Color(0xFFF2F5F1),borderRadius:BorderRadius.circular(10)),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[const Text('KENDİNİ YOKLA',style:TextStyle(color:_yesil,fontWeight:FontWeight.w900,fontSize:10.5,letterSpacing:.6)),...List<Widget>.generate(d.kontrol.length,(i)=>Padding(padding:const EdgeInsets.only(top:5),child:Text('${i+1}. ${d.kontrol[i]}',style:const TextStyle(color:_yazi,fontSize:13))))])),
+   ContextNoteSection(entryId: 'kpss:ders:${gun.no}:${d.id}', title: 'KPSS · ${gun.no}. Gün · ${d.baslik}'),
    const SizedBox(height:9),CheckboxListTile(contentPadding:EdgeInsets.zero,dense:true,activeColor:_yesil,value:bitti,title:Text(bitti?'Bu dersi tamamladım':'Dersi çalıştım ve kendimi kontrol ettim',style:const TextStyle(color:_yazi,fontWeight:FontWeight.w800,fontSize:13.5)),onChanged:(v)=>_isaretle(key,v==true))
   ])));
  }
