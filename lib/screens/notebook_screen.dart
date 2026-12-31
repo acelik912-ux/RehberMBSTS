@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../content.dart';
+import '../kpss.dart';
 import '../tts.dart';
 import '../widgets/entry_icon.dart';
 import '../widgets/player_bar.dart';
@@ -13,6 +14,23 @@ import 'note_editor.dart';
 class NotebookScreen extends StatelessWidget {
   const NotebookScreen({super.key});
 
+  String _noteTitle(Note n) {
+    final e = n.entryId.isEmpty ? null : store.resolve(content, n.entryId);
+    if (e != null) return e.title;
+    final p = n.entryId.split(':');
+    if (p.length >= 3 && p[0] == 'kpss') {
+      final day = int.tryParse(p[2]);
+      if (day != null && day > 0 && day <= kpssGunProgrami.length) {
+        if (p[1] == 'gun') return 'KPSS · ' + day.toString() + '. Gün';
+        if (p[1] == 'ders' && p.length >= 4) {
+          final ders = kpssGunProgrami[day - 1].dersler.where((d) => d.id == p[3]);
+          if (ders.isNotEmpty) return 'KPSS · ' + day.toString() + '. Gün · ' + ders.first.baslik;
+        }
+      }
+    }
+    return 'Serbest not';
+  }
+
   @override
   Widget build(BuildContext context) => Readable(
         label: 'notlarım ve favorilerim',
@@ -22,7 +40,7 @@ class NotebookScreen extends StatelessWidget {
 
   Widget _page(BuildContext context) {
     return DefaultTabController(
-      length: 3,
+      length: 4,
       child: ListenableBuilder(
         listenable: store,
         builder: (context, _) {
@@ -31,12 +49,13 @@ class NotebookScreen extends StatelessWidget {
           final favs = store.favorites.where(entryExists).map((id) => store.resolve(content, id)!).toList();
           return Scaffold(
             appBar: AppBar(
-              title: const Text('Defterim'),
+              title: const Text('Notlarım'),
               actions: [if (favs.isNotEmpty) ListenButton(ids: [for (final f in favs) f.id], tooltip: 'Favorileri sırayla dinle')],
               bottom: TabBar(tabs: [
                 Tab(text: 'Notlar (${notes.length})'),
                 Tab(text: 'Maddelerim (${mine.length})'),
                 Tab(text: 'Favoriler (${favs.length})'),
+                Tab(text: 'Görseller (${notes.fold<int>(0, (s, n) => s + n.images.length)})'),
               ]),
             ),
             floatingActionButton: FloatingActionButton.extended(
@@ -83,11 +102,11 @@ class NotebookScreen extends StatelessWidget {
                                   child: Image.file(store.imageFile(n.images.first), width: 52, height: 52, fit: BoxFit.cover,
                                       errorBuilder: (_, __, ___) => const Icon(Icons.broken_image)),
                                 ),
-                          title: Text(e?.title ?? 'Serbest not', style: const TextStyle(fontWeight: FontWeight.w700)),
+                          title: Text(_noteTitle(n), style: const TextStyle(fontWeight: FontWeight.w700)),
                           subtitle: Text(n.text.isEmpty ? '${n.images.length} görsel' : n.text, maxLines: 2, overflow: TextOverflow.ellipsis),
                           onTap: () => e != null
                               ? openEntry(context, e.id)
-                              : Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'not-duzenle'), builder: (_) => NoteEditor(entryId: n.entryId, note: n))),
+                              : Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'not-duzenle'), builder: (_) => NoteEditor(entryId: n.entryId, note: n, contextTitle: _noteTitle(n)))),
                         );
                       },
                     ),
@@ -97,6 +116,31 @@ class NotebookScreen extends StatelessWidget {
               favs.isEmpty
                   ? const Center(child: Padding(padding: EdgeInsets.all(24), child: Text('Madde sayfasındaki yıldıza dokunarak favori ekleyebilirsin.')))
                   : _list(context, favs),
+              notes.every((n) => n.images.isEmpty)
+                  ? const Center(child: Padding(padding: EdgeInsets.all(24), child: Text('Henüz görsel eklenmedi. Notlarına fotoğraf eklediğinde burada toplu görebilirsin.')))
+                  : GridView.builder(
+                      padding: const EdgeInsets.fromLTRB(10, 12, 10, 90),
+                      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, crossAxisSpacing: 9, mainAxisSpacing: 9, childAspectRatio: .92),
+                      itemCount: notes.fold<int>(0, (s, n) => s + n.images.length),
+                      itemBuilder: (c, index) {
+                        var cursor = index;
+                        Note? owner;
+                        String? image;
+                        for (final n in notes) {
+                          if (cursor < n.images.length) { owner = n; image = n.images[cursor]; break; }
+                          cursor -= n.images.length;
+                        }
+                        if (owner == null || image == null) return const SizedBox.shrink();
+                        return InkWell(
+                          borderRadius: BorderRadius.circular(12),
+                          onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'not-duzenle'), builder: (_) => NoteEditor(entryId: owner!.entryId, note: owner, contextTitle: _noteTitle(owner!)))),
+                          child: Card(clipBehavior: Clip.antiAlias, margin: EdgeInsets.zero, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                            Expanded(child: Image.file(store.imageFile(image), fit: BoxFit.cover, errorBuilder: (_, __, ___) => const Icon(Icons.broken_image))),
+                            Padding(padding: const EdgeInsets.all(8), child: Text(_noteTitle(owner!), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12))),
+                          ])),
+                        );
+                      },
+                    ),
             ]),
           );
         },
