@@ -592,10 +592,11 @@ class Store extends ChangeNotifier {
     save();
   }
 
-  void removeBubble(String page, Bubble b) {
-    bubbles[page]?.remove(b);
+  Future<void> removeBubble(String page, Bubble b) async {
+    // Kimliğe göre sil: ekran yeniden kurulduğunda nesne örneği değişmiş olsa bile kayıt kalkar.
+    bubbles[page]?.removeWhere((item) => item.id == b.id);
     if (bubbles[page]?.isEmpty ?? false) bubbles.remove(page);
-    save();
+    await save();
   }
 
   void attachImage(String slot, String name) {
