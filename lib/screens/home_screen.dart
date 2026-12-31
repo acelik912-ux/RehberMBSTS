@@ -351,7 +351,7 @@ class _HafizaSekme extends StatelessWidget {
         _Kapi(
           ikon: Icons.edit_note,
           renk: const Color(0xFF0F5C63),
-          baslik: 'Defterim',
+          baslik: 'Notlarım',
           alt: '${store.notes.length} not · kendi notların ve resimlerin',
           onTap: () => ac('defter', const NotebookScreen()),
         ),
