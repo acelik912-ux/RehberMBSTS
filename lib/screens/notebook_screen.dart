@@ -134,10 +134,10 @@ class NotebookScreen extends StatelessWidget {
                         if (owner == null || image == null) return const SizedBox.shrink();
                         return InkWell(
                           borderRadius: BorderRadius.circular(12),
-                          onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'not-duzenle'), builder: (_) => NoteEditor(entryId: owner!.entryId, note: owner, contextTitle: _noteTitle(owner!)))),
+                          onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'not-duzenle'), builder: (_) => NoteEditor(entryId: owner.entryId, note: owner, contextTitle: _noteTitle(owner)))),
                           child: Card(clipBehavior: Clip.antiAlias, margin: EdgeInsets.zero, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                             Expanded(child: Image.file(store.imageFile(image), fit: BoxFit.cover, errorBuilder: (_, __, ___) => const Icon(Icons.broken_image))),
-                            Padding(padding: const EdgeInsets.all(8), child: Text(_noteTitle(owner!), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12))),
+                            Padding(padding: const EdgeInsets.all(8), child: Text(_noteTitle(owner), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12))),
                           ])),
                         );
                       },
