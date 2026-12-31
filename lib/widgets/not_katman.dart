@@ -184,10 +184,10 @@ class _BubbleViewState extends State<_BubbleView> {
         if (ctx == null) return;
         final res = await showBubbleEditor(ctx, b);
         if (res == BubbleResult.delete) {
-          store.removeBubble(widget.page, b);
+          await store.removeBubble(widget.page, b);
         } else if (res == BubbleResult.save) {
           if (b.text.trim().isEmpty && b.images.isEmpty) {
-            store.removeBubble(widget.page, b);
+            await store.removeBubble(widget.page, b);
           } else {
             unawaited(store.save());
           }
@@ -201,6 +201,31 @@ class _BubbleViewState extends State<_BubbleView> {
       child: ConstrainedBox(
         constraints: BoxConstraints(maxWidth: maxW),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
+          Align(
+            alignment: Alignment.centerRight,
+            child: IconButton.filledTonal(
+              tooltip: 'Baloncuğu sil',
+              visualDensity: VisualDensity.compact,
+              constraints: const BoxConstraints.tightFor(width: 30, height: 30),
+              padding: EdgeInsets.zero,
+              iconSize: 17,
+              onPressed: () async {
+                final ok = await showDialog<bool>(
+                  context: context,
+                  builder: (c) => AlertDialog(
+                    title: const Text('Baloncuk silinsin mi?'),
+                    content: const Text('Bu baloncuk ve içindeki not kaldırılacak.'),
+                    actions: [
+                      TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Vazgeç')),
+                      FilledButton(onPressed: () => Navigator.pop(c, true), child: const Text('Sil')),
+                    ],
+                  ),
+                );
+                if (ok == true) await store.removeBubble(widget.page, b);
+              },
+              icon: const Icon(Icons.close),
+            ),
+          ),
           Container(
             padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
             decoration: BoxDecoration(
