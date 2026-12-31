@@ -134,7 +134,7 @@ void main() {
     await tester.tap(find.text('Hafıza'));
     await tester.pump();
     expect(find.text('Cami sarayı'), findsOneWidget);
-    expect(find.text('Defterim'), findsOneWidget);
+    expect(find.text('Notlarım'), findsOneWidget);
     // Dil sekmesi Ayarlar'dan gizlenebilir
     expect(find.text('Dil'), findsOneWidget);
     store.dilGizli = true;
