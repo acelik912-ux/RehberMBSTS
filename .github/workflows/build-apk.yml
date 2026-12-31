@@ -6,6 +6,7 @@ on:
       - prep/apk-candidate-verified-20261229
       - prep/kpss-apk-candidate-20261229
       - fix/kpss-content-visible-36-weeks
+      - feat/shared-notes-kpss-bubbles-20261231
     paths:
       - '.github/workflows/build-apk.yml'
       - 'lib/**'
@@ -25,7 +26,7 @@ concurrency:
 
 jobs:
   build-apk:
-    if: github.ref == 'refs/heads/prep/apk-candidate-verified-20261229' || github.ref == 'refs/heads/prep/kpss-apk-candidate-20261229' || github.ref == 'refs/heads/fix/kpss-content-visible-36-weeks'
+    if: github.ref == 'refs/heads/prep/apk-candidate-verified-20261229' || github.ref == 'refs/heads/prep/kpss-apk-candidate-20261229' || github.ref == 'refs/heads/fix/kpss-content-visible-36-weeks' || github.ref == 'refs/heads/feat/shared-notes-kpss-bubbles-20261231'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
