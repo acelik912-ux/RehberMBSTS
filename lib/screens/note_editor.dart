@@ -12,7 +12,8 @@ import 'search_screen.dart';
 class NoteEditor extends StatefulWidget {
   final String entryId;
   final Note? note;
-  const NoteEditor({super.key, required this.entryId, this.note});
+  final String? contextTitle;
+  const NoteEditor({super.key, required this.entryId, this.note, this.contextTitle});
 
   @override
   State<NoteEditor> createState() => _NoteEditorState();
@@ -70,7 +71,8 @@ class _NoteEditorState extends State<NoteEditor> {
 
   Future<void> _save() async {
     if (_text.text.trim().isEmpty && _images.isEmpty) {
-      Navigator.pop(context);
+      if (widget.note != null) await store.deleteNote(widget.note!);
+      if (mounted) Navigator.pop(context);
       return;
     }
     final n = widget.note ??
@@ -112,7 +114,7 @@ class _NoteEditorState extends State<NoteEditor> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(e == null ? 'Serbest not' : 'Not: ${e.title}'),
+          title: Text(widget.contextTitle ?? (e == null ? 'Serbest not' : 'Not: ${e.title}')),
           actions: [
             if (widget.note != null) IconButton(tooltip: 'Notu sil', icon: const Icon(Icons.delete_outline), onPressed: _delete),
             IconButton(tooltip: 'Kaydet', icon: const Icon(Icons.check), onPressed: _save),
