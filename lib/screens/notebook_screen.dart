@@ -10,6 +10,7 @@ import '../widgets/player_bar.dart';
 import '../widgets/read_bar.dart';
 import 'entry_editor.dart';
 import 'note_editor.dart';
+import 'note_image_viewer.dart';
 
 /// Defterim: bütün notların, eklediğin maddeler ve favoriler.
 class NotebookScreen extends StatelessWidget {
@@ -138,7 +139,13 @@ class NotebookScreen extends StatelessWidget {
                           borderRadius: BorderRadius.circular(12),
                           onTap: () => Navigator.push(context, MaterialPageRoute(settings: RouteSettings(name: 'not-duzenle'), builder: (_) => NoteEditor(entryId: selectedOwner.entryId, note: selectedOwner, contextTitle: _noteTitle(selectedOwner)))),
                           child: Card(clipBehavior: Clip.antiAlias, margin: EdgeInsets.zero, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                            Expanded(child: Image.file(store.imageFile(selectedImage), fit: BoxFit.cover, errorBuilder: (_, __, ___) => const Icon(Icons.broken_image))),
+                            Expanded(
+                              child: GestureDetector(
+                                onTap: () => NoteImageViewer.open(context, imageName: selectedImage, title: _noteTitle(selectedOwner)),
+                                child: Image.file(store.imageFile(selectedImage), fit: BoxFit.cover,
+                                    errorBuilder: (_, __, ___) => const Icon(Icons.broken_image)),
+                              ),
+                            ),
                             Padding(padding: const EdgeInsets.all(8), child: Text(_noteTitle(selectedOwner), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12))),
                           ])),
                         );
