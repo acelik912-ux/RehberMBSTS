@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 
-import '../store.dart';
+import '../app_state.dart';
 
 /// Notlara eklenen görseli tam ekranda, yakınlaştırılabilir gösterir.
 class NoteImageViewer extends StatelessWidget {
