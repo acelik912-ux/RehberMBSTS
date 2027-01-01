@@ -13,6 +13,7 @@ import 'bilgi_bahce_screen.dart';
 import 'cards_screen.dart';
 import 'dil_screen.dart';
 import 'gunluk_screen.dart';
+import 'kpss_screen.dart';
 import 'kapali_sema_screen.dart';
 import 'kaynaklar_screen.dart';
 import 'konu_haritasi_screen.dart';
@@ -36,6 +37,7 @@ const _sekmeler = <(String, String, IconData, IconData)>[
   ('sinav', 'Sınav', Icons.quiz_outlined, Icons.quiz),
   ('hafiza', 'Hafıza', Icons.psychology_outlined, Icons.psychology),
   ('dil', 'Dil', Icons.translate_outlined, Icons.translate),
+  ('kpss', 'KPSS', Icons.school_outlined, Icons.school),
 ];
 
 class HomeScreen extends StatefulWidget {
@@ -79,6 +81,7 @@ class _HomeScreenState extends State<HomeScreen> {
           'sinav' => const TestMerkezi(),
           'hafiza' => const _HafizaSekme(),
           'dil' => const DilScreen(),
+          'kpss' => const KpssScreen(),
           _ => _BugunSekme(onSekme: _sec),
         };
         return Readable(
@@ -348,7 +351,7 @@ class _HafizaSekme extends StatelessWidget {
         _Kapi(
           ikon: Icons.edit_note,
           renk: const Color(0xFF0F5C63),
-          baslik: 'Defterim',
+          baslik: 'Notlarım',
           alt: '${store.notes.length} not · kendi notların ve resimlerin',
           onTap: () => ac('defter', const NotebookScreen()),
         ),
@@ -457,10 +460,10 @@ class _Countdown extends StatelessWidget {
         Expanded(
           child: Text(
             days > 0 ? 'Sınava $days gün kaldı' : (days == 0 ? 'Sınav bugün, başarılar!' : 'Sınav tamamlandı'),
-            style: const TextStyle(fontWeight: FontWeight.w800),
+            style: const TextStyle(fontWeight: FontWeight.w800, color: Color(0xFF1E2A26)),
           ),
         ),
-        if (last != null) Flexible(child: Text('Son deneme: ${last.right}/${last.total}', textAlign: TextAlign.right, style: const TextStyle(fontWeight: FontWeight.w600))),
+        if (last != null) Flexible(child: Text('Son deneme: ${last.right}/${last.total}', textAlign: TextAlign.right, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF1E2A26)))),
       ]),
     );
   }

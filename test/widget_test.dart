@@ -134,7 +134,7 @@ void main() {
     await tester.tap(find.text('Hafıza'));
     await tester.pump();
     expect(find.text('Cami sarayı'), findsOneWidget);
-    expect(find.text('Defterim'), findsOneWidget);
+    expect(find.text('Notlarım'), findsOneWidget);
     // Dil sekmesi Ayarlar'dan gizlenebilir
     expect(find.text('Dil'), findsOneWidget);
     store.dilGizli = true;
@@ -2201,10 +2201,18 @@ void konuSorusuVeTekrarTestleri() {
     expect(bugunTekrarSorulari(store, pzt), [tKey, sId], reason: 'en eski önce');
     await tester.pumpWidget(MaterialApp(home: GunlukScreen(gun: pzt)));
     await tester.pump();
+    final rotaKaydirma = find.descendant(
+      of: find.byKey(const PageStorageKey('gunluk-rota')),
+      matching: find.byType(Scrollable),
+    ).first;
     final adim5 = find.byKey(const ValueKey('adim-5'));
+    await tester.scrollUntilVisible(adim5, 500, scrollable: rotaKaydirma);
     expect(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')), findsOneWidget);
     expect(find.descendant(of: adim5, matching: find.textContaining('1 gün sonra, yine yanlışsa 3 ve 7 gün')), findsOneWidget);
-    await tester.tap(find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı')));
+    final tekrarBasligi = find.descendant(of: adim5, matching: find.text('2 yanlış sorusunun tekrarı'));
+    await tester.ensureVisible(tekrarBasligi);
+    await tester.pump(const Duration(milliseconds: 350));
+    await tester.tap(tekrarBasligi);
     await bekle(tester);
     final test = tester.widget<KonuTestScreen>(find.byType(KonuTestScreen));
     expect(test.soruIdleri, ['q:$j', sId]);
@@ -2465,17 +2473,25 @@ void konuSorusuVeTekrarTestleri() {
 
   testWidgets('C14 rota ve Yanlışlarım: bugünün eski yanlışları ayrı yazılır, sırada bekleyen sayı görünür', (tester) async {
     await ekran(tester);
+    store.gunlukBaslangic = pzt; // testin tarihi sabit; cihazın bugünkü tarihi kullanılmasın
     store.eskiYanlisDuzeni = 2;
     for (var i = 0; i < 15; i++) {
       store.yanlisTekrar['s:20:$i'] = YanlisTekrar(0, pzt, eski: true);
     }
     store.yanlisTekrar['s:21:0'] = YanlisTekrar(1, pzt); // olağan tekrar
+    expect(bugunTekrarSorulari(store, pzt, testSorulari: content.questions), hasLength(16), reason: 'rota ekranından önce sabit tarihte 15 eski + 1 olağan tekrar hazır olmalı');
     store.eskiKuyruk.addAll([for (var i = 0; i < 20; i++) 's:22:$i']);
     await tester.pumpWidget(MaterialApp(home: GunlukScreen(gun: pzt)));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 300));
+    final rotaKaydirma = find.descendant(
+      of: find.byKey(const PageStorageKey('gunluk-rota')),
+      matching: find.byType(Scrollable),
+    ).first;
     final adim5 = find.byKey(const ValueKey('adim-5'));
-    expect(find.descendant(of: adim5, matching: find.text('16 yanlış sorusunun tekrarı')), findsOneWidget);
+    await tester.scrollUntilVisible(adim5, 500, scrollable: rotaKaydirma);
+    expect(find.descendant(of: adim5, matching: find.text('16 yanlış sorusunun tekrarı')), findsOneWidget,
+        reason: 'tekrar adımı, zamanı gelen yanlış soru çalışmasını göstermeli');
     expect(find.descendant(of: adim5, matching: find.textContaining('Bunların 15 tanesi eski yanlış.')), findsOneWidget);
     expect(find.descendant(of: adim5, matching: find.textContaining('Sırada 20 eski yanlış bekliyor')), findsOneWidget);
     expect(store.eskiKuyruk.length, 20, reason: 'bugünün 15 eski yanlışı çözülmeden yenisi alınmaz');

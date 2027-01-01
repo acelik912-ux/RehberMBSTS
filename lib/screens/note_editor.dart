@@ -7,12 +7,14 @@ import '../tts.dart';
 import '../widgets/dictation.dart';
 import '../widgets/read_bar.dart';
 import 'search_screen.dart';
+import 'note_image_viewer.dart';
 
 /// Bir maddeye (ya da serbest olarak) yazı + görsel notu ekler/düzenler.
 class NoteEditor extends StatefulWidget {
   final String entryId;
   final Note? note;
-  const NoteEditor({super.key, required this.entryId, this.note});
+  final String? contextTitle;
+  const NoteEditor({super.key, required this.entryId, this.note, this.contextTitle});
 
   @override
   State<NoteEditor> createState() => _NoteEditorState();
@@ -70,7 +72,8 @@ class _NoteEditorState extends State<NoteEditor> {
 
   Future<void> _save() async {
     if (_text.text.trim().isEmpty && _images.isEmpty) {
-      Navigator.pop(context);
+      if (widget.note != null) await store.deleteNote(widget.note!);
+      if (mounted) Navigator.pop(context);
       return;
     }
     final n = widget.note ??
@@ -112,7 +115,7 @@ class _NoteEditorState extends State<NoteEditor> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(e == null ? 'Serbest not' : 'Not: ${e.title}'),
+          title: Text(widget.contextTitle ?? (e == null ? 'Serbest not' : 'Not: ${e.title}')),
           actions: [
             if (widget.note != null) IconButton(tooltip: 'Notu sil', icon: const Icon(Icons.delete_outline), onPressed: _delete),
             IconButton(tooltip: 'Kaydet', icon: const Icon(Icons.check), onPressed: _save),
@@ -148,7 +151,10 @@ class _NoteEditorState extends State<NoteEditor> {
                 Stack(children: [
                   ClipRRect(
                     borderRadius: BorderRadius.circular(10),
-                    child: Image.file(store.imageFile(i), width: 110, height: 110, fit: BoxFit.cover),
+                    child: GestureDetector(
+                      onTap: () => NoteImageViewer.open(context, imageName: i, title: widget.contextTitle ?? 'Not görseli'),
+                      child: Image.file(store.imageFile(i), width: 110, height: 110, fit: BoxFit.cover),
+                    ),
                   ),
                   Positioned(
                     right: 0,

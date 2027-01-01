@@ -1,0 +1,75 @@
+name: APK oluştur
+
+on:
+  push:
+    branches:
+      - prep/apk-candidate-verified-20261229
+      - prep/kpss-apk-candidate-20261229
+      - fix/kpss-content-visible-36-weeks
+      - feat/shared-notes-kpss-bubbles-20261231
+    paths:
+      - '.github/workflows/build-apk.yml'
+      - 'lib/**'
+      - 'test/**'
+      - 'assets/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'tool/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apk-build-candidate
+  cancel-in-progress: true
+
+jobs:
+  build-apk:
+    if: github.ref == 'refs/heads/prep/apk-candidate-verified-20261229' || github.ref == 'refs/heads/prep/kpss-apk-candidate-20261229' || github.ref == 'refs/heads/fix/kpss-content-visible-36-weeks' || github.ref == 'refs/heads/feat/shared-notes-kpss-bubbles-20261231'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Kaynak kodu al
+        uses: actions/checkout@v4
+
+      - name: Java 17 kur
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Flutter kur
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Bağımlılıkları yükle
+        run: flutter pub get
+
+      - name: Statik analiz
+        run: flutter analyze --no-fatal-infos lib test
+
+      - name: Testleri çalıştır
+        run: flutter test
+
+      - name: Android projesini oluştur
+        run: flutter create . --platforms=android
+
+      - name: Android ayarlarını uygula
+        run: python3 tool/patch_android.py > /tmp/patch_android.log
+
+      - name: ARM64 debug APK oluştur
+        run: flutter build apk --debug --target-platform android-arm64
+
+      - name: APK dosyasını doğrula
+        run: test -s build/app/outputs/flutter-apk/app-debug.apk
+
+      - name: APK artefaktını yükle
+        uses: actions/upload-artifact@v4
+        with:
+          name: rehber-mbsts-arm64-debug-apk
+          path: build/app/outputs/flutter-apk/app-debug.apk
+          if-no-files-found: error
+          retention-days: 7

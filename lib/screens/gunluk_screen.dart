@@ -17,6 +17,7 @@ import '../plan.dart';
 import '../reminder.dart';
 import '../store.dart';
 import 'cards_screen.dart';
+import 'gunluk_ders_icerigi.dart';
 import 'entry_screen.dart';
 import 'konu_haritasi_screen.dart';
 import 'sinavlar_screen.dart';
@@ -79,19 +80,28 @@ String _yuzde(double o) => '%${(o * 100).round()}';
 
 String _tarihYaz(DateTime t) => '${t.day} ${_aylar[t.month - 1]}';
 
-/// Ezber onayları mevcut kişisel veri dosyasındaki visual alanında tutulur.
-/// Okuma kaydından ayrıdır: maddeyi açmak ezberlendi sayılmaz.
-String ezberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+/// Ezber onayları visual alanında ayrı bir ad alanında tutulur.
+/// Eski sürümlerin ez: anahtarı da eşzamanlı güncellenir; böylece yeni yedek
+/// eski sürümde açıldığında ezber onayları görünür ve kaldırılan onay geri gelmez.
+String ezberTakipAnahtari(int gun, String madde) => 'ezber:v1:$gun:$madde';
 
-bool ezberTamamlandi(Store s, int gun, String madde) => s.visual[ezberTakipAnahtari(gun, madde)] == true;
+String _eskiEzberTakipAnahtari(int gun, String madde) => 'ez:$gun:$madde';
+
+bool ezberTamamlandi(Store s, int gun, String madde) {
+  final yeni = ezberTakipAnahtari(gun, madde);
+  if (s.visual.containsKey(yeni)) return s.visual[yeni] == true;
+  if (s.visual[_eskiEzberTakipAnahtari(gun, madde)] == true) {
+    s.visual[yeni] = true;
+    s.save();
+    return true;
+  }
+  return false;
+}
 
 void ezberDurumunuKaydet(Store s, int gun, String madde, bool tamam) {
-  final anahtar = ezberTakipAnahtari(gun, madde);
-  if (tamam) {
-    s.visual[anahtar] = true;
-  } else {
-    s.visual.remove(anahtar);
-  }
+  // Yeni ve eski anahtarlar aynı değeri taşır; eski sürüm de aynı onayı görür.
+  s.visual[ezberTakipAnahtari(gun, madde)] = tamam;
+  s.visual[_eskiEzberTakipAnahtari(gun, madde)] = tamam;
   s.save();
 }
 
@@ -172,7 +182,18 @@ List<String> tekrarTestKimlikleri(List<String> ids) {
 /// tekrara girer.
 void gunlukIlkAcilis(int gun) {
   store.gunlukBaslat(gun);
-  GunlukVeri.yukle().then((gp) => eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions));
+  // Plan zaten bellekteyse tekrarları aynı karede hesapla; değilse yükleme bitince ekranı yenile.
+  // Aksi hâlde ilk çizimde eski yanlışlar görünmez ve ListenableBuilder yeni durumu hiç fark etmez.
+  final hazir = GunlukVeri.hazir;
+  if (hazir != null) {
+    eskiYanlislariPlanla(store, hazir.agac, gun, testSorulari: content.questions);
+    store.degisiklikBildir();
+    return;
+  }
+  GunlukVeri.yukle().then((gp) {
+    eskiYanlislariPlanla(store, gp.agac, gun, testSorulari: content.questions);
+    store.degisiklikBildir();
+  });
 }
 
 /// İşin ilgili ekranını açar; dönünce çağıran ekran yeniden hesaplar.
@@ -440,7 +461,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     const Text('Bugünün rotası', style: TextStyle(color: _krem, fontSize: 18, fontWeight: FontWeight.w800)),
-                    Text('${r.konum.hafta.no}. hafta · ${gunAdlari[r.konum.gun]}', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5)),
+                    Text('${r.konum.hafta.no}. hafta · ${gunAdlari[r.konum.gun]}', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5)),
                     const SizedBox(height: 6),
                     if (r.sinavGunu)
                       const Text('Bugün sınav günü. Başarılar!', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
@@ -462,7 +483,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
                           ? const Text('Bugünün rotası tamamlandı.', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
                           : Text.rich(
                               TextSpan(children: [
-                                const TextSpan(text: 'Sıradaki: ', style: TextStyle(color: Color(0xB3F7F1E3))),
+                                const TextSpan(text: 'Sıradaki: ', style: TextStyle(color: Color(0xC0F7F1E3))),
                                 TextSpan(text: adimAdlari[sira.adim], style: const TextStyle(fontWeight: FontWeight.w800)),
                                 TextSpan(text: ' · ${isBasligi(gp, sira)}'),
                               ]),
@@ -480,7 +501,7 @@ class _GunlukRotaKartiState extends State<GunlukRotaKarti> {
                 if (r.ertelenen.isNotEmpty)
                   Padding(
                     padding: const EdgeInsets.only(top: 4),
-                    child: Text('${r.ertelenen.length} iş sonraya bırakıldı (rotada görünüyor)', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5)),
+                    child: Text('${r.ertelenen.length} iş sonraya bırakıldı (rotada görünüyor)', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5)),
                   ),
               ],
               const SizedBox(height: 12),
@@ -567,12 +588,22 @@ class _GunlukScreenState extends State<GunlukScreen> {
   Widget _govde(BuildContext context, GunlukPlan gp) {
     final r = gunlukRotaHesapla(gp, _gun);
     if (r == null) {
-      return const Center(child: Padding(padding: EdgeInsets.all(24), child: Text('Bugün 17 haftalık planın dışında.', textAlign: TextAlign.center)));
+      return ListView(
+        key: const PageStorageKey('gunluk-rota'),
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 32),
+        children: [
+          _tumGunlerKarti(gp, ilkAcilis: true),
+          const SizedBox(height: 12),
+          _not(Icons.calendar_month_outlined, 'Seçili tarih 17 haftalık MBSTS planının dışında. Yukarıdaki programdan 1–119. günlerden birini seçerek o günün bütün derslerini açabilirsin.'),
+        ],
+      );
     }
     return ListView(
       key: const PageStorageKey('gunluk-rota'),
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 32),
       children: [
+        _tumGunlerKarti(gp),
+        const SizedBox(height: 12),
         Center(
           child: FittedBox(
             fit: BoxFit.scaleDown,
@@ -590,6 +621,69 @@ class _GunlukScreenState extends State<GunlukScreen> {
         const SizedBox(height: 12),
         if (_hafta) ..._haftaGorunumu(context, gp, r) else ..._gunGorunumu(context, gp, r),
       ],
+    );
+  }
+
+  Widget _tumGunlerKarti(GunlukPlan gp, {bool ilkAcilis = false}) {
+    return _Kart(
+      padding: EdgeInsets.zero,
+      child: Theme(
+        data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+        child: ExpansionTile(
+          key: const PageStorageKey('mbsts-butun-calisma-gunleri'),
+          initiallyExpanded: ilkAcilis,
+          leading: const Icon(Icons.calendar_month_outlined, color: _koyuYesil),
+          title: const Text('Bütün çalışma günleri', style: TextStyle(color: _yazi, fontWeight: FontWeight.w900)),
+          subtitle: Text('${gp.plan.length} hafta · ${gp.plan.length * 7} günlük program', style: const TextStyle(color: _soluk, fontSize: 12)),
+          children: [
+            for (final h in gp.plan)
+              ExpansionTile(
+                key: PageStorageKey('mbsts-gun-hafta-${h.no}'),
+                initiallyExpanded: false,
+                tilePadding: const EdgeInsets.symmetric(horizontal: 14),
+                title: Text('${h.no}. Hafta', style: const TextStyle(color: _yazi, fontWeight: FontWeight.w800)),
+                subtitle: Text(h.baslik, style: const TextStyle(color: _soluk, fontSize: 11.5)),
+                children: [
+                  GridView.builder(
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
+                    padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+                    itemCount: 7,
+                    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, mainAxisSpacing: 8, crossAxisSpacing: 8, childAspectRatio: 2.15),
+                    itemBuilder: (context, i) {
+                      final tarih = h.bas.add(Duration(days: i));
+                      final gunId = gunNo(tarih);
+                      final secili = gunId == _gun;
+                      final gunSira = (h.no - 1) * 7 + i + 1;
+                      final oran = gunIlerlemesi(gp, store, h, i, maddeVar: entryExists) ?? 0.0;
+                      final tamam = oran >= 1;
+                      final renk = secili ? _koyuYesil : (tamam ? _yesil : _soluk);
+                      return OutlinedButton(
+                        style: OutlinedButton.styleFrom(
+                          backgroundColor: secili ? _koyuYesil : (tamam ? const Color(0xFFE8F1EA) : Colors.white),
+                          foregroundColor: secili ? Colors.white : _yazi,
+                          side: BorderSide(color: secili ? _koyuYesil : (tamam ? _yesil : const Color(0xFFD8DED9))),
+                          padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+                          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(11)),
+                        ),
+                        onPressed: () => setState(() { _seciliGun = gunId; _hafta = false; }),
+                        child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                          Text('$gunSira. Gün', style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 13)),
+                          const SizedBox(height: 2),
+                          Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                            Icon(tamam ? Icons.check_circle : Icons.circle_outlined, size: 11, color: secili ? Colors.white : renk),
+                            const SizedBox(width: 3),
+                            Text('${(oran * 100).round()}%', style: TextStyle(fontSize: 10, color: secili ? Colors.white : renk)),
+                          ]),
+                        ]),
+                      );
+                    },
+                  ),
+                ],
+              ),
+          ],
+        ),
+      ),
     );
   }
 
@@ -613,14 +707,14 @@ class _GunlukScreenState extends State<GunlukScreen> {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('${_tarihYaz(tarih)} ${gunAdlari[r.konum.gun]}', style: const TextStyle(color: _krem, fontSize: 17, fontWeight: FontWeight.w800)),
-              Text('${r.konum.hafta.no}. hafta · ${r.konum.hafta.baslik}', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5), maxLines: 2, overflow: TextOverflow.ellipsis),
+              Text('${r.konum.hafta.no}. hafta · ${r.konum.hafta.baslik}', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5), maxLines: 2, overflow: TextOverflow.ellipsis),
               const SizedBox(height: 8),
               if (r.sinavGunu)
                 const Text('Bugün sınav günü. Başarılar!', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
               else ...[
                 Text('Tamamlanan: ${sureYaz(r.biten)}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),
                 Text('Kalan: ${sureYaz(r.kalan)}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600)),
-                Text('Hedef: ${sureYaz(r.hedef)}${kalanGun > 0 ? ' · sınava $kalanGun gün' : ''}', style: const TextStyle(color: Color(0xB3F7F1E3), fontSize: 12.5)),
+                Text('Hedef: ${sureYaz(r.hedef)}${kalanGun > 0 ? ' · sınava $kalanGun gün' : ''}', style: const TextStyle(color: Color(0xC0F7F1E3), fontSize: 12.5)),
               ],
             ]),
           ),
@@ -643,10 +737,13 @@ class _GunlukScreenState extends State<GunlukScreen> {
             child: Column(children: [for (final i in geciken) _isSatiri(gp, i, alt: '${gunAdlari[i.gelinenGun!]} gününden')]),
           ),
         ],
+        _bolumBasligi('Günün çalışma alanı', alt: 'Konu anlatımları, özetler ve tamamlandı işaretleri aynı ekranda'),
+        GunlukDersIcerigi(plan: gp, rota: r),
+        const SizedBox(height: 12),
         _bolumBasligi('Ezber kontrol listem', alt: 'Bir maddeyi gerçekten ezberlediğinde kendin onayla. Okuma kaydıyla karıştırılmaz.'),
         _ezberTakipKarti(gp, r),
         const SizedBox(height: 10),
-        _bolumBasligi('Bugünün adımları', alt: 'Bitirdiğin işler kendiliğinden işaretlenir'),
+        _bolumBasligi('Soru, yanlış ve tekrar araçları', alt: 'Konu anlatımlarından sonra soru çözümü ve tekrar kayıtlarını buradan sürdür'),
         for (final a in RotaAdim.values) _adimKarti(context, gp, r, a),
         if (r.gorevGunu && r.gorevler.isNotEmpty) ...[
           _bolumBasligi('Haftanın plan görevleri', alt: 'Plan ekranındaki kutularla aynı'),
