@@ -7,6 +7,7 @@ import '../tts.dart';
 import '../widgets/dictation.dart';
 import '../widgets/read_bar.dart';
 import 'search_screen.dart';
+import 'note_image_viewer.dart';
 
 /// Bir maddeye (ya da serbest olarak) yazı + görsel notu ekler/düzenler.
 class NoteEditor extends StatefulWidget {
@@ -150,7 +151,10 @@ class _NoteEditorState extends State<NoteEditor> {
                 Stack(children: [
                   ClipRRect(
                     borderRadius: BorderRadius.circular(10),
-                    child: Image.file(store.imageFile(i), width: 110, height: 110, fit: BoxFit.cover),
+                    child: GestureDetector(
+                      onTap: () => NoteImageViewer.open(context, imageName: i, title: widget.contextTitle ?? 'Not görseli'),
+                      child: Image.file(store.imageFile(i), width: 110, height: 110, fit: BoxFit.cover),
+                    ),
                   ),
                   Positioned(
                     right: 0,
