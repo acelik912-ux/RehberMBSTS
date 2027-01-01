@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../app_state.dart';
 import '../store.dart';
 import '../screens/note_editor.dart';
+import '../screens/note_image_viewer.dart';
 
 /// Her çalışma günü veya ders kartına bağlı kalıcı not ve görsel alanı.
 class ContextNoteSection extends StatelessWidget {
@@ -91,8 +92,11 @@ class ContextNoteSection extends StatelessWidget {
                                     padding: const EdgeInsets.only(right: 7),
                                     child: ClipRRect(
                                       borderRadius: BorderRadius.circular(8),
-                                      child: Image.file(store.imageFile(name), width: 76, height: 76, fit: BoxFit.cover,
-                                          errorBuilder: (_, __, ___) => const SizedBox(width: 76, height: 76, child: Icon(Icons.broken_image))),
+                                      child: GestureDetector(
+                                        onTap: () => NoteImageViewer.open(context, imageName: name, title: title),
+                                        child: Image.file(store.imageFile(name), width: 76, height: 76, fit: BoxFit.cover,
+                                            errorBuilder: (_, __, ___) => const SizedBox(width: 76, height: 76, child: Icon(Icons.broken_image))),
+                                      ),
                                     ),
                                   ),
                               ],
